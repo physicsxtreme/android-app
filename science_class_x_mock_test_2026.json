@@ -1,0 +1,887 @@
+{
+  "metadata": {
+    "title": "FINAL MOCK TEST PAPER FOR BOARD EXAM 2026",
+    "subject": "Science",
+    "class": "X",
+    "max_marks": 80,
+    "duration": "3 Hours",
+    "prepared_by": "M. S. KumarSwamy, TGT (Maths)",
+    "general_instructions": [
+      "This question paper consists of 39 questions in 3 sections. Section A is Biology, Section B is Chemistry and Section C is Physics.",
+      "All questions are compulsory. However, an internal choice is provided in some questions. A student is expected to attempt only one of these questions.",
+      "Section-A has Q1 to Q9 carrying 1 mark each, Q10 to Q12 carrying 2 marks each, Q13 to Q14 carrying 3 marks, Q15 carrying Case Study Question of 4 marks and Q16 carrying 5 marks.",
+      "Section-B has Q17 to Q24 carrying 1 mark each, Q25 carrying 2 marks, Q26 to Q27 carrying 3 marks each, Q28 carrying Case Study Question of 4 marks and Q29 carrying 5 marks.",
+      "Section-C has Q30 to Q32 carrying 1 mark each, Q33 to Q34 carrying 2 marks each, Q35 to Q37 carrying 3 marks each, Q38 carrying Case Study Question of 4 marks and Q39 carrying 5 marks."
+    ],
+    "sections": [
+      {
+        "section": "A",
+        "subject": "Biology",
+        "questions": "1-16",
+        "total_marks": 30
+      },
+      {
+        "section": "B",
+        "subject": "Chemistry",
+        "questions": "17-29",
+        "total_marks": 25
+      },
+      {
+        "section": "C",
+        "subject": "Physics",
+        "questions": "30-39",
+        "total_marks": 25
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_number": 1,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "The roots of plants show positive hydrotropism as they move towards water. In order to reach water in the soil, the roots can grow even upwards or sideways. Sheena makes the diagrams to show such a phenomenon of hydrotropism. Select the correct diagram which shows the phenomenon.",
+      "options": {
+        "a": "A",
+        "b": "B",
+        "c": "C",
+        "d": "Both A and C"
+      },
+      "has_diagram": true,
+      "diagram_note": "Three setups (A, B, C) showing a plant in soil with a clay pot containing water beside it in B and C; in C, the roots bend towards the moist soil near the clay pot."
+    },
+    {
+      "question_number": 2,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "A haploid cell is characterised by",
+      "options": {
+        "a": "one set of chromosomes (n)",
+        "b": "two sets of chromosomes (2n)",
+        "c": "three sets of chromosomes (3n)",
+        "d": "No chromosome"
+      }
+    },
+    {
+      "question_number": 3,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "Which of the following is not a part of the female reproductive system in human beings?",
+      "options": {
+        "a": "Ovary",
+        "b": "Uterus",
+        "c": "Vas deferens",
+        "d": "Fallopian tube"
+      }
+    },
+    {
+      "question_number": 4,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "Which of the following is an artificial ecosystem?",
+      "options": {
+        "a": "Lake",
+        "b": "Aquarium",
+        "c": "Pond",
+        "d": "Forest"
+      }
+    },
+    {
+      "question_number": 5,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "What do you expect to happen to a plant if its xylem tissue is removed?\n(i) Upward movement of water and minerals would stop.\n(ii) Movement of soluble products of photosynthesis would stop.\n(iii) Wilting of leaves would take place.\n(iv) The plant would die.",
+      "options": {
+        "a": "(i) only",
+        "b": "(i) only",
+        "c": "(i), (iii) and (iv)",
+        "d": "(ii), (iii) and (iv)"
+      }
+    },
+    {
+      "question_number": 6,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "When Mendel crossed tall pea plants (TT) with dwarf pea plants (tt), he obtained a combination of traits in F2 generation in the ratio of 1 : 2 : 1. Which of the following represents the given ratio?",
+      "options": {
+        "a": "TT : tt : Tt",
+        "b": "Tt : TT : tt",
+        "c": "TT : Tt : Tt",
+        "d": "TT : Tt : tt"
+      }
+    },
+    {
+      "question_number": 7,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "Identify the row that indicates correct enzyme that is secreted in location labelled as (i), (ii) and (iii).",
+      "options": {
+        "a": "(i) Trypsin, (ii) Pepsin, (iii) Amylase",
+        "b": "(i) Amylase, (ii) Trypsin, (iii) Pepsin",
+        "c": "(i) Amylase, (ii) Pepsin, (iii) Trypsin",
+        "d": "(i) Pepsin, (ii) Amylase, (iii) Trypsin"
+      },
+      "has_diagram": true,
+      "diagram_note": "Diagram of the human digestive system with labels: (i) Mouth/Buccal cavity, (ii) Stomach, (iii) Pancreas."
+    },
+    {
+      "question_number": 8,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 1,
+      "type": "Assertion-Reason",
+      "assertion": "The number of trophic levels in a food chain is limited.",
+      "reason": "There is a loss of energy as we go from one trophic level to the next.",
+      "options": {
+        "a": "Both A and R are true, and R is the correct explanation of A.",
+        "b": "Both A and R are true, and R is not the correct explanation of A.",
+        "c": "A is true but R is false.",
+        "d": "A is false but R is true."
+      }
+    },
+    {
+      "question_number": 9,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 1,
+      "type": "Assertion-Reason",
+      "assertion": "Molecular movements help in repair and maintenance of cell organelles, cells and tissues.",
+      "reason": "Molecular movements are involved in removal of catabolic products like CO2 and NH3.",
+      "options": {
+        "a": "Both A and R are true, and R is the correct explanation of A.",
+        "b": "Both A and R are true, and R is not the correct explanation of A.",
+        "c": "A is true but R is false.",
+        "d": "A is false but R is true."
+      }
+    },
+    {
+      "question_number": 10,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 2,
+      "type": "Short Answer",
+      "subparts": {
+        "a": "What are the main raw materials required for the process of photosynthesis?",
+        "b": "From these raw materials plants prepare their food 'X' by the process of photosynthesis. Plants store their food in the form of 'Y'. Identify 'X' and 'Y'."
+      },
+      "internal_choice": {
+        "question": "How are lungs designed in human beings to maximise the area for exchange of gases?"
+      }
+    },
+    {
+      "question_number": 11,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 2,
+      "type": "Short Answer",
+      "question": "Why did Mendel select pea plants for conducting his experiments on inheritance?"
+    },
+    {
+      "question_number": 12,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 2,
+      "type": "Short Answer",
+      "question": "List the parts of human male reproductive system which contribute fluid to the semen. State two advantages semen offers to the sperms."
+    },
+    {
+      "question_number": 13,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 3,
+      "type": "Short Answer",
+      "question": "Write any six adaptations of leaf for photosynthesis."
+    },
+    {
+      "question_number": 14,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 3,
+      "type": "Short Answer",
+      "question": "Look at the given figure, the various trophic levels are shown in the form of a pyramid (T represents trophic level).",
+      "subparts": {
+        "a": "At which trophic level is the maximum energy available and why?",
+        "b": "What is the percentage of energy that is going to be transferred from T2 to T3 and what is percentage of solar radiations absorbed by T1 organisms?",
+        "c": "At which trophic level the maximum concentration of pesticides would be seen and why?"
+      },
+      "has_diagram": true,
+      "diagram_note": "Ecological pyramid showing four trophic levels from bottom to top: T1, T2, T3, T4."
+    },
+    {
+      "question_number": 15,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 4,
+      "type": "Case Study",
+      "passage": "You must have heard people talking about some sudden actions in response to something in the environment. For example - 'I was so hungry that my mouth started watering on seeing my favourite food' or 'I pulled my hand back from the flame immediately' or 'I moved out of the way of the bus instantly'. What is the common idea in all these examples? This indicates that we do something without thinking about it or without feeling in control of our reactions. Then how is control and coordination achieved in such situations? In all of the above examples, action is sudden, quick and immediate and this action is called reflex action.",
+      "instruction": "Attempt either subpart (a) or (b), along with (c) and (d).",
+      "subparts": {
+        "a": "Carefully study the given diagram and label the parts marked as (i), (ii) and (iii). Write the function of part marked as (ii).",
+        "b_or_choice_for_a": "What is reflex arc? Make a flow chart to show the reflex arc.",
+        "c": "Why are reflex actions generally called spinal reflexes?",
+        "d": "What is the role of brain in reflex action?"
+      },
+      "has_diagram": true,
+      "diagram_note": "Diagram of a reflex arc showing parts labelled (i), (ii), and (iii)."
+    },
+    {
+      "question_number": 16,
+      "section": "A",
+      "subject": "Biology",
+      "marks": 5,
+      "type": "Long Answer",
+      "subparts": {
+        "a": "Why is sexual reproduction considered advantageous over asexual reproduction?",
+        "b": "Pollination may occur without fertilisation but fertilisation will not take place without pollination. Explain.",
+        "c": "In the given diagram of longitudinal section of a bisexual flower, identify the labels with only the female reproductive organs and state one function of each."
+      },
+      "has_diagram": true,
+      "diagram_note": "Longitudinal section of a bisexual flower with parts labelled (i) to (vi).",
+      "internal_choice": {
+        "subparts": {
+          "a": "Divya and her parents have the same number of chromosomes. Explain how.",
+          "b": "Explain the basic event in reproduction.",
+          "c": "Study the diagram given below of human male reproductive system. Identify the parts (i), (ii) and (iii). Also, write the function of these parts."
+        },
+        "has_diagram": true,
+        "diagram_note": "Diagram of the human male reproductive system with parts labelled (i), (ii), and (iii)."
+      }
+    },
+    {
+      "question_number": 17,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "Neetu got confused with the nomenclature of hydrocarbons. She writes different names for the following compounds: (i) CH3-CO-CH3, (ii) H-CHO. Which option from the following is correct?",
+      "options": {
+        "a": "(i) - Propanol, (ii) - Methanol",
+        "b": "(i) - Propanone, (ii) - Methanal",
+        "c": "(i) - Propanal, (ii) - Methanoic acid",
+        "d": "(i) - Propanoic acid, (ii) - Methanone"
+      },
+      "has_diagram": true,
+      "diagram_note": "Structural formulas of (i) Propanone (CH3-C(=O)-CH3) and (ii) Methanal (H-C(=O)-H)."
+    },
+    {
+      "question_number": 18,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "Which of the following statements is true for acids?",
+      "options": {
+        "a": "Bitter and change red litmus to blue.",
+        "b": "Sour and change red litmus to blue.",
+        "c": "Sour and change blue litmus to red.",
+        "d": "Bitter and change blue litmus to red."
+      }
+    },
+    {
+      "question_number": 19,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "Curd cannot be stored in:\n(i) Brass vessel\n(ii) Copper vessel\n(iii) Steel vessel\n(iv) Bronze vessel",
+      "options": {
+        "a": "(i), (ii), (iii)",
+        "b": "(ii), (iii), (iv)",
+        "c": "(i), (ii), (iv)",
+        "d": "(i), (iii), (iv)"
+      }
+    },
+    {
+      "question_number": 20,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "Which of the following reactions will not take place?",
+      "options": {
+        "a": "2KBr + Cl2 -> 2KCl + Br2",
+        "b": "Mg + FeSO4 -> MgSO4 + Fe",
+        "c": "Zn + CuSO4 -> ZnSO4 + Cu",
+        "d": "Zn + MgSO4 -> ZnSO4 + Mg"
+      }
+    },
+    {
+      "question_number": 21,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "Electrolysis of water is a decomposition reaction. The molar ratio of hydrogen and oxygen gases liberated during electrolysis of water is",
+      "options": {
+        "a": "1 : 1",
+        "b": "2 : 1",
+        "c": "4 : 1",
+        "d": "1 : 2"
+      }
+    },
+    {
+      "question_number": 22,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "A child heated ferrous sulphate crystals in a dry test tube. Which of the following is not the correct observation made by her?",
+      "options": {
+        "a": "The colour of ferrous sulphate crystals changed from light green to white.",
+        "b": "Brown gas is evolved.",
+        "c": "Gas with choking smell is evolved.",
+        "d": "The white crystals of ferrous sulphate on further heating change to brown black."
+      }
+    },
+    {
+      "question_number": 23,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "The wires that carry current in our homes have a coating of an insulating material. The material generally used is:",
+      "options": {
+        "a": "Graphite",
+        "b": "CFC",
+        "c": "Diamond",
+        "d": "PVC"
+      }
+    },
+    {
+      "question_number": 24,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 1,
+      "type": "Assertion-Reason",
+      "assertion": "During the process of combustion, hydrocarbon compounds burn in air to give carbon dioxide, water, heat and light.",
+      "reason": "Only saturated hydrocarbon compounds burn in air to produce carbon dioxide, water, heat and light.",
+      "options": {
+        "a": "Both A and R are true, and R is the correct explanation of A.",
+        "b": "Both A and R are true, and R is not the correct explanation of A.",
+        "c": "A is true but R is false.",
+        "d": "A is false but R is true."
+      }
+    },
+    {
+      "question_number": 25,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 2,
+      "type": "Short Answer",
+      "question": "The molecular formula of a carbon compound 'A' is C3H6O2.",
+      "subparts": {
+        "a": "Identify the compound A and name the functional group it possesses.",
+        "b": "If solution of 'A' reacts with a solution of strong base, what would happen? Write chemical equation for the reaction involved."
+      }
+    },
+    {
+      "question_number": 26,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 3,
+      "type": "Short Answer",
+      "question": "Study the given diagram carefully and identify the reaction mixture which contains two carbon compounds 'A' and 'B'. In compound 'A' the functional group present is -COOH and in compound 'B' the functional group present is -OH. Reaction between 'A' and 'B' results in the formation of a compound 'C'.",
+      "subparts": {
+        "a": "Identify the compounds A, B and C.",
+        "b": "Why is the reaction mixture heated on a water bath?",
+        "c": "State the chemical reaction involved between A and B."
+      },
+      "has_diagram": true,
+      "diagram_note": "Experimental setup showing a test tube containing reaction mixture placed in a beaker of water heated over a burner on a wire gauze and tripod stand."
+    },
+    {
+      "question_number": 27,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 3,
+      "type": "Short Answer",
+      "subparts": {
+        "a": "Write the chemical equation involved in the preparation of sodium hydroxide. Name the process.",
+        "b": "Why does bleaching powder smell strongly of chlorine and does not dissolve completely in water?"
+      },
+      "internal_choice": {
+        "subparts": {
+          "a": "The pH value of four different liquids is given in the table: Liquid A = 14.0, Liquid B = 7.0, Liquid C = 6.0, Liquid D = 2.5. Classify these liquids as lemon juice, distilled water, 1 M NaOH solution and tomato juice.",
+          "b": "How can washing soda be obtained from baking soda? Illustrate your answer with the help of chemical equations."
+        }
+      }
+    },
+    {
+      "question_number": 28,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 4,
+      "type": "Case Study",
+      "passage": "Pure metals are usually too soft and weak for most uses. In pure metals the atoms are arranged orderly in layers. When force is applied to the metal, the layers of metal atoms can slide over one another. To improve the strength and hardness of metals, atoms of another element can be added usually in small amounts which prevents atoms of the metal from sliding over one another, making the metals stronger and harder and less likely to get its shape distorted. The final product is an alloy of metal, e.g. ornaments are made up of 22 carat gold in which copper is added to gold. Alloy is a homogeneous mixture of two or more metals. One of them can be non-metal also, e.g., steel is an alloy of Fe and carbon. Alloys are made so as to improve properties of metals. Amalgam is alloy of metal with mercury.",
+      "subparts": {
+        "a": "The percentage of gold present in 22 carat gold is: (i) 90.4% (ii) 91.6% (iii) 94%. Justify your answer.",
+        "b": "What is composition of stainless steel?",
+        "b_or_choice": "What is amalgam? Give an example.",
+        "c": "Alloys are homogeneous mixtures of a metal with a metal or non-metal. Which of the following alloys contain non-metal as one of its constituents? (i) Brass (ii) Bronze (iii) Amalgam (iv) Steel. Justify your answer."
+      }
+    },
+    {
+      "question_number": 29,
+      "section": "B",
+      "subject": "Chemistry",
+      "marks": 5,
+      "type": "Long Answer",
+      "subparts": {
+        "a": "A metal ribbon 'A' burns in oxygen with a dazzling white flame forming a white ash 'B'.\n(i) Identify 'A' and 'B'.\n(ii) What type of reaction and type of oxide are formed during the burning of ribbon 'A'?",
+        "b": "A child mixed the solutions of lead nitrate and potassium iodide and made some observations.\n(i) What was the colour and name of precipitate formed?\n(ii) State the type of reaction. Define it also.\n(iii) Write balanced chemical equation for the above reaction."
+      },
+      "internal_choice": {
+        "subparts": {
+          "a": "Ankita on heating blue coloured powder of 'X' in a boiling tube obtained black coloured substance 'Y', oxygen gas and a brown coloured gas 'Z'.\n(i) Identify 'X', 'Y' and 'Z' and the type of reaction.\n(ii) Write a balanced chemical equation of the reaction.\n(iii) What could be the pH range of aqueous solution of the gas 'Z'?",
+          "b": "Give reasons:\n(i) Silver articles turn black when kept in the air for a few days.\n(ii) The taste and smell of some food materials change when left for a long time. Name the phenomenon involved in (i) and (ii)."
+        }
+      }
+    },
+    {
+      "question_number": 30,
+      "section": "C",
+      "subject": "Physics",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "The strength of magnetic field around a current-carrying conductor is",
+      "options": {
+        "a": "inversely proportional to the current but directly proportional to the square of the distance from the wire.",
+        "b": "directly proportional to the current and inversely proportional to the distance from the wire.",
+        "c": "directly proportional to the distance from the wire and inversely proportional to the current.",
+        "d": "directly proportional to the current but inversely proportional to the square of the distance from the wire."
+      }
+    },
+    {
+      "question_number": 31,
+      "section": "C",
+      "subject": "Physics",
+      "marks": 1,
+      "type": "MCQ",
+      "question": "For the diagram shown, according to the New Cartesian Sign convention the magnification of the image formed will have the following specifications:",
+      "options": {
+        "a": "Sign - Positive, Value - Less than 1",
+        "b": "Sign - Positive, Value - More than 1",
+        "c": "Sign - Negative, Value - Less than 1",
+        "d": "Sign - Negative, Value - More than 1"
+      },
+      "has_diagram": true,
+      "diagram_note": "Diagram of a concave mirror showing centre of curvature C, focus F, pole P, and an upright object OA placed between F and P."
+    },
+    {
+      "question_number": 32,
+      "section": "C",
+      "subject": "Physics",
+      "marks": 1,
+      "type": "Assertion-Reason",
+      "assertion": "Tyndall effect is observed when sunlight passes through a canopy of dense forest.",
+      "reason": "Tiny water droplets in the mist scatter light.",
+      "options": {
+        "a": "Both A and R are true, and R is the correct explanation of A.",
+        "b": "Both A and R are true, and R is not the correct explanation of A.",
+        "c": "A is true but R is false.",
+        "d": "A is false but R is true."
+      }
+    },
+    {
+      "question_number": 33,
+      "section": "C",
+      "subject": "Physics",
+      "marks": 2,
+      "type": "Short Answer",
+      "question": "The resistance of a metal wire of length 1 m is 10^-2 ohm at 20°C. If the diameter of the wire is 0.15 mm, find the resistivity of the metal at that temperature.",
+      "internal_choice": {
+        "question": "Consider the following circuit: Three resistors of 5 ohm, 8 ohm, and 12 ohm connected in series with a 6 V battery, an ammeter A in series, and a voltmeter V connected across the 12 ohm resistor. What would be the readings of the ammeter and the voltmeter when key is closed? Give reason to justify your answer.",
+        "has_diagram": true,
+        "diagram_note": "Series circuit with 6 V battery, plug key, 5 ohm resistor, 8 ohm resistor, ammeter A, and 12 ohm resistor with voltmeter V across it."
+      }
+    },
+    {
+      "question_number": 34,
+      "section": "C",
+      "subject": "Physics",
+      "marks": 2,
+      "type": "Short Answer",
+      "question": "Consider the following diagram in which M is a mirror and P is an object and Q is its magnified image formed by the mirror. State the type of the mirror M and one characteristic property of the image Q.",
+      "has_diagram": true,
+      "diagram_note": "Diagram showing mirror M, object P between pole and focus, and enlarged erect image Q formed behind the mirror."
+    },
+    {
+      "question_number": 35,
+      "section": "C",
+      "subject": "Physics",
+      "marks": 3,
+      "type": "Short Answer",
+      "question": "With the help of a diagram of experimental setup describe an activity to show that the force acting on a current-carrying conductor placed in a magnetic field increases with increase in field strength."
+    },
+    {
+      "question_number": 36,
+      "section": "C",
+      "subject": "Physics",
+      "marks": 3,
+      "type": "Short Answer",
+      "question": "What are the advantages of connecting electrical devices in parallel with the battery instead of connecting them in series?"
+    },
+    {
+      "question_number": 37,
+      "section": "C",
+      "subject": "Physics",
+      "marks": 3,
+      "type": "Short Answer",
+      "question": "Draw a ray diagram to show the path of the reflected ray in each of the following cases. A ray of light incident on a convex mirror:",
+      "subparts": {
+        "a": "strikes at its pole making an angle theta from the principal axis.",
+        "b": "is directed towards its principal focus.",
+        "c": "is parallel to its principal axis."
+      }
+    },
+    {
+      "question_number": 38,
+      "section": "C",
+      "subject": "Physics",
+      "marks": 4,
+      "type": "Case Study",
+      "passage": "Georg Simon Ohm (1789-1854) was a German mathematician, physicist and teacher. At that time, the resources available to him for research were: (i) Magnetic field around a wire carrying current discovered by Oersted in 1820. (ii) Electrochemical cell described by Volta in 1800. (iii) Thermoelectric effect discovered by Seebeck in 1822. From these resources and equipment of his own creation, he defined the fundamental relationship among voltage, current and resistance — the true beginning of electrical circuit analysis. Now, today most of us use electricity daily. That electricity is handled in circuits — a closed loop of conductors travelling from power plants to households and back. That closed loop uses three essential parts - power supply (battery), wires and resistors.",
+      "instruction": "Attempt (a), (b), and either subpart (c) or (d).",
+      "subparts": {
+        "a": "(i) What happens to resistance of a wire if its area of cross-section is decreased?\n(ii) Manganin is used for making standard resistors. Why?",
+        "b": "For which of the following conductors is Ohm's law accurately applicable? Metallic conductor at low temperature or metallic conductor at high temperature?",
+        "c": "As the voltage across a conductor is increased, what happens to its resistance?",
+        "d_or_choice_for_c": "Define 1 Ohm."
+      }
+    },
+    {
+      "question_number": 39,
+      "section": "C",
+      "subject": "Physics",
+      "marks": 5,
+      "type": "Long Answer",
+      "subparts": {
+        "a": "Explain the following terms used in relation to defects in vision and correction provided by them: (i) Myopia (ii) Bifocal lenses (iii) Far-sightedness",
+        "b": "Why is the normal eye unable to focus on an object placed within 10 cm from the eye?"
+      },
+      "internal_choice": {
+        "subparts": {
+          "a": "Define the term dispersion of white light. State the colour which bends (i) the most, (ii) the least while passing through a glass prism. Draw a diagram to show the dispersion of white light.",
+          "b": "Draw a labelled diagram to illustrate the recombination of the spectrum of white light."
+        }
+      }
+    }
+  ],
+  "answers": [
+    {
+      "question_number": 1,
+      "section": "A",
+      "correct_option": "c",
+      "answer": "C"
+    },
+    {
+      "question_number": 2,
+      "section": "A",
+      "correct_option": "a",
+      "answer": "one set of chromosomes (n)"
+    },
+    {
+      "question_number": 3,
+      "section": "A",
+      "correct_option": "c",
+      "answer": "Vas deferens",
+      "explanation": "Except vas deferens, all others are parts of female reproductive system in human beings."
+    },
+    {
+      "question_number": 4,
+      "section": "A",
+      "correct_option": "b",
+      "answer": "Aquarium"
+    },
+    {
+      "question_number": 5,
+      "section": "A",
+      "correct_option": "c",
+      "answer": "(i), (iii) and (iv)"
+    },
+    {
+      "question_number": 6,
+      "section": "A",
+      "correct_option": "d",
+      "answer": "TT : Tt : tt"
+    },
+    {
+      "question_number": 7,
+      "section": "A",
+      "correct_option": "c",
+      "answer": "(i) Amylase, (ii) Pepsin, (iii) Trypsin",
+      "explanation": "(i) Mouth or Buccal cavity — It secretes salivary amylase enzyme. (ii) Stomach — Gastric glands present in the wall of stomach release protein digesting enzyme pepsin. (iii) Pancreas — The pancreas secretes pancreatic juice which contains trypsin enzyme for digesting proteins."
+    },
+    {
+      "question_number": 8,
+      "section": "A",
+      "correct_option": "a",
+      "answer": "Both A and R are true, and R is the correct explanation of A."
+    },
+    {
+      "question_number": 9,
+      "section": "A",
+      "correct_option": "b",
+      "answer": "Both A and R are true, and R is not the correct explanation of A."
+    },
+    {
+      "question_number": 10,
+      "section": "A",
+      "answer": {
+        "a": "The main raw materials required for photosynthesis are carbon dioxide and water. Sunlight and chlorophyll are also required to make food.",
+        "b": "X = Glucose; Y = Starch"
+      },
+      "internal_choice_answer": "There are millions of alveoli in the lungs. Each alveolus provides a very large surface area for the exchange of gases. The availability of large surface area maximises the exchange of gases. For example, if all the alveoli from the two human lungs are unfolded, they would give an area of about 80 square meters."
+    },
+    {
+      "question_number": 11,
+      "section": "A",
+      "answer": "Mendel selected pea plant for his experiment because:\n(i) Many varieties of pea plants are available with observable contrasting traits.\n(ii) Peas are normally self-pollinating and the flower structure is also suitable for cross-pollination."
+    },
+    {
+      "question_number": 12,
+      "section": "A",
+      "answer": "Prostate gland and seminal vesicles add fluid in the vas deferens. Semen makes transportation of sperms easier and also provides nutrition to the sperms."
+    },
+    {
+      "question_number": 13,
+      "section": "A",
+      "answer": [
+        "Leaf has a large surface area to absorb maximum light.",
+        "Arrangement of leaves in order to absorb optimum amount of light.",
+        "The large number of veins provide mechanical strength and also take part in quick transport of substances to and from the mesophyll cells.",
+        "Leaf is the site of transpiration which cools the leaf surface for optimum photosynthesis.",
+        "Leaf has numerous stomata for gaseous exchange.",
+        "Large number of chloroplasts are present on upper surface of leaves."
+      ]
+    },
+    {
+      "question_number": 14,
+      "section": "A",
+      "answer": {
+        "a": "The maximum energy would be available at trophic level one i.e. T1 because only 10% of the available energy can be passed on to the next trophic level and 90% of the energy available is utilised for respiration, excretion and other life processes and some is lost to the environment as heat.",
+        "b": "The percentage of energy that is going to be transferred from T2 to T3 trophic level is only 10%. The percentage of solar radiations absorbed by the T1 organisms is 1% of the sunlight that falls on their leaves.",
+        "c": "The maximum concentration of pesticides would be seen at T4 trophic level. This is due to biological magnification. As the pesticides are chemicals which are non-biodegradable and these get accumulated progressively at each trophic level. As T4 occupies the top most level in the food chain shown in the form of a pyramid, the maximum concentration of these chemicals would be seen in the bodies of organisms of T4 trophic level."
+      }
+    },
+    {
+      "question_number": 15,
+      "section": "A",
+      "answer": {
+        "a": "(i) Sensory neuron, (ii) Relay neuron, (iii) Effector - Muscle in arm. Function of Relay neuron: Relay neurons are a type of neurons which are present in brain and spinal cord. These serve as link between sensory and motor neurons for transmission of nerve impulses.",
+        "b_or_choice_for_a": "The path taken by nerve impulse in a reflex action is called reflex arc. Flow chart showing reflex arc: Receptors (Sense organs, receive the stimulus) -> Sensory neuron -> Relay neuron in spinal cord -> Motor neuron -> Effector (Muscle or gland).",
+        "c": "Reflex actions are involuntary actions and most of them involve spinal cord. This is the reason why the reflex actions are generally called spinal reflexes.",
+        "d": "Reflex action is a spontaneous, automatic and mechanical response to a stimulus acting on specific receptors without the will of an organism. Reflex actions generally involve spinal cord for quick response to specific stimulus. However, the information of the stimulus also goes to the brain where thinking process occurs."
+      }
+    },
+    {
+      "question_number": 16,
+      "section": "A",
+      "answer": {
+        "a": "Sexual reproduction is considered advantageous over asexual reproduction as it: (1) promotes diversity of characters in the offspring, (2) plays a role in the origin of new species, (3) leads to variations, which is necessary for evolution. (Any two)",
+        "b": "When pollen grain lands on suitable stigma, pollination takes place. But it is not necessary that pollination may result in fertilisation. However, fertilisation requires both male and female gametes. If pollination does not occur, male gamete is not available hence fertilisation cannot occur.",
+        "c": "(ii) Stigma, (iv) Ovary, (vi) Style. The female reproductive organs are stigma, style and ovary. Functions: Stigma - It is the sticky part on which the pollen grains are deposited. Style - A pollen tube grows out of pollen grain through the style and reaches the ovary. Ovary - It is the swollen bottom part of the pistil and contains ovules. An ovule has the female gamete, the egg cell."
+      },
+      "internal_choice_answer": {
+        "a": "During the time of gamete formation, the chromosome numbers are halved. When the gametes fuse during the process of fertilisation, the original number of chromosomes is restored in offspring. That is why Divya and her parents have the same number of chromosomes.",
+        "b": "The basic event in reproduction is the creation of a DNA copy. Cells use chemical reactions to build copies of their DNA. In this way, two copies of the DNA are formed in a reproducing cell. DNA copying is also accompanied by the creation of cellular apparatus for both the copies. Then the DNA copies separate, each with its own cellular apparatus.",
+        "c": "(i) Vas deferens — Passage for sperms. (ii) Seminal vesicle — Provides fluid medium to sperms which makes it easier for the transport of sperms. This fluid also provides nutrition to sperms. (iii) Ureter — Transport of sperms and urine."
+      }
+    },
+    {
+      "question_number": 17,
+      "section": "B",
+      "correct_option": "b",
+      "answer": "(i) - Propanone, (ii) - Methanal"
+    },
+    {
+      "question_number": 18,
+      "section": "B",
+      "correct_option": "c",
+      "answer": "Sour and change blue litmus to red."
+    },
+    {
+      "question_number": 19,
+      "section": "B",
+      "correct_option": "c",
+      "answer": "(i), (ii), (iv)",
+      "explanation": "Copper reacts with acid to form poisonous substance. Bronze and brass are alloys of copper and they also react with acid."
+    },
+    {
+      "question_number": 20,
+      "section": "B",
+      "correct_option": "d",
+      "answer": "Zn + MgSO4 -> ZnSO4 + Mg",
+      "explanation": "Because Zn is less reactive than Mg."
+    },
+    {
+      "question_number": 21,
+      "section": "B",
+      "correct_option": "b",
+      "answer": "2 : 1"
+    },
+    {
+      "question_number": 22,
+      "section": "B",
+      "correct_option": "b",
+      "answer": "Brown gas is evolved.",
+      "explanation": "Ferrous sulphate crystals (FeSO4.7H2O) lose water when heated and colour of crystals change from green to white. On further heating, it decomposes to ferric oxide (Fe2O3) which is brownish black. FeSO4.7H2O --(Heat)--> FeSO4 + 7H2O; 2FeSO4(s) --(Heat)--> Fe2O3(s) + SO2(g) + SO3(g). Characteristic odour of burning of sulphur is observed which are colourless gases."
+    },
+    {
+      "question_number": 23,
+      "section": "B",
+      "correct_option": "d",
+      "answer": "PVC"
+    },
+    {
+      "question_number": 24,
+      "section": "B",
+      "correct_option": "c",
+      "answer": "A is true but R is false."
+    },
+    {
+      "question_number": 25,
+      "section": "B",
+      "answer": {
+        "a": "Compound 'A' is C2H5COOH (propanoic acid). The functional group present in it is carboxylic acid (-COOH).",
+        "b": "If C2H5COOH reacts with strong base (NaOH), neutralisation reaction takes place resulting in the formation of sodium propanoate (salt) and water. Equation: C2H5COOH(aq) + NaOH(aq) -> C2H5COONa(aq) + H2O(l)"
+      }
+    },
+    {
+      "question_number": 26,
+      "section": "B",
+      "answer": {
+        "a": "A - Ethanoic acid (CH3COOH), B - Ethanol (CH3CH2OH), C - Ester (CH3COOCH2CH3)",
+        "b": "The water bath helps the ester to get separated from the alcohol and the acid to obtain pure ester at the end of the process. OR The test tube is heated in a water bath for uniform heating. (Any one)",
+        "c": "CH3COOH + CH3CH2OH --(Acid)--> CH3COOCH2CH3 + H2O. This reaction is called Esterification."
+      }
+    },
+    {
+      "question_number": 27,
+      "section": "B",
+      "answer": {
+        "a": "2NaCl(aq) + 2H2O(l) --(Electricity)--> 2NaOH(aq) + H2(g) + Cl2(g). It is called chlor-alkali process.",
+        "b": "When bleaching powder is exposed to air, it gives strong smell of chlorine because bleaching powder reacts with carbon dioxide from the atmosphere to produce calcium carbonate and chlorine: CaOCl2 + CO2 -> CaCO3 + Cl2. Bleaching powder is a mixture of different calcium salts which are insoluble in water."
+      },
+      "internal_choice_answer": {
+        "a": "A - 1 M NaOH solution, B - Distilled water, C - Tomato juice, D - Lemon juice",
+        "b": "When baking soda (NaHCO3) is heated it decomposes to form anhydrous sodium carbonate: 2NaHCO3(s) --(Heat)--> Na2CO3(s) + CO2(g) + H2O(g). Anhydrous Na2CO3 is dissolved in water and subjected to recrystallisation to form washing soda (Na2CO3.10H2O): Na2CO3(s) + 10H2O(l) -> Na2CO3.10H2O(s)."
+      }
+    },
+    {
+      "question_number": 28,
+      "section": "B",
+      "answer": {
+        "a": "(ii) 91.6%. Justification: % of gold = (22 / 24) * 100 = 91.6%.",
+        "b": "It contains iron, carbon, nickel and chromium.",
+        "b_or_choice": "Alloy of metal with mercury is called amalgam, e.g. sodium amalgam.",
+        "c": "(iv) Steel is an alloy of Fe and C."
+      }
+    },
+    {
+      "question_number": 29,
+      "section": "B",
+      "answer": {
+        "a": "(i) A - Magnesium, B - Magnesium oxide. (ii) Type of reaction: Combination reaction; Type of oxide: Basic oxide.",
+        "b": "(i) Colour of precipitate - yellow; Name of the precipitate - Lead (II) iodide. (ii) Type of reaction - Double displacement reaction. The reaction in which there is an exchange of ions taking place between the reactants is called double displacement reaction. (iii) Pb(NO3)2(aq) + 2KI(aq) -> PbI2(s) + 2KNO3(aq)."
+      },
+      "internal_choice_answer": {
+        "a": "(i) X - Copper (II) nitrate [Cu(NO3)2], Y - Copper (II) oxide (CuO), Z - Nitrogen dioxide (NO2). Type of reaction: Thermal decomposition. (ii) 2Cu(NO3)2 -> 2CuO + O2 + 4NO2. (iii) The pH range of aqueous solution of gas 'Z' would be between 0 and 7. The gas 'Z' (NO2) is an oxide of a non-metal and its aqueous solution will be acidic.",
+        "b": "(i) Silver articles turn black when kept in the air for a few days because hydrogen sulphide present in the air attacks silver articles forming a coating of silver sulphide (Ag2S): 2Ag(s) + H2S(g) -> Ag2S(s) + H2(g). (ii) The taste and smell of some food materials change when left for a long time because the food containing fats and oils are oxidised and become rancid. The phenomenon involved in (i) is corrosion and in (ii) is rancidity."
+      }
+    },
+    {
+      "question_number": 30,
+      "section": "C",
+      "correct_option": "b",
+      "answer": "directly proportional to the current and inversely proportional to the distance from the wire."
+    },
+    {
+      "question_number": 31,
+      "section": "C",
+      "correct_option": "c",
+      "answer": "Sign - Negative, Value - Less than 1."
+    },
+    {
+      "question_number": 32,
+      "section": "C",
+      "correct_option": "a",
+      "answer": "Both A and R are true, and R is the correct explanation of A."
+    },
+    {
+      "question_number": 33,
+      "section": "C",
+      "answer": "Radius of wire = 0.15 / 2 = 0.075 mm = 0.075 x 10^-3 m. Area of cross-section A = pi * r^2 = 3.14 * (0.075 x 10^-3)^2 = 3.14 * 0.005625 x 10^-6 m^2 = 0.0176 x 10^-6 m^2 = 1.76 x 10^-8 m^2. Resistivity rho = (R * A) / l = (10^4 * 1.76 x 10^-8) / 1 = 1.76 x 10^-4 ohm-m (as printed in the answer key).",
+      "internal_choice_answer": "All the resistors are connected in series: R = R1 + R2 + R3 = 5 + 8 + 12 = 25 ohm. Current I = V / R = 6 / 25 = 0.24 A. Hence current through 12 ohm resistor (ammeter reading) = 0.24 A. Reading of voltmeter V = I * R = (6 / 25) * 12 = 72 / 25 = 2.88 V."
+    },
+    {
+      "question_number": 34,
+      "section": "C",
+      "answer": "The given mirror M is a concave spherical mirror. When the object lies between the pole and the focus of the concave mirror, an erect, virtual and enlarged image is formed. So one characteristic property of the image Q formed in the given figure is that it is virtual."
+    },
+    {
+      "question_number": 35,
+      "section": "C",
+      "answer": "Aim: To show that force acting on a current carrying conductor placed in a magnetic field increases with increase in the field strength.\nApparatus Required: Aluminium rod, a clamp stand, two horseshoe magnets of different intensity, cell, key and connecting wires.\nProcedure:\n1. Arrange the experimental set-up as shown in figure.\n2. Plug the key, for the given set-up current will flow through the rod from Q to P and observe the displacement of rod.\n3. Now unplug the key and remove the first horseshoe magnet and place the second horseshoe magnet of higher magnetic field strength in a similar manner to that of first.\n4. Plug the key, the current again flows through the rod from Q to P. Again observe the deflection of rod.\n5. Now bring both the magnets closer together (to ensure greater magnetic field than that of previous case). Again observe the motion of rod.\nObservations: Each time, conductor moves faster than that of previous one. It is possible only when conductor gets accelerated more each time which required more force (F = ma). Thus, if the magnetic field strength is increased, the rod will experience a greater force and move even faster.\nConclusion: The force acting on a current carrying conductor placed in a magnetic field increases with increase in field strength.",
+      "has_diagram": true,
+      "diagram_note": "Experimental setup showing a suspended aluminium rod PQ placed between the poles of a horseshoe magnet, connected to a battery and plug key K."
+    },
+    {
+      "question_number": 36,
+      "section": "C",
+      "answer": [
+        "(a) When the appliances are connected in parallel with the battery, each appliance gets the same potential difference as that of battery which is not possible in series connection.",
+        "(b) Each appliance has different resistances and requires different currents to operate properly. This is possible only in parallel connection, as in series connection, same current flows through all devices, irrespective of their resistances.",
+        "(c) If one appliance fails to work, others will continue to work properly if they are connected in parallel."
+      ]
+    },
+    {
+      "question_number": 37,
+      "section": "C",
+      "answer": {
+        "a": "At pole — obeys law of reflection (reflected at the same angle theta on the other side of the principal axis).",
+        "b": "Directed towards focus — reflects parallel to the principal axis.",
+        "c": "Parallel to principal axis — reflected as if diverging from the principal focus F."
+      },
+      "has_diagram": true,
+      "diagram_note": "Three ray diagrams (a), (b), and (c) showing reflection of light rays from a convex mirror."
+    },
+    {
+      "question_number": 38,
+      "section": "C",
+      "answer": {
+        "a": "(i) Resistance increases as resistance is inversely proportional to area of cross-section.\n(ii) Manganin being an alloy has a low temperature coefficient of resistance and high resistivity due to which the resistance of the wire remains almost unchanged with change in temperature.",
+        "b": "Ohm's law is applicable accurately for metallic conductor at low temperature.",
+        "c": "According to Ohm's law, V = IR or V is proportional to R. Since voltage is directly proportional to resistance, hence resistance of a conductor increases if voltage is increased (as given in the answer key).",
+        "d_or_choice_for_c": "1 ohm is the resistance offered by the wire carrying 1 ampere of electric current when 1 volt is applied across its ends."
+      }
+    },
+    {
+      "question_number": 39,
+      "section": "C",
+      "answer": {
+        "a": "(i) Myopia or short-sightedness is caused due to excessive curvature of the eye lens or elongation of the eyeball. The image forms in front of the retina. So, a concave lens is used to correct it.\n(ii) Bifocal lens: It is used to correct presbyopic eye. The upper portion of a bifocal lens is concave and its lower portion is convex. The concave lens is used for viewing long distant objects and the convex lens is used for reading purposes. This problem arises with age.\n(iii) Far-sightedness or hypermetropia is caused due to greater focal length of eye lens and/or eyeball becomes smaller. The image forms beyond the retina and can be corrected by using a convex lens.",
+        "b": "The least distance of distinct vision for normal eye is 25 cm. The focal length of the eye lens cannot be further decreased by ciliary muscles to form an image on the retina for the objects nearer than 25 cm. Therefore, the normal eye is unable to focus on an object placed within 10 cm from the eye."
+      },
+      "internal_choice_answer": {
+        "a": "The splitting of white light into its components due to different bending abilities of colours when it passes through a prism is called dispersion. (i) Violet colour bends the most. (ii) Red colour bends the least.",
+        "b": "Labelled diagram illustrating dispersion of white light through a first prism P1 into a spectrum (ROYGBIV) and recombination back into white light through an inverted second prism P2 onto a screen.",
+        "has_diagram": true,
+        "diagram_note": "Two diagrams: (1) Dispersion of white light beam through glass prism ABC forming spectrum ROYGBIV; (2) Recombination of the spectrum of white light using two identical prisms P1 and P2 placed inverted relative to each other."
+      }
+    }
+  ]
+}
