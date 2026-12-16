@@ -1,0 +1,957 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 1,
+    "chapter_title": "The Wonderful World of Science",
+    "section": "foundation_olympiad",
+    "file_code": "C-6-1-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c1_01",
+      "title": "Variables in a Controlled Experiment",
+      "summary": "To establish true cause-and-effect, scientists isolate one factor at a time while holding all other conditions constant.",
+      "detailed_notes": [
+        {
+          "term": "Independent Variable (IV)",
+          "explanation": "The single factor deliberately changed or manipulated by the experimenter (the 'Cause'). Example: Water temperature when testing sugar dissolution."
+        },
+        {
+          "term": "Dependent Variable (DV)",
+          "explanation": "The outcome or response measured to see the effect of changing the IV (the 'Effect'). Example: Time taken for sugar to dissolve completely."
+        },
+        {
+          "term": "Controlled Variables (Constants)",
+          "explanation": "All other factors kept strictly identical across trials so they do not interfere with the results. Example: Mass of sugar, volume of water, and stirring speed."
+        },
+        {
+          "term": "Control Group vs. Experimental Group",
+          "explanation": "The control group receives normal/baseline treatment (no change) to serve as a benchmark; the experimental group receives the tested change."
+        }
+      ],
+      "olympiad_key_point": "If two or more independent variables are changed simultaneously, the experiment has 'confounding variables' and no valid conclusion can be drawn."
+    },
+    {
+      "id": "fo_c1_02",
+      "title": "Observation, Inference, and Prediction",
+      "summary": "Olympiad questions frequently test whether you can separate direct sensory facts from logical interpretations.",
+      "detailed_notes": [
+        {
+          "term": "Qualitative Observation",
+          "explanation": "Descriptive observation using senses without numbers (e.g., color, odor, texture, state of matter)."
+        },
+        {
+          "term": "Quantitative Observation",
+          "explanation": "Numerical measurement taken with an instrument and expressed with a standard unit (e.g., 24.5 cm, 37.0°C, 120 g)."
+        },
+        {
+          "term": "Inference",
+          "explanation": "A logical explanation or conclusion drawn from an observation using prior knowledge. Example: Observing wet grass and inferring it rained (though it could also be morning dew or a sprinkler)."
+        },
+        {
+          "term": "Prediction",
+          "explanation": "A forecast of a future event based on observed patterns or a hypothesis (e.g., 'If we heat the water further, the sugar will dissolve even faster')."
+        }
+      ],
+      "olympiad_key_point": "An observation is a direct fact; an inference is an interpretation that still requires verification."
+    },
+    {
+      "id": "fo_c1_03",
+      "title": "Hypothesis, Scientific Theory, and Scientific Law",
+      "summary": "In everyday speech, 'theory' means a guess—but in science, hypothesis, theory, and law serve distinct roles.",
+      "detailed_notes": [
+        {
+          "term": "Hypothesis",
+          "explanation": "A testable, falsifiable, educated guess proposed before testing. Usually framed as 'If [IV changes], then [DV changes], because [reason].'"
+        },
+        {
+          "term": "Scientific Law",
+          "explanation": "A concise statement or mathematical description of WHAT consistently happens in nature under specific conditions (e.g., Law of Conservation of Mass)."
+        },
+        {
+          "term": "Scientific Theory",
+          "explanation": "A well-substantiated, deeply tested framework explaining WHY and HOW a broad set of natural phenomena occur (e.g., Atomic Theory, Cell Theory)."
+        }
+      ],
+      "olympiad_key_point": "Common Trap: A scientific theory does NOT 'grow up' to become a law. Laws describe patterns (what happens); theories explain mechanisms (why it happens)."
+    },
+    {
+      "id": "fo_c1_04",
+      "title": "Accuracy, Precision, and Measurement Errors",
+      "summary": "Good experimental science requires understanding how close measurements are to the true value and to each other.",
+      "detailed_notes": [
+        {
+          "term": "Accuracy",
+          "explanation": "How close a measured value is to the actual/true value."
+        },
+        {
+          "term": "Precision",
+          "explanation": "How closely repeated measurements agree with one another, even if they are off from the true value."
+        },
+        {
+          "term": "Zero Error (Systematic Error)",
+          "explanation": "Occurs when an instrument does not read zero when nothing is being measured (e.g., a broken ruler starting at 1 cm or an uncalibrated scale)."
+        },
+        {
+          "term": "Parallax Error",
+          "explanation": "An apparent shift in reading caused by viewing a scale (like a ruler or thermometer) from an angle instead of directly perpendicular to the mark."
+        }
+      ],
+      "olympiad_key_point": "Repeating trials and taking an average reduces random errors, but systematic errors (like zero error) must be corrected by calibrating or adjusting readings."
+    },
+    {
+      "id": "fo_c1_05",
+      "title": "Logical Reasoning in Science: Falsifiability & Correlation vs. Causation",
+      "summary": "Foundation-level inquiry requires distinguishing valid scientific claims from coincidence or untestable opinions.",
+      "detailed_notes": [
+        {
+          "term": "Falsifiability",
+          "explanation": "A claim is scientific only if there is a conceivable observation or experiment that could prove it false."
+        },
+        {
+          "term": "Correlation vs. Causation",
+          "explanation": "Just because two events happen together (correlation) does not mean one causes the other (causation). A third hidden factor may cause both."
+        },
+        {
+          "term": "Inductive vs. Deductive Reasoning",
+          "explanation": "Inductive reasoning moves from specific observations to a general pattern; deductive reasoning applies a general principle to predict a specific case."
+        }
+      ],
+      "olympiad_key_point": "A single verified counterexample is enough to disprove any universal ('all' or 'never') scientific claim."
+    },
+    {
+      "id": "fo_c1_06",
+      "title": "Interdisciplinary Science & Biomimicry",
+      "summary": "Just like the NCERT 'jigsaw puzzle' analogy, modern breakthroughs happen where Physics, Chemistry, Biology, and Earth Science overlap.",
+      "detailed_notes": [
+        {
+          "term": "Biomimicry",
+          "explanation": "Studying biological designs in nature to solve engineering problems—for example, burrs inspiring Velcro, lotus leaves inspiring self-cleaning waterproof surfaces, and kingfisher beaks inspiring bullet-train noses."
+        },
+        {
+          "term": "Cross-Disciplinary Links",
+          "explanation": "Weather combines Physics (heat, pressure) and Water Chemistry (evaporation, condensation); Space exploration combines Physics (motion, optics), Chemistry (fuels), and Biology (life support)."
+        }
+      ],
+      "olympiad_key_point": "Nature does not divide itself into school subjects; Physics, Chemistry, and Biology are simply different lenses to study the same universe."
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g6_ch01_fo_hots_01",
+      "question_number": 1,
+      "topic": "Experimental Design & Confounding Variables",
+      "difficulty": "High",
+      "question": "Aarav wants to test whether plants grow taller in red soil or black soil. He plants a bean seed in a large pot of red soil placed on a sunny balcony and waters it daily. He plants a pea seed in a small pot of black soil kept inside a dim room and waters it twice a week. After 15 days, the plant in red soil is much taller, so Aarav concludes red soil is better. Identify ALL the flaws in his experiment and redesign it into a fair test.",
+      "hint": "Count every factor that differs between the two setups besides the soil type.",
+      "model_answer": "Flaws: Aarav changed four extra variables besides soil type—(1) seed species (bean vs. pea), (2) pot size (large vs. small), (3) sunlight exposure (sunny balcony vs. dim room), and (4) watering frequency (daily vs. twice a week). Because of these confounding variables, he cannot attribute the extra growth to red soil. Fair Redesign: Use the same species and batch of seeds (e.g., 5 bean seeds per pot), identical pot sizes, identical sunlight location, and the exact same measured volume of water on the same schedule. Keep ONLY soil type (red vs. black) different, and measure average plant height over 15 days."
+    },
+    {
+      "id": "g6_ch01_fo_hots_02",
+      "question_number": 2,
+      "topic": "Observation vs. Inference",
+      "difficulty": "High",
+      "question": "You walk into a classroom at 8:00 AM and see: (i) a puddle of water beneath a closed glass window, (ii) tiny water droplets on the inside surface of the glass, and (iii) a chilled steel water bottle sitting on the windowsill. List two direct observations and three different scientific inferences that could explain the puddle. How would you test which inference is correct?",
+      "hint": "Think about leaks, spills, and condensation.",
+      "model_answer": "Direct Observations: (1) There is a puddle of water under the closed window. (2) Water droplets are present on the inside of the glass and a cold steel bottle is on the sill. Possible Inferences: (1) Rainwater leaked through a crack in the window frame. (2) Water vapour in the warm room condensed on the cold bottle and dripped down. (3) Someone spilled water from the bottle earlier. Testing: Wipe the puddle dry and place dry tissue paper around the window frame and under the bottle separately. Check after 20 minutes—if tissue under the bottle gets wet while the frame stays dry, condensation or a bottle leak is confirmed; checking the bottle lid tests for a leak vs. condensation."
+    },
+    {
+      "id": "g6_ch01_fo_hots_03",
+      "question_number": 3,
+      "topic": "Accuracy vs. Precision",
+      "difficulty": "High",
+      "question": "The true mass of a brass standard weight is 100.0 g. Student A measures it three times on Scale X and gets 94.1 g, 94.0 g, and 94.1 g. Student B measures it on Scale Y and gets 98.0 g, 102.5 g, and 99.5 g. Which student's measurements are more precise, and what likely caused the error on Scale X?",
+      "hint": "Compare the spread between repeated readings versus closeness to 100.0 g.",
+      "model_answer": "Student A's measurements are much more precise because all three readings are tightly clustered within 0.1 g of each other (94.0–94.1 g). However, they are NOT accurate because they are ~6 g below the true value of 100.0 g. The most likely cause on Scale X is a systematic zero error (the scale was not calibrated to 0.0 g before weighing, reading approximately -6.0 g when empty). Student B's average is 100.0 g (accurate on average), but individual readings are imprecise due to random errors."
+    },
+    {
+      "id": "g6_ch01_fo_hots_04",
+      "question_number": 4,
+      "topic": "Disproving Generalizations",
+      "difficulty": "Medium-High",
+      "question": "A classmate argues: 'All metals are hard solids at room temperature, and all metals are attracted by magnets.' Using scientific reasoning and counterexamples, evaluate both parts of this statement.",
+      "hint": "Think about liquid metals in thermometers and common non-magnetic metals like aluminum or copper.",
+      "model_answer": "Both parts of the statement are false because valid counterexamples disprove universal ('all') claims: (1) Mercury is a metal that is liquid at room temperature, and sodium/potassium are soft metals that can be cut with a knife—disproving 'all metals are hard solids.' (2) Aluminum, copper, gold, and silver are metals that are NOT attracted by ordinary magnets—disproving 'all metals are magnetic.' Only specific metals like iron, nickel, and cobalt are strongly magnetic."
+    },
+    {
+      "id": "g6_ch01_fo_hots_05",
+      "question_number": 5,
+      "topic": "Correlation vs. Causation",
+      "difficulty": "High",
+      "question": "A city report shows that months with higher umbrella sales also have a higher number of traffic jams. A student concludes: 'Buying umbrellas causes traffic jams.' Explain the logical error in this conclusion and identify the hidden variable.",
+      "hint": "What weather event causes people to buy umbrellas AND makes roads slower?",
+      "model_answer": "The student confused correlation with causation. Umbrella sales and traffic jams rise together, not because umbrellas block roads, but because of a third hidden variable (confounding factor): heavy rainfall. Rain causes people to buy more umbrellas and simultaneously slows down vehicles, reduces visibility, and floods streets, causing traffic jams."
+    },
+    {
+      "id": "g6_ch01_fo_hots_06",
+      "question_number": 6,
+      "topic": "Handling Outliers in Data",
+      "difficulty": "High",
+      "question": "Five lab groups time how long it takes 10 g of salt to dissolve in 100 mL of water at 30°C. Their results are: 42 s, 44 s, 41 s, 43 s, and 98 s. Should the class blindly average all five numbers, or investigate first? Give two plausible experimental reasons for the 98 s reading.",
+      "hint": "Consider variables like stirring, water temperature, or crystal size.",
+      "model_answer": "They should investigate the 98 s outlier before averaging, because blindly including a faulty reading would distort the true average (raising it from 42.5 s to 53.6 s). Plausible reasons for 98 s: (1) Group 5 forgot to stir the water or stirred much slower than the other groups. (2) Group 5 used coarse rock salt crystals (smaller surface area) instead of fine powdered salt, or accidentally used cold water instead of 30°C water."
+    },
+    {
+      "id": "g6_ch01_fo_hots_07",
+      "question_number": 7,
+      "topic": "Everyday Scientific Troubleshooting",
+      "difficulty": "Medium-High",
+      "question": "A ceiling fan in a classroom stops spinning when switched ON. List three distinct, testable hypotheses and design a logical step-by-step troubleshooting sequence that tests the easiest and safest hypotheses first.",
+      "hint": "Start with power supply to the room before climbing up to check the fan.",
+      "model_answer": "Hypotheses: (H1) There is a general power outage or tripped circuit breaker in the room. (H2) The fan's wall regulator is set to '0' or faulty. (H3) The fan's internal motor/capacitor has failed. Logical Sequence: Step 1 (Test H1 safely): Flip the classroom light switch; if lights work, power is present (H1 disproved). Step 2 (Test H2): Check the regulator knob and turn it from 0 to 5; listen for humming. Step 3 (Test H3): If power and regulator are working but the fan doesn't spin, call a qualified electrician to inspect the capacitor/motor."
+    },
+    {
+      "id": "g6_ch01_fo_hots_08",
+      "question_number": 8,
+      "topic": "Self-Correcting Nature of Science",
+      "difficulty": "Medium-High",
+      "question": "For centuries, people believed the Sun revolved around a stationary Earth (Geocentric model). Later, telescopes and mathematical observations supported the Heliocentric model (Earth revolving around the Sun). How does this historical shift illustrate the NCERT 'jigsaw puzzle' analogy of science?",
+      "hint": "Think about what happens when a puzzle piece is placed in the wrong spot and new pieces arrive.",
+      "model_answer": "In the jigsaw puzzle analogy, early astronomers placed the Earth-at-center piece based on naked-eye observations of the Sun rising and setting. When better tools (Galileo's telescope showing Jupiter's moons and Venus's phases) provided new puzzle pieces that did not fit the old arrangement, scientists rearranged the pieces into the Heliocentric model. This proves science is dynamic and self-correcting—not weakened by change, but made more accurate by better evidence."
+    },
+    {
+      "id": "g6_ch01_fo_hots_09",
+      "question_number": 9,
+      "topic": "Designing a Decisive Experiment",
+      "difficulty": "High",
+      "question": "Two students observe a hot cup of tea cooling faster in a wide saucer than in a tall mug. Student 1 says, 'The saucer is ceramic, which cools liquids faster than the glass mug.' Student 2 says, 'The saucer has a larger exposed surface area, allowing faster evaporation and heat loss.' Design ONE decisive experiment to determine which factor is actually responsible.",
+      "hint": "Keep the material identical while changing shape, OR keep shape identical while changing material.",
+      "model_answer": "Decisive Experiment: Take two containers made of the EXACT same material (both ceramic)—one wide shallow saucer and one tall narrow mug. Pour equal volumes (e.g., 100 mL) of hot water at the exact same starting temperature (e.g., 80°C) into both, and measure their temperatures after 5 minutes. If the wide ceramic saucer cools much faster than the tall ceramic mug, Student 2's surface-area hypothesis is supported. To also test Student 1, compare a ceramic mug and a glass mug of identical shape and size."
+    },
+    {
+      "id": "g6_ch01_fo_hots_10",
+      "question_number": 10,
+      "topic": "Limits of Science & Scientific Ethics",
+      "difficulty": "Medium-High",
+      "question": "Can the scientific method determine (a) how much plastic waste takes to decompose in soil, and (b) whether a city should ban single-use plastic bags? Explain the difference between these two questions.",
+      "hint": "Distinguish measurable physical facts from policy/value decisions informed by science.",
+      "model_answer": "(a) YES—decomposition time is an objective, measurable physical/chemical process that can be tested and modeled scientifically. (b) NOT BY ITSELF—deciding whether to ban plastic bags is a social, economic, and ethical policy decision. Science provides the critical evidence (environmental harm, decomposition time, alternatives), while citizens and leaders use values and ethics alongside that scientific evidence to make the final decision."
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "Experimental Design",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "A student wants to investigate whether the thickness of a rubber band affects how far it can launch a paper ball. What is the INDEPENDENT variable in this experiment?",
+      "options": [
+        "Thickness of the rubber band",
+        "Distance travelled by the paper ball",
+        "Mass of the paper ball",
+        "How far back the rubber band is stretched"
+      ],
+      "answer_index": 0,
+      "answer": "Thickness of the rubber band",
+      "explanation": "The independent variable is the single factor deliberately varied by the experimenter—here, rubber band thickness.",
+      "id": "g6_ch01_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Experimental Design",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "In the rubber-band experiment above, which of the following is the DEPENDENT variable?",
+      "options": [
+        "Distance travelled by the paper ball",
+        "Thickness of the rubber band",
+        "Material of the paper ball",
+        "Wind speed in the room"
+      ],
+      "answer_index": 0,
+      "answer": "Distance travelled by the paper ball",
+      "explanation": "The dependent variable is the measured outcome that responds to the change—the launch distance.",
+      "id": "g6_ch01_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "Experimental Design",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_1",
+      "question": "Rohan wants to know if adding salt to water raises its boiling point. He boils 200 mL of pure water in Beaker A and 500 mL of salty water in Beaker B on two different stoves. Why is his experiment NOT a fair test?",
+      "options": [
+        "Both the water volume and the heat source were not kept constant",
+        "He used a thermometer",
+        "Salt cannot dissolve in water",
+        "Pure water does not boil"
+      ],
+      "answer_index": 0,
+      "answer": "Both the water volume and the heat source were not kept constant",
+      "explanation": "To isolate the effect of salt, both beakers must have equal water volume and identical heating conditions.",
+      "id": "g6_ch01_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Observation vs Inference",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which of the following statements made during a nature walk is strictly an OBSERVATION and NOT an inference?",
+      "options": [
+        "The tree bark has deep vertical cracks and is covered with green moss on one side",
+        "The tree must be over 100 years old",
+        "A woodpecker probably lived in this tree last summer",
+        "The tree is sick because it didn't get enough rain"
+      ],
+      "answer_index": 0,
+      "answer": "The tree bark has deep vertical cracks and is covered with green moss on one side",
+      "explanation": "Bark cracks and green moss are directly visible facts; age, past woodpeckers, and illness are inferences.",
+      "id": "g6_ch01_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Scientific Method",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which statement correctly distinguishes a scientific THEORY from a scientific LAW?",
+      "options": [
+        "A law describes WHAT happens consistently in nature, whereas a theory explains WHY and HOW it happens",
+        "A theory is an unproven guess that turns into a law once proven",
+        "A law is weaker than a hypothesis",
+        "Theories never use experimental evidence"
+      ],
+      "answer_index": 0,
+      "answer": "A law describes WHAT happens consistently in nature, whereas a theory explains WHY and HOW it happens",
+      "explanation": "Laws summarize observed regularities; theories provide deeply tested explanatory frameworks. Neither 'graduates' into the other.",
+      "id": "g6_ch01_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Measurement & Error",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "While measuring the length of a pencil with a wooden ruler whose 0 cm end is broken, Neha aligns one end of the pencil at the 2.3 cm mark and reads the other end at 15.8 cm. What is the true length of the pencil?",
+      "options": [
+        "13.5 cm",
+        "15.8 cm",
+        "18.1 cm",
+        "12.5 cm"
+      ],
+      "answer_index": 0,
+      "answer": "13.5 cm",
+      "explanation": "True length = Final reading - Initial reading = 15.8 cm - 2.3 cm = 13.5 cm. Accounting for the starting mark avoids zero error.",
+      "id": "g6_ch01_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Measurement & Error",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "When reading the level of mercury in a laboratory thermometer, a student looks downward from an angle instead of keeping their eye level with the meniscus. What type of error will this introduce?",
+      "options": [
+        "Parallax error",
+        "Magnetic error",
+        "Thermal expansion error",
+        "Evaporation error"
+      ],
+      "answer_index": 0,
+      "answer": "Parallax error",
+      "explanation": "Viewing a graduated scale at an oblique angle causes parallax error.",
+      "id": "g6_ch01_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Accuracy & Precision",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "The true boiling point of a liquid sample is 78.0°C. Four students each take three readings. Which student's data is PRECISE but NOT ACCURATE?",
+      "options": [
+        "Student P: 71.2°C, 71.1°C, 71.2°C",
+        "Student Q: 77.9°C, 78.0°C, 78.1°C",
+        "Student R: 74.0°C, 81.5°C, 78.5°C",
+        "Student S: 65.0°C, 79.0°C, 88.0°C"
+      ],
+      "answer_index": 0,
+      "answer": "Student P: 71.2°C, 71.1°C, 71.2°C",
+      "explanation": "Student P's readings are tightly clustered (high precision) but far from the true value of 78.0°C (low accuracy).",
+      "id": "g6_ch01_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A control group is essential in many biological experiments. Reason (R): The control group provides a baseline for comparison to confirm that the independent variable actually caused the observed effect.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Without a baseline control group, you cannot tell whether changes occurred naturally or because of your experimental treatment.",
+      "id": "g6_ch01_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Repeating an experiment five times and taking the average eliminates systematic zero error in a faulty weighing scale. Reason (R): Averaging reduces random fluctuations in measurements.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is false because a consistent systematic zero error shifts EVERY reading in the same direction, so averaging cannot remove it; R is true.",
+      "id": "g6_ch01_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): The statement 'Unicorns are invisible and leave no detectable trace anywhere' is NOT a scientific hypothesis. Reason (R): A scientific hypothesis must be testable and falsifiable through observation or experiment.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Falsifiability is a defining criterion of a scientific hypothesis; untestable claims fall outside empirical science.",
+      "id": "g6_ch01_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Qualitative observations always include a numerical value and a standard SI unit.\nStatement II: Quantitative observations allow more objective comparison between two experiments than qualitative descriptions alone.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 3,
+      "answer": "Statement I is false, but Statement II is true",
+      "explanation": "Statement I is false (that describes quantitative observations, not qualitative). Statement II is true.",
+      "id": "g6_ch01_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: A single verified counterexample is sufficient to disprove a universal scientific claim like 'All liquids expand when frozen.'\nStatement II: Water expands when it freezes into ice, whereas most other liquids contract.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both are true! Water's anomalous expansion upon freezing is a classic counterexample to the claim that all liquids contract when freezing (and vice versa).",
+      "id": "g6_ch01_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Logical Reasoning",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "During winter, both heater sales and flu cases increase sharply in a town. Which of the following is the MOST scientifically sound conclusion?",
+      "options": [
+        "Cold winter weather is a common factor influencing both heater sales and flu spread",
+        "Buying room heaters directly creates flu viruses",
+        "Getting the flu forces people to break their heaters",
+        "There is no link to weather at all"
+      ],
+      "answer_index": 0,
+      "answer": "Cold winter weather is a common factor influencing both heater sales and flu spread",
+      "explanation": "This tests correlation vs. causation: cold weather is the underlying third variable driving both trends.",
+      "id": "g6_ch01_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_1",
+      "question": "Match Column I (Scientific Step) with Column II (Everyday Example):\n(P) Observation — (1) Opening a pen to check if the refill is empty\n(Q) Hypothesis — (2) Noticing the pen leaves no ink on paper\n(R) Experiment — (3) Concluding the nib is dried up after seeing ink is full and warming it works\n(S) Conclusion — (4) Guessing that the ink refill might be finished",
+      "options": [
+        "P-2, Q-4, R-1, S-3",
+        "P-1, Q-2, R-3, S-4",
+        "P-4, Q-2, R-1, S-3",
+        "P-2, Q-1, R-4, S-3"
+      ],
+      "answer_index": 0,
+      "answer": "P-2, Q-4, R-1, S-3",
+      "explanation": "Observation = noticing no ink (2); Hypothesis = guessing ink is finished (4); Experiment = opening pen to check (1); Conclusion = final verified reason (3).",
+      "id": "g6_ch01_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Match Column I (Instrument) with Column II (Extension of Human Capability):\n(P) Telescope — (1) Measures exact thermal state\n(Q) Microscope — (2) Views distant celestial bodies\n(R) Thermometer — (3) Compares mass accurately\n(S) Beam Balance — (4) Magnifies microscopic organisms",
+      "options": [
+        "P-2, Q-4, R-1, S-3",
+        "P-4, Q-2, R-1, S-3",
+        "P-2, Q-4, R-3, S-1",
+        "P-1, Q-3, R-2, S-4"
+      ],
+      "answer_index": 0,
+      "answer": "P-2, Q-4, R-1, S-3",
+      "explanation": "Telescope -> distant celestial bodies (2); Microscope -> microscopic organisms (4); Thermometer -> thermal state (1); Beam Balance -> mass (3).",
+      "id": "g6_ch01_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "Interdisciplinary Science",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Engineers studied how tiny hooked burrs from burdock plants cling to dog fur and invented Velcro. This practice of drawing engineering ideas from nature's designs is called:",
+      "options": [
+        "Biomimicry",
+        "Photosynthesis",
+        "Evaporation",
+        "Magnetization"
+      ],
+      "answer_index": 0,
+      "answer": "Biomimicry",
+      "explanation": "Biomimicry translates biological adaptations observed in nature into human technology.",
+      "id": "g6_ch01_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Experimental Design",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A student wants to test if the color of a cup affects how fast hot water cools. She uses four cups of identical size, shape, and material (black, white, silver, red), pours 150 mL of 85°C water into each, places them in the same draft-free room, and records temperatures every 2 minutes. Which factor is the CONTROLLED variable list?",
+      "options": [
+        "Cup size, shape, material, water volume, initial temperature, and room conditions",
+        "Color of the cup only",
+        "Temperature after 10 minutes",
+        "Color of the cup and cooling time"
+      ],
+      "answer_index": 0,
+      "answer": "Cup size, shape, material, water volume, initial temperature, and room conditions",
+      "explanation": "Everything held constant across all four cups forms the controlled variables; color is IV and temperature over time is DV.",
+      "id": "g6_ch01_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Scientific Reasoning",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A researcher observes that 50 out of 50 copper wires tested conduct electricity and writes: 'Therefore, copper is a conductor of electricity.' What type of logical reasoning did the researcher use?",
+      "options": [
+        "Inductive reasoning (specific observations to a general conclusion)",
+        "Deductive reasoning (general law to a specific prediction)",
+        "Circular reasoning",
+        "Random guessing"
+      ],
+      "answer_index": 0,
+      "answer": "Inductive reasoning (specific observations to a general conclusion)",
+      "explanation": "Moving from specific repeated observations to a broader generalization is inductive reasoning.",
+      "id": "g6_ch01_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Scientific Reasoning",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Knowing the general rule 'All magnets attract iron,' a student predicts: 'This iron key in my pocket will stick to my bar magnet.' What type of reasoning is this?",
+      "options": [
+        "Deductive reasoning (general rule to a specific prediction)",
+        "Inductive reasoning",
+        "Biomimicry",
+        "Systematic error"
+      ],
+      "answer_index": 0,
+      "answer": "Deductive reasoning (general rule to a specific prediction)",
+      "explanation": "Applying an established general principle to predict a specific instance is deductive reasoning.",
+      "id": "g6_ch01_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Data Interpretation",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A student tests how many paperclips an electromagnet lifts with different numbers of wire turns:\n10 turns -> 3 clips | 20 turns -> 6 clips | 30 turns -> 9 clips | 40 turns -> 12 clips.\nUsing this pattern, what is the best scientific prediction for 50 turns (keeping the same battery)?",
+      "options": [
+        "About 15 paperclips",
+        "About 3 paperclips",
+        "About 50 paperclips",
+        "0 paperclips"
+      ],
+      "answer_index": 0,
+      "answer": "About 15 paperclips",
+      "explanation": "Each increase of 10 turns adds 3 clips (linear pattern: 0.3 clips per turn), predicting ~15 clips at 50 turns.",
+      "id": "g6_ch01_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Experimental Flaw",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "To test whether a new brand of sports shoe helps students run faster, a coach has the 5 fastest runners in school wear the new shoe and 5 beginners wear old shoes. What is the major scientific flaw?",
+      "options": [
+        "Sampling bias: the two groups were not equal in running ability before the test",
+        "Using 10 runners is too many",
+        "Measuring time with a stopwatch is wrong",
+        "Shoes cannot be tested outdoors"
+      ],
+      "answer_index": 0,
+      "answer": "Sampling bias: the two groups were not equal in running ability before the test",
+      "explanation": "Comparing elite runners to beginners confounds shoe performance with runner skill. A fair test would have each runner run once in each shoe (or randomize equal groups).",
+      "id": "g6_ch01_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Nature of Science",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why is peer review and independent replication considered the 'self-correcting immune system' of science?",
+      "options": [
+        "Because independent scientists check methods, spot hidden errors, and confirm whether results truly hold up",
+        "Because it stops anyone from publishing new discoveries",
+        "Because it guarantees the first hypothesis is always kept",
+        "Because it replaces experiments with debates"
+      ],
+      "answer_index": 0,
+      "answer": "Because independent scientists check methods, spot hidden errors, and confirm whether results truly hold up",
+      "explanation": "Independent verification filters out errors, biases, and flukes.",
+      "id": "g6_ch01_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "HOTS Application",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Two sealed, identical metal cans are left in bright sunlight. Can X is painted shiny silver, and Can Y is painted matte black. After 30 minutes, a thermometer inside Can Y reads 48°C while Can X reads 36°C. What is the BEST conclusion?",
+      "options": [
+        "Under identical sunlight, the matte black surface absorbed more radiant heat energy than the shiny silver surface",
+        "Black paint generates heat even in complete darkness",
+        "Silver metal cannot conduct heat",
+        "Thermometers read higher inside black cans even at the same temperature"
+      ],
+      "answer_index": 0,
+      "answer": "Under identical sunlight, the matte black surface absorbed more radiant heat energy than the shiny silver surface",
+      "explanation": "Dark matte surfaces absorb more solar radiation, whereas shiny silver surfaces reflect more.",
+      "id": "g6_ch01_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "HOTS Application",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "An ice cube is placed in a glass of water at room temperature and floats. A student asks: 'Will the water level rise, fall, or stay the same as the floating ice cube melts?' How should a young scientist approach this question?",
+      "options": [
+        "Mark the exact water level on the glass before melting, wait for complete melting without spilling, and observe the new level",
+        "Guess 'it will overflow' without testing",
+        "Ask ten friends to vote",
+        "Drink half the water first"
+      ],
+      "answer_index": 0,
+      "answer": "Mark the exact water level on the glass before melting, wait for complete melting without spilling, and observe the new level",
+      "explanation": "A direct, controlled observation settles the question objectively (and interestingly, the water level stays essentially the same!).",
+      "id": "g6_ch01_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Measurement & Units",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which of the following is the correct SI unit pair for measuring Length, Mass, and Time respectively?",
+      "options": [
+        "Metre (m), Kilogram (kg), Second (s)",
+        "Centimetre (cm), Gram (g), Minute (min)",
+        "Kilometre (km), Pound (lb), Hour (h)",
+        "Inch (in), Kilogram (kg), Second (s)"
+      ],
+      "answer_index": 0,
+      "answer": "Metre (m), Kilogram (kg), Second (s)",
+      "explanation": "The standard SI base units for length, mass, and time are metre (m), kilogram (kg), and second (s).",
+      "id": "g6_ch01_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "Scientific Attitude",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "During a school science fair, a student's volcano model fails to erupt on the first try. Which action reflects a true scientific attitude?",
+      "options": [
+        "Inspecting the amounts of vinegar and baking soda, adjusting the ratio, and testing systematically",
+        "Hiding the project and leaving the fair",
+        "Claiming the volcano erupted when nobody was looking",
+        "Blaming the judges"
+      ],
+      "answer_index": 0,
+      "answer": "Inspecting the amounts of vinegar and baking soda, adjusting the ratio, and testing systematically",
+      "explanation": "Troubleshooting calmly using cause-and-effect is the hallmark of scientific temper.",
+      "id": "g6_ch01_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "Interdisciplinary Science",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "When NASA or ISRO sends a rover to Mars to search for signs of past life, which evidence do they look for first based on what we know about Earth?",
+      "options": [
+        "Evidence of past liquid water and suitable minerals/organic molecules",
+        "Evidence of plastic bottles",
+        "Evidence of streetlights",
+        "Evidence of clouds made of iron"
+      ],
+      "answer_index": 0,
+      "answer": "Evidence of past liquid water and suitable minerals/organic molecules",
+      "explanation": "Because all known life on Earth depends on liquid water, scientists 'follow the water' when exploring other planets.",
+      "id": "g6_ch01_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Observing that a metal spoon feels colder than a wooden spoon in the same 20°C room proves the metal spoon is at a lower temperature than the wooden spoon.\nReason (R): Metal conducts heat away from our warm hand faster than wood, creating a colder sensation even when both are at 20°C.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is false (both spoons are at room temperature, 20°C); R is true and explains why our sense of touch can mislead us!",
+      "id": "g6_ch01_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A student sets up 4 identical dishes of wet cotton with 10 mustard seeds each:\nDish 1: Watered, 25°C, Light\nDish 2: Watered, 25°C, Dark\nDish 3: Dry, 25°C, Light\nDish 4: Watered, 2°C (fridge), Dark\nTo test ONLY whether LIGHT is necessary for mustard seed germination, which TWO dishes must be compared?",
+      "options": [
+        "Dish 1 and Dish 2",
+        "Dish 1 and Dish 3",
+        "Dish 2 and Dish 4",
+        "Dish 1 and Dish 4"
+      ],
+      "answer_index": 0,
+      "answer": "Dish 1 and Dish 2",
+      "explanation": "Dish 1 and Dish 2 are identical in water (watered) and temperature (25°C), differing ONLY in light vs. dark—making it the sole valid pair to test light.",
+      "id": "g6_ch01_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g6_ch01_fo_cs_01",
+      "title": "Case Study 1: The Great Paper-Towel Absorbency Test",
+      "scenario": "A group of Grade 6 students wanted to find out which brand of paper towel (Brand A, Brand B, or Brand C) absorbs the most water. They cut a 10 cm × 10 cm square from each brand. They dipped each square into a beaker containing 100 mL of water for exactly 10 seconds, held it up for 5 seconds to let excess water drip back, and measured the remaining water in the beaker.\n\nResults:\n• Brand A: 72 mL remaining in beaker\n• Brand B: 58 mL remaining in beaker\n• Brand C: 81 mL remaining in beaker",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "How much water did Brand B absorb?",
+          "options": [
+            "42 mL",
+            "58 mL",
+            "28 mL",
+            "19 mL"
+          ],
+          "answer_index": 0,
+          "answer": "42 mL",
+          "explanation": "Water absorbed = Initial water (100 mL) - Remaining water (58 mL) = 42 mL.",
+          "id": "g6_ch01_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which brand was the MOST absorbent, and which was the LEAST absorbent?",
+          "options": [
+            "Most: Brand B (42 mL); Least: Brand C (19 mL)",
+            "Most: Brand C (81 mL); Least: Brand B (58 mL)",
+            "Most: Brand A (28 mL); Least: Brand B (42 mL)",
+            "All three absorbed the exact same amount"
+          ],
+          "answer_index": 0,
+          "answer": "Most: Brand B (42 mL); Least: Brand C (19 mL)",
+          "explanation": "Brand B absorbed 42 mL, Brand A absorbed 28 mL, and Brand C absorbed 19 mL. Less water left in the beaker means MORE water was absorbed!",
+          "id": "g6_ch01_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why did the students cut every paper towel to exactly 10 cm × 10 cm and dip each for 10 seconds?",
+          "options": [
+            "To keep surface area and soaking time as controlled variables for a fair test",
+            "Because 10 is the only number allowed in science",
+            "To make Brand C win",
+            "To increase parallax error"
+          ],
+          "answer_index": 0,
+          "answer": "To keep surface area and soaking time as controlled variables for a fair test",
+          "explanation": "Holding size and dip duration constant ensures only the paper towel brand affects water absorption.",
+          "id": "g6_ch01_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch01_fo_cs_02",
+      "title": "Case Study 2: Investigating Pendulum Swing Time",
+      "scenario": "Priya noticed that swings in a park move back and forth in a regular rhythm. She built a simple pendulum using a string and a metal bob and measured the time for 10 complete swings across three setups:\n\n• Setup 1: String = 25 cm, Bob = 50 g -> Time for 10 swings = 10.0 s\n• Setup 2: String = 25 cm, Bob = 100 g -> Time for 10 swings = 10.0 s\n• Setup 3: String = 100 cm, Bob = 50 g -> Time for 10 swings = 20.0 s",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Comparing Setup 1 and Setup 2, what valid conclusion can Priya draw about the mass of the bob?",
+          "options": [
+            "Doubling the bob's mass from 50 g to 100 g did NOT change the swing time",
+            "Heavier bobs swing twice as fast",
+            "Lighter bobs stop swinging",
+            "Mass is the only thing that changes swing time"
+          ],
+          "answer_index": 0,
+          "answer": "Doubling the bob's mass from 50 g to 100 g did NOT change the swing time",
+          "explanation": "Both Setup 1 and Setup 2 had a 25 cm string and took 10.0 s for 10 swings, showing mass had no effect on time period.",
+          "id": "g6_ch01_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which two setups should Priya compare to determine the effect of STRING LENGTH on swing time?",
+          "options": [
+            "Setup 1 and Setup 3",
+            "Setup 1 and Setup 2",
+            "Setup 2 and Setup 3",
+            "None of them"
+          ],
+          "answer_index": 0,
+          "answer": "Setup 1 and Setup 3",
+          "explanation": "Setup 1 and Setup 3 both use a 50 g bob and differ ONLY in string length (25 cm vs. 100 cm).",
+          "id": "g6_ch01_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "Why did Priya time 10 complete swings instead of just 1 single swing?",
+          "options": [
+            "Timing 10 swings and dividing by 10 greatly reduces human stopwatch reaction-time error",
+            "Because pendulums cannot do 1 swing",
+            "To make the bob heavier",
+            "Because stopwatches only work after 10 seconds"
+          ],
+          "answer_index": 0,
+          "answer": "Timing 10 swings and dividing by 10 greatly reduces human stopwatch reaction-time error",
+          "explanation": "Spreading human start/stop reaction error across 10 oscillations reduces the error per swing by a factor of 10—a classic physics lab technique!",
+          "id": "g6_ch01_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch01_fo_cs_03",
+      "title": "Case Study 3: The Mystery of the Wilting Balcony Plants",
+      "scenario": "Over a hot summer week, Vikram noticed that two identical basil (tulsi) plants in his balcony started drooping. Plant 1 was in a terracotta clay pot, and Plant 2 was in a glazed plastic pot. Both received 200 mL of water every morning. By evening, the soil in the terracotta pot felt much drier than the soil in the plastic pot.",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which hypothesis BEST explains why the terracotta pot's soil dried faster?",
+          "options": [
+            "Porous terracotta clay allows water to seep through its walls and evaporate, whereas non-porous plastic traps moisture",
+            "Plastic pots produce water from sunlight",
+            "Basil plants only drink from plastic",
+            "Terracotta pots block gravity"
+          ],
+          "answer_index": 0,
+          "answer": "Porous terracotta clay allows water to seep through its walls and evaporate, whereas non-porous plastic traps moisture",
+          "explanation": "Clay pots are porous, allowing evaporation through the sides (which also cools the pot, like a matka!), drying the soil faster.",
+          "id": "g6_ch01_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "How could Vikram test his hypothesis WITHOUT even using plants?",
+          "options": [
+            "Fill an identical clay pot and plastic pot (sealed at the bottom drain hole) with equal masses of wet soil, weigh both at 8 AM and 6 PM, and compare water loss",
+            "Put both pots in a dark closet for a year",
+            "Paint the clay pot green",
+            "Guess by looking at the leaves"
+          ],
+          "answer_index": 0,
+          "answer": "Fill an identical clay pot and plastic pot (sealed at the bottom drain hole) with equal masses of wet soil, weigh both at 8 AM and 6 PM, and compare water loss",
+          "explanation": "Measuring mass loss of identical wet soil in both pots directly quantifies evaporation through the pot walls.",
+          "id": "g6_ch01_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "In Vikram's original balcony observation, which factor was kept CONSTANT?",
+          "options": [
+            "Plant type (basil), balcony location, and daily water amount (200 mL)",
+            "Pot material",
+            "Evening soil dryness",
+            "Porosity of the pots"
+          ],
+          "answer_index": 0,
+          "answer": "Plant type (basil), balcony location, and daily water amount (200 mL)",
+          "explanation": "Plant species, sunlight exposure, and watering volume were identical; pot material was the variable.",
+          "id": "g6_ch01_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Confusing 'Observation' with 'Inference'",
+      "how_to_avoid": "Ask yourself: 'Did I directly see/hear/measure this right now, or am I guessing what caused it?' Direct = Observation; Guessing cause = Inference."
+    },
+    {
+      "trap": "Thinking a 'Theory' is just a guess that becomes a 'Law'",
+      "how_to_avoid": "Remember: Laws describe WHAT happens (patterns); Theories explain WHY/HOW it happens (mechanisms). Both are backed by strong evidence."
+    },
+    {
+      "trap": "Forgetting to check for Confounding Variables in NSO Experimental Design questions",
+      "how_to_avoid": "Always scan the two setups in the question and list EVERY difference. If more than ONE factor differs, the comparison is NOT a fair test."
+    },
+    {
+      "trap": "Reading 'Remaining Water' as 'Absorbed Water' in Data Tables",
+      "how_to_avoid": "Always check table column headers and units carefully before picking an option—Olympiad papers love testing careful reading!"
+    },
+    {
+      "trap": "Assuming Averaging Fixes Zero Error",
+      "how_to_avoid": "Averaging only reduces random errors. Systematic errors (like a broken ruler starting at 1 cm or an unzeroed scale) shift every reading equally and must be subtracted or recalibrated."
+    }
+  ]
+}
