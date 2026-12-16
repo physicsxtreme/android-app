@@ -1,0 +1,2785 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 1,
+    "chapter_title": "The Wonderful World of Science",
+    "section": "worksheets",
+    "total_sets": 10,
+    "questions_per_set": 25,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "worksheets": [
+    {
+      "set_number": 1,
+      "title": "What is Science? & The Power of Curiosity",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the most important quality needed to start learning science?",
+          "options": [
+            "Memorizing dates",
+            "Curiosity",
+            "Fast handwriting",
+            "Drawing skills"
+          ],
+          "answer_index": 1,
+          "answer": "Curiosity",
+          "explanation": "Curiosity drives us to ask questions and explore how the world works.",
+          "id": "g6_ch01_ws_s01_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Science is best described as:",
+          "options": [
+            "A list of fixed rules",
+            "A way of thinking, observing, and doing things",
+            "Only reading textbooks",
+            "Studying only outer space"
+          ],
+          "answer_index": 1,
+          "answer": "A way of thinking, observing, and doing things",
+          "explanation": "Science is an active process of observing, questioning, and experimenting.",
+          "id": "g6_ch01_ws_s01_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which question is a good starting point for scientific inquiry?",
+          "options": [
+            "Why do stars shine at night?",
+            "What is my favorite color?",
+            "Which movie is the best?",
+            "Who won the game?"
+          ],
+          "answer_index": 0,
+          "answer": "Why do stars shine at night?",
+          "explanation": "Scientific questions seek evidence-based explanations about natural phenomena.",
+          "id": "g6_ch01_ws_s01_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Who can practice science?",
+          "options": [
+            "Only people in white lab coats",
+            "Only university professors",
+            "Anyone who observes, questions, and tests ideas",
+            "Only adults over 30"
+          ],
+          "answer_index": 2,
+          "answer": "Anyone who observes, questions, and tests ideas",
+          "explanation": "Anyone who uses curiosity and observation to find answers is practicing science.",
+          "id": "g6_ch01_ws_s01_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "According to the chapter, 'To be a wise person, you must be a ____ person.'",
+          "options": [
+            "quiet",
+            "whys",
+            "rich",
+            "fast"
+          ],
+          "answer_index": 1,
+          "answer": "whys",
+          "explanation": "Asking 'Why?' repeatedly leads to deeper understanding and wisdom.",
+          "id": "g6_ch01_ws_s01_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What does science help us understand?",
+          "options": [
+            "How the world and universe work",
+            "Only how to cook food",
+            "Only how to build cars",
+            "Only ancient history"
+          ],
+          "answer_index": 0,
+          "answer": "How the world and universe work",
+          "explanation": "Science helps us understand everything from tiny seeds to distant stars.",
+          "id": "g6_ch01_ws_s01_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "When a child wonders why a flower blooms in the morning, they are showing:",
+          "options": [
+            "Laziness",
+            "Scientific curiosity",
+            "Confusion",
+            "Boredom"
+          ],
+          "answer_index": 1,
+          "answer": "Scientific curiosity",
+          "explanation": "Wondering about natural events is the spark of scientific curiosity.",
+          "id": "g6_ch01_ws_s01_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is NOT a part of doing science?",
+          "options": [
+            "Observing carefully",
+            "Asking questions",
+            "Accepting things without checking",
+            "Testing ideas"
+          ],
+          "answer_index": 2,
+          "answer": "Accepting things without checking",
+          "explanation": "Science relies on checking and evidence, not blind acceptance.",
+          "id": "g6_ch01_ws_s01_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Science begins when we:",
+          "options": [
+            "Stop asking questions",
+            "Notice something interesting around us",
+            "Close our eyes",
+            "Memorize a dictionary"
+          ],
+          "answer_index": 1,
+          "answer": "Notice something interesting around us",
+          "explanation": "Careful observation of our surroundings sparks scientific questions.",
+          "id": "g6_ch01_ws_s01_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which sense is commonly used when making scientific observations?",
+          "options": [
+            "Sight",
+            "Hearing",
+            "Touch",
+            "All of these"
+          ],
+          "answer_index": 3,
+          "answer": "All of these",
+          "explanation": "We use all our senses (safely) to observe the world around us.",
+          "id": "g6_ch01_ws_s01_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The strong desire to know or learn something new is called ______.",
+          "answer": "curiosity",
+          "explanation": "Curiosity is the driving force behind scientific exploration.",
+          "id": "g6_ch01_ws_s01_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Science is a way of thinking, ______, and doing things to understand the world.",
+          "answer": "observing",
+          "explanation": "Observation is a core pillar of science.",
+          "id": "g6_ch01_ws_s01_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Asking 'Why?' and '______?' helps us uncover how nature works.",
+          "answer": "How",
+          "explanation": "Why and How questions lead to scientific explanations.",
+          "id": "g6_ch01_ws_s01_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Scientific answers are based on ______ rather than mere guesses.",
+          "answer": "evidence",
+          "explanation": "Evidence from observations and experiments makes science reliable.",
+          "id": "g6_ch01_ws_s01_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Anyone who explores the world with an open and questioning mind is like a ______.",
+          "answer": "scientist",
+          "explanation": "Scientists are simply people who systematically explore their curiosity.",
+          "id": "g6_ch01_ws_s01_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Science is only about memorizing facts from a textbook.",
+          "answer": false,
+          "explanation": "Science is an active process of inquiry and discovery, not rote memorization.",
+          "id": "g6_ch01_ws_s01_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Only adults can ask scientific questions.",
+          "answer": false,
+          "explanation": "Children are naturally curious and often ask the best scientific questions.",
+          "id": "g6_ch01_ws_s01_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Curiosity is the first step toward making a discovery.",
+          "answer": true,
+          "explanation": "Without curiosity, we would never investigate how things work.",
+          "id": "g6_ch01_ws_s01_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Science can only be done inside a laboratory.",
+          "answer": false,
+          "explanation": "Science happens everywhere—in kitchens, gardens, playgrounds, and nature.",
+          "id": "g6_ch01_ws_s01_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Observing carefully helps us notice patterns in nature.",
+          "answer": true,
+          "explanation": "Careful observation reveals repeating patterns like day/night or seasons.",
+          "id": "g6_ch01_ws_s01_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define science in your own words.",
+          "model_answer": "Science is a systematic way of thinking, observing, and experimenting to understand how the natural world works.",
+          "explanation": "Focuses on inquiry, observation, and understanding.",
+          "id": "g6_ch01_ws_s01_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is curiosity considered the foundation of science?",
+          "model_answer": "Curiosity makes us ask questions about what we see, which motivates us to investigate and discover new knowledge.",
+          "explanation": "Without questions, there is no investigation.",
+          "id": "g6_ch01_ws_s01_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Give two examples of curious questions a Grade 6 student might ask about nature.",
+          "model_answer": "1. Why does a seed grow into a plant? 2. Why does rain fall from clouds?",
+          "explanation": "Any two natural-world 'Why' or 'How' questions are valid.",
+          "id": "g6_ch01_ws_s01_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain the saying: 'To be a wise person, you must be a whys person.'",
+          "model_answer": "It means that asking 'why' things happen helps us learn deeply and become knowledgeable and wise.",
+          "explanation": "A play on words linking 'wise' and 'whys'.",
+          "id": "g6_ch01_ws_s01_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How is observing different from simply looking at something?",
+          "model_answer": "Looking is passive, while observing involves paying close attention to details, patterns, and changes.",
+          "explanation": "Observation is active and focused.",
+          "id": "g6_ch01_ws_s01_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "title": "Science as a Giant Jigsaw Puzzle",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "In the chapter, science is compared to a giant:",
+          "options": [
+            "Race track",
+            "Jigsaw puzzle",
+            "Shopping mall",
+            "Video game"
+          ],
+          "answer_index": 1,
+          "answer": "Jigsaw puzzle",
+          "explanation": "Every new discovery adds another piece to the giant jigsaw puzzle of science.",
+          "id": "g6_ch01_ws_s02_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Why is the jigsaw puzzle of science considered 'unending'?",
+          "options": [
+            "Pieces keep getting lost",
+            "There is no limit to what we can discover",
+            "Scientists stop working",
+            "The puzzle is too small"
+          ],
+          "answer_index": 1,
+          "answer": "There is no limit to what we can discover",
+          "explanation": "The universe is vast, so there are always new mysteries to uncover.",
+          "id": "g6_ch01_ws_s02_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What happens in science when new evidence proves an old idea was wrong?",
+          "options": [
+            "Scientists ignore the new evidence",
+            "The old piece is adjusted or replaced",
+            "Science stops completely",
+            "The evidence is hidden"
+          ],
+          "answer_index": 1,
+          "answer": "The old piece is adjusted or replaced",
+          "explanation": "Just like moving a misplaced puzzle piece, science updates its ideas based on new evidence.",
+          "id": "g6_ch01_ws_s02_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Every new scientific discovery:",
+          "options": [
+            "Ends the need for further study",
+            "Adds a new piece to our understanding",
+            "Makes old facts useless",
+            "Only confuses people"
+          ],
+          "answer_index": 1,
+          "answer": "Adds a new piece to our understanding",
+          "explanation": "Discoveries build upon each other to form a clearer picture.",
+          "id": "g6_ch01_ws_s02_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which statement best describes scientific knowledge?",
+          "options": [
+            "It never changes",
+            "It is dynamic and keeps growing",
+            "It is already 100% complete",
+            "It is based on magic"
+          ],
+          "answer_index": 1,
+          "answer": "It is dynamic and keeps growing",
+          "explanation": "Scientific knowledge evolves as we gather more observations and data.",
+          "id": "g6_ch01_ws_s02_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "When two different discoveries connect together, it is like:",
+          "options": [
+            "Two puzzle pieces snapping into place",
+            "Throwing away a book",
+            "Turning off a light",
+            "Starting from zero"
+          ],
+          "answer_index": 0,
+          "answer": "Two puzzle pieces snapping into place",
+          "explanation": "Different branches of science connect to explain bigger phenomena.",
+          "id": "g6_ch01_ws_s02_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why do scientists sometimes revise earlier theories?",
+          "options": [
+            "Because they get bored",
+            "Because better tools and new observations provide clearer evidence",
+            "Because textbooks need new covers",
+            "Because old scientists retire"
+          ],
+          "answer_index": 1,
+          "answer": "Because better tools and new observations provide clearer evidence",
+          "explanation": "Improved evidence leads to more accurate explanations.",
+          "id": "g6_ch01_ws_s02_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Understanding how water evaporates helps us understand:",
+          "options": [
+            "How clouds and rain form",
+            "How to play chess",
+            "How to paint a wall",
+            "How to write a poem"
+          ],
+          "answer_index": 0,
+          "answer": "How clouds and rain form",
+          "explanation": "Small discoveries about water connect to larger weather patterns.",
+          "id": "g6_ch01_ws_s02_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is true about the puzzle of science?",
+          "options": [
+            "It has a fixed border",
+            "One person can finish it alone",
+            "Many people contribute pieces over time",
+            "It only has 100 pieces"
+          ],
+          "answer_index": 2,
+          "answer": "Many people contribute pieces over time",
+          "explanation": "Scientists across generations and countries add pieces to the puzzle.",
+          "id": "g6_ch01_ws_s02_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "If a puzzle piece doesn't fit, a scientist should:",
+          "options": [
+            "Force it in anyway",
+            "Re-examine the evidence and look for a better fit",
+            "Give up on science",
+            "Hide the piece"
+          ],
+          "answer_index": 1,
+          "answer": "Re-examine the evidence and look for a better fit",
+          "explanation": "Scientists test and re-evaluate when results do not match expectations.",
+          "id": "g6_ch01_ws_s02_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Science is often compared to a giant, unending ______ puzzle.",
+          "answer": "jigsaw",
+          "explanation": "Each discovery is like a piece of a jigsaw puzzle.",
+          "id": "g6_ch01_ws_s02_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "There is no ______ to what humans can discover through science.",
+          "answer": "limit",
+          "explanation": "Scientific exploration is boundless.",
+          "id": "g6_ch01_ws_s02_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "When new ______ is found, scientists may update older explanations.",
+          "answer": "evidence",
+          "explanation": "Science is self-correcting based on evidence.",
+          "id": "g6_ch01_ws_s02_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Every new discovery adds another ______ to our understanding of the universe.",
+          "answer": "piece",
+          "explanation": "Continuing the jigsaw puzzle analogy.",
+          "id": "g6_ch01_ws_s02_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Scientific knowledge is not fixed; it is constantly ______.",
+          "answer": "evolving",
+          "explanation": "Also acceptable: growing or changing.",
+          "id": "g6_ch01_ws_s02_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Scientists have already discovered everything there is to know about the universe.",
+          "answer": false,
+          "explanation": "Many mysteries remain, making the puzzle unending.",
+          "id": "g6_ch01_ws_s02_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Once a scientific idea is written in a book, it can never be changed.",
+          "answer": false,
+          "explanation": "New evidence can refine or replace earlier ideas.",
+          "id": "g6_ch01_ws_s02_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Discoveries in one area of science often help us understand other areas.",
+          "answer": true,
+          "explanation": "All parts of nature are interconnected.",
+          "id": "g6_ch01_ws_s02_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A misplaced piece in the science puzzle represents an incorrect or incomplete explanation.",
+          "answer": true,
+          "explanation": "Scientists move or replace pieces when better data arrives.",
+          "id": "g6_ch01_ws_s02_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Only famous scientists can add pieces to the puzzle of science.",
+          "answer": false,
+          "explanation": "Students, citizen scientists, and researchers worldwide all contribute.",
+          "id": "g6_ch01_ws_s02_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does the textbook compare science to a giant jigsaw puzzle?",
+          "model_answer": "Because every new discovery is like a puzzle piece that connects with others to reveal a bigger picture of how the universe works.",
+          "explanation": "Explains the analogy clearly.",
+          "id": "g6_ch01_ws_s02_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What does it mean to say that the puzzle of science is unending?",
+          "model_answer": "It means there will always be new questions to ask and new mysteries to explore, so science is never finished.",
+          "explanation": "Highlights the continuous nature of inquiry.",
+          "id": "g6_ch01_ws_s02_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "What do scientists do if new evidence contradicts an old belief?",
+          "model_answer": "They carefully test the new evidence and update or replace the old explanation so it matches the facts.",
+          "explanation": "Shows that science is self-correcting.",
+          "id": "g6_ch01_ws_s02_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Give an example of how two different science topics connect like puzzle pieces.",
+          "model_answer": "Learning about heat and temperature helps us understand how water evaporates and forms clouds.",
+          "explanation": "Connects heat/temperature with states of water.",
+          "id": "g6_ch01_ws_s02_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it a good thing that scientific knowledge can change?",
+          "model_answer": "Because changing ideas based on better evidence makes our understanding of the world more accurate and reliable.",
+          "explanation": "Accuracy improves over time.",
+          "id": "g6_ch01_ws_s02_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "title": "Exploring Earth, Life, and Diversity",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which planet is the only known planet to support life?",
+          "options": [
+            "Mars",
+            "Venus",
+            "Earth",
+            "Jupiter"
+          ],
+          "answer_index": 2,
+          "answer": "Earth",
+          "explanation": "Earth has the right conditions—water, air, and temperature—to support life.",
+          "id": "g6_ch01_ws_s03_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What makes Earth special compared to other known planets?",
+          "options": [
+            "It is the largest planet",
+            "It hosts an amazing variety of living organisms",
+            "It has no water",
+            "It is closest to the Sun"
+          ],
+          "answer_index": 1,
+          "answer": "It hosts an amazing variety of living organisms",
+          "explanation": "Earth supports a vast diversity of plants, animals, and microorganisms.",
+          "id": "g6_ch01_ws_s03_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a living thing?",
+          "options": [
+            "A granite rock",
+            "A sprouting seed",
+            "A plastic bottle",
+            "A metal spoon"
+          ],
+          "answer_index": 1,
+          "answer": "A sprouting seed",
+          "explanation": "A sprouting seed grows and responds to its environment, showing life.",
+          "id": "g6_ch01_ws_s03_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How does a caterpillar transform into a butterfly?",
+          "options": [
+            "By painting its wings",
+            "Through a natural life process of growth and change",
+            "By eating rocks",
+            "By sleeping for one hour"
+          ],
+          "answer_index": 1,
+          "answer": "Through a natural life process of growth and change",
+          "explanation": "Living organisms undergo fascinating growth and developmental changes.",
+          "id": "g6_ch01_ws_s03_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What do plants need to grow from a seed?",
+          "options": [
+            "Water, air, and sunlight",
+            "Only plastic",
+            "Only darkness",
+            "Only sound"
+          ],
+          "answer_index": 0,
+          "answer": "Water, air, and sunlight",
+          "explanation": "Seeds need water, air, suitable temperature, and eventually sunlight to grow.",
+          "id": "g6_ch01_ws_s03_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "The variety of plants and animals found on Earth is called:",
+          "options": [
+            "Gravity",
+            "Biodiversity (or Diversity in the living world)",
+            "Magnetism",
+            "Friction"
+          ],
+          "answer_index": 1,
+          "answer": "Biodiversity (or Diversity in the living world)",
+          "explanation": "Earth's environments host a rich diversity of living organisms.",
+          "id": "g6_ch01_ws_s03_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which environment on Earth can support living creatures?",
+          "options": [
+            "Deserts",
+            "Oceans",
+            "Mountains",
+            "All of these"
+          ],
+          "answer_index": 3,
+          "answer": "All of these",
+          "explanation": "Life adapts to survive in deserts, oceans, forests, and mountains.",
+          "id": "g6_ch01_ws_s03_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why should we protect Earth's environment?",
+          "options": [
+            "Because it is our only home that supports life",
+            "Because rocks are expensive",
+            "Because the Sun needs it",
+            "Because we have too much water"
+          ],
+          "answer_index": 0,
+          "answer": "Because it is our only home that supports life",
+          "explanation": "Protecting Earth ensures the survival of all living beings.",
+          "id": "g6_ch01_ws_s03_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of these is a characteristic of living organisms?",
+          "options": [
+            "Growth",
+            "Need for food",
+            "Response to surroundings",
+            "All of these"
+          ],
+          "answer_index": 3,
+          "answer": "All of these",
+          "explanation": "Living creatures grow, need nutrition, and respond to stimuli.",
+          "id": "g6_ch01_ws_s03_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Observing how a plant bends toward sunlight is an example of:",
+          "options": [
+            "Studying living organisms",
+            "Studying magnets",
+            "Studying rocks",
+            "Studying planets"
+          ],
+          "answer_index": 0,
+          "answer": "Studying living organisms",
+          "explanation": "It shows how living plants respond to their environment.",
+          "id": "g6_ch01_ws_s03_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "______ is the only known planet that supports life.",
+          "answer": "Earth",
+          "explanation": "Earth provides air, water, and suitable temperatures for life.",
+          "id": "g6_ch01_ws_s03_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A tiny ______ can grow into a huge tree over time.",
+          "answer": "seed",
+          "explanation": "Seeds contain the beginnings of new plants.",
+          "id": "g6_ch01_ws_s03_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A caterpillar changes into a ______ during its life cycle.",
+          "answer": "butterfly",
+          "explanation": "Metamorphosis is a striking example of change in living organisms.",
+          "id": "g6_ch01_ws_s03_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Earth has a rich ______ of plants and animals living in different habitats.",
+          "answer": "diversity",
+          "explanation": "Also acceptable: variety.",
+          "id": "g6_ch01_ws_s03_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "All living things need ______ to grow and stay alive.",
+          "answer": "food",
+          "explanation": "Also acceptable: water or air.",
+          "id": "g6_ch01_ws_s03_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Earth is the only planet in our solar system.",
+          "answer": false,
+          "explanation": "There are eight planets in our solar system, though Earth is the only known one with life.",
+          "id": "g6_ch01_ws_s03_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Plants are non-living because they cannot walk from place to place.",
+          "answer": false,
+          "explanation": "Plants are living organisms; they grow, make food, and respond to light.",
+          "id": "g6_ch01_ws_s03_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Different animals live in different habitats like forests, oceans, and deserts.",
+          "answer": true,
+          "explanation": "Organisms are adapted to a wide range of habitats.",
+          "id": "g6_ch01_ws_s03_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "We do not need to care for Earth's natural resources because they will never run out.",
+          "answer": false,
+          "explanation": "Many natural resources are limited and must be conserved.",
+          "id": "g6_ch01_ws_s03_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Studying living creatures helps us appreciate the variety of life around us.",
+          "answer": true,
+          "explanation": "Observation builds respect and understanding for nature.",
+          "id": "g6_ch01_ws_s03_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is Earth called a unique planet?",
+          "model_answer": "Earth is unique because it is the only known planet that has air, liquid water, and the right conditions to support a rich variety of life.",
+          "explanation": "Highlights habitability.",
+          "id": "g6_ch01_ws_s03_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Name two living things and two non-living things you can see in a garden.",
+          "model_answer": "Living: grass, butterfly. Non-living: soil/stones, garden bench.",
+          "explanation": "Distinguishes biotic from abiotic elements.",
+          "id": "g6_ch01_ws_s03_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "What is one question a scientist might ask when watching a seed grow?",
+          "model_answer": "How much water and sunlight does a seed need to sprout the fastest?",
+          "explanation": "Demonstrates scientific questioning about life.",
+          "id": "g6_ch01_ws_s03_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why do we find different types of animals in deserts compared to oceans?",
+          "model_answer": "Because different environments have different conditions, so animals have special features suited to their habitats.",
+          "explanation": "Introduces adaptation.",
+          "id": "g6_ch01_ws_s03_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does science help us protect nature?",
+          "model_answer": "Science helps us understand how ecosystems work and how to conserve water, forests, and wildlife.",
+          "explanation": "Connects science to conservation.",
+          "id": "g6_ch01_ws_s03_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "title": "Science in Everyday Life — Food, Water & Materials",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "In which everyday place do we see science in action while cooking?",
+          "options": [
+            "The kitchen",
+            "Only in space",
+            "Only in a bank",
+            "Nowhere"
+          ],
+          "answer_index": 0,
+          "answer": "The kitchen",
+          "explanation": "Cooking involves heat, mixtures, states of matter, and nutrition.",
+          "id": "g6_ch01_ws_s04_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which substance exists naturally as a solid (ice), liquid (water), and gas (steam)?",
+          "options": [
+            "Iron",
+            "Water",
+            "Wood",
+            "Sand"
+          ],
+          "answer_index": 1,
+          "answer": "Water",
+          "explanation": "Water easily changes between solid, liquid, and gaseous states.",
+          "id": "g6_ch01_ws_s04_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Why do we eat different kinds of food?",
+          "options": [
+            "To get various nutrients for energy and growth",
+            "Only for taste",
+            "Only to feel heavy",
+            "To waste time"
+          ],
+          "answer_index": 0,
+          "answer": "To get various nutrients for energy and growth",
+          "explanation": "A balanced diet provides essential nutrients for a healthy body.",
+          "id": "g6_ch01_ws_s04_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "When water boils in a kettle, it turns into:",
+          "options": [
+            "Ice",
+            "Water vapour (steam)",
+            "Oil",
+            "Salt"
+          ],
+          "answer_index": 1,
+          "answer": "Water vapour (steam)",
+          "explanation": "Heating liquid water causes it to evaporate/boil into gas.",
+          "id": "g6_ch01_ws_s04_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What happens when you put liquid water in a freezer?",
+          "options": [
+            "It evaporates",
+            "It freezes into solid ice",
+            "It disappears",
+            "It turns into metal"
+          ],
+          "answer_index": 1,
+          "answer": "It freezes into solid ice",
+          "explanation": "Cooling water below 0°C turns it into solid ice.",
+          "id": "g6_ch01_ws_s04_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which material is best suited for making a transparent windowpane?",
+          "options": [
+            "Wood",
+            "Glass",
+            "Brick",
+            "Cloth"
+          ],
+          "answer_index": 1,
+          "answer": "Glass",
+          "explanation": "Glass is transparent, allowing light to pass through.",
+          "id": "g6_ch01_ws_s04_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why are cooking pots usually made of metal while their handles are made of wood or plastic?",
+          "options": [
+            "Metals heat up quickly, while wood/plastic protect our hands from heat",
+            "Wood is heavier than metal",
+            "Plastic melts easily",
+            "Metal looks bad"
+          ],
+          "answer_index": 0,
+          "answer": "Metals heat up quickly, while wood/plastic protect our hands from heat",
+          "explanation": "Materials are chosen based on their properties.",
+          "id": "g6_ch01_ws_s04_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "How do we check if someone has a fever?",
+          "options": [
+            "By measuring their height",
+            "By measuring their body temperature with a thermometer",
+            "By weighing them",
+            "By checking their shoes"
+          ],
+          "answer_index": 1,
+          "answer": "By measuring their body temperature with a thermometer",
+          "explanation": "Thermometers measure temperature accurately.",
+          "id": "g6_ch01_ws_s04_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Separating stones from rice grains by hand is an example of:",
+          "options": [
+            "A method of separation",
+            "Magnetism",
+            "Astronomy",
+            "Electricity"
+          ],
+          "answer_index": 0,
+          "answer": "A method of separation",
+          "explanation": "Handpicking is a common everyday separation technique.",
+          "id": "g6_ch01_ws_s04_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following involves magnets in everyday life?",
+          "options": [
+            "A refrigerator door closing tightly",
+            "Boiling water",
+            "Growing a plant",
+            "Cutting paper"
+          ],
+          "answer_index": 0,
+          "answer": "A refrigerator door closing tightly",
+          "explanation": "Refrigerator doors use magnetic strips to stay shut.",
+          "id": "g6_ch01_ws_s04_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Water exists in three states: solid (ice), liquid (water), and ______ (steam/vapour).",
+          "answer": "gas",
+          "explanation": "The three common states of matter.",
+          "id": "g6_ch01_ws_s04_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ is used to measure how hot or cold an object is.",
+          "answer": "thermometer",
+          "explanation": "Thermometers measure temperature.",
+          "id": "g6_ch01_ws_s04_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Objects around us are made of different ______ like wood, metal, plastic, and glass.",
+          "answer": "materials",
+          "explanation": "Materials have distinct properties.",
+          "id": "g6_ch01_ws_s04_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Rain is part of the continuous journey of ______ on Earth.",
+          "answer": "water",
+          "explanation": "Evaporation and condensation drive the water cycle.",
+          "id": "g6_ch01_ws_s04_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Eating a ______ diet keeps our body healthy and strong.",
+          "answer": "balanced",
+          "explanation": "Balanced nutrition includes all essential nutrients.",
+          "id": "g6_ch01_ws_s04_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Science has nothing to do with the food we eat.",
+          "answer": false,
+          "explanation": "Nutrition, cooking, and digestion are all deeply connected to science.",
+          "id": "g6_ch01_ws_s04_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Ice, liquid water, and steam are actually three different forms of the same substance.",
+          "answer": true,
+          "explanation": "They are all H2O in different physical states.",
+          "id": "g6_ch01_ws_s04_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "All materials around us have the exact same properties.",
+          "answer": false,
+          "explanation": "Materials differ in hardness, transparency, conductivity, etc.",
+          "id": "g6_ch01_ws_s04_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "We use science when we separate tea leaves from tea using a strainer.",
+          "answer": true,
+          "explanation": "Filtration/straining is a scientific separation method.",
+          "id": "g6_ch01_ws_s04_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Measuring the length of a table is an example of measurement in daily life.",
+          "answer": true,
+          "explanation": "Measurement is a key skill in both daily life and science.",
+          "id": "g6_ch01_ws_s04_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Give two examples of science at work in your kitchen.",
+          "model_answer": "1. Boiling water turns into steam. 2. Using a strainer to separate tea leaves from tea.",
+          "explanation": "Shows everyday application of science.",
+          "id": "g6_ch01_ws_s04_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it useful to know the properties of different materials?",
+          "model_answer": "Knowing material properties helps us choose the right material for the right job, like glass for windows and metal for cooking pots.",
+          "explanation": "Connects properties to function.",
+          "id": "g6_ch01_ws_s04_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Name the three states of water and give an everyday example of each.",
+          "model_answer": "Solid: ice cubes; Liquid: drinking water; Gas: steam from a boiling kettle.",
+          "explanation": "Clear identification of states of water.",
+          "id": "g6_ch01_ws_s04_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why do we need a thermometer instead of just touching someone's forehead to check for fever?",
+          "model_answer": "Our sense of touch is not always accurate; a thermometer gives an exact temperature measurement.",
+          "explanation": "Highlights the need for measurement tools.",
+          "id": "g6_ch01_ws_s04_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does food variety in India relate to science?",
+          "model_answer": "Different regions grow different crops based on climate and soil, and diverse dishes provide different nutrients needed by our body.",
+          "explanation": "Connects regional food diversity with nutrition and environment.",
+          "id": "g6_ch01_ws_s04_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "title": "The Scientific Method — Observation & Questioning",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the very first step of the scientific method?",
+          "options": [
+            "Drawing a conclusion",
+            "Observing something interesting or a problem",
+            "Publishing a book",
+            "Guessing randomly"
+          ],
+          "answer_index": 1,
+          "answer": "Observing something interesting or a problem",
+          "explanation": "The scientific method starts with careful observation.",
+          "id": "g6_ch01_ws_s05_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "After making an observation, what is the next logical step?",
+          "options": [
+            "Asking a question about what you observed",
+            "Stopping the investigation",
+            "Ignoring the result",
+            "Buying new equipment"
+          ],
+          "answer_index": 0,
+          "answer": "Asking a question about what you observed",
+          "explanation": "Observations naturally lead to 'Why?' or 'How?' questions.",
+          "id": "g6_ch01_ws_s05_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an observation rather than an opinion?",
+          "options": [
+            "The leaf is green and has jagged edges",
+            "The leaf is very pretty",
+            "The leaf is boring",
+            "I like this leaf"
+          ],
+          "answer_index": 0,
+          "answer": "The leaf is green and has jagged edges",
+          "explanation": "Observations are factual and measurable, not personal feelings.",
+          "id": "g6_ch01_ws_s05_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "A student notices that bread left on a damp counter develops green spots. What is the best scientific question to ask?",
+          "options": [
+            "Why did green spots grow on the damp bread?",
+            "Is bread tasty?",
+            "Who bought the bread?",
+            "What color is the counter?"
+          ],
+          "answer_index": 0,
+          "answer": "Why did green spots grow on the damp bread?",
+          "explanation": "It directly investigates the cause of the observed phenomenon.",
+          "id": "g6_ch01_ws_s05_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which tool helps us make better observations of very tiny objects?",
+          "options": [
+            "A ruler",
+            "A magnifying glass or microscope",
+            "A weighing scale",
+            "A clock"
+          ],
+          "answer_index": 1,
+          "answer": "A magnifying glass or microscope",
+          "explanation": "Magnifying glasses and microscopes extend our sense of sight.",
+          "id": "g6_ch01_ws_s05_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why should observations be recorded carefully?",
+          "options": [
+            "So we don't forget details and can share accurate data",
+            "To fill up notebooks",
+            "To make homework longer",
+            "Because pencils need to be used"
+          ],
+          "answer_index": 0,
+          "answer": "So we don't forget details and can share accurate data",
+          "explanation": "Accurate records are essential for analyzing results later.",
+          "id": "g6_ch01_ws_s05_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which of these is a testable scientific question?",
+          "options": [
+            "Does sugar dissolve faster in hot water or cold water?",
+            "Why is blue the nicest color?",
+            "Are dragons real?",
+            "Which song is the happiest?"
+          ],
+          "answer_index": 0,
+          "answer": "Does sugar dissolve faster in hot water or cold water?",
+          "explanation": "We can design a simple experiment to test dissolving rates.",
+          "id": "g6_ch01_ws_s05_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Noticing that a metal spoon feels colder than a wooden spoon in the same room is an example of:",
+          "options": [
+            "A hypothesis",
+            "An observation",
+            "A conclusion",
+            "A law"
+          ],
+          "answer_index": 1,
+          "answer": "An observation",
+          "explanation": "It is a direct sensory observation.",
+          "id": "g6_ch01_ws_s05_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Good scientific questions usually begin with:",
+          "options": [
+            "Why, How, or What happens if...",
+            "Who is the richest...",
+            "Which movie...",
+            "None of these"
+          ],
+          "answer_index": 0,
+          "answer": "Why, How, or What happens if...",
+          "explanation": "Inquiry questions probe causes, mechanisms, and effects.",
+          "id": "g6_ch01_ws_s05_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "If you observe that a plant's leaves are drooping, what are you doing?",
+          "options": [
+            "Making an observation",
+            "Running an experiment",
+            "Writing a law",
+            "Ignoring nature"
+          ],
+          "answer_index": 0,
+          "answer": "Making an observation",
+          "explanation": "Noticing the state of the plant is an observation.",
+          "id": "g6_ch01_ws_s05_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The step-by-step process used by scientists to find answers is called the ______ method.",
+          "answer": "scientific",
+          "explanation": "The scientific method structures inquiry.",
+          "id": "g6_ch01_ws_s05_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Carefully noticing details using our senses is called ______.",
+          "answer": "observation",
+          "explanation": "Observation gathers initial information.",
+          "id": "g6_ch01_ws_s05_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "An observation leads us to ask a specific ______.",
+          "answer": "question",
+          "explanation": "Questions define what we want to find out.",
+          "id": "g6_ch01_ws_s05_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ question is one that can be answered by doing an experiment or investigation.",
+          "answer": "testable",
+          "explanation": "Scientific questions must be testable.",
+          "id": "g6_ch01_ws_s05_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Recording what we see, hear, or measure during an investigation is called collecting ______.",
+          "answer": "data",
+          "explanation": "Also acceptable: observations or evidence.",
+          "id": "g6_ch01_ws_s05_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "An opinion like 'summer is the best season' is a scientific observation.",
+          "answer": false,
+          "explanation": "Opinions are subjective; observations are objective facts.",
+          "id": "g6_ch01_ws_s05_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Asking questions is a sign that you are thinking scientifically.",
+          "answer": true,
+          "explanation": "Questioning is central to scientific inquiry.",
+          "id": "g6_ch01_ws_s05_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "You should only use your eyes when making scientific observations.",
+          "answer": false,
+          "explanation": "We can use hearing, touch, smell (safely), and measuring instruments.",
+          "id": "g6_ch01_ws_s05_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Every scientific investigation begins with a curious observation.",
+          "answer": true,
+          "explanation": "Noticing something sparks the entire process.",
+          "id": "g6_ch01_ws_s05_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Scientists never write down their observations.",
+          "answer": false,
+          "explanation": "Keeping accurate notes is vital in science.",
+          "id": "g6_ch01_ws_s05_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is the difference between an observation and a guess?",
+          "model_answer": "An observation is a fact noticed directly through senses or instruments, while a guess is an unverified idea about why it happened.",
+          "explanation": "Distinguishes data from inference.",
+          "id": "g6_ch01_ws_s05_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Turn this observation into a testable scientific question: 'Wet clothes dry faster on a sunny day.'",
+          "model_answer": "Does sunlight make wet clothes dry faster than shade?",
+          "explanation": "Converts an observation into a testable question.",
+          "id": "g6_ch01_ws_s05_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it important to be specific when asking a scientific question?",
+          "model_answer": "A specific question makes it much easier to design a clear test and find an accurate answer.",
+          "explanation": "Focuses the investigation.",
+          "id": "g6_ch01_ws_s05_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Give an example of an observation you made today on your way to school or at home.",
+          "model_answer": "Example: I observed that dew drops formed on the grass early in the morning.",
+          "explanation": "Any factual, sensory observation is valid.",
+          "id": "g6_ch01_ws_s05_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Name two instruments that help scientists make more accurate observations.",
+          "model_answer": "Thermometer, ruler, magnifying glass, or weighing scale (any two).",
+          "explanation": "Instruments improve precision beyond human senses.",
+          "id": "g6_ch01_ws_s05_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 6,
+      "title": "The Scientific Method — Hypothesis, Testing & Conclusions",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is a hypothesis?",
+          "options": [
+            "A proven fact",
+            "An educated, testable guess to explain an observation",
+            "A random story",
+            "The final step of an experiment"
+          ],
+          "answer_index": 1,
+          "answer": "An educated, testable guess to explain an observation",
+          "explanation": "A hypothesis is a possible explanation that can be tested.",
+          "id": "g6_ch01_ws_s06_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "How do scientists find out if their hypothesis is correct?",
+          "options": [
+            "By voting on it",
+            "By testing it through experiments or further observations",
+            "By assuming it is right",
+            "By asking a friend"
+          ],
+          "answer_index": 1,
+          "answer": "By testing it through experiments or further observations",
+          "explanation": "Experiments provide evidence to support or reject a hypothesis.",
+          "id": "g6_ch01_ws_s06_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What should you do if your experiment proves your hypothesis was wrong?",
+          "options": [
+            "Change the results to match your guess",
+            "Form a new hypothesis and test again",
+            "Throw away your notebook",
+            "Never do science again"
+          ],
+          "answer_index": 1,
+          "answer": "Form a new hypothesis and test again",
+          "explanation": "A wrong hypothesis is valuable—it rules out one possibility and guides the next test.",
+          "id": "g6_ch01_ws_s06_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "In the scientific method, analyzing results helps you:",
+          "options": [
+            "Reach a conclusion",
+            "Skip the experiment",
+            "Forget the question",
+            "Make up data"
+          ],
+          "answer_index": 0,
+          "answer": "Reach a conclusion",
+          "explanation": "Analysis tells you whether the evidence supports your hypothesis.",
+          "id": "g6_ch01_ws_s06_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which sequence shows the correct order of the scientific method?",
+          "options": [
+            "Conclusion -> Question -> Observe",
+            "Observe -> Question -> Hypothesize -> Test -> Conclude",
+            "Test -> Observe -> Guess",
+            "Hypothesize -> Ignore -> Conclude"
+          ],
+          "answer_index": 1,
+          "answer": "Observe -> Question -> Hypothesize -> Test -> Conclude",
+          "explanation": "This is the standard logical flow of scientific inquiry.",
+          "id": "g6_ch01_ws_s06_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "A student guesses: 'If I water a plant every day, it will grow taller than a plant watered once a month.' This statement is a:",
+          "options": [
+            "Hypothesis",
+            "Conclusion",
+            "Measurement",
+            "Tool"
+          ],
+          "answer_index": 0,
+          "answer": "Hypothesis",
+          "explanation": "It is a testable prediction/guess.",
+          "id": "g6_ch01_ws_s06_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why do scientists sometimes repeat an experiment?",
+          "options": [
+            "To make sure the results are reliable and not a mistake",
+            "Because they forgot the first time",
+            "To waste materials",
+            "To make it harder"
+          ],
+          "answer_index": 0,
+          "answer": "To make sure the results are reliable and not a mistake",
+          "explanation": "Repeating tests confirms that results are consistent.",
+          "id": "g6_ch01_ws_s06_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "What is a conclusion in a scientific investigation?",
+          "options": [
+            "A summary of what the evidence showed regarding the hypothesis",
+            "The list of materials",
+            "The first guess",
+            "A random question"
+          ],
+          "answer_index": 0,
+          "answer": "A summary of what the evidence showed regarding the hypothesis",
+          "explanation": "Conclusions are drawn from analyzing experimental results.",
+          "id": "g6_ch01_ws_s06_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "If you test whether a magnet attracts plastic, and it does not, your conclusion is:",
+          "options": [
+            "The magnet is broken",
+            "Plastic is not attracted by a magnet",
+            "Plastic is a metal",
+            "Experiments don't work"
+          ],
+          "answer_index": 1,
+          "answer": "Plastic is not attracted by a magnet",
+          "explanation": "The test directly shows plastic is non-magnetic.",
+          "id": "g6_ch01_ws_s06_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is most important when analyzing experimental results?",
+          "options": [
+            "Honesty and accuracy",
+            "Making the answer sound fancy",
+            "Always proving yourself right",
+            "Finishing in 10 seconds"
+          ],
+          "answer_index": 0,
+          "answer": "Honesty and accuracy",
+          "explanation": "Scientific integrity requires reporting what actually happened.",
+          "id": "g6_ch01_ws_s06_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A testable, educated guess made to explain an observation is called a ______.",
+          "answer": "hypothesis",
+          "explanation": "Hypotheses guide experiments.",
+          "id": "g6_ch01_ws_s06_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A planned procedure carried out to test a hypothesis is called an ______.",
+          "answer": "experiment",
+          "explanation": "Experiments test predictions.",
+          "id": "g6_ch01_ws_s06_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "After testing a hypothesis, we ______ the results to see if our guess was right.",
+          "answer": "analyze",
+          "explanation": "Analysis leads to conclusions.",
+          "id": "g6_ch01_ws_s06_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If a hypothesis is proved wrong, a scientist forms a ______ hypothesis and tests it.",
+          "answer": "new",
+          "explanation": "Trial and refinement are normal in science.",
+          "id": "g6_ch01_ws_s06_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The final statement answering the original question based on evidence is the ______.",
+          "answer": "conclusion",
+          "explanation": "Conclusions summarize findings.",
+          "id": "g6_ch01_ws_s06_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A hypothesis must always be proven right for an experiment to be a success.",
+          "answer": false,
+          "explanation": "Learning that a hypothesis is wrong still teaches us something valuable.",
+          "id": "g6_ch01_ws_s06_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Testing a hypothesis helps separate facts from guesses.",
+          "answer": true,
+          "explanation": "Experiments provide objective proof.",
+          "id": "g6_ch01_ws_s06_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "You should change your experimental data if it does not match your hypothesis.",
+          "answer": false,
+          "explanation": "Never alter data; instead, revise your hypothesis.",
+          "id": "g6_ch01_ws_s06_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Analyzing results means looking closely at the data collected during testing.",
+          "answer": true,
+          "explanation": "Analysis turns raw observations into meaning.",
+          "id": "g6_ch01_ws_s06_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "The scientific method is only useful for professional scientists.",
+          "answer": false,
+          "explanation": "Everyone uses it to solve everyday problems.",
+          "id": "g6_ch01_ws_s06_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is a hypothesis? Give a simple example.",
+          "model_answer": "A hypothesis is an educated, testable guess. Example: 'The flashlight is not working because the batteries are dead.'",
+          "explanation": "Clear definition and relatable example.",
+          "id": "g6_ch01_ws_s06_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it okay if a hypothesis turns out to be incorrect?",
+          "model_answer": "Because ruling out an incorrect guess brings us closer to finding the true explanation.",
+          "explanation": "Normalizes learning from failed hypotheses.",
+          "id": "g6_ch01_ws_s06_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "List the five main steps of the scientific method in order.",
+          "model_answer": "1. Observe, 2. Question, 3. Hypothesize, 4. Experiment/Test, 5. Analyze and Conclude.",
+          "explanation": "Core sequence from the chapter.",
+          "id": "g6_ch01_ws_s06_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How would you test the hypothesis: 'Sugar dissolves faster in warm water than in cold water'?",
+          "model_answer": "Put equal amounts of sugar into two glasses—one with warm water and one with cold water—stir both equally, and time which dissolves first.",
+          "explanation": "Demonstrates fair testing.",
+          "id": "g6_ch01_ws_s06_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "What does it mean to analyze results?",
+          "model_answer": "It means carefully examining the observations and measurements from an experiment to see what they tell us about our question.",
+          "explanation": "Explains the analysis step.",
+          "id": "g6_ch01_ws_s06_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "title": "Real-World Problem Solving (Everyday Scientific Method)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Your pen suddenly stops writing. You think, 'Maybe the ink is finished.' Which step of the scientific method is this?",
+          "options": [
+            "Observation",
+            "Hypothesis",
+            "Conclusion",
+            "Experiment"
+          ],
+          "answer_index": 1,
+          "answer": "Hypothesis",
+          "explanation": "Guessing that the ink is finished is forming a hypothesis.",
+          "id": "g6_ch01_ws_s07_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "You open the pen to check the refill and see that it is still full of ink. What step did you just perform?",
+          "options": [
+            "Testing the hypothesis",
+            "Asking a question",
+            "Ignoring the problem",
+            "Making a law"
+          ],
+          "answer_index": 0,
+          "answer": "Testing the hypothesis",
+          "explanation": "Opening the pen to check the ink tests your hypothesis.",
+          "id": "g6_ch01_ws_s07_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Since the pen still has ink, you now guess that the nib might have dried up. This is:",
+          "options": [
+            "Giving up",
+            "Forming a new hypothesis",
+            "Proving the first guess",
+            "A final law"
+          ],
+          "answer_index": 1,
+          "answer": "Forming a new hypothesis",
+          "explanation": "When the first guess fails, you make a new hypothesis.",
+          "id": "g6_ch01_ws_s07_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How does a bicycle repair person use the scientific method to fix a flat tyre?",
+          "options": [
+            "By guessing randomly and replacing the whole bike",
+            "By pumping air and dipping the tube in water to find bubbles from the leak",
+            "By painting the tyre",
+            "By ignoring the puncture"
+          ],
+          "answer_index": 1,
+          "answer": "By pumping air and dipping the tube in water to find bubbles from the leak",
+          "explanation": "Testing the tube in water is an experiment to locate the exact cause.",
+          "id": "g6_ch01_ws_s07_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "When an electrician checks why a light bulb is not glowing, what might their first hypothesis be?",
+          "options": [
+            "The bulb is fused or the switch is off",
+            "The house is too big",
+            "The wall is the wrong color",
+            "The sun is shining"
+          ],
+          "answer_index": 0,
+          "answer": "The bulb is fused or the switch is off",
+          "explanation": "Checking the bulb or power supply is a logical, testable guess.",
+          "id": "g6_ch01_ws_s07_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "A cook notices that dal has spilled out of a pressure cooker. Asking 'Was there too much water in the cooker?' is an example of:",
+          "options": [
+            "Scientific questioning in daily life",
+            "Wasting time",
+            "Magic",
+            "Astronomy"
+          ],
+          "answer_index": 0,
+          "answer": "Scientific questioning in daily life",
+          "explanation": "Troubleshooting in the kitchen follows scientific reasoning.",
+          "id": "g6_ch01_ws_s07_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Your TV remote stops working. What is the most logical first test?",
+          "options": [
+            "Buy a new TV",
+            "Check or replace the batteries",
+            "Throw the remote away",
+            "Clean the TV screen"
+          ],
+          "answer_index": 1,
+          "answer": "Check or replace the batteries",
+          "explanation": "Testing the most likely hypothesis (dead batteries) is practical and scientific.",
+          "id": "g6_ch01_ws_s07_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "If a potted plant is wilting, testing whether the soil is dry is an example of:",
+          "options": [
+            "Testing a hypothesis",
+            "Making a wish",
+            "Writing a story",
+            "Ignoring the plant"
+          ],
+          "answer_index": 0,
+          "answer": "Testing a hypothesis",
+          "explanation": "Checking soil moisture tests the hypothesis that the plant needs water.",
+          "id": "g6_ch01_ws_s07_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why does the chapter mention a pen, a cook, a mechanic, and an electrician?",
+          "options": [
+            "To show that everyone uses the scientific method in daily life",
+            "To advertise jobs",
+            "To say science is only for repairs",
+            "To confuse students"
+          ],
+          "answer_index": 0,
+          "answer": "To show that everyone uses the scientific method in daily life",
+          "explanation": "It proves the scientific method is a universal problem-solving tool.",
+          "id": "g6_ch01_ws_s07_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "If you dip a bicycle tube in water and see air bubbles rising from one spot, what is your conclusion?",
+          "options": [
+            "The water is boiling",
+            "There is a puncture at that exact spot",
+            "The tube is brand new",
+            "Air cannot escape rubber"
+          ],
+          "answer_index": 1,
+          "answer": "There is a puncture at that exact spot",
+          "explanation": "Rising air bubbles provide direct evidence of a leak.",
+          "id": "g6_ch01_ws_s07_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "When a pen stops writing, noticing that no ink comes out is the ______ step.",
+          "answer": "observation",
+          "explanation": "Noticing the problem starts the process.",
+          "id": "g6_ch01_ws_s07_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A bicycle mechanic dips an inflated tube in ______ to find a puncture.",
+          "answer": "water",
+          "explanation": "Air bubbles reveal the leak.",
+          "id": "g6_ch01_ws_s07_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Checking whether a light bulb is fused is a way of ______ a hypothesis.",
+          "answer": "testing",
+          "explanation": "Verification through action.",
+          "id": "g6_ch01_ws_s07_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "We use the scientific method in ______ life without even realizing it.",
+          "answer": "everyday",
+          "explanation": "Also acceptable: daily.",
+          "id": "g6_ch01_ws_s07_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If the first solution to a problem does not work, we think of another ______.",
+          "answer": "hypothesis",
+          "explanation": "Also acceptable: guess or explanation.",
+          "id": "g6_ch01_ws_s07_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Only scientists in laboratories use the scientific method.",
+          "answer": false,
+          "explanation": "Mechanics, cooks, electricians, and students use it daily.",
+          "id": "g6_ch01_ws_s07_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Checking if a pen's refill is empty is an example of testing a hypothesis.",
+          "answer": true,
+          "explanation": "It directly verifies or disproves the guess.",
+          "id": "g6_ch01_ws_s07_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "If a bulb doesn't glow and replacing it with a working bulb still doesn't work, the problem might be in the wiring or switch.",
+          "answer": true,
+          "explanation": "Eliminating one hypothesis points to the next.",
+          "id": "g6_ch01_ws_s07_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A cook adjusting the heat so milk doesn't boil over is using observation and experience.",
+          "answer": true,
+          "explanation": "Everyday cooking relies on cause-and-effect observation.",
+          "id": "g6_ch01_ws_s07_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Problem solving in daily life has nothing in common with science.",
+          "answer": false,
+          "explanation": "Both rely on observation, hypothesis, and testing.",
+          "id": "g6_ch01_ws_s07_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe how you would use the scientific method if your torch (flashlight) stops working.",
+          "model_answer": "Observe: torch doesn't light up. Question: Why? Hypothesis: Batteries are dead. Test: Put in fresh batteries. Conclude: If it lights up, the batteries were dead; if not, test the bulb next.",
+          "explanation": "Applies all steps to a daily problem.",
+          "id": "g6_ch01_ws_s07_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "How does a bicycle mechanic locate a tiny puncture in a tyre tube?",
+          "model_answer": "The mechanic pumps air into the tube and submerges it in water; wherever air bubbles rise, that is the location of the puncture.",
+          "explanation": "Classic everyday experiment.",
+          "id": "g6_ch01_ws_s07_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "If your pen stops writing and you find the refill is full, what could be your next hypothesis?",
+          "model_answer": "The ink at the tip (nib) might have dried up, or the ballpoint might be jammed.",
+          "explanation": "Shows iterative hypothesizing.",
+          "id": "g6_ch01_ws_s07_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Give an example of how a cook uses the scientific method in the kitchen.",
+          "model_answer": "If a dish tastes too bland, the cook hypothesizes it needs salt, adds a pinch, and tastes it again to test the result.",
+          "explanation": "Connects cooking to hypothesis testing.",
+          "id": "g6_ch01_ws_s07_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it helpful to think like a scientist when solving everyday problems?",
+          "model_answer": "It saves time and money by helping us find the actual cause of a problem step-by-step instead of guessing blindly.",
+          "explanation": "Highlights practical value of scientific thinking.",
+          "id": "g6_ch01_ws_s07_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "title": "Science Beyond Earth — Sky, Stars & Planets",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What do we see in the night sky that has sparked human curiosity for thousands of years?",
+          "options": [
+            "Stars, the Moon, and planets",
+            "Only airplanes",
+            "Only clouds",
+            "Only birds"
+          ],
+          "answer_index": 0,
+          "answer": "Stars, the Moon, and planets",
+          "explanation": "Celestial bodies have inspired astronomy and science since ancient times.",
+          "id": "g6_ch01_ws_s08_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which star is closest to Earth and gives us heat and light?",
+          "options": [
+            "Polaris",
+            "The Sun",
+            "Sirius",
+            "Alpha Centauri"
+          ],
+          "answer_index": 1,
+          "answer": "The Sun",
+          "explanation": "The Sun is our nearest star and the source of energy for Earth.",
+          "id": "g6_ch01_ws_s08_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Why can we not see most stars during the daytime?",
+          "options": [
+            "They disappear during the day",
+            "The bright light of the Sun outshines them",
+            "They hide behind the Moon",
+            "They turn off"
+          ],
+          "answer_index": 1,
+          "answer": "The bright light of the Sun outshines them",
+          "explanation": "Sunlight scattered in Earth's atmosphere is much brighter than distant starlight.",
+          "id": "g6_ch01_ws_s08_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Groups of stars that appear to form recognizable patterns in the night sky are called:",
+          "options": [
+            "Galaxies",
+            "Constellations",
+            "Planets",
+            "Comets"
+          ],
+          "answer_index": 1,
+          "answer": "Constellations",
+          "explanation": "Constellations help observers navigate and map the night sky.",
+          "id": "g6_ch01_ws_s08_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which object revolves around the Earth?",
+          "options": [
+            "The Sun",
+            "The Moon",
+            "Mars",
+            "Jupiter"
+          ],
+          "answer_index": 1,
+          "answer": "The Moon",
+          "explanation": "The Moon is Earth's natural satellite.",
+          "id": "g6_ch01_ws_s08_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What instrument do scientists use to observe distant stars and planets more clearly?",
+          "options": [
+            "Microscope",
+            "Telescope",
+            "Thermometer",
+            "Stethoscope"
+          ],
+          "answer_index": 1,
+          "answer": "Telescope",
+          "explanation": "Telescopes gather light from distant objects in space.",
+          "id": "g6_ch01_ws_s08_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "The Sun and the eight planets that revolve around it form the:",
+          "options": [
+            "Solar System",
+            "Milky Way",
+            "Atmosphere",
+            "Continent"
+          ],
+          "answer_index": 0,
+          "answer": "Solar System",
+          "explanation": "Our planetary neighborhood is the Solar System.",
+          "id": "g6_ch01_ws_s08_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Observing how the Moon changes its apparent shape over a month is an example of:",
+          "options": [
+            "Noticing patterns in nature",
+            "Chemical change",
+            "Magnetism",
+            "Filtration"
+          ],
+          "answer_index": 0,
+          "answer": "Noticing patterns in nature",
+          "explanation": "The phases of the Moon follow a regular, observable cycle.",
+          "id": "g6_ch01_ws_s08_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why do scientists send spacecraft and rovers to planets like Mars?",
+          "options": [
+            "To explore and gather evidence about other worlds",
+            "To build malls",
+            "To plant trees immediately",
+            "For vacation"
+          ],
+          "answer_index": 0,
+          "answer": "To explore and gather evidence about other worlds",
+          "explanation": "Space exploration extends our curiosity beyond Earth.",
+          "id": "g6_ch01_ws_s08_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which direction does the Sun appear to rise from?",
+          "options": [
+            "West",
+            "East",
+            "North",
+            "South"
+          ],
+          "answer_index": 1,
+          "answer": "East",
+          "explanation": "Due to Earth's rotation, the Sun appears to rise in the East.",
+          "id": "g6_ch01_ws_s08_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The ______ is the star at the center of our Solar System.",
+          "answer": "Sun",
+          "explanation": "The Sun provides heat and light to the Solar System.",
+          "id": "g6_ch01_ws_s08_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ is an instrument used to view distant celestial objects like stars and planets.",
+          "answer": "telescope",
+          "explanation": "Telescopes magnify distant objects in space.",
+          "id": "g6_ch01_ws_s08_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The ______ is Earth's natural satellite.",
+          "answer": "Moon",
+          "explanation": "The Moon orbits the Earth.",
+          "id": "g6_ch01_ws_s08_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Patterns formed by groups of stars in the night sky are called ______.",
+          "answer": "constellations",
+          "explanation": "Examples include Orion and Ursa Major.",
+          "id": "g6_ch01_ws_s08_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Science explores everything from tiny objects on Earth to vast objects ______ Earth.",
+          "answer": "beyond",
+          "explanation": "Connects to the chapter's theme of boundless exploration.",
+          "id": "g6_ch01_ws_s08_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "The Sun is a planet.",
+          "answer": false,
+          "explanation": "The Sun is a star, not a planet.",
+          "id": "g6_ch01_ws_s08_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Stars actually shine during the day too, even though we cannot see them.",
+          "answer": true,
+          "explanation": "They are just outshone by the bright Sun.",
+          "id": "g6_ch01_ws_s08_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A microscope is used to look at distant planets.",
+          "answer": false,
+          "explanation": "A telescope is used for distant objects; a microscope is for tiny objects.",
+          "id": "g6_ch01_ws_s08_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "The Moon changes its apparent shape in a regular cycle.",
+          "answer": true,
+          "explanation": "These are the phases of the Moon.",
+          "id": "g6_ch01_ws_s08_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Human curiosity about the night sky led to the development of space science.",
+          "answer": true,
+          "explanation": "Wondering about stars and planets drove astronomy and spaceflight.",
+          "id": "g6_ch01_ws_s08_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why do stars look so tiny to us even though many are much larger than the Sun?",
+          "model_answer": "Stars look tiny because they are extremely far away from Earth.",
+          "explanation": "Distance affects apparent size.",
+          "id": "g6_ch01_ws_s08_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What is the difference between a microscope and a telescope?",
+          "model_answer": "A microscope is used to see very tiny objects up close, while a telescope is used to see very distant objects like stars and planets.",
+          "explanation": "Clarifies two key scientific tools.",
+          "id": "g6_ch01_ws_s08_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Name two questions you might ask while looking at the night sky.",
+          "model_answer": "1. Why does the Moon appear to change shape? 2. Are there other planets like Earth around distant stars?",
+          "explanation": "Encourages astronomical curiosity.",
+          "id": "g6_ch01_ws_s08_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is the Sun so important for life on Earth?",
+          "model_answer": "The Sun provides the heat and light needed for plants to grow and for Earth to stay warm enough to support life.",
+          "explanation": "Connects space science to life on Earth.",
+          "id": "g6_ch01_ws_s08_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does studying the sky connect to the theme of 'The Wonderful World of Science'?",
+          "model_answer": "It shows that scientific curiosity has no boundaries—it reaches from our everyday surroundings all the way into outer space.",
+          "explanation": "Ties back to Chapter 1's big idea.",
+          "id": "g6_ch01_ws_s08_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "title": "Teamwork, Collaboration & Scientific Attitude",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "How is science usually carried out in the real world?",
+          "options": [
+            "By one person working in secret",
+            "Through teamwork and collaboration among many people",
+            "Without ever talking to others",
+            "By hiding results"
+          ],
+          "answer_index": 1,
+          "answer": "Through teamwork and collaboration among many people",
+          "explanation": "Scientists share findings and work together to solve big problems.",
+          "id": "g6_ch01_ws_s09_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Why do scientists share their discoveries with other scientists?",
+          "options": [
+            "So others can check the work, repeat tests, and build upon it",
+            "To brag",
+            "To keep it secret",
+            "To stop others from working"
+          ],
+          "answer_index": 0,
+          "answer": "So others can check the work, repeat tests, and build upon it",
+          "explanation": "Sharing allows verification and faster progress.",
+          "id": "g6_ch01_ws_s09_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What is 'healthy skepticism' in science?",
+          "options": [
+            "Never believing anything ever",
+            "Asking for evidence and double-checking claims before accepting them",
+            "Being rude to others",
+            "Ignoring experiments"
+          ],
+          "answer_index": 1,
+          "answer": "Asking for evidence and double-checking claims before accepting them",
+          "explanation": "Scientists ask for proof rather than blindly accepting claims.",
+          "id": "g6_ch01_ws_s09_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Working with classmates on a science activity is helpful because:",
+          "options": [
+            "Different people bring different observations and ideas",
+            "Only one person has to do the work",
+            "It makes the class noisy",
+            "It avoids learning"
+          ],
+          "answer_index": 0,
+          "answer": "Different people bring different observations and ideas",
+          "explanation": "Diverse perspectives lead to better questions and solutions.",
+          "id": "g6_ch01_ws_s09_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which attitude is MOST important for a good scientist?",
+          "options": [
+            "Open-mindedness and honesty",
+            "Stubbornness",
+            "Impatience",
+            "Fear of making mistakes"
+          ],
+          "answer_index": 0,
+          "answer": "Open-mindedness and honesty",
+          "explanation": "Being open to new evidence and honest about results is essential.",
+          "id": "g6_ch01_ws_s09_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "If two students get different results from the same experiment, what should they do?",
+          "options": [
+            "Fight over who is right",
+            "Compare their steps carefully and repeat the experiment to find why",
+            "Copy one person's answer",
+            "Throw away both results"
+          ],
+          "answer_index": 1,
+          "answer": "Compare their steps carefully and repeat the experiment to find why",
+          "explanation": "Comparing methods helps identify errors or hidden variables.",
+          "id": "g6_ch01_ws_s09_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why should we not be afraid of making mistakes in science?",
+          "options": [
+            "Mistakes help us learn and improve our next experiment",
+            "Mistakes are never noticed",
+            "Scientists never make mistakes",
+            "Mistakes don't matter at all"
+          ],
+          "answer_index": 0,
+          "answer": "Mistakes help us learn and improve our next experiment",
+          "explanation": "Many great discoveries happened after unexpected results or mistakes.",
+          "id": "g6_ch01_ws_s09_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "A scientific claim is most trustworthy when:",
+          "options": [
+            "It is supported by repeatable experiments and evidence",
+            "It is shouted loudly",
+            "It is a rumor",
+            "It is guessed without testing"
+          ],
+          "answer_index": 0,
+          "answer": "It is supported by repeatable experiments and evidence",
+          "explanation": "Repeatable evidence is the gold standard in science.",
+          "id": "g6_ch01_ws_s09_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following shows good scientific teamwork?",
+          "options": [
+            "Listening to teammates' hypotheses and testing them fairly",
+            "Ignoring everyone else's ideas",
+            "Refusing to share data",
+            "Laughing at someone's question"
+          ],
+          "answer_index": 0,
+          "answer": "Listening to teammates' hypotheses and testing them fairly",
+          "explanation": "Respectful collaboration strengthens inquiry.",
+          "id": "g6_ch01_ws_s09_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why does science welcome questions from students?",
+          "options": [
+            "Fresh minds often notice things others overlook",
+            "Students know everything",
+            "Teachers don't know science",
+            "Questions are only for exams"
+          ],
+          "answer_index": 0,
+          "answer": "Fresh minds often notice things others overlook",
+          "explanation": "Fresh curiosity keeps science vibrant.",
+          "id": "g6_ch01_ws_s09_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Scientists across the world ______ their findings so everyone can learn and build on them.",
+          "answer": "share",
+          "explanation": "Collaboration accelerates discovery.",
+          "id": "g6_ch01_ws_s09_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Working together with others to solve a problem is called ______.",
+          "answer": "teamwork",
+          "explanation": "Also acceptable: collaboration.",
+          "id": "g6_ch01_ws_s09_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A good scientist is always ______ about recording their actual experimental results.",
+          "answer": "honest",
+          "explanation": "Scientific integrity requires honesty.",
+          "id": "g6_ch01_ws_s09_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Asking for proof before accepting a claim is part of a ______ attitude.",
+          "answer": "scientific",
+          "explanation": "Evidence-based thinking.",
+          "id": "g6_ch01_ws_s09_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Making a ______ in an experiment is not a failure; it is a chance to learn.",
+          "answer": "mistake",
+          "explanation": "Learning from errors is part of inquiry.",
+          "id": "g6_ch01_ws_s09_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Great scientific discoveries are always made by a single person working alone.",
+          "answer": false,
+          "explanation": "Most discoveries rely on teamwork and building on earlier scientists' work.",
+          "id": "g6_ch01_ws_s09_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "It is bad to ask questions if you don't understand something in science.",
+          "answer": false,
+          "explanation": "Asking questions is the heart of learning science.",
+          "id": "g6_ch01_ws_s09_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "If a friend's experiment gives a different result, you should check both procedures together.",
+          "answer": true,
+          "explanation": "Comparing procedures helps find the reason for differences.",
+          "id": "g6_ch01_ws_s09_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Being open-minded means being willing to change your mind when new evidence appears.",
+          "answer": true,
+          "explanation": "Open-mindedness is a key scientific trait.",
+          "id": "g6_ch01_ws_s09_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Science is more fun when explored together with friends and teachers.",
+          "answer": true,
+          "explanation": "Collaborative exploration makes learning engaging.",
+          "id": "g6_ch01_ws_s09_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is teamwork important in science?",
+          "model_answer": "Teamwork allows people to combine different skills, share observations, check each other's work, and solve complex problems faster.",
+          "explanation": "Explains the value of collaboration.",
+          "id": "g6_ch01_ws_s09_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What does it mean to have a 'scientific attitude'?",
+          "model_answer": "It means being curious, open-minded, honest with data, and looking for evidence before believing a claim.",
+          "explanation": "Defines scientific temper.",
+          "id": "g6_ch01_ws_s09_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Suppose your friend says, 'Heavy objects always sink in water.' How would you respond scientifically?",
+          "model_answer": "I would ask to test it with examples—like a heavy wooden log or a steel ship—to see if the claim holds true.",
+          "explanation": "Applies evidence-based skepticism.",
+          "id": "g6_ch01_ws_s09_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should scientists repeat each other's experiments?",
+          "model_answer": "Repeating experiments confirms that the results are reliable and not caused by an accident or error.",
+          "explanation": "Explains reproducibility.",
+          "id": "g6_ch01_ws_s09_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you practice science with your friends outside the classroom?",
+          "model_answer": "By observing nature together in a park, asking questions about what you see, and doing simple safe experiments at home.",
+          "explanation": "Encourages everyday collaborative inquiry.",
+          "id": "g6_ch01_ws_s09_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "title": "Comprehensive Chapter Review & Mixed Application",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which of the following best summarizes the main message of Chapter 1?",
+          "options": [
+            "Science is a joyful, unending journey of curiosity and discovery",
+            "Science is only for passing exams",
+            "Science is difficult and boring",
+            "Science is already complete"
+          ],
+          "answer_index": 0,
+          "answer": "Science is a joyful, unending journey of curiosity and discovery",
+          "explanation": "The chapter celebrates curiosity, observation, and the scientific method.",
+          "id": "g6_ch01_ws_s10_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "You notice that ice melts faster on a metal plate than on a wooden board. What is your next step in the scientific method?",
+          "options": [
+            "Ask why metal melts ice faster than wood",
+            "Throw away the ice",
+            "Conclude wood is magic",
+            "Stop observing"
+          ],
+          "answer_index": 0,
+          "answer": "Ask why metal melts ice faster than wood",
+          "explanation": "Observation is followed by asking a focused question.",
+          "id": "g6_ch01_ws_s10_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which pair correctly matches the term with its meaning?",
+          "options": [
+            "Hypothesis — Final proven law",
+            "Observation — Careful noticing using senses",
+            "Experiment — Random guessing",
+            "Conclusion — First question"
+          ],
+          "answer_index": 1,
+          "answer": "Observation — Careful noticing using senses",
+          "explanation": "Observation is noticing details carefully.",
+          "id": "g6_ch01_ws_s10_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Why is science compared to an adventure?",
+          "options": [
+            "Because it involves exploring the unknown and solving mysteries",
+            "Because you have to climb mountains",
+            "Because it is dangerous",
+            "Because it has no rules"
+          ],
+          "answer_index": 0,
+          "answer": "Because it involves exploring the unknown and solving mysteries",
+          "explanation": "Exploring mysteries of nature is an exciting intellectual adventure.",
+          "id": "g6_ch01_ws_s10_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "A student wants to know if plants grow better in sunlight or shade. What should they keep the SAME for both plants?",
+          "options": [
+            "The amount of water and type of soil",
+            "The amount of sunlight",
+            "Nothing",
+            "The color of the pots only"
+          ],
+          "answer_index": 0,
+          "answer": "The amount of water and type of soil",
+          "explanation": "Keeping other factors constant ensures a fair test.",
+          "id": "g6_ch01_ws_s10_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which of these questions CANNOT be answered by science alone?",
+          "options": [
+            "At what temperature does water boil?",
+            "Which painting is the most beautiful?",
+            "How do magnets attract iron?",
+            "Why do shadows form?"
+          ],
+          "answer_index": 1,
+          "answer": "Which painting is the most beautiful?",
+          "explanation": "Beauty is a matter of personal opinion, not scientific measurement.",
+          "id": "g6_ch01_ws_s10_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "How does learning Grade 6 science connect to everyday life?",
+          "options": [
+            "It explains food, water, materials, magnets, motion, and the sky around us",
+            "It only teaches ancient languages",
+            "It has no connection to daily life",
+            "It only applies to astronauts"
+          ],
+          "answer_index": 0,
+          "answer": "It explains food, water, materials, magnets, motion, and the sky around us",
+          "explanation": "Every chapter in Grade 6 connects directly to daily experiences.",
+          "id": "g6_ch01_ws_s10_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "When a new piece of evidence doesn't fit our current understanding, science treats it as:",
+          "options": [
+            "An opportunity to learn something new",
+            "A reason to stop studying",
+            "Something to hide",
+            "A boring problem"
+          ],
+          "answer_index": 0,
+          "answer": "An opportunity to learn something new",
+          "explanation": "Anomalies often lead to the biggest breakthroughs.",
+          "id": "g6_ch01_ws_s10_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an example of using the scientific method?",
+          "options": [
+            "Testing two different paper airplane designs to see which flies farther",
+            "Choosing a shirt because you like red",
+            "Reading a comic book",
+            "Singing a song"
+          ],
+          "answer_index": 0,
+          "answer": "Testing two different paper airplane designs to see which flies farther",
+          "explanation": "Testing designs and comparing flight distance is a classic experiment.",
+          "id": "g6_ch01_ws_s10_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "What keeps the giant jigsaw puzzle of science growing?",
+          "options": [
+            "Human curiosity and continuous questioning",
+            "Stopping all experiments",
+            "Memorizing old books only",
+            "Ignoring nature"
+          ],
+          "answer_index": 0,
+          "answer": "Human curiosity and continuous questioning",
+          "explanation": "Curiosity fuels every new piece added to the puzzle.",
+          "id": "g6_ch01_ws_s10_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The five steps of the scientific method are observe, question, ______, test, and conclude.",
+          "answer": "hypothesize",
+          "explanation": "Recalls the complete sequence.",
+          "id": "g6_ch01_ws_s10_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In a fair experiment, we test one change at a time while keeping other conditions the ______.",
+          "answer": "same",
+          "explanation": "Introduces the concept of a fair test.",
+          "id": "g6_ch01_ws_s10_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Science helps us turn our ______ about the world into reliable knowledge.",
+          "answer": "curiosity",
+          "explanation": "Also acceptable: questions.",
+          "id": "g6_ch01_ws_s10_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Just like a jigsaw puzzle, different areas of science ______ with each other.",
+          "answer": "connect",
+          "explanation": "Highlights interconnectedness.",
+          "id": "g6_ch01_ws_s10_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To be a good explorer of science, you should never stop asking ______.",
+          "answer": "questions",
+          "explanation": "Also acceptable: why.",
+          "id": "g6_ch01_ws_s10_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A fair experiment changes everything at once.",
+          "answer": false,
+          "explanation": "Changing only one factor at a time lets you know what caused the result.",
+          "id": "g6_ch01_ws_s10_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Science can answer questions about personal opinions like which ice cream flavor is best.",
+          "answer": false,
+          "explanation": "Science deals with testable, objective facts, not subjective tastes.",
+          "id": "g6_ch01_ws_s10_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Observing a caterpillar turn into a butterfly is an example of exploring the living world.",
+          "answer": true,
+          "explanation": "Biological observation.",
+          "id": "g6_ch01_ws_s10_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Every chapter in Grade 6 science is a separate piece of the same big puzzle.",
+          "answer": true,
+          "explanation": "All topics connect to explain our world.",
+          "id": "g6_ch01_ws_s10_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Curiosity is something only young children have and adults lose.",
+          "answer": false,
+          "explanation": "Scientists and lifelong learners keep their curiosity alive at every age.",
+          "id": "g6_ch01_ws_s10_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why testing one thing at a time is important in an experiment.",
+          "model_answer": "If you change more than one thing at once, you won't know which change caused the result.",
+          "explanation": "Core principle of a fair test.",
+          "id": "g6_ch01_ws_s10_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "How do observation, hypothesis, and experiment work together?",
+          "model_answer": "Observation helps us notice a phenomenon, a hypothesis offers a possible explanation, and an experiment tests whether that explanation is right.",
+          "explanation": "Synthesizes the scientific method.",
+          "id": "g6_ch01_ws_s10_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Give one example of a question science CAN answer and one question science CANNOT answer.",
+          "model_answer": "Can answer: How fast does water evaporate in the sun? Cannot answer: Which song is the most beautiful?",
+          "explanation": "Distinguishes scientific from non-scientific questions.",
+          "id": "g6_ch01_ws_s10_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does the textbook call science 'The Wonderful World of Science'?",
+          "model_answer": "Because science reveals the fascinating wonders hidden in everyday things—from seeds and water to magnets and distant stars.",
+          "explanation": "Captures the spirit of Chapter 1.",
+          "id": "g6_ch01_ws_s10_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "What is one mystery in nature you are curious to explore this year in Grade 6?",
+          "model_answer": "Example: I want to explore how magnets work without touching objects, or how constellations move across the night sky.",
+          "explanation": "Open-ended reflection encouraging curiosity.",
+          "id": "g6_ch01_ws_s10_q25",
+          "question_number": 25
+        }
+      ]
+    }
+  ]
+}
