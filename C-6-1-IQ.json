@@ -1,0 +1,3815 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 1,
+    "chapter_title": "The Wonderful World of Science",
+    "section": "interactive_quizzes",
+    "total_sets": 5,
+    "questions_per_set": 50,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "quizzes": [
+    {
+      "set_number": 1,
+      "level": 1,
+      "title": "Level 1: Foundational — Curiosity & Everyday Science",
+      "difficulty": "Beginner",
+      "recommended_time_minutes": 25,
+      "passing_score_percent": 60,
+      "questions": [
+        {
+          "question": "What is the single most important quality that sparks scientific discovery?",
+          "options": [
+            "Curiosity",
+            "Speed",
+            "Strength",
+            "Wealth"
+          ],
+          "answer_index": 0,
+          "answer": "Curiosity",
+          "explanation": "Curiosity makes us wonder, ask questions, and explore how things work.",
+          "topic_tag": "curiosity",
+          "id": "g6_ch01_qz_s01_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Science is best defined as a way of:",
+          "options": [
+            "Memorizing textbook pages",
+            "Thinking, observing, and doing things to understand the world",
+            "Guessing without checking",
+            "Copying answers"
+          ],
+          "answer_index": 1,
+          "answer": "Thinking, observing, and doing things to understand the world",
+          "explanation": "Science is an active process of inquiry, observation, and experimentation.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s01_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Complete the chapter's famous quote: 'To be a wise person, you must be a ____ person.'",
+          "options": [
+            "quiet",
+            "whys",
+            "busy",
+            "tall"
+          ],
+          "answer_index": 1,
+          "answer": "whys",
+          "explanation": "Asking 'Why?' helps us uncover deeper truths and gain wisdom.",
+          "topic_tag": "curiosity",
+          "id": "g6_ch01_qz_s01_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Where can we find science happening around us?",
+          "options": [
+            "Only in laboratories",
+            "Only in outer space",
+            "Everywhere—at home, in nature, and in space",
+            "Only in schools"
+          ],
+          "answer_index": 2,
+          "answer": "Everywhere—at home, in nature, and in space",
+          "explanation": "Science operates everywhere in our daily surroundings and the universe.",
+          "topic_tag": "everyday_science",
+          "id": "g6_ch01_qz_s01_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Which of the following is an example of a scientific question?",
+          "options": [
+            "Why does ice melt when left outside the fridge?",
+            "Which cartoon is the funniest?",
+            "What is your lucky number?",
+            "Who has the nicest shoes?"
+          ],
+          "answer_index": 0,
+          "answer": "Why does ice melt when left outside the fridge?",
+          "explanation": "Scientific questions investigate natural phenomena that can be observed and tested.",
+          "topic_tag": "scientific_questioning",
+          "id": "g6_ch01_qz_s01_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Who is allowed to practice science?",
+          "options": [
+            "Only people with PhDs",
+            "Only adults working in labs",
+            "Anyone who observes carefully and asks questions",
+            "Only famous inventors"
+          ],
+          "answer_index": 2,
+          "answer": "Anyone who observes carefully and asks questions",
+          "explanation": "Anyone who explores the world with curiosity and logic practices science.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s01_q06",
+          "question_number": 6
+        },
+        {
+          "question": "What do we use to make our first observations of the world?",
+          "options": [
+            "Our senses",
+            "Only computers",
+            "Only textbooks",
+            "Only telescopes"
+          ],
+          "answer_index": 0,
+          "answer": "Our senses",
+          "explanation": "Our senses—sight, hearing, touch, smell, and taste (when safe)—help us observe.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s01_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Which planet is the only known planet that supports life?",
+          "options": [
+            "Mars",
+            "Earth",
+            "Venus",
+            "Saturn"
+          ],
+          "answer_index": 1,
+          "answer": "Earth",
+          "explanation": "Earth has liquid water, a breathable atmosphere, and suitable temperatures for life.",
+          "topic_tag": "earth_and_life",
+          "id": "g6_ch01_qz_s01_q08",
+          "question_number": 8
+        },
+        {
+          "question": "What happens to liquid water when it is heated to its boiling point?",
+          "options": [
+            "It freezes into ice",
+            "It turns into water vapour (steam)",
+            "It turns into sand",
+            "It becomes heavier"
+          ],
+          "answer_index": 1,
+          "answer": "It turns into water vapour (steam)",
+          "explanation": "Heating water to boiling changes it from liquid to gas (steam).",
+          "topic_tag": "states_of_water",
+          "id": "g6_ch01_qz_s01_q09",
+          "question_number": 9
+        },
+        {
+          "question": "What happens to liquid water when it is placed in a freezer?",
+          "options": [
+            "It evaporates",
+            "It freezes into solid ice",
+            "It turns into oil",
+            "It disappears"
+          ],
+          "answer_index": 1,
+          "answer": "It freezes into solid ice",
+          "explanation": "Cooling water below its freezing point turns it into solid ice.",
+          "topic_tag": "states_of_water",
+          "id": "g6_ch01_qz_s01_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Which instrument is used to measure body temperature?",
+          "options": [
+            "Ruler",
+            "Thermometer",
+            "Clock",
+            "Compass"
+          ],
+          "answer_index": 1,
+          "answer": "Thermometer",
+          "explanation": "A thermometer accurately measures how hot or cold something is.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s01_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Which of the following is a living organism?",
+          "options": [
+            "A plastic toy",
+            "A sprouting bean seed",
+            "A glass marble",
+            "An iron nail"
+          ],
+          "answer_index": 1,
+          "answer": "A sprouting bean seed",
+          "explanation": "A sprouting seed grows and responds to its environment, showing life.",
+          "topic_tag": "living_world",
+          "id": "g6_ch01_qz_s01_q12",
+          "question_number": 12
+        },
+        {
+          "question": "What does a caterpillar eventually transform into?",
+          "options": [
+            "A frog",
+            "A butterfly",
+            "A bird",
+            "A fish"
+          ],
+          "answer_index": 1,
+          "answer": "A butterfly",
+          "explanation": "A caterpillar undergoes metamorphosis to become a butterfly.",
+          "topic_tag": "living_world",
+          "id": "g6_ch01_qz_s01_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Why do we need to eat a variety of nutritious foods?",
+          "options": [
+            "To get energy, grow, and stay healthy",
+            "Only to feel sleepy",
+            "Only for color",
+            "To avoid drinking water"
+          ],
+          "answer_index": 0,
+          "answer": "To get energy, grow, and stay healthy",
+          "explanation": "Different foods supply different essential nutrients for our body.",
+          "topic_tag": "food_and_nutrition",
+          "id": "g6_ch01_qz_s01_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Which material is transparent and commonly used for windowpanes?",
+          "options": [
+            "Wood",
+            "Glass",
+            "Brick",
+            "Iron"
+          ],
+          "answer_index": 1,
+          "answer": "Glass",
+          "explanation": "Glass lets light pass through clearly, making it ideal for windows.",
+          "topic_tag": "materials",
+          "id": "g6_ch01_qz_s01_q15",
+          "question_number": 15
+        },
+        {
+          "question": "What pulls an iron paperclip toward a magnet?",
+          "options": [
+            "Magnetic force",
+            "Wind",
+            "Light",
+            "Sound"
+          ],
+          "answer_index": 0,
+          "answer": "Magnetic force",
+          "explanation": "Magnets exert a magnetic force that attracts iron and certain metals.",
+          "topic_tag": "magnets",
+          "id": "g6_ch01_qz_s01_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Which star is closest to Earth and provides us with heat and light?",
+          "options": [
+            "Polaris",
+            "The Sun",
+            "Sirius",
+            "Betelgeuse"
+          ],
+          "answer_index": 1,
+          "answer": "The Sun",
+          "explanation": "The Sun is our nearest star and the primary energy source for Earth.",
+          "topic_tag": "beyond_earth",
+          "id": "g6_ch01_qz_s01_q17",
+          "question_number": 17
+        },
+        {
+          "question": "What is Earth's natural satellite that we often see shining at night?",
+          "options": [
+            "Mars",
+            "The Moon",
+            "Jupiter",
+            "Mercury"
+          ],
+          "answer_index": 1,
+          "answer": "The Moon",
+          "explanation": "The Moon revolves around the Earth and reflects sunlight.",
+          "topic_tag": "beyond_earth",
+          "id": "g6_ch01_qz_s01_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Which everyday tool separates tea leaves from liquid tea?",
+          "options": [
+            "A strainer",
+            "A hammer",
+            "A ruler",
+            "A magnet"
+          ],
+          "answer_index": 0,
+          "answer": "A strainer",
+          "explanation": "A strainer filters solid tea leaves from the liquid tea.",
+          "topic_tag": "separation",
+          "id": "g6_ch01_qz_s01_q19",
+          "question_number": 19
+        },
+        {
+          "question": "In the scientific method, what is an 'educated guess' called?",
+          "options": [
+            "A hypothesis",
+            "A story",
+            "A rule",
+            "A drawing"
+          ],
+          "answer_index": 0,
+          "answer": "A hypothesis",
+          "explanation": "A hypothesis is a testable, educated guess explaining an observation.",
+          "topic_tag": "scientific_method",
+          "id": "g6_ch01_qz_s01_q20",
+          "question_number": 20
+        },
+        {
+          "question": "What is the first step of the scientific method?",
+          "options": [
+            "Observing something interesting",
+            "Writing a final report",
+            "Throwing away tools",
+            "Buying a microscope"
+          ],
+          "answer_index": 0,
+          "answer": "Observing something interesting",
+          "explanation": "All scientific inquiry begins with careful observation.",
+          "topic_tag": "scientific_method",
+          "id": "g6_ch01_qz_s01_q21",
+          "question_number": 21
+        },
+        {
+          "question": "In the textbook, science is compared to a giant, unending:",
+          "options": [
+            "Jigsaw puzzle",
+            "Swimming pool",
+            "Shopping list",
+            "Traffic jam"
+          ],
+          "answer_index": 0,
+          "answer": "Jigsaw puzzle",
+          "explanation": "Every discovery adds another piece to the giant jigsaw puzzle of knowledge.",
+          "topic_tag": "jigsaw_analogy",
+          "id": "g6_ch01_qz_s01_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Which of these is a solid state of water?",
+          "options": [
+            "Steam",
+            "Rain",
+            "Ice",
+            "Dew"
+          ],
+          "answer_index": 2,
+          "answer": "Ice",
+          "explanation": "Ice is water in its solid form.",
+          "topic_tag": "states_of_water",
+          "id": "g6_ch01_qz_s01_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Which of these is a gaseous state of water?",
+          "options": [
+            "Ice cube",
+            "Water vapour",
+            "River water",
+            "Hailstone"
+          ],
+          "answer_index": 1,
+          "answer": "Water vapour",
+          "explanation": "Water vapour (steam) is water in its gaseous form.",
+          "topic_tag": "states_of_water",
+          "id": "g6_ch01_qz_s01_q24",
+          "question_number": 24
+        },
+        {
+          "question": "What do we call the act of noticing details carefully using our senses?",
+          "options": [
+            "Observation",
+            "Imagination",
+            "Guessing",
+            "Forgetting"
+          ],
+          "answer_index": 0,
+          "answer": "Observation",
+          "explanation": "Observation is active, careful noticing of details.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s01_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Which instrument helps us see distant stars and planets clearly?",
+          "options": [
+            "Telescope",
+            "Thermometer",
+            "Weighing scale",
+            "Stopwatch"
+          ],
+          "answer_index": 0,
+          "answer": "Telescope",
+          "explanation": "A telescope gathers light to magnify distant celestial objects.",
+          "topic_tag": "tools",
+          "id": "g6_ch01_qz_s01_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Which instrument helps us see very tiny objects that are hard to see with the naked eye?",
+          "options": [
+            "Microscope",
+            "Telescope",
+            "Compass",
+            "Barometer"
+          ],
+          "answer_index": 0,
+          "answer": "Microscope",
+          "explanation": "A microscope magnifies tiny objects like cells or small insects.",
+          "topic_tag": "tools",
+          "id": "g6_ch01_qz_s01_q27",
+          "question_number": 27
+        },
+        {
+          "question": "What do plants need from the sky to make their food?",
+          "options": [
+            "Sunlight",
+            "Moonlight",
+            "Starlight",
+            "Lightning"
+          ],
+          "answer_index": 0,
+          "answer": "Sunlight",
+          "explanation": "Plants use sunlight to perform photosynthesis and grow.",
+          "topic_tag": "living_world",
+          "id": "g6_ch01_qz_s01_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Separating small stones from rice grains by hand is called:",
+          "options": [
+            "Handpicking",
+            "Boiling",
+            "Freezing",
+            "Melting"
+          ],
+          "answer_index": 0,
+          "answer": "Handpicking",
+          "explanation": "Handpicking is a simple everyday separation technique.",
+          "topic_tag": "separation",
+          "id": "g6_ch01_qz_s01_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which of the following is NOT a living thing?",
+          "options": [
+            "Mango tree",
+            "Sparrow",
+            "Granite rock",
+            "Earthworm"
+          ],
+          "answer_index": 2,
+          "answer": "Granite rock",
+          "explanation": "A rock does not grow, breathe, or reproduce.",
+          "topic_tag": "living_world",
+          "id": "g6_ch01_qz_s01_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Why do we measure length with a ruler instead of just guessing?",
+          "options": [
+            "To get an accurate, standard measurement",
+            "Because rulers are colorful",
+            "To make work slower",
+            "Because eyes never work"
+          ],
+          "answer_index": 0,
+          "answer": "To get an accurate, standard measurement",
+          "explanation": "Standard tools like rulers give exact, repeatable measurements.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s01_q31",
+          "question_number": 31
+        },
+        {
+          "question": "What keeps a refrigerator door tightly closed?",
+          "options": [
+            "A magnetic strip",
+            "Glue",
+            "Water",
+            "String"
+          ],
+          "answer_index": 0,
+          "answer": "A magnetic strip",
+          "explanation": "Magnets inside the rubber gasket hold the fridge door shut.",
+          "topic_tag": "magnets",
+          "id": "g6_ch01_qz_s01_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which question starts with curiosity about the kitchen?",
+          "options": [
+            "Why does milk boil over if left unattended?",
+            "Who painted the kitchen wall?",
+            "How much did the plates cost?",
+            "What day is Sunday?"
+          ],
+          "answer_index": 0,
+          "answer": "Why does milk boil over if left unattended?",
+          "explanation": "Investigating why milk boils over involves heat and bubbles—pure kitchen science.",
+          "topic_tag": "everyday_science",
+          "id": "g6_ch01_qz_s01_q33",
+          "question_number": 33
+        },
+        {
+          "question": "What is the shape of a group of stars forming a recognizable pattern in the night sky called?",
+          "options": [
+            "Constellation",
+            "Continent",
+            "Ocean",
+            "Cloud"
+          ],
+          "answer_index": 0,
+          "answer": "Constellation",
+          "explanation": "Constellations are recognizable star patterns like Orion or Ursa Major.",
+          "topic_tag": "beyond_earth",
+          "id": "g6_ch01_qz_s01_q34",
+          "question_number": 34
+        },
+        {
+          "question": "When you test your guess by doing an activity, you are performing an:",
+          "options": [
+            "Experiment",
+            "Excuse",
+            "Argument",
+            "Advertisement"
+          ],
+          "answer_index": 0,
+          "answer": "Experiment",
+          "explanation": "An experiment tests whether a hypothesis holds true.",
+          "topic_tag": "scientific_method",
+          "id": "g6_ch01_qz_s01_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Why is it good to ask questions in science class?",
+          "options": [
+            "Questions help us learn and discover answers",
+            "Questions waste time",
+            "Only teachers should speak",
+            "Questions are not allowed"
+          ],
+          "answer_index": 0,
+          "answer": "Questions help us learn and discover answers",
+          "explanation": "Asking questions is the heart of scientific learning.",
+          "topic_tag": "curiosity",
+          "id": "g6_ch01_qz_s01_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which of these is a liquid at normal room temperature?",
+          "options": [
+            "Ice",
+            "Drinking water",
+            "Iron nail",
+            "Wooden block"
+          ],
+          "answer_index": 1,
+          "answer": "Drinking water",
+          "explanation": "Water is a liquid at typical room temperatures.",
+          "topic_tag": "states_of_water",
+          "id": "g6_ch01_qz_s01_q37",
+          "question_number": 37
+        },
+        {
+          "question": "What do we call the final answer we reach after testing and checking our results?",
+          "options": [
+            "Conclusion",
+            "Guess",
+            "Rumor",
+            "Wish"
+          ],
+          "answer_index": 0,
+          "answer": "Conclusion",
+          "explanation": "A conclusion summarizes what the evidence from our test showed.",
+          "topic_tag": "scientific_method",
+          "id": "g6_ch01_qz_s01_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Which of these is an example of motion?",
+          "options": [
+            "A bicycle rolling down a road",
+            "A parked car",
+            "A book resting on a table",
+            "A wall"
+          ],
+          "answer_index": 0,
+          "answer": "A bicycle rolling down a road",
+          "explanation": "A moving bicycle changes its position over time.",
+          "topic_tag": "motion",
+          "id": "g6_ch01_qz_s01_q39",
+          "question_number": 39
+        },
+        {
+          "question": "What gives us the energy to play, study, and grow?",
+          "options": [
+            "Food",
+            "Plastic",
+            "Glass",
+            "Paper"
+          ],
+          "answer_index": 0,
+          "answer": "Food",
+          "explanation": "Nutrients in food supply energy and building blocks for our body.",
+          "topic_tag": "food_and_nutrition",
+          "id": "g6_ch01_qz_s01_q40",
+          "question_number": 40
+        },
+        {
+          "question": "If you want to know how heavy a bag of apples is, what property are you measuring?",
+          "options": [
+            "Mass (weight)",
+            "Temperature",
+            "Length",
+            "Color"
+          ],
+          "answer_index": 0,
+          "answer": "Mass (weight)",
+          "explanation": "Weighing scales measure mass/weight.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s01_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Which of the following is a natural resource found on Earth?",
+          "options": [
+            "Freshwater",
+            "Plastic bags",
+            "Nylon rope",
+            "Glass bottles"
+          ],
+          "answer_index": 0,
+          "answer": "Freshwater",
+          "explanation": "Freshwater occurs naturally on Earth; the others are human-made.",
+          "topic_tag": "earth_and_life",
+          "id": "g6_ch01_qz_s01_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Why do stars look like tiny dots in the night sky?",
+          "options": [
+            "They are extremely far away from Earth",
+            "They are smaller than marbles",
+            "They are painted on the sky",
+            "They are fireflies"
+          ],
+          "answer_index": 0,
+          "answer": "They are extremely far away from Earth",
+          "explanation": "Stars are huge, but their enormous distance makes them appear tiny.",
+          "topic_tag": "beyond_earth",
+          "id": "g6_ch01_qz_s01_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which of these materials is usually hard and shiny?",
+          "options": [
+            "Metal",
+            "Cotton",
+            "Sponge",
+            "Paper"
+          ],
+          "answer_index": 0,
+          "answer": "Metal",
+          "explanation": "Metals generally have lustre (shine) and hardness.",
+          "topic_tag": "materials",
+          "id": "g6_ch01_qz_s01_q44",
+          "question_number": 44
+        },
+        {
+          "question": "What happens when you leave an ice cube on a plate in a warm room?",
+          "options": [
+            "It melts into liquid water",
+            "It turns into stone",
+            "It gets colder",
+            "It turns into wood"
+          ],
+          "answer_index": 0,
+          "answer": "It melts into liquid water",
+          "explanation": "Heat from the warm room melts solid ice into liquid water.",
+          "topic_tag": "states_of_water",
+          "id": "g6_ch01_qz_s01_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Working together with friends to solve a science problem is called:",
+          "options": [
+            "Teamwork",
+            "Hiding",
+            "Guessing",
+            "Quitting"
+          ],
+          "answer_index": 0,
+          "answer": "Teamwork",
+          "explanation": "Science thrives on teamwork and sharing ideas.",
+          "topic_tag": "teamwork",
+          "id": "g6_ch01_qz_s01_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Which of these helps us know the time of day?",
+          "options": [
+            "A clock",
+            "A thermometer",
+            "A magnet",
+            "A strainer"
+          ],
+          "answer_index": 0,
+          "answer": "A clock",
+          "explanation": "Clocks measure time.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s01_q47",
+          "question_number": 47
+        },
+        {
+          "question": "What do we call the wide variety of plants and animals on Earth?",
+          "options": [
+            "Diversity in the living world",
+            "Magnetism",
+            "Temperature",
+            "Evaporation"
+          ],
+          "answer_index": 0,
+          "answer": "Diversity in the living world",
+          "explanation": "Earth hosts an incredible diversity of living organisms.",
+          "topic_tag": "living_world",
+          "id": "g6_ch01_qz_s01_q48",
+          "question_number": 48
+        },
+        {
+          "question": "When water drops form on the outside of a cold glass of juice, it is an example of:",
+          "options": [
+            "An interesting scientific observation",
+            "Magic",
+            "A mistake",
+            "Electricity"
+          ],
+          "answer_index": 0,
+          "answer": "An interesting scientific observation",
+          "explanation": "Noticing condensation on a cold glass is a classic scientific observation.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s01_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Science encourages us to find answers based on:",
+          "options": [
+            "Evidence and testing",
+            "Rumors",
+            "Superstition",
+            "Luck"
+          ],
+          "answer_index": 0,
+          "answer": "Evidence and testing",
+          "explanation": "Science relies on verifiable evidence and logical testing.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s01_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "level": 2,
+      "title": "Level 2: Developing — Jigsaw Puzzle, Earth & Core Concepts",
+      "difficulty": "Easy-Medium",
+      "recommended_time_minutes": 30,
+      "passing_score_percent": 65,
+      "questions": [
+        {
+          "question": "Why is the jigsaw puzzle of science described as 'unending'?",
+          "options": [
+            "Because there is no limit to what we can discover in the universe",
+            "Because scientists lose the pieces",
+            "Because textbooks keep getting smaller",
+            "Because nature stops changing"
+          ],
+          "answer_index": 0,
+          "answer": "Because there is no limit to what we can discover in the universe",
+          "explanation": "Every answer leads to new questions, so scientific discovery never ends.",
+          "topic_tag": "jigsaw_analogy",
+          "id": "g6_ch01_qz_s02_q01",
+          "question_number": 1
+        },
+        {
+          "question": "In the jigsaw puzzle analogy, what does moving a puzzle piece to a new spot represent?",
+          "options": [
+            "Updating or replacing an old scientific idea when new evidence appears",
+            "Forgetting what we learned",
+            "Cheating in an experiment",
+            "Throwing away a textbook"
+          ],
+          "answer_index": 0,
+          "answer": "Updating or replacing an old scientific idea when new evidence appears",
+          "explanation": "Science is self-correcting; new evidence refines earlier explanations.",
+          "topic_tag": "jigsaw_analogy",
+          "id": "g6_ch01_qz_s02_q02",
+          "question_number": 2
+        },
+        {
+          "question": "How do different chapters in Grade 6 science connect to each other?",
+          "options": [
+            "Like pieces of a jigsaw puzzle that link together to explain nature",
+            "They have nothing in common",
+            "Only Chapter 1 is about science",
+            "Each chapter belongs to a different universe"
+          ],
+          "answer_index": 0,
+          "answer": "Like pieces of a jigsaw puzzle that link together to explain nature",
+          "explanation": "Topics like heat, water, food, and Earth interconnect to form a bigger picture.",
+          "topic_tag": "jigsaw_analogy",
+          "id": "g6_ch01_qz_s02_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Which statement about scientific knowledge is TRUE?",
+          "options": [
+            "It is dynamic and keeps growing with new discoveries",
+            "It was completely finished 100 years ago",
+            "It never changes once written down",
+            "It only applies to outer space"
+          ],
+          "answer_index": 0,
+          "answer": "It is dynamic and keeps growing with new discoveries",
+          "explanation": "Scientific understanding evolves continuously as better evidence is gathered.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s02_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Why does India have such a wide variety of traditional dishes across different states?",
+          "options": [
+            "Different climates and soils support different crops and ingredients",
+            "People only eat one kind of grain everywhere",
+            "Science forbids eating the same food twice",
+            "All states have the exact same weather"
+          ],
+          "answer_index": 0,
+          "answer": "Different climates and soils support different crops and ingredients",
+          "explanation": "Regional agriculture, climate, and culture shape India's diverse food traditions.",
+          "topic_tag": "food_and_nutrition",
+          "id": "g6_ch01_qz_s02_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Which of the following correctly lists the three physical states of water?",
+          "options": [
+            "Solid (ice), liquid (water), gas (water vapour)",
+            "Hard, soft, rough",
+            "Hot, warm, cold",
+            "Salt, sweet, sour"
+          ],
+          "answer_index": 0,
+          "answer": "Solid (ice), liquid (water), gas (water vapour)",
+          "explanation": "Water readily exists in solid, liquid, and gaseous states on Earth.",
+          "topic_tag": "states_of_water",
+          "id": "g6_ch01_qz_s02_q06",
+          "question_number": 6
+        },
+        {
+          "question": "What causes liquid water in a puddle to gradually disappear on a sunny afternoon?",
+          "options": [
+            "Evaporation into water vapour",
+            "Freezing into ice",
+            "Turning into soil",
+            "Magnetic attraction"
+          ],
+          "answer_index": 0,
+          "answer": "Evaporation into water vapour",
+          "explanation": "Heat from the Sun causes liquid water to evaporate into the air.",
+          "topic_tag": "states_of_water",
+          "id": "g6_ch01_qz_s02_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Why are cooking utensils made of metal while their handles are often covered with wood or plastic?",
+          "options": [
+            "Metal conducts heat well to cook food, while wood/plastic prevent burns",
+            "Wood is stronger than steel",
+            "Plastic melts faster to flavor the food",
+            "Metal cannot be held"
+          ],
+          "answer_index": 0,
+          "answer": "Metal conducts heat well to cook food, while wood/plastic prevent burns",
+          "explanation": "Choosing materials based on their thermal properties makes cooking safe and efficient.",
+          "topic_tag": "materials",
+          "id": "g6_ch01_qz_s02_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Which of these is a habitat where living organisms have adapted to survive extreme dryness?",
+          "options": [
+            "Desert",
+            "Ocean",
+            "River",
+            "Pond"
+          ],
+          "answer_index": 0,
+          "answer": "Desert",
+          "explanation": "Desert plants and animals have special adaptations to conserve water.",
+          "topic_tag": "living_world",
+          "id": "g6_ch01_qz_s02_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Why is Earth often called a unique planet in our Solar System?",
+          "options": [
+            "It has air, liquid water, and temperatures suitable for supporting life",
+            "It is the closest planet to the Sun",
+            "It is the largest planet",
+            "It has no atmosphere"
+          ],
+          "answer_index": 0,
+          "answer": "It has air, liquid water, and temperatures suitable for supporting life",
+          "explanation": "Earth's unique combination of conditions allows life to flourish.",
+          "topic_tag": "earth_and_life",
+          "id": "g6_ch01_qz_s02_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Which of the following shows a living organism responding to its surroundings?",
+          "options": [
+            "A potted plant bending toward sunlight coming through a window",
+            "A stone rolling downhill",
+            "A book sitting on a desk",
+            "A chair being pushed"
+          ],
+          "answer_index": 0,
+          "answer": "A potted plant bending toward sunlight coming through a window",
+          "explanation": "Bending toward light is an active biological response to a stimulus.",
+          "topic_tag": "living_world",
+          "id": "g6_ch01_qz_s02_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Why can we NOT see most stars during the daytime?",
+          "options": [
+            "The bright light of the Sun outshines them",
+            "Stars turn off during the day",
+            "Stars fly away at sunrise",
+            "The Moon blocks all of them"
+          ],
+          "answer_index": 0,
+          "answer": "The bright light of the Sun outshines them",
+          "explanation": "Scattered sunlight in Earth's atmosphere is far brighter than distant starlight.",
+          "topic_tag": "beyond_earth",
+          "id": "g6_ch01_qz_s02_q12",
+          "question_number": 12
+        },
+        {
+          "question": "What is the main difference between the Sun and the Earth?",
+          "options": [
+            "The Sun is a star that produces its own light; Earth is a planet",
+            "The Sun is a planet; Earth is a star",
+            "Earth is larger than the Sun",
+            "Both are moons"
+          ],
+          "answer_index": 0,
+          "answer": "The Sun is a star that produces its own light; Earth is a planet",
+          "explanation": "Stars emit their own light and heat, whereas planets orbit stars.",
+          "topic_tag": "beyond_earth",
+          "id": "g6_ch01_qz_s02_q13",
+          "question_number": 13
+        },
+        {
+          "question": "What is the regular change in the Moon's apparent shape over a month called?",
+          "options": [
+            "Phases of the Moon",
+            "Seasons of the Sun",
+            "Evaporation",
+            "Magnetism"
+          ],
+          "answer_index": 0,
+          "answer": "Phases of the Moon",
+          "explanation": "As the Moon orbits Earth, we see different fractions of its sunlit side.",
+          "topic_tag": "beyond_earth",
+          "id": "g6_ch01_qz_s02_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Which of these is an example of separating a mixture in everyday life?",
+          "options": [
+            "Winnowing husk from grain using wind",
+            "Mixing sugar into milk",
+            "Freezing water into ice",
+            "Turning on a fan"
+          ],
+          "answer_index": 0,
+          "answer": "Winnowing husk from grain using wind",
+          "explanation": "Winnowing uses wind to separate lighter husk from heavier grains.",
+          "topic_tag": "separation",
+          "id": "g6_ch01_qz_s02_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Why do scientists classify or group materials based on their properties?",
+          "options": [
+            "It makes studying their behavior and choosing the right material easier",
+            "To make shopping slower",
+            "Because all materials are identical",
+            "To hide their uses"
+          ],
+          "answer_index": 0,
+          "answer": "It makes studying their behavior and choosing the right material easier",
+          "explanation": "Grouping materials by shared properties reveals useful patterns.",
+          "topic_tag": "materials",
+          "id": "g6_ch01_qz_s02_q16",
+          "question_number": 16
+        },
+        {
+          "question": "What does a clinical thermometer help us determine?",
+          "options": [
+            "Whether a person has a fever by measuring body temperature",
+            "How tall a person is",
+            "How fast a person can run",
+            "How much a person weighs"
+          ],
+          "answer_index": 0,
+          "answer": "Whether a person has a fever by measuring body temperature",
+          "explanation": "Clinical thermometers measure human body temperature accurately.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s02_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Why is touching someone's forehead not as reliable as using a thermometer?",
+          "options": [
+            "Our sense of touch is subjective and depends on how warm or cold our hand is",
+            "Foreheads are always cold",
+            "Thermometers are just toys",
+            "Touch is always exact"
+          ],
+          "answer_index": 0,
+          "answer": "Our sense of touch is subjective and depends on how warm or cold our hand is",
+          "explanation": "Human senses can be fooled; instruments provide objective measurements.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s02_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Which of these questions connects 'States of Water' with 'Weather'?",
+          "options": [
+            "How does evaporated water form clouds and fall as rain?",
+            "How much does an umbrella cost?",
+            "What color is your raincoat?",
+            "Which day is Monday?"
+          ],
+          "answer_index": 0,
+          "answer": "How does evaporated water form clouds and fall as rain?",
+          "explanation": "Evaporation and condensation directly drive cloud formation and rainfall.",
+          "topic_tag": "jigsaw_analogy",
+          "id": "g6_ch01_qz_s02_q19",
+          "question_number": 19
+        },
+        {
+          "question": "What role does observation play in noticing patterns in nature?",
+          "options": [
+            "Careful observation reveals repeating events like sunrise, seasons, and plant growth",
+            "Observation prevents us from asking questions",
+            "Observation is only used in art class",
+            "Observation only works with magnets"
+          ],
+          "answer_index": 0,
+          "answer": "Careful observation reveals repeating events like sunrise, seasons, and plant growth",
+          "explanation": "Recognizing patterns through observation is a key step toward scientific laws.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s02_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which of the following is a natural resource that must be conserved carefully?",
+          "options": [
+            "Clean drinking water",
+            "Plastic wrappers",
+            "Broken glass",
+            "Scrap metal only"
+          ],
+          "answer_index": 0,
+          "answer": "Clean drinking water",
+          "explanation": "Freshwater is essential for life and limited in supply.",
+          "topic_tag": "earth_and_life",
+          "id": "g6_ch01_qz_s02_q21",
+          "question_number": 21
+        },
+        {
+          "question": "When a seed germinates into a seedling, what life characteristic is being demonstrated?",
+          "options": [
+            "Growth",
+            "Magnetism",
+            "Evaporation",
+            "Reflection"
+          ],
+          "answer_index": 0,
+          "answer": "Growth",
+          "explanation": "Growth is a fundamental characteristic of all living organisms.",
+          "topic_tag": "living_world",
+          "id": "g6_ch01_qz_s02_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Which of these everyday objects relies on a magnet to work?",
+          "options": [
+            "A magnetic compass used for finding directions",
+            "A wooden pencil",
+            "A ceramic mug",
+            "A cotton shirt"
+          ],
+          "answer_index": 0,
+          "answer": "A magnetic compass used for finding directions",
+          "explanation": "A compass needle is a tiny magnet that aligns with Earth's magnetic field.",
+          "topic_tag": "magnets",
+          "id": "g6_ch01_qz_s02_q23",
+          "question_number": 23
+        },
+        {
+          "question": "What happens when two identical poles of two magnets (like North and North) are brought close?",
+          "options": [
+            "They repel (push away from) each other",
+            "They attract each other strongly",
+            "They melt",
+            "Nothing happens"
+          ],
+          "answer_index": 0,
+          "answer": "They repel (push away from) each other",
+          "explanation": "Like magnetic poles repel, while unlike poles attract.",
+          "topic_tag": "magnets",
+          "id": "g6_ch01_qz_s02_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Which of the following is an example of motion along a straight line?",
+          "options": [
+            "A train moving on a straight track",
+            "A ceiling fan spinning",
+            "A child on a swing",
+            "Earth spinning on its axis"
+          ],
+          "answer_index": 0,
+          "answer": "A train moving on a straight track",
+          "explanation": "Moving along a straight path is rectilinear (straight-line) motion.",
+          "topic_tag": "motion",
+          "id": "g6_ch01_qz_s02_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Why do we use standard units like metres and centimetres instead of handspans?",
+          "options": [
+            "Handspans vary from person to person, while standard units are the same everywhere",
+            "Handspans are too long",
+            "Rulers cannot measure tables",
+            "Standard units change every day"
+          ],
+          "answer_index": 0,
+          "answer": "Handspans vary from person to person, while standard units are the same everywhere",
+          "explanation": "Standard units ensure everyone gets the same measurement.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s02_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Which of the following best describes a 'balanced diet'?",
+          "options": [
+            "A diet containing all essential nutrients in the right amounts",
+            "Eating only sweets and snacks",
+            "Eating only one vegetable every day",
+            "Skipping meals"
+          ],
+          "answer_index": 0,
+          "answer": "A diet containing all essential nutrients in the right amounts",
+          "explanation": "A balanced diet supports growth, energy, and immunity.",
+          "topic_tag": "food_and_nutrition",
+          "id": "g6_ch01_qz_s02_q27",
+          "question_number": 27
+        },
+        {
+          "question": "How does curiosity help someone outside of school?",
+          "options": [
+            "It helps them solve daily problems and keep learning throughout life",
+            "It makes them forget things",
+            "It is only useful for Grade 6 exams",
+            "It has no use after school"
+          ],
+          "answer_index": 0,
+          "answer": "It helps them solve daily problems and keep learning throughout life",
+          "explanation": "Curiosity drives lifelong learning, innovation, and problem-solving.",
+          "topic_tag": "curiosity",
+          "id": "g6_ch01_qz_s02_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Which of the following is a non-living component of an environment?",
+          "options": [
+            "Sunlight and soil",
+            "Trees and bushes",
+            "Birds and insects",
+            "Fish and frogs"
+          ],
+          "answer_index": 0,
+          "answer": "Sunlight and soil",
+          "explanation": "Sunlight, water, air, and soil are non-living (abiotic) components.",
+          "topic_tag": "earth_and_life",
+          "id": "g6_ch01_qz_s02_q29",
+          "question_number": 29
+        },
+        {
+          "question": "What happens when water vapour cools down in the sky?",
+          "options": [
+            "It condenses into tiny water droplets to form clouds",
+            "It turns into iron",
+            "It disappears forever",
+            "It turns into sunlight"
+          ],
+          "answer_index": 0,
+          "answer": "It condenses into tiny water droplets to form clouds",
+          "explanation": "Condensation turns water vapour back into liquid droplets.",
+          "topic_tag": "states_of_water",
+          "id": "g6_ch01_qz_s02_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which separation method is best for separating tea powder from water?",
+          "options": [
+            "Filtration (straining)",
+            "Handpicking",
+            "Winnowing",
+            "Magnetism"
+          ],
+          "answer_index": 0,
+          "answer": "Filtration (straining)",
+          "explanation": "Filtration traps insoluble solids while letting liquid pass through.",
+          "topic_tag": "separation",
+          "id": "g6_ch01_qz_s02_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why is it important to ask 'How?' in addition to 'Why?'",
+          "options": [
+            "'How?' helps us understand the exact process or mechanism behind a phenomenon",
+            "'How?' is shorter to spell",
+            "'Why?' is never useful",
+            "Both words mean the exact same thing"
+          ],
+          "answer_index": 0,
+          "answer": "'How?' helps us understand the exact process or mechanism behind a phenomenon",
+          "explanation": "'Why' seeks reasons, while 'How' uncovers step-by-step mechanisms.",
+          "topic_tag": "scientific_questioning",
+          "id": "g6_ch01_qz_s02_q32",
+          "question_number": 32
+        },
+        {
+          "question": "What happens when scientists from different countries share their puzzle pieces (discoveries)?",
+          "options": [
+            "Human knowledge grows much faster",
+            "Science slows down",
+            "The puzzle shrinks",
+            "Old discoveries are deleted"
+          ],
+          "answer_index": 0,
+          "answer": "Human knowledge grows much faster",
+          "explanation": "Global collaboration speeds up scientific progress.",
+          "topic_tag": "teamwork",
+          "id": "g6_ch01_qz_s02_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of these is an example of observing with the sense of hearing?",
+          "options": [
+            "Noticing that a pressure cooker whistles when steam builds up",
+            "Seeing a rainbow",
+            "Feeling hot water",
+            "Smelling a flower"
+          ],
+          "answer_index": 0,
+          "answer": "Noticing that a pressure cooker whistles when steam builds up",
+          "explanation": "Listening to the whistle is an auditory observation.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s02_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Why should we NEVER taste an unknown substance in a science activity?",
+          "options": [
+            "It could be harmful or poisonous",
+            "It might be too sweet",
+            "Taste is not a sense",
+            "It makes experiments too fast"
+          ],
+          "answer_index": 0,
+          "answer": "It could be harmful or poisonous",
+          "explanation": "Lab safety forbids tasting unknown materials.",
+          "topic_tag": "safety",
+          "id": "g6_ch01_qz_s02_q35",
+          "question_number": 35
+        },
+        {
+          "question": "What connects the study of magnets to navigation?",
+          "options": [
+            "A freely suspended magnet always aligns in the North-South direction",
+            "Magnets glow in the dark",
+            "Magnets float on water",
+            "Magnets attract wood"
+          ],
+          "answer_index": 0,
+          "answer": "A freely suspended magnet always aligns in the North-South direction",
+          "explanation": "This directional property of magnets makes compasses possible.",
+          "topic_tag": "magnets",
+          "id": "g6_ch01_qz_s02_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which of the following is true about constellations?",
+          "options": [
+            "They are groups of stars that appear to form patterns from Earth",
+            "They are planets orbiting the Moon",
+            "They are clouds in Earth's sky",
+            "They are artificial satellites"
+          ],
+          "answer_index": 0,
+          "answer": "They are groups of stars that appear to form patterns from Earth",
+          "explanation": "Constellations help astronomers and navigators map the night sky.",
+          "topic_tag": "beyond_earth",
+          "id": "g6_ch01_qz_s02_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Why does a wet cloth dry faster when spread out than when crumpled into a ball?",
+          "options": [
+            "Spreading it out exposes more surface area for water to evaporate",
+            "Crumpled cloth attracts rain",
+            "Spread-out cloth weighs more",
+            "Water freezes when crumpled"
+          ],
+          "answer_index": 0,
+          "answer": "Spreading it out exposes more surface area for water to evaporate",
+          "explanation": "Greater surface area speeds up evaporation.",
+          "topic_tag": "states_of_water",
+          "id": "g6_ch01_qz_s02_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Which of these is a scientific reason for conserving forests?",
+          "options": [
+            "Forests provide oxygen, shelter wildlife, and help maintain Earth's balance",
+            "Forests block the wind completely",
+            "Trees are made of plastic",
+            "Forests stop the Sun from shining"
+          ],
+          "answer_index": 0,
+          "answer": "Forests provide oxygen, shelter wildlife, and help maintain Earth's balance",
+          "explanation": "Forests are vital ecosystems and natural resources.",
+          "topic_tag": "earth_and_life",
+          "id": "g6_ch01_qz_s02_q39",
+          "question_number": 39
+        },
+        {
+          "question": "What makes a question 'scientific'?",
+          "options": [
+            "It can be investigated through observation, measurement, or experimentation",
+            "It asks for someone's favorite movie",
+            "It cannot be tested in any way",
+            "It is written in red ink"
+          ],
+          "answer_index": 0,
+          "answer": "It can be investigated through observation, measurement, or experimentation",
+          "explanation": "Testability and evidence are hallmarks of scientific questions.",
+          "topic_tag": "scientific_questioning",
+          "id": "g6_ch01_qz_s02_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of these activities involves science in sports?",
+          "options": [
+            "Understanding how a ball bounces or how friction affects running shoes",
+            "Choosing a team jersey color",
+            "Cheering loudly",
+            "Counting trophies"
+          ],
+          "answer_index": 0,
+          "answer": "Understanding how a ball bounces or how friction affects running shoes",
+          "explanation": "Motion, force, friction, and energy are all physics in action.",
+          "topic_tag": "everyday_science",
+          "id": "g6_ch01_qz_s02_q41",
+          "question_number": 41
+        },
+        {
+          "question": "When a scientist says a discovery is 'just one piece of the puzzle,' they mean:",
+          "options": [
+            "There is still much more to learn and connect to this finding",
+            "The discovery is useless",
+            "The puzzle is finished",
+            "No more experiments are needed"
+          ],
+          "answer_index": 0,
+          "answer": "There is still much more to learn and connect to this finding",
+          "explanation": "Each discovery opens doors to further questions.",
+          "topic_tag": "jigsaw_analogy",
+          "id": "g6_ch01_qz_s02_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which property of rubber makes it useful for bicycle tyres?",
+          "options": [
+            "Flexibility and grip on the road",
+            "Transparency",
+            "Magnetism",
+            "Ability to dissolve in water"
+          ],
+          "answer_index": 0,
+          "answer": "Flexibility and grip on the road",
+          "explanation": "Rubber absorbs shocks and provides friction for safe riding.",
+          "topic_tag": "materials",
+          "id": "g6_ch01_qz_s02_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Why do astronauts wear special spacesuits outside their spacecraft?",
+          "options": [
+            "Space has no breathable air and has extreme temperatures",
+            "Spacesuits make them taller",
+            "Space is full of rain",
+            "To carry more snacks"
+          ],
+          "answer_index": 0,
+          "answer": "Space has no breathable air and has extreme temperatures",
+          "explanation": "Spacesuits provide oxygen, pressure, and thermal protection.",
+          "topic_tag": "beyond_earth",
+          "id": "g6_ch01_qz_s02_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Which of these is an example of grouping objects by a common property?",
+          "options": [
+            "Putting all metal keys in one box and all plastic buttons in another",
+            "Mixing everything in one drawer",
+            "Throwing away all objects",
+            "Closing your eyes"
+          ],
+          "answer_index": 0,
+          "answer": "Putting all metal keys in one box and all plastic buttons in another",
+          "explanation": "Sorting by material type is classification.",
+          "topic_tag": "materials",
+          "id": "g6_ch01_qz_s02_q45",
+          "question_number": 45
+        },
+        {
+          "question": "What does the chapter suggest we should do when we see something unusual in nature?",
+          "options": [
+            "Pause, observe closely, and ask curious questions about it",
+            "Ignore it and walk away",
+            "Assume it is magic",
+            "Never tell anyone"
+          ],
+          "answer_index": 0,
+          "answer": "Pause, observe closely, and ask curious questions about it",
+          "explanation": "Wonder and questioning turn everyday moments into learning opportunities.",
+          "topic_tag": "curiosity",
+          "id": "g6_ch01_qz_s02_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Which of these is a living characteristic shared by both a banyan tree and a tiger?",
+          "options": [
+            "Both grow and need nutrients to survive",
+            "Both can run fast",
+            "Both have leaves",
+            "Both roar"
+          ],
+          "answer_index": 0,
+          "answer": "Both grow and need nutrients to survive",
+          "explanation": "Despite looking very different, all living things grow and require nutrition.",
+          "topic_tag": "living_world",
+          "id": "g6_ch01_qz_s02_q47",
+          "question_number": 47
+        },
+        {
+          "question": "How does a strainer know which particles to let through?",
+          "options": [
+            "Its tiny holes let liquid pass while blocking larger solid particles",
+            "It uses electricity",
+            "It uses a magnet",
+            "It guesses"
+          ],
+          "answer_index": 0,
+          "answer": "Its tiny holes let liquid pass while blocking larger solid particles",
+          "explanation": "Filtration separates substances based on particle size.",
+          "topic_tag": "separation",
+          "id": "g6_ch01_qz_s02_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Which of the following is an example of circular/rotational motion?",
+          "options": [
+            "Blades of a spinning electric fan",
+            "An apple falling straight down",
+            "A car moving on a straight highway",
+            "A book lying still"
+          ],
+          "answer_index": 0,
+          "answer": "Blades of a spinning electric fan",
+          "explanation": "Fan blades rotate around a fixed center.",
+          "topic_tag": "motion",
+          "id": "g6_ch01_qz_s02_q49",
+          "question_number": 49
+        },
+        {
+          "question": "What is the ultimate goal of studying science?",
+          "options": [
+            "To understand how nature works and use that knowledge wisely",
+            "To memorize the longest words",
+            "To avoid asking questions",
+            "To prove everyone else wrong"
+          ],
+          "answer_index": 0,
+          "answer": "To understand how nature works and use that knowledge wisely",
+          "explanation": "Science builds understanding to improve our lives and care for our planet.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s02_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "level": 3,
+      "title": "Level 3: Intermediate — Scientific Method & Daily Problem Solving",
+      "difficulty": "Medium",
+      "recommended_time_minutes": 35,
+      "passing_score_percent": 70,
+      "questions": [
+        {
+          "question": "Arrange the steps of the scientific method in the correct logical order:",
+          "options": [
+            "Observe -> Question -> Hypothesize -> Test -> Analyze & Conclude",
+            "Test -> Conclude -> Observe -> Question -> Hypothesize",
+            "Hypothesize -> Observe -> Conclude -> Test -> Question",
+            "Question -> Conclude -> Test -> Observe -> Hypothesize"
+          ],
+          "answer_index": 0,
+          "answer": "Observe -> Question -> Hypothesize -> Test -> Analyze & Conclude",
+          "explanation": "Scientific inquiry flows from observation to questioning, hypothesizing, testing, and concluding.",
+          "topic_tag": "scientific_method",
+          "id": "g6_ch01_qz_s03_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Your ballpoint pen stops writing while you are doing homework. Which step of the scientific method is noticing that no ink appears on the paper?",
+          "options": [
+            "Observation",
+            "Hypothesis",
+            "Experiment",
+            "Conclusion"
+          ],
+          "answer_index": 0,
+          "answer": "Observation",
+          "explanation": "Noticing the problem directly is the observation step.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q02",
+          "question_number": 2
+        },
+        {
+          "question": "After your pen stops writing, you think, 'Maybe the ink in the refill is finished.' What is this statement?",
+          "options": [
+            "A hypothesis",
+            "A proven law",
+            "An experiment",
+            "A measurement"
+          ],
+          "answer_index": 0,
+          "answer": "A hypothesis",
+          "explanation": "It is a testable, educated guess explaining the problem.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q03",
+          "question_number": 3
+        },
+        {
+          "question": "You unscrew the pen and look at the refill to check if ink is left. Which step of the scientific method are you performing?",
+          "options": [
+            "Testing the hypothesis (Experiment)",
+            "Forming a conclusion",
+            "Asking the first question",
+            "Ignoring the problem"
+          ],
+          "answer_index": 0,
+          "answer": "Testing the hypothesis (Experiment)",
+          "explanation": "Checking the refill directly tests your hypothesis.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q04",
+          "question_number": 4
+        },
+        {
+          "question": "You see the refill is still half full of ink! What should you do next according to the scientific method?",
+          "options": [
+            "Form a new hypothesis (e.g., the ink dried at the nib) and test it",
+            "Conclude that pens don't use ink",
+            "Throw the notebook away",
+            "Say the scientific method failed"
+          ],
+          "answer_index": 0,
+          "answer": "Form a new hypothesis (e.g., the ink dried at the nib) and test it",
+          "explanation": "When evidence disproves a hypothesis, you propose and test a new one.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q05",
+          "question_number": 5
+        },
+        {
+          "question": "A bicycle mechanic pumps air into a flat tyre tube and dips it into a tub of water. Why?",
+          "options": [
+            "To observe air bubbles escaping and locate the exact puncture",
+            "To wash the mud off the tube",
+            "To make the rubber heavier",
+            "To freeze the air inside"
+          ],
+          "answer_index": 0,
+          "answer": "To observe air bubbles escaping and locate the exact puncture",
+          "explanation": "Submerging the inflated tube is a practical test to find the leak.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q06",
+          "question_number": 6
+        },
+        {
+          "question": "An electrician flips a switch, and the room's bulb does not glow. Which of these is a logical first hypothesis?",
+          "options": [
+            "The bulb might be fused, or there is a power cut",
+            "The ceiling is too high",
+            "The room needs new paint",
+            "The window is open"
+          ],
+          "answer_index": 0,
+          "answer": "The bulb might be fused, or there is a power cut",
+          "explanation": "Checking for a fused bulb or power failure is a testable, relevant guess.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q07",
+          "question_number": 7
+        },
+        {
+          "question": "The electrician replaces the bulb with a known working bulb, and it STILL does not glow. What can they conclude?",
+          "options": [
+            "The problem is not the bulb; it may be the switch, holder, or wiring",
+            "The new bulb is definitely broken too",
+            "Electricity does not exist",
+            "Bulbs never work in that room"
+          ],
+          "answer_index": 0,
+          "answer": "The problem is not the bulb; it may be the switch, holder, or wiring",
+          "explanation": "Eliminating one cause narrows down the real issue.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q08",
+          "question_number": 8
+        },
+        {
+          "question": "A cook notices dal spilling out of a pressure cooker. They wonder, 'Did I put too much water in the cooker?' This is an example of:",
+          "options": [
+            "Asking a testable question to troubleshoot a daily problem",
+            "Ignoring safety",
+            "Conducting a space mission",
+            "Measuring length"
+          ],
+          "answer_index": 0,
+          "answer": "Asking a testable question to troubleshoot a daily problem",
+          "explanation": "Everyday troubleshooting uses the same questioning mindset as laboratory science.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Which of the following statements is a pure OBSERVATION (not an opinion or guess)?",
+          "options": [
+            "The plant's leaves have turned yellow and feel dry",
+            "The plant is sad today",
+            "The plant doesn't like this room",
+            "Yellow is an ugly color"
+          ],
+          "answer_index": 0,
+          "answer": "The plant's leaves have turned yellow and feel dry",
+          "explanation": "Observations describe factual, verifiable sensory details.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s03_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Which of the following is an INFERENCE (a guess based on observation) rather than a direct observation?",
+          "options": [
+            "It must have rained last night because the road is wet",
+            "The road surface is wet",
+            "There are puddles near the curb",
+            "The sky has grey clouds"
+          ],
+          "answer_index": 0,
+          "answer": "It must have rained last night because the road is wet",
+          "explanation": "Seeing wet roads is an observation; concluding it rained last night is an inference.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s03_q11",
+          "question_number": 11
+        },
+        {
+          "question": "A student notices that wet clothes dry faster on a windy day than on a calm day. Which is the best testable question?",
+          "options": [
+            "Does wind speed affect how fast wet clothes dry?",
+            "Is wind nicer than rain?",
+            "Who washed the clothes?",
+            "What color are the clothes?"
+          ],
+          "answer_index": 0,
+          "answer": "Does wind speed affect how fast wet clothes dry?",
+          "explanation": "It clearly links a testable factor (wind) to an observable outcome (drying speed).",
+          "topic_tag": "scientific_questioning",
+          "id": "g6_ch01_qz_s03_q12",
+          "question_number": 12
+        },
+        {
+          "question": "If you hypothesize that sugar dissolves faster in hot water than in cold water, how should you test it?",
+          "options": [
+            "Stir equal amounts of sugar in equal amounts of hot and cold water and time both",
+            "Put sugar in hot water and salt in cold water",
+            "Only test hot water",
+            "Guess without using water"
+          ],
+          "answer_index": 0,
+          "answer": "Stir equal amounts of sugar in equal amounts of hot and cold water and time both",
+          "explanation": "Comparing equal amounts of sugar and water at two temperatures gives a fair test.",
+          "topic_tag": "experimentation",
+          "id": "g6_ch01_qz_s03_q13",
+          "question_number": 13
+        },
+        {
+          "question": "What should a student do if their experiment gives results that disagree with their hypothesis?",
+          "options": [
+            "Record the actual results honestly and revise the hypothesis",
+            "Erase the results and write what they hoped for",
+            "Hide the notebook",
+            "Blame the thermometer"
+          ],
+          "answer_index": 0,
+          "answer": "Record the actual results honestly and revise the hypothesis",
+          "explanation": "Honesty in recording data is essential; unexpected results teach us new things.",
+          "topic_tag": "scientific_attitude",
+          "id": "g6_ch01_qz_s03_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Why is a 'wrong' hypothesis still useful in science?",
+          "options": [
+            "It rules out one wrong explanation and points us toward the right one",
+            "It gets you extra marks automatically",
+            "It proves experiments are pointless",
+            "It ends the investigation early"
+          ],
+          "answer_index": 0,
+          "answer": "It rules out one wrong explanation and points us toward the right one",
+          "explanation": "Eliminating incorrect guesses is how scientists narrow in on the truth.",
+          "topic_tag": "scientific_method",
+          "id": "g6_ch01_qz_s03_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Your TV remote stops changing channels. You replace the batteries, and it starts working again. What is your conclusion?",
+          "options": [
+            "The old batteries were drained",
+            "The TV was broken",
+            "The remote needed cleaning",
+            "Electricity stopped working"
+          ],
+          "answer_index": 0,
+          "answer": "The old batteries were drained",
+          "explanation": "The test confirmed the hypothesis that dead batteries caused the issue.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Which of these is a testable hypothesis?",
+          "options": [
+            "If a plant receives more sunlight, it will grow taller in two weeks",
+            "Roses are prettier than sunflowers",
+            "Cats are better pets than dogs",
+            "Monday is the most boring day"
+          ],
+          "answer_index": 0,
+          "answer": "If a plant receives more sunlight, it will grow taller in two weeks",
+          "explanation": "Plant height under different sunlight levels can be measured objectively.",
+          "topic_tag": "hypothesis",
+          "id": "g6_ch01_qz_s03_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Why do scientists write down every step and measurement during an experiment?",
+          "options": [
+            "So they can analyze accurate data and others can repeat the test",
+            "To use up extra paper",
+            "Because they have bad memories only",
+            "To make science look complicated"
+          ],
+          "answer_index": 0,
+          "answer": "So they can analyze accurate data and others can repeat the test",
+          "explanation": "Documentation ensures accuracy and reproducibility.",
+          "topic_tag": "experimentation",
+          "id": "g6_ch01_qz_s03_q18",
+          "question_number": 18
+        },
+        {
+          "question": "A child drops a pebble and a crumpled paper ball from the same height to see which hits the ground first. What is the child doing?",
+          "options": [
+            "Conducting a simple experiment",
+            "Writing a poem",
+            "Memorizing a chart",
+            "Making an opinion"
+          ],
+          "answer_index": 0,
+          "answer": "Conducting a simple experiment",
+          "explanation": "Testing a physical question through a controlled drop is an experiment.",
+          "topic_tag": "experimentation",
+          "id": "g6_ch01_qz_s03_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Suppose you notice ants marching in a line toward a spilled drop of honey. Which question is most scientific?",
+          "options": [
+            "How do ants find food and guide other ants to it?",
+            "Are ants cute?",
+            "Who spilled the honey?",
+            "Do ants like music?"
+          ],
+          "answer_index": 0,
+          "answer": "How do ants find food and guide other ants to it?",
+          "explanation": "Asking about the mechanism of ant navigation and communication is scientific inquiry.",
+          "topic_tag": "scientific_questioning",
+          "id": "g6_ch01_qz_s03_q20",
+          "question_number": 20
+        },
+        {
+          "question": "You touch a metal bench and a wooden bench in a cool park. The metal bench feels colder. What step of the scientific method is this?",
+          "options": [
+            "Observation",
+            "Conclusion",
+            "Hypothesis",
+            "Publishing"
+          ],
+          "answer_index": 0,
+          "answer": "Observation",
+          "explanation": "Feeling the temperature difference directly is an observation.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s03_q21",
+          "question_number": 21
+        },
+        {
+          "question": "To explain why the metal bench feels colder, you guess: 'Maybe metal pulls heat away from my hand faster than wood.' This guess is a:",
+          "options": [
+            "Hypothesis",
+            "Observation",
+            "Measurement",
+            "Tool"
+          ],
+          "answer_index": 0,
+          "answer": "Hypothesis",
+          "explanation": "It is a testable explanation for the observation.",
+          "topic_tag": "hypothesis",
+          "id": "g6_ch01_qz_s03_q22",
+          "question_number": 22
+        },
+        {
+          "question": "When a doctor asks about your symptoms and checks your temperature before prescribing medicine, they are using:",
+          "options": [
+            "The scientific method of observation and diagnosis",
+            "Random guessing",
+            "Astrology",
+            "Artistic opinion"
+          ],
+          "answer_index": 0,
+          "answer": "The scientific method of observation and diagnosis",
+          "explanation": "Medical diagnosis relies on evidence, observation, and testing hypotheses.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Which of the following is NOT a valid step in the scientific method?",
+          "options": [
+            "Changing your recorded measurements so your guess looks right",
+            "Asking a clear question",
+            "Testing a hypothesis",
+            "Analyzing the data"
+          ],
+          "answer_index": 0,
+          "answer": "Changing your recorded measurements so your guess looks right",
+          "explanation": "Falsifying data violates scientific honesty.",
+          "topic_tag": "scientific_attitude",
+          "id": "g6_ch01_qz_s03_q24",
+          "question_number": 24
+        },
+        {
+          "question": "A potted plant near a dark corner is drooping. You move it near a sunny window and water it, and it perks up. Why is it hard to know whether sunlight OR water fixed it?",
+          "options": [
+            "Because you changed two things at the same time",
+            "Because plants don't need water",
+            "Because windows block air",
+            "Because pots are heavy"
+          ],
+          "answer_index": 0,
+          "answer": "Because you changed two things at the same time",
+          "explanation": "Changing two variables at once makes it unclear which one caused the result.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s03_q25",
+          "question_number": 25
+        },
+        {
+          "question": "To make the plant experiment fair, what should you have done?",
+          "options": [
+            "Changed only one factor (e.g., water) first, while keeping sunlight the same",
+            "Changed the pot, soil, water, and light all at once",
+            "Stopped observing the plant",
+            "Never watered the plant"
+          ],
+          "answer_index": 0,
+          "answer": "Changed only one factor (e.g., water) first, while keeping sunlight the same",
+          "explanation": "Testing one variable at a time identifies the true cause.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s03_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Which statement best explains why science is more than just a list of facts?",
+          "options": [
+            "Facts tell us 'what,' while science is the method for discovering 'why' and 'how'",
+            "Facts are never used in science",
+            "Science only uses stories",
+            "Textbooks have no facts"
+          ],
+          "answer_index": 0,
+          "answer": "Facts tell us 'what,' while science is the method for discovering 'why' and 'how'",
+          "explanation": "Science is an active methodology for generating and verifying knowledge.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s03_q27",
+          "question_number": 27
+        },
+        {
+          "question": "If you hear a claim on social media that 'drinking cold water turns food into rocks,' what is the scientific response?",
+          "options": [
+            "Ask for reliable scientific evidence instead of believing it blindly",
+            "Share it immediately with everyone",
+            "Believe it because it is online",
+            "Stop drinking water"
+          ],
+          "answer_index": 0,
+          "answer": "Ask for reliable scientific evidence instead of believing it blindly",
+          "explanation": "Healthy skepticism asks for evidence before accepting claims.",
+          "topic_tag": "scientific_attitude",
+          "id": "g6_ch01_qz_s03_q28",
+          "question_number": 28
+        },
+        {
+          "question": "A student tests whether a magnet attracts five objects: iron nail, plastic spoon, brass key, steel clip, wooden pencil. What is the student collecting?",
+          "options": [
+            "Experimental data (observations)",
+            "Opinions",
+            "Stories",
+            "Laws of space"
+          ],
+          "answer_index": 0,
+          "answer": "Experimental data (observations)",
+          "explanation": "Recording which objects are attracted produces experimental data.",
+          "topic_tag": "experimentation",
+          "id": "g6_ch01_qz_s03_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Based on the magnet test above, the nail and steel clip stick to the magnet while plastic, brass, and wood do not. What is a valid conclusion?",
+          "options": [
+            "Magnets attract some metals (like iron and steel) but not plastic, wood, or brass",
+            "Magnets attract all objects",
+            "Magnets attract all metals",
+            "Magnets only attract wood"
+          ],
+          "answer_index": 0,
+          "answer": "Magnets attract some metals (like iron and steel) but not plastic, wood, or brass",
+          "explanation": "The conclusion must strictly match the evidence collected.",
+          "topic_tag": "conclusion",
+          "id": "g6_ch01_qz_s03_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Why do scientists repeat an experiment two or three times?",
+          "options": [
+            "To verify that the result is consistent and not caused by an accidental error",
+            "Because they enjoy wasting materials",
+            "Because the first result is always wrong",
+            "To change the rules"
+          ],
+          "answer_index": 0,
+          "answer": "To verify that the result is consistent and not caused by an accidental error",
+          "explanation": "Repetition increases confidence in the reliability of results.",
+          "topic_tag": "experimentation",
+          "id": "g6_ch01_qz_s03_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Which of these everyday workers uses the scientific method regularly?",
+          "options": [
+            "A car mechanic diagnosing an engine noise",
+            "A chef adjusting a recipe that didn't rise",
+            "An electrician tracing a faulty circuit",
+            "All of these"
+          ],
+          "answer_index": 3,
+          "answer": "All of these",
+          "explanation": "Troubleshooting in any field uses observation, hypothesis, and testing.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q32",
+          "question_number": 32
+        },
+        {
+          "question": "What is the role of 'analyzing results' in an investigation?",
+          "options": [
+            "Looking carefully at the data to see whether it supports or disproves the hypothesis",
+            "Skipping the conclusion",
+            "Guessing the answer before testing",
+            "Throwing away the data"
+          ],
+          "answer_index": 0,
+          "answer": "Looking carefully at the data to see whether it supports or disproves the hypothesis",
+          "explanation": "Analysis bridges raw data and a logical conclusion.",
+          "topic_tag": "scientific_method",
+          "id": "g6_ch01_qz_s03_q33",
+          "question_number": 33
+        },
+        {
+          "question": "A student observes that bread in a warm, moist box grows mold faster than bread in a cold refrigerator. What question does this directly answer?",
+          "options": [
+            "Does temperature and moisture affect how fast mold grows on bread?",
+            "What is the best bread brand?",
+            "How is flour made?",
+            "Why is bread white?"
+          ],
+          "answer_index": 0,
+          "answer": "Does temperature and moisture affect how fast mold grows on bread?",
+          "explanation": "The comparison tests how warmth and moisture influence mold growth.",
+          "topic_tag": "scientific_questioning",
+          "id": "g6_ch01_qz_s03_q34",
+          "question_number": 34
+        },
+        {
+          "question": "When your bicycle chain keeps slipping, checking whether the chain is loose is an example of:",
+          "options": [
+            "Testing a hypothesis",
+            "Making a law",
+            "Ignoring the bike",
+            "Observing the sky"
+          ],
+          "answer_index": 0,
+          "answer": "Testing a hypothesis",
+          "explanation": "Inspecting chain tension tests a specific cause of the slipping.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Why should scientific observations be as specific as possible (e.g., 'grew 3 cm in 5 days' instead of 'grew a bit')?",
+          "options": [
+            "Exact numbers allow clear comparisons and accurate conclusions",
+            "Words are not allowed in science",
+            "Numbers look prettier",
+            "It makes experiments shorter"
+          ],
+          "answer_index": 0,
+          "answer": "Exact numbers allow clear comparisons and accurate conclusions",
+          "explanation": "Quantitative observations reduce vagueness and improve precision.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s03_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which of the following is a quantitative (measurable with numbers) observation?",
+          "options": [
+            "The water temperature is 45°C",
+            "The water feels warm",
+            "The water looks clear",
+            "The water is in a glass"
+          ],
+          "answer_index": 0,
+          "answer": "The water temperature is 45°C",
+          "explanation": "45°C is a precise numerical measurement.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s03_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which of the following is a qualitative (descriptive, non-numerical) observation?",
+          "options": [
+            "The flower petals are bright yellow and smooth",
+            "The stem is 12 cm long",
+            "There are 5 petals",
+            "The plant weighs 50 grams"
+          ],
+          "answer_index": 0,
+          "answer": "The flower petals are bright yellow and smooth",
+          "explanation": "Color and texture are qualitative descriptions.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s03_q38",
+          "question_number": 38
+        },
+        {
+          "question": "If your flashlight doesn't turn on, and fresh batteries don't fix it, what is your next logical hypothesis?",
+          "options": [
+            "The bulb or switch might be faulty",
+            "The batteries were too new",
+            "Light doesn't travel at night",
+            "The flashlight is too heavy"
+          ],
+          "answer_index": 0,
+          "answer": "The bulb or switch might be faulty",
+          "explanation": "Ruling out batteries points to the bulb or internal connections.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s03_q39",
+          "question_number": 39
+        },
+        {
+          "question": "What does 'evidence' mean in science?",
+          "options": [
+            "Facts, measurements, and observations gathered to support or refute an idea",
+            "Someone's personal opinion",
+            "A popular rumor",
+            "A lucky guess"
+          ],
+          "answer_index": 0,
+          "answer": "Facts, measurements, and observations gathered to support or refute an idea",
+          "explanation": "Evidence is the objective foundation of scientific conclusions.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s03_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Why do scientists often work in teams?",
+          "options": [
+            "Teammates bring different perspectives, spot mistakes, and solve problems faster",
+            "So nobody has to do experiments",
+            "Because labs are lonely",
+            "Because textbooks require it"
+          ],
+          "answer_index": 0,
+          "answer": "Teammates bring different perspectives, spot mistakes, and solve problems faster",
+          "explanation": "Collaboration strengthens observation, analysis, and creativity.",
+          "topic_tag": "teamwork",
+          "id": "g6_ch01_qz_s03_q41",
+          "question_number": 41
+        },
+        {
+          "question": "A student predicts: 'If I add salt to water, an egg will float.' This prediction is part of forming a:",
+          "options": [
+            "Hypothesis",
+            "Final law",
+            "Measurement",
+            "Glossary"
+          ],
+          "answer_index": 0,
+          "answer": "Hypothesis",
+          "explanation": "A testable 'If... then...' prediction is a classic hypothesis format.",
+          "topic_tag": "hypothesis",
+          "id": "g6_ch01_qz_s03_q42",
+          "question_number": 42
+        },
+        {
+          "question": "When testing paper airplanes to see which design flies farthest, what should you keep the same for every throw?",
+          "options": [
+            "Throwing force, starting line, and wind conditions",
+            "The airplane design",
+            "Nothing at all",
+            "The color of the paper only"
+          ],
+          "answer_index": 0,
+          "answer": "Throwing force, starting line, and wind conditions",
+          "explanation": "Keeping throwing conditions constant ensures only the design affects distance.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s03_q43",
+          "question_number": 43
+        },
+        {
+          "question": "What happens when two students follow the same experiment but get different results?",
+          "options": [
+            "They should compare their steps carefully to find what was done differently",
+            "They should argue without checking",
+            "They should both quit",
+            "They should copy whichever answer is longer"
+          ],
+          "answer_index": 0,
+          "answer": "They should compare their steps carefully to find what was done differently",
+          "explanation": "Comparing procedures reveals hidden variables or measurement errors.",
+          "topic_tag": "teamwork",
+          "id": "g6_ch01_qz_s03_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Why does Chapter 1 say science is like an adventure?",
+          "options": [
+            "Because exploring the unknown and solving nature's mysteries is exciting",
+            "Because you have to travel to Antarctica",
+            "Because it has no rules",
+            "Because it is dangerous"
+          ],
+          "answer_index": 0,
+          "answer": "Because exploring the unknown and solving nature's mysteries is exciting",
+          "explanation": "Curiosity turns learning into an exciting journey of discovery.",
+          "topic_tag": "curiosity",
+          "id": "g6_ch01_qz_s03_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of these is an example of observing a pattern?",
+          "options": [
+            "Noticing that shadows are longest in the morning and evening, and shortest at noon",
+            "Seeing one bird fly past",
+            "Finding a single pebble",
+            "Dropping a pencil once"
+          ],
+          "answer_index": 0,
+          "answer": "Noticing that shadows are longest in the morning and evening, and shortest at noon",
+          "explanation": "A pattern repeats predictably over time.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s03_q46",
+          "question_number": 46
+        },
+        {
+          "question": "If a hypothesis is supported by many repeated experiments by different scientists, it becomes:",
+          "options": [
+            "Much more reliable and widely accepted",
+            "Instantly forgotten",
+            "Impossible to test again",
+            "A personal opinion"
+          ],
+          "answer_index": 0,
+          "answer": "Much more reliable and widely accepted",
+          "explanation": "Independent replication builds strong scientific confidence.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s03_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which tool would best help you observe the fine veins on a tiny leaf?",
+          "options": [
+            "A magnifying glass",
+            "A telescope",
+            "A thermometer",
+            "A weighing balance"
+          ],
+          "answer_index": 0,
+          "answer": "A magnifying glass",
+          "explanation": "A magnifying glass enlarges small nearby details.",
+          "topic_tag": "tools",
+          "id": "g6_ch01_qz_s03_q48",
+          "question_number": 48
+        },
+        {
+          "question": "What is the best attitude to have when an experiment doesn't work the first time?",
+          "options": [
+            "Stay curious, check what happened, and try again",
+            "Give up immediately",
+            "Make up fake results",
+            "Blame your classmates"
+          ],
+          "answer_index": 0,
+          "answer": "Stay curious, check what happened, and try again",
+          "explanation": "Persistence and curiosity turn setbacks into discoveries.",
+          "topic_tag": "scientific_attitude",
+          "id": "g6_ch01_qz_s03_q49",
+          "question_number": 49
+        },
+        {
+          "question": "How does asking 'What happens if...?' help in science?",
+          "options": [
+            "It leads directly to designing experiments and discovering cause-and-effect",
+            "It stops observation",
+            "It avoids testing",
+            "It only works for math"
+          ],
+          "answer_index": 0,
+          "answer": "It leads directly to designing experiments and discovering cause-and-effect",
+          "explanation": "'What happens if...' naturally sets up an experimental test.",
+          "topic_tag": "scientific_questioning",
+          "id": "g6_ch01_qz_s03_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "level": 4,
+      "title": "Level 4: Proficient — Fair Testing, Tools & Scientific Attitude",
+      "difficulty": "Medium-Hard",
+      "recommended_time_minutes": 40,
+      "passing_score_percent": 75,
+      "questions": [
+        {
+          "question": "In a fair experiment, what is the ONE factor that the scientist deliberately changes to test its effect?",
+          "options": [
+            "The independent (changed) variable",
+            "The constant",
+            "The conclusion",
+            "The opinion"
+          ],
+          "answer_index": 0,
+          "answer": "The independent (changed) variable",
+          "explanation": "Changing only one factor at a time lets you see its true effect.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s04_q01",
+          "question_number": 1
+        },
+        {
+          "question": "In an experiment testing how sunlight affects plant growth, what is the 'measured outcome' (dependent variable)?",
+          "options": [
+            "The height or growth of the plant",
+            "The color of the flowerpot",
+            "The day of the week",
+            "The brand of the ruler"
+          ],
+          "answer_index": 0,
+          "answer": "The height or growth of the plant",
+          "explanation": "Plant growth is what we measure to see the effect of sunlight.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s04_q02",
+          "question_number": 2
+        },
+        {
+          "question": "A student wants to test if warm water dissolves salt faster than cold water. Which of the following must be kept CONSTANT (the same)?",
+          "options": [
+            "Amount of water, amount of salt, and stirring speed",
+            "The temperature of the water",
+            "The time it takes to dissolve",
+            "None of these"
+          ],
+          "answer_index": 0,
+          "answer": "Amount of water, amount of salt, and stirring speed",
+          "explanation": "Keeping water volume, salt quantity, and stirring identical ensures temperature is the only factor tested.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s04_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Why is a 'control' or comparison group useful in an experiment?",
+          "options": [
+            "It gives a baseline to compare against so we know if our change made a difference",
+            "It wastes extra supplies",
+            "It replaces the hypothesis",
+            "It prevents measurement"
+          ],
+          "answer_index": 0,
+          "answer": "It gives a baseline to compare against so we know if our change made a difference",
+          "explanation": "Without a comparison, you cannot tell whether the tested factor actually caused the effect.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s04_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Riya wants to see if a heavy ball falls faster than a light ball of the same size. She drops the heavy ball from the 2nd floor and the light ball from the 1st floor. What is the flaw in her experiment?",
+          "options": [
+            "She dropped them from different heights, making it an unfair test",
+            "She used two balls",
+            "She observed them falling",
+            "She did it outdoors"
+          ],
+          "answer_index": 0,
+          "answer": "She dropped them from different heights, making it an unfair test",
+          "explanation": "Height must be kept the same for both balls to compare their fall fairly.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s04_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Arjun tests which cloth dries fastest: cotton, wool, or nylon. He puts cotton in the sun, wool in the shade, and nylon under a fan. Why is his conclusion unreliable?",
+          "options": [
+            "He changed the drying conditions along with the cloth type",
+            "He tested three fabrics",
+            "Cotton is white",
+            "Fans use electricity"
+          ],
+          "answer_index": 0,
+          "answer": "He changed the drying conditions along with the cloth type",
+          "explanation": "All three cloths must be placed in identical drying conditions for a fair comparison.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s04_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Which statement correctly distinguishes a microscope from a telescope?",
+          "options": [
+            "A microscope magnifies tiny nearby objects; a telescope magnifies distant celestial objects",
+            "A telescope is for tiny cells; a microscope is for stars",
+            "Both are used to measure temperature",
+            "Neither uses lenses or mirrors"
+          ],
+          "answer_index": 0,
+          "answer": "A microscope magnifies tiny nearby objects; a telescope magnifies distant celestial objects",
+          "explanation": "Each optical instrument is designed for opposite scales of distance and size.",
+          "topic_tag": "tools",
+          "id": "g6_ch01_qz_s04_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Why do scientists prefer standard SI units (like metres, kilograms, seconds) globally?",
+          "options": [
+            "So scientists everywhere can share, compare, and repeat measurements accurately",
+            "Because local units are illegal",
+            "Because SI units are easier to draw",
+            "Because only one country uses them"
+          ],
+          "answer_index": 0,
+          "answer": "So scientists everywhere can share, compare, and repeat measurements accurately",
+          "explanation": "Universal units eliminate confusion in international scientific collaboration.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s04_q08",
+          "question_number": 8
+        },
+        {
+          "question": "A student notices that ice melts faster on an aluminum tray than on a plastic plate at the same room temperature. Which is the best hypothesis?",
+          "options": [
+            "Aluminum transfers heat from the room to the ice faster than plastic",
+            "Plastic is colder than ice",
+            "Ice likes metal better",
+            "Room air disappears near plastic"
+          ],
+          "answer_index": 0,
+          "answer": "Aluminum transfers heat from the room to the ice faster than plastic",
+          "explanation": "Metals conduct heat much faster than plastics, speeding up melting.",
+          "topic_tag": "hypothesis",
+          "id": "g6_ch01_qz_s04_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Which of the following questions CANNOT be answered by the scientific method?",
+          "options": [
+            "Which piece of music is the most inspiring?",
+            "How does sound travel through air?",
+            "At what temperature does pure water freeze?",
+            "Do magnets attract aluminum foil?"
+          ],
+          "answer_index": 0,
+          "answer": "Which piece of music is the most inspiring?",
+          "explanation": "Inspiration and beauty are subjective personal values, not testable physical facts.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s04_q10",
+          "question_number": 10
+        },
+        {
+          "question": "What is 'healthy skepticism' in scientific thinking?",
+          "options": [
+            "Questioning claims and asking for solid evidence before accepting them",
+            "Refusing to believe any proven fact",
+            "Arguing with teachers without reason",
+            "Ignoring experimental results"
+          ],
+          "answer_index": 0,
+          "answer": "Questioning claims and asking for solid evidence before accepting them",
+          "explanation": "Skepticism protects science from errors, rumors, and unsupported claims.",
+          "topic_tag": "scientific_attitude",
+          "id": "g6_ch01_qz_s04_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Why is peer review (other scientists checking your work) important?",
+          "options": [
+            "It catches mistakes, checks logic, and ensures discoveries are trustworthy",
+            "It slows down good ideas on purpose",
+            "It keeps science secret",
+            "It lets only one person decide"
+          ],
+          "answer_index": 0,
+          "answer": "It catches mistakes, checks logic, and ensures discoveries are trustworthy",
+          "explanation": "Independent scrutiny keeps scientific knowledge reliable.",
+          "topic_tag": "teamwork",
+          "id": "g6_ch01_qz_s04_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Suppose an ancient scientist believed Earth was flat, and later explorers and astronomers gathered evidence that Earth is spherical. This illustrates that:",
+          "options": [
+            "Scientific knowledge updates and improves when stronger evidence emerges",
+            "Ancient people had no eyes",
+            "Science is always wrong",
+            "Evidence doesn't matter"
+          ],
+          "answer_index": 0,
+          "answer": "Scientific knowledge updates and improves when stronger evidence emerges",
+          "explanation": "Like adjusting a misplaced jigsaw piece, science refines models with better evidence.",
+          "topic_tag": "jigsaw_analogy",
+          "id": "g6_ch01_qz_s04_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which pair of observations is BOTH quantitative?",
+          "options": [
+            "Length = 15 cm; Temperature = 32°C",
+            "Color = red; Texture = rough",
+            "Length = 15 cm; Color = red",
+            "Taste = sweet; Smell = floral"
+          ],
+          "answer_index": 0,
+          "answer": "Length = 15 cm; Temperature = 32°C",
+          "explanation": "Both 15 cm and 32°C use numerical measurements.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s04_q14",
+          "question_number": 14
+        },
+        {
+          "question": "A class measures the length of the same blackboard using a 1-metre scale and gets 3.01 m, 3.00 m, and 2.99 m. Why might small differences occur?",
+          "options": [
+            "Slight differences in how each student aligns the scale or reads the markings",
+            "The blackboard is shrinking rapidly",
+            "Metres change length every minute",
+            "The students are guessing randomly"
+          ],
+          "answer_index": 0,
+          "answer": "Slight differences in how each student aligns the scale or reads the markings",
+          "explanation": "Small human measurement variations are normal, which is why repeating and averaging helps.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s04_q15",
+          "question_number": 15
+        },
+        {
+          "question": "When a scientist gets an unexpected result that doesn't fit their hypothesis, what is the BEST reaction?",
+          "options": [
+            "Investigate why it happened—unexpected results often lead to new discoveries",
+            "Delete the data and pretend it didn't happen",
+            "Stop doing science",
+            "Change the numbers to match the prediction"
+          ],
+          "answer_index": 0,
+          "answer": "Investigate why it happened—unexpected results often lead to new discoveries",
+          "explanation": "Anomalies are clues that can reveal deeper truths.",
+          "topic_tag": "scientific_attitude",
+          "id": "g6_ch01_qz_s04_q16",
+          "question_number": 16
+        },
+        {
+          "question": "How does studying 'Methods of Separation' in Grade 6 connect to daily health?",
+          "options": [
+            "Filtering and purifying water removes impurities to make it safe to drink",
+            "It helps us paint walls",
+            "It makes food colder",
+            "It stops gravity"
+          ],
+          "answer_index": 0,
+          "answer": "Filtering and purifying water removes impurities to make it safe to drink",
+          "explanation": "Separation techniques like filtration are vital for clean drinking water.",
+          "topic_tag": "jigsaw_analogy",
+          "id": "g6_ch01_qz_s04_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Which of the following is an example of science and technology working together?",
+          "options": [
+            "Using knowledge of light and lenses to build telescopes that explore space",
+            "Memorizing a poem",
+            "Playing hide-and-seek",
+            "Painting a fence"
+          ],
+          "answer_index": 0,
+          "answer": "Using knowledge of light and lenses to build telescopes that explore space",
+          "explanation": "Scientific principles enable new technologies, which in turn enable new discoveries.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s04_q18",
+          "question_number": 18
+        },
+        {
+          "question": "A student puts two identical bowls of water out—one in a wide shallow dish, one in a tall narrow glass—both in the same sunny spot. What question is the student testing?",
+          "options": [
+            "Does surface area affect the rate of evaporation?",
+            "Does sunlight make water freeze?",
+            "Is glass heavier than plastic?",
+            "Does water have a color?"
+          ],
+          "answer_index": 0,
+          "answer": "Does surface area affect the rate of evaporation?",
+          "explanation": "Only the exposed surface area differs, testing its effect on evaporation.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s04_q19",
+          "question_number": 19
+        },
+        {
+          "question": "In the evaporation experiment above, which bowl will dry up first?",
+          "options": [
+            "The wide shallow dish, because more water surface is exposed to air and heat",
+            "The tall narrow glass",
+            "Both will never evaporate",
+            "Neither, because water doesn't evaporate in sun"
+          ],
+          "answer_index": 0,
+          "answer": "The wide shallow dish, because more water surface is exposed to air and heat",
+          "explanation": "Larger surface area allows faster evaporation.",
+          "topic_tag": "states_of_water",
+          "id": "g6_ch01_qz_s04_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Why is it important to distinguish between an observation and an inference?",
+          "options": [
+            "Observations are direct facts, while inferences are interpretations that could be wrong",
+            "Inferences are always false",
+            "Observations are always guesses",
+            "They are identical"
+          ],
+          "answer_index": 0,
+          "answer": "Observations are direct facts, while inferences are interpretations that could be wrong",
+          "explanation": "Keeping raw facts separate from interpretations prevents jumping to wrong conclusions.",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s04_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Look at the statement: 'The grass is wet, so the gardener must have watered the lawn.' Which part is the OBSERVATION?",
+          "options": [
+            "The grass is wet",
+            "The gardener watered the lawn",
+            "It rained heavily",
+            "The grass is green"
+          ],
+          "answer_index": 0,
+          "answer": "The grass is wet",
+          "explanation": "Wet grass is directly observed; blaming the gardener is an inference (it could be dew or rain).",
+          "topic_tag": "observation",
+          "id": "g6_ch01_qz_s04_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Which of the following best shows open-mindedness in science?",
+          "options": [
+            "Being willing to change your hypothesis when new experimental data contradicts it",
+            "Believing every rumor without proof",
+            "Sticking to your first guess no matter what",
+            "Refusing to listen to teammates"
+          ],
+          "answer_index": 0,
+          "answer": "Being willing to change your hypothesis when new experimental data contradicts it",
+          "explanation": "Open-mindedness means following the evidence wherever it leads.",
+          "topic_tag": "scientific_attitude",
+          "id": "g6_ch01_qz_s04_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why do scientists use models (like a globe for Earth or a diagram of the water cycle)?",
+          "options": [
+            "To visualize and study systems that are too huge, tiny, or complex to observe all at once",
+            "Because real objects don't exist",
+            "Models are always exact copies in every detail",
+            "To avoid doing experiments"
+          ],
+          "answer_index": 0,
+          "answer": "To visualize and study systems that are too huge, tiny, or complex to observe all at once",
+          "explanation": "Models simplify complex realities to help us understand and predict behavior.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s04_q24",
+          "question_number": 24
+        },
+        {
+          "question": "A student claims: 'All shiny objects are attracted to magnets.' How can you scientifically disprove this claim?",
+          "options": [
+            "Test a shiny aluminum foil or brass coin and show it is NOT attracted to a magnet",
+            "Say 'I disagree' without testing",
+            "Test only an iron nail",
+            "Hide the magnet"
+          ],
+          "answer_index": 0,
+          "answer": "Test a shiny aluminum foil or brass coin and show it is NOT attracted to a magnet",
+          "explanation": "A single verified counterexample disproves an 'all' generalization.",
+          "topic_tag": "scientific_method",
+          "id": "g6_ch01_qz_s04_q25",
+          "question_number": 25
+        },
+        {
+          "question": "If you want to know whether seeds need light to germinate, how should you set up your experiment?",
+          "options": [
+            "Place identical moist seeds in two identical dishes—one in light, one in total darkness—at the same temperature",
+            "Put watered seeds in light and dry seeds in darkness",
+            "Put seeds in light only",
+            "Put one seed in soil and one in oil"
+          ],
+          "answer_index": 0,
+          "answer": "Place identical moist seeds in two identical dishes—one in light, one in total darkness—at the same temperature",
+          "explanation": "Only light exposure should vary; water, temperature, and seed type must remain constant.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s04_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Why do scientists sometimes build bigger and better instruments (like space telescopes)?",
+          "options": [
+            "To observe things that were previously too faint, small, or distant to detect",
+            "Because old instruments are ugly",
+            "To stop people from using eyes",
+            "Because science is finished"
+          ],
+          "answer_index": 0,
+          "answer": "To observe things that were previously too faint, small, or distant to detect",
+          "explanation": "Better instruments extend our senses and add new pieces to the science puzzle.",
+          "topic_tag": "tools",
+          "id": "g6_ch01_qz_s04_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Which statement accurately describes the relationship between curiosity and knowledge?",
+          "options": [
+            "Curiosity sparks questions, and finding answers creates new curiosity about deeper questions",
+            "Once you gain knowledge, curiosity disappears",
+            "Curiosity prevents learning",
+            "Knowledge comes only from luck"
+          ],
+          "answer_index": 0,
+          "answer": "Curiosity sparks questions, and finding answers creates new curiosity about deeper questions",
+          "explanation": "Learning expands the boundary of what we wonder about.",
+          "topic_tag": "curiosity",
+          "id": "g6_ch01_qz_s04_q28",
+          "question_number": 28
+        },
+        {
+          "question": "A student notices that a compass needle moves when brought near an electric wire carrying current. What is the best next step?",
+          "options": [
+            "Ask why electric current affects a magnet and test it with the switch ON and OFF",
+            "Throw the compass away as broken",
+            "Assume it was wind",
+            "Ignore it"
+          ],
+          "answer_index": 0,
+          "answer": "Ask why electric current affects a magnet and test it with the switch ON and OFF",
+          "explanation": "Noticing an unexpected interaction and testing it led to the discovery of electromagnetism!",
+          "topic_tag": "scientific_method",
+          "id": "g6_ch01_qz_s04_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which of these is a scientific habit you can use while reading news or advertisements?",
+          "options": [
+            "Checking whether claims are backed by reliable data and real tests",
+            "Believing the biggest headline",
+            "Buying whatever has the brightest picture",
+            "Never reading anything"
+          ],
+          "answer_index": 0,
+          "answer": "Checking whether claims are backed by reliable data and real tests",
+          "explanation": "Scientific literacy helps us evaluate everyday claims critically.",
+          "topic_tag": "scientific_attitude",
+          "id": "g6_ch01_qz_s04_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Why is Earth's atmosphere crucial for life?",
+          "options": [
+            "It provides breathable air, moderates temperature, and shields us from harmful solar radiation",
+            "It makes Earth spin",
+            "It creates magnets",
+            "It turns rocks into gold"
+          ],
+          "answer_index": 0,
+          "answer": "It provides breathable air, moderates temperature, and shields us from harmful solar radiation",
+          "explanation": "The atmosphere is a key reason Earth supports diverse life.",
+          "topic_tag": "earth_and_life",
+          "id": "g6_ch01_qz_s04_q31",
+          "question_number": 31
+        },
+        {
+          "question": "In a kitchen, why does a pressure cooker cook food faster than an open pot?",
+          "options": [
+            "Trapped steam increases pressure, allowing water to cook food at a higher temperature",
+            "It uses magic heat",
+            "It has no water inside",
+            "It freezes the food first"
+          ],
+          "answer_index": 0,
+          "answer": "Trapped steam increases pressure, allowing water to cook food at a higher temperature",
+          "explanation": "Kitchen appliances apply principles of heat, states of water, and pressure.",
+          "topic_tag": "everyday_science",
+          "id": "g6_ch01_qz_s04_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which of the following is an example of classifying living things scientifically?",
+          "options": [
+            "Grouping plants by whether they have taproots or fibrous roots",
+            "Grouping plants by which ones you like best",
+            "Grouping animals by their pet names",
+            "Mixing all specimens randomly"
+          ],
+          "answer_index": 0,
+          "answer": "Grouping plants by whether they have taproots or fibrous roots",
+          "explanation": "Scientific classification uses observable structural or functional features.",
+          "topic_tag": "living_world",
+          "id": "g6_ch01_qz_s04_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Why is it risky to draw a big conclusion from just ONE single trial of an experiment?",
+          "options": [
+            "A single trial might have been affected by a chance mistake or hidden factor",
+            "One trial always gives the wrong answer",
+            "Scientists don't like the number one",
+            "Experiments must take 10 years"
+          ],
+          "answer_index": 0,
+          "answer": "A single trial might have been affected by a chance mistake or hidden factor",
+          "explanation": "Multiple trials confirm that results are repeatable and not flukes.",
+          "topic_tag": "experimentation",
+          "id": "g6_ch01_qz_s04_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Suppose two friends test how high a rubber ball bounces on concrete vs. grass. What must they keep the same?",
+          "options": [
+            "The same ball and the exact same drop height",
+            "The ground surface",
+            "The bounce height",
+            "Nothing"
+          ],
+          "answer_index": 0,
+          "answer": "The same ball and the exact same drop height",
+          "explanation": "Only the surface should change; ball type and drop height must stay constant.",
+          "topic_tag": "fair_test",
+          "id": "g6_ch01_qz_s04_q35",
+          "question_number": 35
+        },
+        {
+          "question": "What is the main purpose of recording data in a table or chart during an experiment?",
+          "options": [
+            "To organize measurements clearly so patterns and comparisons are easy to spot",
+            "To make the notebook heavier",
+            "To hide mistakes",
+            "To avoid writing conclusions"
+          ],
+          "answer_index": 0,
+          "answer": "To organize measurements clearly so patterns and comparisons are easy to spot",
+          "explanation": "Structured data makes analysis clearer and more accurate.",
+          "topic_tag": "experimentation",
+          "id": "g6_ch01_qz_s04_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which of the following best describes why teamwork is vital for big projects like launching a Moon mission?",
+          "options": [
+            "No single person has all the expertise; engineers, physicists, chemists, and programmers must collaborate",
+            "One person could easily build a rocket alone in a week",
+            "Teamwork is only for sports",
+            "Scientists don't talk to engineers"
+          ],
+          "answer_index": 0,
+          "answer": "No single person has all the expertise; engineers, physicists, chemists, and programmers must collaborate",
+          "explanation": "Complex scientific achievements depend on multidisciplinary collaboration.",
+          "topic_tag": "teamwork",
+          "id": "g6_ch01_qz_s04_q37",
+          "question_number": 37
+        },
+        {
+          "question": "A student observes that a sugar cube dissolves slower than powdered sugar in equal glasses of water. What is a reasonable hypothesis?",
+          "options": [
+            "Powdered sugar has more surface area touching the water, so it dissolves faster",
+            "Powdered sugar is sweeter",
+            "Sugar cubes are not real sugar",
+            "Water dislikes cubes"
+          ],
+          "answer_index": 0,
+          "answer": "Powdered sugar has more surface area touching the water, so it dissolves faster",
+          "explanation": "Breaking a solid into powder exposes more surface area to the water.",
+          "topic_tag": "hypothesis",
+          "id": "g6_ch01_qz_s04_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Which of these is an example of 'nature inspiring science'?",
+          "options": [
+            "Studying how burrs stick to animal fur, which inspired the invention of Velcro",
+            "Watching television",
+            "Reading a comic",
+            "Sorting colored pencils"
+          ],
+          "answer_index": 0,
+          "answer": "Studying how burrs stick to animal fur, which inspired the invention of Velcro",
+          "explanation": "Observing nature closely often sparks real-world inventions (biomimicry).",
+          "topic_tag": "everyday_science",
+          "id": "g6_ch01_qz_s04_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Why does a scientist check if their measuring instrument starts at zero before measuring?",
+          "options": [
+            "To avoid systematic measurement errors (zero error)",
+            "Because zero is a lucky number",
+            "To clean the instrument",
+            "It doesn't matter where it starts"
+          ],
+          "answer_index": 0,
+          "answer": "To avoid systematic measurement errors (zero error)",
+          "explanation": "Calibration and checking zero ensure accurate readings.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s04_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of these shows a cause-and-effect relationship that can be tested?",
+          "options": [
+            "Increasing heat causes water to evaporate faster",
+            "Blue cars are prettier than red cars",
+            "Summer is more fun than winter",
+            "Dogs are friendlier than birds"
+          ],
+          "answer_index": 0,
+          "answer": "Increasing heat causes water to evaporate faster",
+          "explanation": "Heat (cause) and evaporation rate (effect) can be measured and tested.",
+          "topic_tag": "scientific_questioning",
+          "id": "g6_ch01_qz_s04_q41",
+          "question_number": 41
+        },
+        {
+          "question": "When you compare how a thermometer works and how a ruler works, what do they have in common?",
+          "options": [
+            "Both use a standard numbered scale to turn an observation into a precise measurement",
+            "Both measure length",
+            "Both measure heat",
+            "Both use magnets"
+          ],
+          "answer_index": 0,
+          "answer": "Both use a standard numbered scale to turn an observation into a precise measurement",
+          "explanation": "Standardized scales are the backbone of scientific measurement.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s04_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Why should you never jump straight from an observation to a final conclusion without testing?",
+          "options": [
+            "Your first guess might be wrong; testing provides the proof needed to be sure",
+            "Testing takes too long so conclusions are better",
+            "Observations are never useful",
+            "Conclusions always come first"
+          ],
+          "answer_index": 0,
+          "answer": "Your first guess might be wrong; testing provides the proof needed to be sure",
+          "explanation": "Skipping the test leaves you with an unverified guess rather than scientific knowledge.",
+          "topic_tag": "scientific_method",
+          "id": "g6_ch01_qz_s04_q43",
+          "question_number": 43
+        },
+        {
+          "question": "A student reads that 'plants grow faster when you play music to them.' How should a young scientist respond?",
+          "options": [
+            "Design a fair experiment comparing identical plants with and without music to test the claim",
+            "Immediately buy speakers for every tree",
+            "Laugh and refuse to think about it",
+            "Tell everyone it is a proven law"
+          ],
+          "answer_index": 0,
+          "answer": "Design a fair experiment comparing identical plants with and without music to test the claim",
+          "explanation": "Testing claims fairly is the true scientific response.",
+          "topic_tag": "scientific_attitude",
+          "id": "g6_ch01_qz_s04_q44",
+          "question_number": 44
+        },
+        {
+          "question": "What does it mean that science is 'universal'?",
+          "options": [
+            "The laws of nature and scientific methods work the same way everywhere on Earth and in space",
+            "Only one country can do science",
+            "Science only studies planets",
+            "Everyone speaks the same language"
+          ],
+          "answer_index": 0,
+          "answer": "The laws of nature and scientific methods work the same way everywhere on Earth and in space",
+          "explanation": "Gravity, heat, and scientific reasoning apply everywhere regardless of location.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s04_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of these is the best example of connecting two 'puzzle pieces' of science?",
+          "options": [
+            "Using knowledge of magnets and electricity to build an electric motor",
+            "Memorizing two unrelated dates",
+            "Drawing a picture of a tree",
+            "Counting from 1 to 100"
+          ],
+          "answer_index": 0,
+          "answer": "Using knowledge of magnets and electricity to build an electric motor",
+          "explanation": "Combining discoveries from two areas creates deeper understanding and new technology.",
+          "topic_tag": "jigsaw_analogy",
+          "id": "g6_ch01_qz_s04_q46",
+          "question_number": 46
+        },
+        {
+          "question": "If you test 10 different liquids and find that oil floats on water, what is a careful, accurate conclusion?",
+          "options": [
+            "Oil floats on water under these conditions",
+            "All liquids float on water",
+            "Oil is heavier than rocks",
+            "Water never mixes with anything"
+          ],
+          "answer_index": 0,
+          "answer": "Oil floats on water under these conditions",
+          "explanation": "Good conclusions avoid overgeneralizing beyond the actual evidence.",
+          "topic_tag": "conclusion",
+          "id": "g6_ch01_qz_s04_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Why do scientists publish their methods along with their results?",
+          "options": [
+            "So other scientists can repeat the exact experiment to confirm the findings",
+            "To fill up magazines",
+            "So nobody else can try it",
+            "To keep the method secret"
+          ],
+          "answer_index": 0,
+          "answer": "So other scientists can repeat the exact experiment to confirm the findings",
+          "explanation": "Transparency allows independent verification.",
+          "topic_tag": "teamwork",
+          "id": "g6_ch01_qz_s04_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Which step of the scientific method is MOST closely linked to creativity?",
+          "options": [
+            "Asking original questions, forming hypotheses, and designing clever experiments",
+            "Copying numbers blindly",
+            "Ignoring unusual data",
+            "Memorizing definitions"
+          ],
+          "answer_index": 0,
+          "answer": "Asking original questions, forming hypotheses, and designing clever experiments",
+          "explanation": "Science requires immense creativity to imagine explanations and design tests.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s04_q49",
+          "question_number": 49
+        },
+        {
+          "question": "What is the biggest takeaway from 'The Wonderful World of Science' for your Grade 6 year?",
+          "options": [
+            "Stay curious, observe carefully, ask 'Why?' and 'How?', and test ideas systematically",
+            "Memorize every page without asking questions",
+            "Only study chapters about space",
+            "Wait for someone else to give all the answers"
+          ],
+          "answer_index": 0,
+          "answer": "Stay curious, observe carefully, ask 'Why?' and 'How?', and test ideas systematically",
+          "explanation": "Chapter 1 sets the mindset for the entire year of scientific exploration.",
+          "topic_tag": "curiosity",
+          "id": "g6_ch01_qz_s04_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "level": 5,
+      "title": "Level 5: Mastery — Assertion-Reason, Experimental Design & HOTS",
+      "difficulty": "Hard",
+      "recommended_time_minutes": 45,
+      "passing_score_percent": 80,
+      "questions": [
+        {
+          "question": "Assertion (A): Scientific knowledge can change over time. Reason (R): New tools and experiments sometimes provide better evidence that refines older ideas.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Science is self-correcting precisely because new evidence refines or replaces older models.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch01_qz_s05_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Assertion (A): Everyone uses the scientific method in daily life, even outside laboratories. Reason (R): Troubleshooting a faulty pen, flat tyre, or fused bulb uses observation, hypothesis, and testing.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Everyday problem-solving naturally follows the logical steps of scientific inquiry.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch01_qz_s05_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Assertion (A): If an experiment disproves a hypothesis, the experiment was a complete failure. Reason (R): A hypothesis must always be proven correct in science.",
+          "options": [
+            "Both A and R are true",
+            "A is true, but R is false",
+            "A is false, but R is true",
+            "Both A and R are false"
+          ],
+          "answer_index": 3,
+          "answer": "Both A and R are false",
+          "explanation": "Both are false: disproving a hypothesis is valuable because it eliminates a wrong explanation and guides the next test.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch01_qz_s05_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Assertion (A): Touching a child's forehead is more accurate than using a clinical thermometer. Reason (R): Human skin can measure exact temperatures to the nearest 0.1°C.",
+          "options": [
+            "Both A and R are true",
+            "A is true, but R is false",
+            "A is false, but R is true",
+            "Both A and R are false"
+          ],
+          "answer_index": 3,
+          "answer": "Both A and R are false",
+          "explanation": "Both are false: human touch is subjective and imprecise; thermometers provide objective measurements.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch01_qz_s05_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Assertion (A): In a fair experiment, only one variable should be changed at a time. Reason (R): Changing multiple variables at once makes it impossible to know which one caused the observed result.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Isolating one independent variable is the core rule of controlled experimental design.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch01_qz_s05_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Meera wants to find out if fertilizers help tomato plants grow taller. She plants Seed A in rich soil with fertilizer in sunlight, and Seed B in sandy soil without fertilizer in shade. Why can she NOT conclude that fertilizer works?",
+          "options": [
+            "Three factors (soil, fertilizer, and sunlight) were all different between the two plants",
+            "Tomato plants don't need sunlight",
+            "Seeds cannot grow in soil",
+            "She only used two letters A and B"
+          ],
+          "answer_index": 0,
+          "answer": "Three factors (soil, fertilizer, and sunlight) were all different between the two plants",
+          "explanation": "Confounding variables (soil and sunlight) make it impossible to isolate the effect of fertilizer.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch01_qz_s05_q06",
+          "question_number": 6
+        },
+        {
+          "question": "How should Meera redesign her tomato plant experiment to make it scientifically valid?",
+          "options": [
+            "Use identical seeds, identical soil, equal water, and equal sunlight for both pots, adding fertilizer to ONLY one pot",
+            "Use two different types of plants",
+            "Put both pots in complete darkness with no water",
+            "Add fertilizer to both pots"
+          ],
+          "answer_index": 0,
+          "answer": "Use identical seeds, identical soil, equal water, and equal sunlight for both pots, adding fertilizer to ONLY one pot",
+          "explanation": "Controlling all other variables leaves fertilizer as the sole difference.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch01_qz_s05_q07",
+          "question_number": 7
+        },
+        {
+          "question": "A scientist observes three swans in a local lake and notes all three are white. Which conclusion is scientifically MOST accurate?",
+          "options": [
+            "All three observed swans in this lake are white",
+            "Every swan in the entire world is white",
+            "Black swans cannot exist anywhere",
+            "All birds in the lake are white"
+          ],
+          "answer_index": 0,
+          "answer": "All three observed swans in this lake are white",
+          "explanation": "A rigorous conclusion does not overgeneralize beyond the sample observed (black swans do exist in Australia!).",
+          "topic_tag": "logical_reasoning",
+          "id": "g6_ch01_qz_s05_q08",
+          "question_number": 8
+        },
+        {
+          "question": "During a power outage, Kabir's battery-powered study lamp does not turn on. He swaps in batteries from a working wall clock, and the lamp STILL doesn't light up. Which hypothesis has he DISPROVED, and which should he test NEXT?",
+          "options": [
+            "Disproved: dead batteries; Next: faulty bulb or loose switch/wire",
+            "Disproved: faulty bulb; Next: check the wall clock",
+            "Disproved: power outage; Next: wait for sunrise",
+            "Disproved: electricity; Next: buy a new desk"
+          ],
+          "answer_index": 0,
+          "answer": "Disproved: dead batteries; Next: faulty bulb or loose switch/wire",
+          "explanation": "Using known working batteries rules out battery failure, shifting focus to the lamp's bulb or circuit.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s05_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Which scenario best demonstrates the difference between 'observation', 'hypothesis', and 'experiment' in exact sequence?",
+          "options": [
+            "1. Noticing milk turned sour; 2. Guessing warmth caused it; 3. Placing equal milk samples in a fridge and on a warm counter to compare",
+            "1. Guessing warmth caused it; 2. Buying milk; 3. Drinking it",
+            "1. Putting milk in a fridge; 2. Closing the door; 3. Going to sleep",
+            "1. Saying milk is tasty; 2. Heating water; 3. Making tea"
+          ],
+          "answer_index": 0,
+          "answer": "1. Noticing milk turned sour; 2. Guessing warmth caused it; 3. Placing equal milk samples in a fridge and on a warm counter to compare",
+          "explanation": "Each numbered item maps cleanly to Observation -> Hypothesis -> Controlled Experiment.",
+          "topic_tag": "scientific_method",
+          "id": "g6_ch01_qz_s05_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Four students test how fast an ice cube melts in four cups: metal, plastic, paper, and ceramic. To make the test fair, which set of conditions MUST be identical?",
+          "options": [
+            "Size/mass of ice cubes, starting temperature, and room location",
+            "Material of the cups",
+            "Time taken to melt",
+            "Color of the students' notebooks"
+          ],
+          "answer_index": 0,
+          "answer": "Size/mass of ice cubes, starting temperature, and room location",
+          "explanation": "Ice size, temperature, and environment must be constants; cup material is the independent variable; melting time is the dependent variable.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch01_qz_s05_q11",
+          "question_number": 11
+        },
+        {
+          "question": "In the ice-melting experiment above, what is the DEPENDENT variable (the result being measured)?",
+          "options": [
+            "The time taken for each ice cube to melt completely",
+            "The material of the cup",
+            "The size of the ice cube",
+            "The room temperature"
+          ],
+          "answer_index": 0,
+          "answer": "The time taken for each ice cube to melt completely",
+          "explanation": "Melting time depends on the cup material being tested.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch01_qz_s05_q12",
+          "question_number": 12
+        },
+        {
+          "question": "A student puts a dry glass upside down into a bucket of water and notices water does not fill the glass. They tilt the glass, bubbles escape, and water rushes in. What hidden property of nature did this simple observation reveal?",
+          "options": [
+            "Air takes up space even though it is invisible",
+            "Water is afraid of glass",
+            "Glass creates bubbles from nothing",
+            "Gravity stops working underwater"
+          ],
+          "answer_index": 0,
+          "answer": "Air takes up space even though it is invisible",
+          "explanation": "Trapped air occupied the space inside the inverted glass until tilting let it escape.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch01_qz_s05_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Why might two honest scientists looking at the same set of incomplete puzzle pieces propose two DIFFERENT hypotheses?",
+          "options": [
+            "Because limited evidence can sometimes fit more than one possible explanation until further tests rule one out",
+            "Because one scientist is lying",
+            "Because science has no logic",
+            "Because experiments never work"
+          ],
+          "answer_index": 0,
+          "answer": "Because limited evidence can sometimes fit more than one possible explanation until further tests rule one out",
+          "explanation": "Competing hypotheses are normal in science and are resolved by designing decisive experiments.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s05_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Which of the following is the BEST example of a 'decisive experiment' between two competing hypotheses?",
+          "options": [
+            "A test where Hypothesis A predicts one clear outcome and Hypothesis B predicts the opposite outcome",
+            "A test where both hypotheses predict the exact same result",
+            "Asking a crowd to vote on which hypothesis sounds nicer",
+            "Reading an old rumor"
+          ],
+          "answer_index": 0,
+          "answer": "A test where Hypothesis A predicts one clear outcome and Hypothesis B predicts the opposite outcome",
+          "explanation": "A crucial experiment produces results that clearly distinguish between competing explanations.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch01_qz_s05_q15",
+          "question_number": 15
+        },
+        {
+          "question": "An archaeologist finds seashells embedded in rocks high up on a mountain. Using scientific reasoning, which hypothesis is MOST plausible?",
+          "options": [
+            "That mountain rock was once under an ancient ocean millions of years ago",
+            "Birds carried millions of shells and glued them inside solid rock",
+            "Rocks naturally grow seashells when it rains",
+            "Seashells fell from the Moon"
+          ],
+          "answer_index": 0,
+          "answer": "That mountain rock was once under an ancient ocean millions of years ago",
+          "explanation": "Geological uplift explains marine fossils on mountains—an example of connecting Earth science puzzle pieces.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch01_qz_s05_q16",
+          "question_number": 16
+        },
+        {
+          "question": "A student claims: 'Heavy objects always sink in water, and light objects always float.' Which pair of counterexamples disproves BOTH halves of this claim?",
+          "options": [
+            "A heavy wooden log floats, and a tiny light pebble sinks",
+            "A heavy rock sinks, and a light feather floats",
+            "A steel pin sinks, and a steel nail sinks",
+            "A cork floats, and a leaf floats"
+          ],
+          "answer_index": 0,
+          "answer": "A heavy wooden log floats, and a tiny light pebble sinks",
+          "explanation": "A heavy floating log disproves 'heavy always sinks'; a light sinking pebble disproves 'light always floats'.",
+          "topic_tag": "logical_reasoning",
+          "id": "g6_ch01_qz_s05_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Why is 'correlation' (two things happening together) NOT always proof of 'causation' (one causing the other)?",
+          "options": [
+            "Example: Ice cream sales and sunburns both rise in summer, not because ice cream causes sunburns, but because hot weather causes both",
+            "Because nothing ever causes anything",
+            "Because ice cream is always cold",
+            "Because summer has no sun"
+          ],
+          "answer_index": 0,
+          "answer": "Example: Ice cream sales and sunburns both rise in summer, not because ice cream causes sunburns, but because hot weather causes both",
+          "explanation": "A hidden third factor (hot sunny weather) can drive two observations simultaneously.",
+          "topic_tag": "logical_reasoning",
+          "id": "g6_ch01_qz_s05_q18",
+          "question_number": 18
+        },
+        {
+          "question": "In an experiment measuring how far a toy car rolls down a ramp, Rohit releases the car gently, while his partner pushes it slightly on the next ramp. How does this affect their data?",
+          "options": [
+            "It introduces an uncontrolled error, making the comparison between ramps invalid",
+            "It makes the experiment more exciting and accurate",
+            "It cancels out gravity",
+            "It improves the measurement"
+          ],
+          "answer_index": 0,
+          "answer": "It introduces an uncontrolled error, making the comparison between ramps invalid",
+          "explanation": "Varying the release force ruins the fair test.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch01_qz_s05_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Which statement BEST captures why curiosity is compared to a spark rather than the entire fire?",
+          "options": [
+            "Curiosity starts the inquiry, but careful observation, testing, and logic are needed to build reliable knowledge",
+            "Curiosity is dangerous",
+            "Fire is the only topic in science",
+            "Curiosity ends after one second"
+          ],
+          "answer_index": 0,
+          "answer": "Curiosity starts the inquiry, but careful observation, testing, and logic are needed to build reliable knowledge",
+          "explanation": "Curiosity initiates science, while the scientific method sustains and verifies it.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s05_q20",
+          "question_number": 20
+        },
+        {
+          "question": "If you observe that a wet handkerchief dries in 20 minutes outside at noon, 45 minutes in the shade, and 90 minutes inside a closed cupboard, what TWO factors appear to speed up evaporation?",
+          "options": [
+            "Higher temperature (sunlight) and better airflow",
+            "Darkness and silence",
+            "Cupboard wood and color",
+            "Gravity and magnetism"
+          ],
+          "answer_index": 0,
+          "answer": "Higher temperature (sunlight) and better airflow",
+          "explanation": "Sunlight provides heat and open air provides airflow, both accelerating evaporation.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch01_qz_s05_q21",
+          "question_number": 21
+        },
+        {
+          "question": "A student wants to know if a magnet's strength works through paper, plastic, and glass. They place a paperclip on top of each sheet and move a magnet underneath. What must stay constant?",
+          "options": [
+            "The same magnet, the same paperclip, and the exact same thickness of each sheet",
+            "The material of the sheet",
+            "Whether the paperclip moves",
+            "The time of day"
+          ],
+          "answer_index": 0,
+          "answer": "The same magnet, the same paperclip, and the exact same thickness of each sheet",
+          "explanation": "If one sheet is much thicker than another, distance—not material—could cause the difference.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch01_qz_s05_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Why do scientists express measurements with BOTH a number and a unit (e.g., '25 cm' instead of just '25')?",
+          "options": [
+            "Without a unit, '25' is ambiguous—it could mean 25 mm, 25 cm, or 25 km",
+            "Units are only for decoration",
+            "Numbers are optional",
+            "Units make numbers bigger"
+          ],
+          "answer_index": 0,
+          "answer": "Without a unit, '25' is ambiguous—it could mean 25 mm, 25 cm, or 25 km",
+          "explanation": "A measurement is meaningless without specifying the unit of scale.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s05_q23",
+          "question_number": 23
+        },
+        {
+          "question": "A bicycle tyre feels softer on a freezing winter morning even though it has NO puncture. Which scientific question best investigates this?",
+          "options": [
+            "Does cold temperature cause the air inside a tyre to shrink or lose pressure?",
+            "Did someone steal the tyre?",
+            "Is rubber allergic to winter?",
+            "Do bicycles hate mornings?"
+          ],
+          "answer_index": 0,
+          "answer": "Does cold temperature cause the air inside a tyre to shrink or lose pressure?",
+          "explanation": "Linking temperature drop to air behavior inside the tyre frames a testable physics question.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch01_qz_s05_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Which of the following is a limitation of science?",
+          "options": [
+            "Science can tell us how a technology works, but humans must use ethics and values to decide how to use it wisely",
+            "Science cannot study water",
+            "Science cannot use measurements",
+            "Science only works on Earth"
+          ],
+          "answer_index": 0,
+          "answer": "Science can tell us how a technology works, but humans must use ethics and values to decide how to use it wisely",
+          "explanation": "Science explains how nature works; ethical judgment guides how society applies that knowledge.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s05_q25",
+          "question_number": 25
+        },
+        {
+          "question": "A student records the shadow length of a vertical stick every hour from 8 AM to 4 PM. At 12 noon, the shadow is shortest. What underlying phenomenon is being indirectly observed?",
+          "options": [
+            "The apparent movement of the Sun across the sky due to Earth's rotation",
+            "The stick shrinking at noon",
+            "Wind pushing the shadow",
+            "Clouds eating the shadow"
+          ],
+          "answer_index": 0,
+          "answer": "The apparent movement of the Sun across the sky due to Earth's rotation",
+          "explanation": "As Earth rotates, the Sun's angle changes, altering shadow length and direction.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch01_qz_s05_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Suppose an advertisement says: '9 out of 10 people loved our energy drink!' As a scientifically minded consumer, what is the BEST critical question to ask?",
+          "options": [
+            "How many people were tested in total, how were they chosen, and was it compared fairly against water?",
+            "What color is the bottle?",
+            "Is 9 bigger than 10?",
+            "Who designed the logo?"
+          ],
+          "answer_index": 0,
+          "answer": "How many people were tested in total, how were they chosen, and was it compared fairly against water?",
+          "explanation": "Checking sample size, bias, and controls is essential scientific literacy.",
+          "topic_tag": "scientific_attitude",
+          "id": "g6_ch01_qz_s05_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Why is repeating an experiment by a DIFFERENT scientist in a different lab even stronger proof than repeating it yourself?",
+          "options": [
+            "It confirms the result isn't due to your personal bias or a quirk of your specific equipment",
+            "Other scientists are always smarter",
+            "Your own lab is always wrong",
+            "It makes the experiment secret"
+          ],
+          "answer_index": 0,
+          "answer": "It confirms the result isn't due to your personal bias or a quirk of your specific equipment",
+          "explanation": "Independent replication is a cornerstone of reliable science.",
+          "topic_tag": "teamwork",
+          "id": "g6_ch01_qz_s05_q28",
+          "question_number": 28
+        },
+        {
+          "question": "A farmer notices crops grow poorly in one corner of a field. Using the scientific method, what is the most efficient first step?",
+          "options": [
+            "Observe that corner closely—check soil moisture, sunlight, drainage, and pests—before guessing a fix",
+            "Buy the most expensive chemical immediately",
+            "Abandon the entire farm",
+            "Blame the Moon"
+          ],
+          "answer_index": 0,
+          "answer": "Observe that corner closely—check soil moisture, sunlight, drainage, and pests—before guessing a fix",
+          "explanation": "Careful initial observation narrows down plausible hypotheses.",
+          "topic_tag": "everyday_method",
+          "id": "g6_ch01_qz_s05_q29",
+          "question_number": 29
+        },
+        {
+          "question": "In the jigsaw puzzle of science, why can a discovery in Biology (like studying lotus leaves) lead to an invention in Materials Science (like waterproof coatings)?",
+          "options": [
+            "Because natural structures obey physical and chemical principles that connect across disciplines",
+            "Because lotus leaves are made of plastic",
+            "Because biology and chemistry are unrelated",
+            "By pure magic"
+          ],
+          "answer_index": 0,
+          "answer": "Because natural structures obey physical and chemical principles that connect across disciplines",
+          "explanation": "Nature's designs bridge biology, physics, and chemistry.",
+          "topic_tag": "jigsaw_analogy",
+          "id": "g6_ch01_qz_s05_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which of the following statements is FALSIFIABLE (meaning an experiment could potentially prove it wrong, making it scientific)?",
+          "options": [
+            "Pure water always boils at 100°C at standard sea-level pressure",
+            "Invisible undetectable fairies live in my garden",
+            "Chocolate is objectively the best flavor in the universe",
+            "Lucky socks always bring good fortune"
+          ],
+          "answer_index": 0,
+          "answer": "Pure water always boils at 100°C at standard sea-level pressure",
+          "explanation": "Scientific statements must be testable and potentially disprovable by evidence.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s05_q31",
+          "question_number": 31
+        },
+        {
+          "question": "A student drops a flat sheet of paper and a crumpled ball of identical paper from the same height. The crumpled ball hits first. What is the BEST scientific explanation?",
+          "options": [
+            "Air resistance slows down the wide flat sheet much more than the compact ball",
+            "The crumpled ball became heavier when crumpled",
+            "Gravity only pulls round objects",
+            "Flat paper has no mass"
+          ],
+          "answer_index": 0,
+          "answer": "Air resistance slows down the wide flat sheet much more than the compact ball",
+          "explanation": "Both have the same mass, but shape changes air resistance dramatically.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch01_qz_s05_q32",
+          "question_number": 32
+        },
+        {
+          "question": "In the paper-drop experiment above, how could you prove that mass did NOT change when the paper was crumpled?",
+          "options": [
+            "Weigh the flat sheet and the crumpled ball on a sensitive balance to show both have the exact same mass",
+            "Drop them from a taller building",
+            "Paint the paper blue",
+            "Ask a friend to guess"
+          ],
+          "answer_index": 0,
+          "answer": "Weigh the flat sheet and the crumpled ball on a sensitive balance to show both have the exact same mass",
+          "explanation": "Direct measurement provides objective evidence.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch01_qz_s05_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which graph or record would best show how a plant's height changes over 14 days?",
+          "options": [
+            "A table or line graph plotting Day (1 to 14) against Height (in cm)",
+            "A single photo taken on Day 1",
+            "Writing 'it grew nicely' once",
+            "Listing the plant's name 14 times"
+          ],
+          "answer_index": 0,
+          "answer": "A table or line graph plotting Day (1 to 14) against Height (in cm)",
+          "explanation": "Tracking measurements over time reveals growth rates and patterns clearly.",
+          "topic_tag": "experimentation",
+          "id": "g6_ch01_qz_s05_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Two identical glasses of hot tea are placed on a table. One is stirred continuously with a metal spoon, and the other is left unstirred. The stirred tea cools faster. What question does this answer?",
+          "options": [
+            "Does stirring increase the rate at which hot liquid loses heat to the surroundings?",
+            "Does tea change color when stirred?",
+            "Is metal heavier than tea?",
+            "Does sugar make tea hot?"
+          ],
+          "answer_index": 0,
+          "answer": "Does stirring increase the rate at which hot liquid loses heat to the surroundings?",
+          "explanation": "Stirring brings hot liquid to the surface faster, speeding up cooling and evaporation.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch01_qz_s05_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Why is it important to state the CONDITIONS under which a scientific conclusion holds true?",
+          "options": [
+            "Because changing conditions (like altitude or temperature) can change the outcome",
+            "To make sentences longer",
+            "Because conditions never matter",
+            "To confuse readers"
+          ],
+          "answer_index": 0,
+          "answer": "Because changing conditions (like altitude or temperature) can change the outcome",
+          "explanation": "For example, water boils at 100°C at sea level, but at a lower temperature on high mountains.",
+          "topic_tag": "conclusion",
+          "id": "g6_ch01_qz_s05_q36",
+          "question_number": 36
+        },
+        {
+          "question": "A student mixes iron filings, sand, and salt together. Which sequence of separation steps shows logical scientific planning?",
+          "options": [
+            "1. Magnet to remove iron; 2. Add water to dissolve salt; 3. Filter out sand; 4. Evaporate water to recover salt",
+            "1. Handpick each grain of salt; 2. Boil the magnet",
+            "1. Throw the mixture away; 2. Buy new salt",
+            "1. Freeze the sand; 2. Winnow the iron"
+          ],
+          "answer_index": 0,
+          "answer": "1. Magnet to remove iron; 2. Add water to dissolve salt; 3. Filter out sand; 4. Evaporate water to recover salt",
+          "explanation": "Combining properties (magnetism, solubility, particle size, evaporation) solves multi-step mixtures.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch01_qz_s05_q37",
+          "question_number": 37
+        },
+        {
+          "question": "What does the phrase 'Science is a process, not just a product' mean?",
+          "options": [
+            "Science is the ongoing method of questioning and verifying, not merely the facts printed in a book",
+            "Science produces nothing useful",
+            "Textbooks should be empty",
+            "Processes never end in answers"
+          ],
+          "answer_index": 0,
+          "answer": "Science is the ongoing method of questioning and verifying, not merely the facts printed in a book",
+          "explanation": "Understanding how knowledge is built is just as important as the facts themselves.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s05_q38",
+          "question_number": 38
+        },
+        {
+          "question": "If you place a cold steel spoon over a steaming kettle, tiny water droplets appear on the spoon. Which TWO processes from Grade 6 science are you witnessing in sequence?",
+          "options": [
+            "Evaporation (water turning to steam) followed by condensation (steam cooling back to liquid droplets)",
+            "Freezing followed by melting",
+            "Magnetism followed by filtration",
+            "Sieving followed by winnowing"
+          ],
+          "answer_index": 0,
+          "answer": "Evaporation (water turning to steam) followed by condensation (steam cooling back to liquid droplets)",
+          "explanation": "Heat evaporates water into vapour, and the cooler spoon condenses it back into liquid.",
+          "topic_tag": "jigsaw_analogy",
+          "id": "g6_ch01_qz_s05_q39",
+          "question_number": 39
+        },
+        {
+          "question": "A student notices that dark-colored clothes feel warmer in direct sunlight than white clothes. Which hypothesis best explains this?",
+          "options": [
+            "Dark colors absorb more sunlight energy, while white reflects more sunlight",
+            "White clothes are made of ice",
+            "Dark clothes are always thicker",
+            "Sunlight avoids white objects"
+          ],
+          "answer_index": 0,
+          "answer": "Dark colors absorb more sunlight energy, while white reflects more sunlight",
+          "explanation": "Light absorption vs. reflection explains the temperature difference.",
+          "topic_tag": "hypothesis",
+          "id": "g6_ch01_qz_s05_q40",
+          "question_number": 40
+        },
+        {
+          "question": "How could you design a fair experiment to test the dark vs. white clothes hypothesis?",
+          "options": [
+            "Wrap two identical thermometers in equal-sized pieces of black and white cotton cloth, place both in the same sunlight for 15 minutes, and compare temperatures",
+            "Wear a black wool coat in winter and a white cotton shirt in summer",
+            "Put black cloth in the sun and white cloth in the fridge",
+            "Touch one cloth and guess"
+          ],
+          "answer_index": 0,
+          "answer": "Wrap two identical thermometers in equal-sized pieces of black and white cotton cloth, place both in the same sunlight for 15 minutes, and compare temperatures",
+          "explanation": "Matching material, size, sunlight exposure, and measuring objectively with thermometers ensures fairness.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch01_qz_s05_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Why is curiosity especially valuable when facing global challenges like climate change or water scarcity?",
+          "options": [
+            "Curiosity drives scientists and citizens to ask tough questions and invent sustainable solutions",
+            "Curiosity makes problems disappear automatically",
+            "Curiosity only helps in outer space",
+            "Global problems don't involve science"
+          ],
+          "answer_index": 0,
+          "answer": "Curiosity drives scientists and citizens to ask tough questions and invent sustainable solutions",
+          "explanation": "Scientific inquiry is essential for understanding and solving real-world environmental challenges.",
+          "topic_tag": "earth_and_life",
+          "id": "g6_ch01_qz_s05_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which of the following best describes a scientific 'error' vs. a 'mistake'?",
+          "options": [
+            "A small unavoidable limit in instrument precision is measurement error, whereas misreading a scale or spilling a sample is an avoidable mistake",
+            "Both mean the experiment is worthless",
+            "Scientists never have measurement limits",
+            "Mistakes should be hidden"
+          ],
+          "answer_index": 0,
+          "answer": "A small unavoidable limit in instrument precision is measurement error, whereas misreading a scale or spilling a sample is an avoidable mistake",
+          "explanation": "Distinguishing instrument precision limits from procedural mistakes improves experimental rigor.",
+          "topic_tag": "measurement",
+          "id": "g6_ch01_qz_s05_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Suppose you see a bright, steady light moving smoothly across the night sky without blinking and without sound. Which hypothesis is MOST scientific?",
+          "options": [
+            "It could be an artificial satellite (like the ISS) reflecting sunlight high above Earth",
+            "It is definitely an alien spaceship",
+            "A star fell off the sky",
+            "Someone threw a flashlight"
+          ],
+          "answer_index": 0,
+          "answer": "It could be an artificial satellite (like the ISS) reflecting sunlight high above Earth",
+          "explanation": "Satellites move steadily and reflect sunlight; this hypothesis can be checked against satellite tracking data.",
+          "topic_tag": "beyond_earth",
+          "id": "g6_ch01_qz_s05_q44",
+          "question_number": 44
+        },
+        {
+          "question": "A student reads two different science websites that disagree about a fact. What is the best scientific way to verify which is accurate?",
+          "options": [
+            "Check primary, reputable scientific sources (like NCERT, NASA, ISRO, or peer-reviewed studies) and look for experimental evidence",
+            "Pick whichever website has cooler colors",
+            "Pick the shorter paragraph",
+            "Flip a coin"
+          ],
+          "answer_index": 0,
+          "answer": "Check primary, reputable scientific sources (like NCERT, NASA, ISRO, or peer-reviewed studies) and look for experimental evidence",
+          "explanation": "Evaluating source credibility and evidence is core to scientific literacy.",
+          "topic_tag": "scientific_attitude",
+          "id": "g6_ch01_qz_s05_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Why does a scientist say 'the evidence supports this hypothesis' rather than 'this is 100% proven forever'?",
+          "options": [
+            "Because future observations with better tools could reveal new details or exceptions",
+            "Because scientists are never sure of anything",
+            "Because evidence is weak",
+            "Because experiments don't work"
+          ],
+          "answer_index": 0,
+          "answer": "Because future observations with better tools could reveal new details or exceptions",
+          "explanation": "Scientific humility keeps the door open for deeper discoveries.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s05_q46",
+          "question_number": 46
+        },
+        {
+          "question": "In a class activity, five groups measure the boiling point of water and get 99°C, 100°C, 99.5°C, 100°C, and 72°C. What should the class do about the 72°C reading?",
+          "options": [
+            "Investigate why that group got an outlier (e.g., faulty thermometer or water wasn't boiling yet) before averaging",
+            "Assume water boils at 72°C",
+            "Delete all the other four readings",
+            "Never use thermometers again"
+          ],
+          "answer_index": 0,
+          "answer": "Investigate why that group got an outlier (e.g., faulty thermometer or water wasn't boiling yet) before averaging",
+          "explanation": "Checking anomalies/outliers prevents faulty readings from distorting conclusions.",
+          "topic_tag": "experimentation",
+          "id": "g6_ch01_qz_s05_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which statement best connects observation, curiosity, and invention?",
+          "options": [
+            "Curiosity makes us question an observation, science explains how it works, and invention applies that understanding to solve a problem",
+            "Invention happens without any observation",
+            "Curiosity stops invention",
+            "Observation replaces science"
+          ],
+          "answer_index": 0,
+          "answer": "Curiosity makes us question an observation, science explains how it works, and invention applies that understanding to solve a problem",
+          "explanation": "This pipeline drives human technological and scientific advancement.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s05_q48",
+          "question_number": 48
+        },
+        {
+          "question": "A student asks: 'If Earth is spinning so fast, why don't we feel it?' What makes this an extraordinary Grade 6 scientific question?",
+          "options": [
+            "It challenges everyday intuition and leads to deeper inquiry into motion, gravity, and frames of reference",
+            "It has no answer",
+            "It is about personal opinion",
+            "It can be answered by guessing"
+          ],
+          "answer_index": 0,
+          "answer": "It challenges everyday intuition and leads to deeper inquiry into motion, gravity, and frames of reference",
+          "explanation": "Questioning things we take for granted is how great breakthroughs begin.",
+          "topic_tag": "curiosity",
+          "id": "g6_ch01_qz_s05_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Reflecting on all of Chapter 1, what transforms an ordinary daily moment—like watching rain fall or bread rise—into science?",
+          "options": [
+            "Pausing with curiosity to observe carefully, ask 'Why/How?', and seek evidence-based answers",
+            "Wearing a white coat while looking at it",
+            "Ignoring it until exam day",
+            "Memorizing its spelling"
+          ],
+          "answer_index": 0,
+          "answer": "Pausing with curiosity to observe carefully, ask 'Why/How?', and seek evidence-based answers",
+          "explanation": "Science is fundamentally a mindset of active curiosity and evidence-based inquiry.",
+          "topic_tag": "nature_of_science",
+          "id": "g6_ch01_qz_s05_q50",
+          "question_number": 50
+        }
+      ]
+    }
+  ]
+}
