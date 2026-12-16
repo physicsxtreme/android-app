@@ -1,0 +1,3816 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 2,
+    "chapter_title": "Diversity in the Living World",
+    "section": "interactive_quizzes",
+    "file_code": "C-6-2-IQ",
+    "total_sets": 5,
+    "questions_per_set": 50,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "quizzes": [
+    {
+      "set_number": 1,
+      "level": 1,
+      "title": "Level 1: Foundational — Biodiversity, Plant Types & Basic Features",
+      "difficulty": "Beginner",
+      "recommended_time_minutes": 25,
+      "passing_score_percent": 60,
+      "questions": [
+        {
+          "question": "What is the variety of plants and animals found in a particular region called?",
+          "options": [
+            "Biodiversity",
+            "Temperature",
+            "Magnetism",
+            "Evaporation"
+          ],
+          "answer_index": 0,
+          "answer": "Biodiversity",
+          "explanation": "Biodiversity refers to the variety of all living organisms in a given region.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s01_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Which of the following is a living organism?",
+          "options": [
+            "Mango tree",
+            "Granite rock",
+            "Plastic chair",
+            "Glass bottle"
+          ],
+          "answer_index": 0,
+          "answer": "Mango tree",
+          "explanation": "A mango tree grows, makes food, and reproduces.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s01_q02",
+          "question_number": 2
+        },
+        {
+          "question": "What is the process of grouping living organisms based on similarities and differences called?",
+          "options": [
+            "Classification",
+            "Condensation",
+            "Filtration",
+            "Measurement"
+          ],
+          "answer_index": 0,
+          "answer": "Classification",
+          "explanation": "Classification organizes living beings into groups for easier study.",
+          "topic_tag": "classification",
+          "id": "g6_ch02_qz_s01_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Small plants with soft, green, tender stems are called:",
+          "options": [
+            "Herbs",
+            "Shrubs",
+            "Trees",
+            "Creepers"
+          ],
+          "answer_index": 0,
+          "answer": "Herbs",
+          "explanation": "Herbs are short plants with soft, flexible green stems.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Which of the following is an example of a herb?",
+          "options": [
+            "Coriander",
+            "Mango",
+            "Rose",
+            "Banyan"
+          ],
+          "answer_index": 0,
+          "answer": "Coriander",
+          "explanation": "Coriander, mint, and tomato are herbs.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Medium-sized bushy plants with hard, thin, woody stems branching near the ground are called:",
+          "options": [
+            "Shrubs",
+            "Herbs",
+            "Trees",
+            "Climbers"
+          ],
+          "answer_index": 0,
+          "answer": "Shrubs",
+          "explanation": "Shrubs have hard woody stems that branch close to the base.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Which of the following is an example of a shrub?",
+          "options": [
+            "Rose",
+            "Neem",
+            "Pumpkin",
+            "Mint"
+          ],
+          "answer_index": 0,
+          "answer": "Rose",
+          "explanation": "Rose and hibiscus are classic examples of shrubs.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Tall plants with a thick, hard, woody main stem called a trunk are called:",
+          "options": [
+            "Trees",
+            "Herbs",
+            "Shrubs",
+            "Creepers"
+          ],
+          "answer_index": 0,
+          "answer": "Trees",
+          "explanation": "Trees have a thick woody trunk with branches high above the ground.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Which of the following is a tree?",
+          "options": [
+            "Banyan",
+            "Tomato",
+            "Hibiscus",
+            "Watermelon"
+          ],
+          "answer_index": 0,
+          "answer": "Banyan",
+          "explanation": "Banyan is a large tree with a thick woody trunk.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q09",
+          "question_number": 9
+        },
+        {
+          "question": "What is the thick, hard, woody main stem of a tree called?",
+          "options": [
+            "Trunk",
+            "Midrib",
+            "Cotyledon",
+            "Spine"
+          ],
+          "answer_index": 0,
+          "answer": "Trunk",
+          "explanation": "A trunk supports the tall structure and branches of a tree.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Plants with weak stems that climb upward with the help of a support are called:",
+          "options": [
+            "Climbers",
+            "Creepers",
+            "Trees",
+            "Shrubs"
+          ],
+          "answer_index": 0,
+          "answer": "Climbers",
+          "explanation": "Climbers like money plant and pea use external support to grow upward.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Which of the following is a climber?",
+          "options": [
+            "Money plant",
+            "Pumpkin",
+            "Neem",
+            "Rose"
+          ],
+          "answer_index": 0,
+          "answer": "Money plant",
+          "explanation": "Money plant climbs up walls or sticks using support.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Plants with weak stems that spread horizontally along the ground are called:",
+          "options": [
+            "Creepers",
+            "Climbers",
+            "Trees",
+            "Shrubs"
+          ],
+          "answer_index": 0,
+          "answer": "Creepers",
+          "explanation": "Creepers like pumpkin and watermelon spread along the ground.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which of the following is a creeper?",
+          "options": [
+            "Watermelon",
+            "Pea",
+            "Tulsi",
+            "Mango"
+          ],
+          "answer_index": 0,
+          "answer": "Watermelon",
+          "explanation": "Watermelon spreads along the ground due to its weak stem and heavy fruit.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Which plant part usually grows underground and absorbs water from the soil?",
+          "options": [
+            "Root",
+            "Leaf",
+            "Flower",
+            "Fruit"
+          ],
+          "answer_index": 0,
+          "answer": "Root",
+          "explanation": "Roots anchor the plant and absorb water and minerals.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s01_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Which plant part usually makes food using sunlight?",
+          "options": [
+            "Leaf",
+            "Root",
+            "Bark",
+            "Seed coat"
+          ],
+          "answer_index": 0,
+          "answer": "Leaf",
+          "explanation": "Green leaves perform photosynthesis using sunlight.",
+          "topic_tag": "leaves",
+          "id": "g6_ch02_qz_s01_q16",
+          "question_number": 16
+        },
+        {
+          "question": "What is the pattern of thin lines (veins) on a leaf called?",
+          "options": [
+            "Venation",
+            "Habitat",
+            "Adaptation",
+            "Motion"
+          ],
+          "answer_index": 0,
+          "answer": "Venation",
+          "explanation": "Venation describes how veins are arranged on a leaf blade.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s01_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Which animal flies in the air using wings?",
+          "options": [
+            "Pigeon",
+            "Fish",
+            "Goat",
+            "Snake"
+          ],
+          "answer_index": 0,
+          "answer": "Pigeon",
+          "explanation": "Birds like pigeons use wings for flight.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s01_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Which animal swims in water using fins?",
+          "options": [
+            "Fish",
+            "Crow",
+            "Ant",
+            "Deer"
+          ],
+          "answer_index": 0,
+          "answer": "Fish",
+          "explanation": "Fish use fins and a streamlined body to swim.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s01_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Which animal moves by slithering on the ground without legs?",
+          "options": [
+            "Snake",
+            "Dog",
+            "Sparrow",
+            "Frog"
+          ],
+          "answer_index": 0,
+          "answer": "Snake",
+          "explanation": "Snakes lack legs and move by slithering.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s01_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which animal can live both on land and in water?",
+          "options": [
+            "Frog",
+            "Camel",
+            "Shark",
+            "Eagle"
+          ],
+          "answer_index": 0,
+          "answer": "Frog",
+          "explanation": "Frogs are amphibians that live in both terrestrial and aquatic habitats.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s01_q21",
+          "question_number": 21
+        },
+        {
+          "question": "What is the natural place where a plant or animal lives called?",
+          "options": [
+            "Habitat",
+            "Venation",
+            "Trunk",
+            "Cotyledon"
+          ],
+          "answer_index": 0,
+          "answer": "Habitat",
+          "explanation": "A habitat provides food, water, air, and shelter to an organism.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s01_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Which of the following is a land (terrestrial) habitat?",
+          "options": [
+            "Forest",
+            "Ocean",
+            "Pond",
+            "River"
+          ],
+          "answer_index": 0,
+          "answer": "Forest",
+          "explanation": "Forests, deserts, and mountains are terrestrial habitats.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s01_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Which of the following is a water (aquatic) habitat?",
+          "options": [
+            "Pond",
+            "Desert",
+            "Mountain",
+            "Grassland"
+          ],
+          "answer_index": 0,
+          "answer": "Pond",
+          "explanation": "Ponds, lakes, rivers, and oceans are aquatic habitats.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s01_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Which plant is commonly found in a hot desert?",
+          "options": [
+            "Cactus",
+            "Lotus",
+            "Deodar",
+            "Mango"
+          ],
+          "answer_index": 0,
+          "answer": "Cactus",
+          "explanation": "Cactus is specially adapted to survive in dry deserts.",
+          "topic_tag": "adaptations",
+          "id": "g6_ch02_qz_s01_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Which animal is famously known as the 'ship of the desert'?",
+          "options": [
+            "Camel",
+            "Fish",
+            "Frog",
+            "Penguin"
+          ],
+          "answer_index": 0,
+          "answer": "Camel",
+          "explanation": "Camels are well adapted to travel across sandy deserts.",
+          "topic_tag": "adaptations",
+          "id": "g6_ch02_qz_s01_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Which tree is commonly found in snowy mountain regions?",
+          "options": [
+            "Deodar",
+            "Cactus",
+            "Coconut",
+            "Lotus"
+          ],
+          "answer_index": 0,
+          "answer": "Deodar",
+          "explanation": "Deodar trees grow in cold mountain habitats.",
+          "topic_tag": "adaptations",
+          "id": "g6_ch02_qz_s01_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Which aquatic plant has broad leaves that float on pond water?",
+          "options": [
+            "Lotus",
+            "Cactus",
+            "Neem",
+            "Rose"
+          ],
+          "answer_index": 0,
+          "answer": "Lotus",
+          "explanation": "Lotus is an aquatic plant found in ponds and lakes.",
+          "topic_tag": "adaptations",
+          "id": "g6_ch02_qz_s01_q28",
+          "question_number": 28
+        },
+        {
+          "question": "How do plants help animals breathe?",
+          "options": [
+            "By releasing oxygen",
+            "By releasing smoke",
+            "By absorbing all air",
+            "By making rocks"
+          ],
+          "answer_index": 0,
+          "answer": "By releasing oxygen",
+          "explanation": "Plants release oxygen during photosynthesis.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s01_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which insect helps flowers in pollination?",
+          "options": [
+            "Honeybee",
+            "Earthworm",
+            "Fish",
+            "Snake"
+          ],
+          "answer_index": 0,
+          "answer": "Honeybee",
+          "explanation": "Honeybees and butterflies transfer pollen between flowers.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s01_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which of the following is a herb used in cooking?",
+          "options": [
+            "Mint",
+            "Banyan",
+            "Hibiscus",
+            "Deodar"
+          ],
+          "answer_index": 0,
+          "answer": "Mint",
+          "explanation": "Mint has a soft, green, tender stem.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Where do branches grow on a shrub?",
+          "options": [
+            "Close to the ground",
+            "Only at the very top of a 20-metre trunk",
+            "Underground",
+            "On flowers"
+          ],
+          "answer_index": 0,
+          "answer": "Close to the ground",
+          "explanation": "Shrubs branch near the base, giving them a bushy look.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which of these is a tall tree that provides shade?",
+          "options": [
+            "Neem",
+            "Tomato",
+            "Coriander",
+            "Pumpkin"
+          ],
+          "answer_index": 0,
+          "answer": "Neem",
+          "explanation": "Neem is a tall tree with a thick woody trunk.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of these animals walks on four legs?",
+          "options": [
+            "Goat",
+            "Pigeon",
+            "Fish",
+            "Snake"
+          ],
+          "answer_index": 0,
+          "answer": "Goat",
+          "explanation": "Goats are four-legged terrestrial mammals.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s01_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Which of these animals has six legs?",
+          "options": [
+            "Ant",
+            "Dog",
+            "Frog",
+            "Crow"
+          ],
+          "answer_index": 0,
+          "answer": "Ant",
+          "explanation": "Insects like ants have six legs.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s01_q35",
+          "question_number": 35
+        },
+        {
+          "question": "What do we call special features that help an organism survive in its habitat?",
+          "options": [
+            "Adaptations",
+            "Observations",
+            "Venations",
+            "Classifications"
+          ],
+          "answer_index": 0,
+          "answer": "Adaptations",
+          "explanation": "Adaptations enable organisms to thrive in specific environments.",
+          "topic_tag": "adaptations",
+          "id": "g6_ch02_qz_s01_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which organ helps a fish breathe underwater?",
+          "options": [
+            "Gills",
+            "Wings",
+            "Hooves",
+            "Spines"
+          ],
+          "answer_index": 0,
+          "answer": "Gills",
+          "explanation": "Gills absorb oxygen dissolved in water.",
+          "topic_tag": "adaptations",
+          "id": "g6_ch02_qz_s01_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which body part helps a frog swim in water?",
+          "options": [
+            "Webbed feet",
+            "Wings",
+            "Horns",
+            "Scales"
+          ],
+          "answer_index": 0,
+          "answer": "Webbed feet",
+          "explanation": "Webbed feet act like paddles for swimming.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s01_q38",
+          "question_number": 38
+        },
+        {
+          "question": "What are the sharp, needle-like structures on a cactus stem?",
+          "options": [
+            "Spines",
+            "Fins",
+            "Cotyledons",
+            "Roots"
+          ],
+          "answer_index": 0,
+          "answer": "Spines",
+          "explanation": "Cactus leaves are modified into spines.",
+          "topic_tag": "adaptations",
+          "id": "g6_ch02_qz_s01_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Which of the following is a natural home for whales and sharks?",
+          "options": [
+            "Ocean",
+            "Desert",
+            "Forest",
+            "Mountain"
+          ],
+          "answer_index": 0,
+          "answer": "Ocean",
+          "explanation": "Whales and sharks live in marine (ocean) habitats.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s01_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of these is a living thing you can find in a park?",
+          "options": [
+            "Butterfly",
+            "Bench",
+            "Lamp post",
+            "Footpath"
+          ],
+          "answer_index": 0,
+          "answer": "Butterfly",
+          "explanation": "Butterflies are living insects.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s01_q41",
+          "question_number": 41
+        },
+        {
+          "question": "What should we avoid doing during a nature walk?",
+          "options": [
+            "Plucking flowers and disturbing animal nests",
+            "Observing leaf shapes",
+            "Listening to bird calls",
+            "Taking notes"
+          ],
+          "answer_index": 0,
+          "answer": "Plucking flowers and disturbing animal nests",
+          "explanation": "We should observe nature without harming it.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s01_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which of these is a climber that produces pods we eat?",
+          "options": [
+            "Pea plant",
+            "Watermelon",
+            "Mango tree",
+            "Cactus"
+          ],
+          "answer_index": 0,
+          "answer": "Pea plant",
+          "explanation": "Pea plants have weak stems and climb using support.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which of these is a shrub with colorful flowers?",
+          "options": [
+            "Hibiscus",
+            "Grass",
+            "Wheat",
+            "Coconut"
+          ],
+          "answer_index": 0,
+          "answer": "Hibiscus",
+          "explanation": "Hibiscus is a medium-sized woody shrub.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s01_q44",
+          "question_number": 44
+        },
+        {
+          "question": "What do birds use to walk or perch on tree branches?",
+          "options": [
+            "Two legs",
+            "Fins",
+            "Wings",
+            "Gills"
+          ],
+          "answer_index": 0,
+          "answer": "Two legs",
+          "explanation": "Birds fly with wings and walk/perch with two legs.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s01_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of these is an example of a grassland animal?",
+          "options": [
+            "Deer",
+            "Octopus",
+            "Shark",
+            "Whale"
+          ],
+          "answer_index": 0,
+          "answer": "Deer",
+          "explanation": "Deer live in terrestrial grassland and forest habitats.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s01_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Which part of a plant holds it firmly in the soil?",
+          "options": [
+            "Roots",
+            "Petals",
+            "Fruits",
+            "Seeds"
+          ],
+          "answer_index": 0,
+          "answer": "Roots",
+          "explanation": "Roots anchor the plant in the ground.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s01_q47",
+          "question_number": 47
+        },
+        {
+          "question": "What happens when a forest is cut down?",
+          "options": [
+            "Many plants and animals lose their habitat",
+            "More tigers appear",
+            "More rain falls immediately",
+            "Oceans dry up"
+          ],
+          "answer_index": 0,
+          "answer": "Many plants and animals lose their habitat",
+          "explanation": "Deforestation destroys natural habitats.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s01_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Which of the following is a famous Indian project to save tigers?",
+          "options": [
+            "Project Tiger",
+            "Project Cactus",
+            "Project Pebble",
+            "Project Cloud"
+          ],
+          "answer_index": 0,
+          "answer": "Project Tiger",
+          "explanation": "Project Tiger was launched in 1973 to protect tigers.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s01_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Why is Earth's living world called 'diverse'?",
+          "options": [
+            "Because it has a huge variety of plants and animals with different features",
+            "Because all plants look the same",
+            "Because only humans live on Earth",
+            "Because there are no habitats"
+          ],
+          "answer_index": 0,
+          "answer": "Because it has a huge variety of plants and animals with different features",
+          "explanation": "Earth hosts millions of varied species across many habitats.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s01_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "level": 2,
+      "title": "Level 2: Developing — Leaf Venation, Root Systems & Animal Movement",
+      "difficulty": "Easy-Medium",
+      "recommended_time_minutes": 30,
+      "passing_score_percent": 65,
+      "questions": [
+        {
+          "question": "In reticulate venation, how are the veins arranged on a leaf?",
+          "options": [
+            "In a net-like pattern on both sides of the midrib",
+            "Parallel to each other along the leaf",
+            "In perfect circles only",
+            "Only at the tip of the leaf"
+          ],
+          "answer_index": 0,
+          "answer": "In a net-like pattern on both sides of the midrib",
+          "explanation": "Reticulate means net-like.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q01",
+          "question_number": 1
+        },
+        {
+          "question": "In parallel venation, how are the veins arranged on a leaf?",
+          "options": [
+            "Parallel to one another along the leaf",
+            "In a tangled net-like web",
+            "In spirals",
+            "Randomly disconnected"
+          ],
+          "answer_index": 0,
+          "answer": "Parallel to one another along the leaf",
+          "explanation": "Parallel veins run side-by-side.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Which of the following leaves shows RETICULATE venation?",
+          "options": [
+            "Peepal",
+            "Grass",
+            "Wheat",
+            "Maize"
+          ],
+          "answer_index": 0,
+          "answer": "Peepal",
+          "explanation": "Peepal, mango, and hibiscus have net-like reticulate venation.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Which of the following leaves shows PARALLEL venation?",
+          "options": [
+            "Banana",
+            "Hibiscus",
+            "Rose",
+            "Mango"
+          ],
+          "answer_index": 0,
+          "answer": "Banana",
+          "explanation": "Banana, grass, and wheat show parallel venation.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q04",
+          "question_number": 4
+        },
+        {
+          "question": "What is the thick central vein running through the middle of a leaf called?",
+          "options": [
+            "Midrib",
+            "Trunk",
+            "Taproot",
+            "Cotyledon"
+          ],
+          "answer_index": 0,
+          "answer": "Midrib",
+          "explanation": "The midrib is the main central vein supporting the leaf.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Which pair of plants BOTH have reticulate venation?",
+          "options": [
+            "Hibiscus and rose",
+            "Grass and banana",
+            "Wheat and maize",
+            "Sugarcane and rice"
+          ],
+          "answer_index": 0,
+          "answer": "Hibiscus and rose",
+          "explanation": "Hibiscus and rose are dicots with reticulate venation.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Which pair of plants BOTH have parallel venation?",
+          "options": [
+            "Maize and sugarcane",
+            "Peepal and mango",
+            "Mustard and chickpea",
+            "Rose and tulsi"
+          ],
+          "answer_index": 0,
+          "answer": "Maize and sugarcane",
+          "explanation": "Maize and sugarcane are monocots with parallel venation.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Why does a banana leaf tear easily in straight strips?",
+          "options": [
+            "Because its veins run parallel to each other",
+            "Because it has reticulate venation",
+            "Because it has no veins",
+            "Because it is dry"
+          ],
+          "answer_index": 0,
+          "answer": "Because its veins run parallel to each other",
+          "explanation": "Parallel veins allow straight tearing along the vein lines.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q08",
+          "question_number": 8
+        },
+        {
+          "question": "What is a taproot system?",
+          "options": [
+            "One main thick primary root with smaller side roots branching from it",
+            "A bunch of thin, similar-sized roots from the stem base",
+            "Roots growing only on leaves",
+            "A stem that creeps on the ground"
+          ],
+          "answer_index": 0,
+          "answer": "One main thick primary root with smaller side roots branching from it",
+          "explanation": "Taproots have a dominant central root.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s02_q09",
+          "question_number": 9
+        },
+        {
+          "question": "What is a fibrous root system?",
+          "options": [
+            "A cluster of thin, similar-sized roots arising from the base of the stem",
+            "One single thick root going straight down",
+            "A woody trunk",
+            "A net-like leaf"
+          ],
+          "answer_index": 0,
+          "answer": "A cluster of thin, similar-sized roots arising from the base of the stem",
+          "explanation": "Fibrous roots lack a single main primary root.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s02_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Which of the following plants has a TAPROOT?",
+          "options": [
+            "Mustard",
+            "Grass",
+            "Wheat",
+            "Onion"
+          ],
+          "answer_index": 0,
+          "answer": "Mustard",
+          "explanation": "Mustard, hibiscus, and chickpea have taproots.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s02_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Which of the following plants has FIBROUS roots?",
+          "options": [
+            "Wheat",
+            "Carrot",
+            "Mango",
+            "Mustard"
+          ],
+          "answer_index": 0,
+          "answer": "Wheat",
+          "explanation": "Wheat, rice, maize, and grass have fibrous roots.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s02_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Which edible vegetable is a swollen taproot?",
+          "options": [
+            "Carrot",
+            "Onion",
+            "Cabbage",
+            "Spinach"
+          ],
+          "answer_index": 0,
+          "answer": "Carrot",
+          "explanation": "Carrots and radishes are food-storing taproots.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s02_q13",
+          "question_number": 13
+        },
+        {
+          "question": "What are the smaller roots branching off from a main taproot called?",
+          "options": [
+            "Lateral roots",
+            "Fibrous stems",
+            "Midribs",
+            "Cotyledons"
+          ],
+          "answer_index": 0,
+          "answer": "Lateral roots",
+          "explanation": "Lateral (side) roots branch off the primary taproot.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s02_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Why is grass effective at preventing topsoil erosion?",
+          "options": [
+            "Its dense fibrous roots bind the surface soil tightly",
+            "Its single taproot pushes soil away",
+            "It has no roots",
+            "It grows only on rocks"
+          ],
+          "answer_index": 0,
+          "answer": "Its dense fibrous roots bind the surface soil tightly",
+          "explanation": "Fibrous roots form a tight mat holding topsoil together.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s02_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Which pair of plants BOTH have taproots?",
+          "options": [
+            "Mustard and chickpea",
+            "Grass and wheat",
+            "Maize and onion",
+            "Rice and sugarcane"
+          ],
+          "answer_index": 0,
+          "answer": "Mustard and chickpea",
+          "explanation": "Mustard and chickpea are dicots with taproots.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s02_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Which pair of plants BOTH have fibrous roots?",
+          "options": [
+            "Grass and maize",
+            "Hibiscus and mango",
+            "Carrot and radish",
+            "Pea and rose"
+          ],
+          "answer_index": 0,
+          "answer": "Grass and maize",
+          "explanation": "Grass and maize are monocots with fibrous roots.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s02_q17",
+          "question_number": 17
+        },
+        {
+          "question": "How does a tree differ from a shrub in terms of branching?",
+          "options": [
+            "A tree's branches arise higher up on a thick trunk; a shrub's branches arise close to the ground",
+            "A tree has no branches",
+            "A shrub is taller than a tree",
+            "Both have soft green stems"
+          ],
+          "answer_index": 0,
+          "answer": "A tree's branches arise higher up on a thick trunk; a shrub's branches arise close to the ground",
+          "explanation": "Branching height and trunk thickness distinguish trees from shrubs.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s02_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Why do climbers need external support like a stick or wall?",
+          "options": [
+            "Because their stems are weak and cannot stand upright on their own",
+            "Because they have no roots",
+            "Because they live underwater",
+            "Because they are trees"
+          ],
+          "answer_index": 0,
+          "answer": "Because their stems are weak and cannot stand upright on their own",
+          "explanation": "Climbers use support to reach sunlight.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s02_q19",
+          "question_number": 19
+        },
+        {
+          "question": "What do climbers and creepers have in common?",
+          "options": [
+            "Both have weak stems",
+            "Both are tall trees",
+            "Both have thick woody trunks",
+            "Both live in oceans"
+          ],
+          "answer_index": 0,
+          "answer": "Both have weak stems",
+          "explanation": "Weak stems define both climbers and creepers.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s02_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which of the following is NOT a herb?",
+          "options": [
+            "Hibiscus",
+            "Tomato",
+            "Coriander",
+            "Mint"
+          ],
+          "answer_index": 0,
+          "answer": "Hibiscus",
+          "explanation": "Hibiscus is a woody shrub, not a herb.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s02_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Which of the following is NOT a tree?",
+          "options": [
+            "Tulsi",
+            "Mango",
+            "Neem",
+            "Banyan"
+          ],
+          "answer_index": 0,
+          "answer": "Tulsi",
+          "explanation": "Tulsi is a small shrub/herbaceous plant, not a tall tree.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s02_q22",
+          "question_number": 22
+        },
+        {
+          "question": "How do frogs move on land?",
+          "options": [
+            "By hopping using strong hind legs",
+            "By flying with wings",
+            "By slithering without legs",
+            "By swimming with fins"
+          ],
+          "answer_index": 0,
+          "answer": "By hopping using strong hind legs",
+          "explanation": "Strong hind legs power a frog's leap on land.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s02_q23",
+          "question_number": 23
+        },
+        {
+          "question": "How do frogs move in water?",
+          "options": [
+            "By swimming using webbed feet",
+            "By walking on hooves",
+            "By flying",
+            "By using gills to push water"
+          ],
+          "answer_index": 0,
+          "answer": "By swimming using webbed feet",
+          "explanation": "Webbed feet push water efficiently like paddles.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s02_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Which animal uses wings to fly AND two legs to walk?",
+          "options": [
+            "Crow",
+            "Snake",
+            "Fish",
+            "Earthworm"
+          ],
+          "answer_index": 0,
+          "answer": "Crow",
+          "explanation": "Birds use wings for flight and legs for walking/perching.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s02_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Why do fish have fins?",
+          "options": [
+            "To swim, balance, and change direction in water",
+            "To walk on sand",
+            "To breathe air",
+            "To fly above waves"
+          ],
+          "answer_index": 0,
+          "answer": "To swim, balance, and change direction in water",
+          "explanation": "Fins provide propulsion, stability, and steering.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s02_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Which of the following animals does NOT have legs?",
+          "options": [
+            "Snake",
+            "Ant",
+            "Goat",
+            "Pigeon"
+          ],
+          "answer_index": 0,
+          "answer": "Snake",
+          "explanation": "Snakes are legless reptiles that move by slithering.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s02_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Which of these is a good way to observe leaf venation clearly in class?",
+          "options": [
+            "Making a leaf rubbing with a crayon on paper placed over the leaf",
+            "Boiling the leaf in oil",
+            "Freezing the leaf in ice",
+            "Burying the leaf"
+          ],
+          "answer_index": 0,
+          "answer": "Making a leaf rubbing with a crayon on paper placed over the leaf",
+          "explanation": "Leaf rubbings highlight the vein pattern cleanly.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q28",
+          "question_number": 28
+        },
+        {
+          "question": "What is one main function of leaf veins?",
+          "options": [
+            "Transporting water and food and giving structural support",
+            "Attracting magnets",
+            "Making the leaf heavy",
+            "Storing sand"
+          ],
+          "answer_index": 0,
+          "answer": "Transporting water and food and giving structural support",
+          "explanation": "Veins act as transport channels and structural support.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which plant has a thick woody trunk, reticulate venation, and a taproot?",
+          "options": [
+            "Mango tree",
+            "Grass",
+            "Wheat",
+            "Banana"
+          ],
+          "answer_index": 0,
+          "answer": "Mango tree",
+          "explanation": "Mango is a dicot tree.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s02_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which plant has a soft green stem, parallel venation, and fibrous roots?",
+          "options": [
+            "Grass",
+            "Rose",
+            "Hibiscus",
+            "Neem"
+          ],
+          "answer_index": 0,
+          "answer": "Grass",
+          "explanation": "Grass is a monocot herb.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s02_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why is it harder to uproot a hibiscus shrub than a small grass plant?",
+          "options": [
+            "Hibiscus has a deep, woody taproot system anchoring it firmly",
+            "Grass has no roots",
+            "Hibiscus is glued to the ground",
+            "Grass floats in air"
+          ],
+          "answer_index": 0,
+          "answer": "Hibiscus has a deep, woody taproot system anchoring it firmly",
+          "explanation": "Deep taproots provide strong anchorage.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s02_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which of these animals moves primarily by running on four legs?",
+          "options": [
+            "Deer",
+            "Pigeon",
+            "Shark",
+            "Earthworm"
+          ],
+          "answer_index": 0,
+          "answer": "Deer",
+          "explanation": "Deer are fast-running four-legged land animals.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s02_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of these is an example of grouping animals by their habitat?",
+          "options": [
+            "Putting fish and whales in 'Aquatic' and camels and deer in 'Terrestrial'",
+            "Putting all animals in one random list",
+            "Grouping by alphabet only",
+            "Grouping by which animal is cutest"
+          ],
+          "answer_index": 0,
+          "answer": "Putting fish and whales in 'Aquatic' and camels and deer in 'Terrestrial'",
+          "explanation": "Habitat-based grouping reflects ecological traits.",
+          "topic_tag": "classification",
+          "id": "g6_ch02_qz_s02_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Which of these is an example of grouping plants by stem type?",
+          "options": [
+            "Sorting them into herbs, shrubs, and trees",
+            "Sorting them by pot color",
+            "Sorting them by price",
+            "Sorting them by day of the week"
+          ],
+          "answer_index": 0,
+          "answer": "Sorting them into herbs, shrubs, and trees",
+          "explanation": "Stem strength, height, and branching define herbs, shrubs, and trees.",
+          "topic_tag": "classification",
+          "id": "g6_ch02_qz_s02_q35",
+          "question_number": 35
+        },
+        {
+          "question": "What happens to biodiversity in a garden when native flowering plants are grown?",
+          "options": [
+            "More pollinators like bees and butterflies visit, increasing biodiversity",
+            "All insects disappear",
+            "Birds stop visiting",
+            "Soil turns into glass"
+          ],
+          "answer_index": 0,
+          "answer": "More pollinators like bees and butterflies visit, increasing biodiversity",
+          "explanation": "Native flowers provide nectar and shelter for pollinators.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s02_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which part of a pumpkin plant spreads along the ground?",
+          "options": [
+            "Its weak stem",
+            "Its woody trunk",
+            "Its spines",
+            "Its fins"
+          ],
+          "answer_index": 0,
+          "answer": "Its weak stem",
+          "explanation": "Pumpkin is a creeper with a weak spreading stem.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s02_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which of the following is a creeping plant?",
+          "options": [
+            "Muskmelon",
+            "Money plant",
+            "Pea",
+            "Rose"
+          ],
+          "answer_index": 0,
+          "answer": "Muskmelon",
+          "explanation": "Muskmelon, watermelon, and pumpkin are creepers.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s02_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Which of the following is a climbing plant?",
+          "options": [
+            "Grapevine",
+            "Watermelon",
+            "Coriander",
+            "Neem"
+          ],
+          "answer_index": 0,
+          "answer": "Grapevine",
+          "explanation": "Grapevines climb upward using support.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s02_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Why do animals have different body parts for movement?",
+          "options": [
+            "Because different habitats (land, air, water) require different structures to move efficiently",
+            "Because they choose them at a store",
+            "By pure randomness with no link to habitat",
+            "So they cannot survive"
+          ],
+          "answer_index": 0,
+          "answer": "Because different habitats (land, air, water) require different structures to move efficiently",
+          "explanation": "Movement organs are adaptations to an animal's habitat.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s02_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of these is a terrestrial animal that hops?",
+          "options": [
+            "Kangaroo (or Frog on land)",
+            "Shark",
+            "Whale",
+            "Octopus"
+          ],
+          "answer_index": 0,
+          "answer": "Kangaroo (or Frog on land)",
+          "explanation": "Kangaroos and frogs hop on land using strong hind legs.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s02_q41",
+          "question_number": 41
+        },
+        {
+          "question": "What do birds, bats, and butterflies have in common regarding movement?",
+          "options": [
+            "All three can fly using wings",
+            "All three have fins",
+            "All three live underwater",
+            "All three slither"
+          ],
+          "answer_index": 0,
+          "answer": "All three can fly using wings",
+          "explanation": "Wings enable flight across different animal groups.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s02_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which plant has leaves with a clear central midrib and net-like side veins?",
+          "options": [
+            "Mango",
+            "Grass",
+            "Wheat",
+            "Onion"
+          ],
+          "answer_index": 0,
+          "answer": "Mango",
+          "explanation": "Mango has reticulate venation.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which plant has long, narrow leaves with veins running straight from base to tip?",
+          "options": [
+            "Wheat",
+            "Peepal",
+            "Hibiscus",
+            "Rose"
+          ],
+          "answer_index": 0,
+          "answer": "Wheat",
+          "explanation": "Wheat has parallel venation.",
+          "topic_tag": "venation",
+          "id": "g6_ch02_qz_s02_q44",
+          "question_number": 44
+        },
+        {
+          "question": "What is the main difference between a climber and a creeper?",
+          "options": [
+            "Climbers grow upward with support; creepers spread along the ground",
+            "Climbers have thick trunks; creepers are trees",
+            "Creepers fly; climbers swim",
+            "There is no difference"
+          ],
+          "answer_index": 0,
+          "answer": "Climbers grow upward with support; creepers spread along the ground",
+          "explanation": "Both have weak stems, but differ in upward vs. horizontal growth.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s02_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of these is a living component of a pond habitat?",
+          "options": [
+            "Fish and lotus",
+            "Water and pebbles",
+            "Sunlight and air",
+            "Mud only"
+          ],
+          "answer_index": 0,
+          "answer": "Fish and lotus",
+          "explanation": "Fish and lotus are living (biotic) organisms in a pond.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s02_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Which of these is a non-living component of a desert habitat?",
+          "options": [
+            "Sand and sunlight",
+            "Cactus and camel",
+            "Lizard and scorpion",
+            "Desert fox"
+          ],
+          "answer_index": 0,
+          "answer": "Sand and sunlight",
+          "explanation": "Sand, sunlight, and air are non-living (abiotic) components.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s02_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Why do earthworms live in moist soil?",
+          "options": [
+            "Soil is their habitat, providing moisture, food, and protection",
+            "They like to swim in oceans",
+            "They fly in the sky",
+            "They live on tree tops"
+          ],
+          "answer_index": 0,
+          "answer": "Soil is their habitat, providing moisture, food, and protection",
+          "explanation": "Moist soil meets all of an earthworm's survival needs.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s02_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Which of these animals is an amphibian?",
+          "options": [
+            "Toad",
+            "Camel",
+            "Shark",
+            "Pigeon"
+          ],
+          "answer_index": 0,
+          "answer": "Toad",
+          "explanation": "Frogs and toads are amphibians.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s02_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Why is classification useful to scientists worldwide?",
+          "options": [
+            "It provides a clear, organized system to identify and study organisms",
+            "It reduces the number of animals on Earth",
+            "It stops plants from growing",
+            "It replaces observation"
+          ],
+          "answer_index": 0,
+          "answer": "It provides a clear, organized system to identify and study organisms",
+          "explanation": "Classification makes studying Earth's vast biodiversity manageable.",
+          "topic_tag": "classification",
+          "id": "g6_ch02_qz_s02_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "level": 3,
+      "title": "Level 3: Intermediate — Cotyledons, Monocots vs. Dicots & Habitats",
+      "difficulty": "Medium",
+      "recommended_time_minutes": 35,
+      "passing_score_percent": 70,
+      "questions": [
+        {
+          "question": "What are the 'seed leaves' inside a seed that store food for the baby plant called?",
+          "options": [
+            "Cotyledons",
+            "Midribs",
+            "Spines",
+            "Fins"
+          ],
+          "answer_index": 0,
+          "answer": "Cotyledons",
+          "explanation": "Cotyledons nourish the germinating embryo.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Plants whose seeds split naturally into TWO cotyledons are called:",
+          "options": [
+            "Dicotyledons (Dicots)",
+            "Monocotyledons (Monocots)",
+            "Amphibians",
+            "Creepers"
+          ],
+          "answer_index": 0,
+          "answer": "Dicotyledons (Dicots)",
+          "explanation": "'Di' means two—dicots have two cotyledons.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Plants whose seeds have only ONE cotyledon are called:",
+          "options": [
+            "Monocotyledons (Monocots)",
+            "Dicotyledons (Dicots)",
+            "Shrubs",
+            "Trees"
+          ],
+          "answer_index": 0,
+          "answer": "Monocotyledons (Monocots)",
+          "explanation": "'Mono' means one—monocots have one cotyledon.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Which of the following is a DICOT seed?",
+          "options": [
+            "Chickpea (chana)",
+            "Maize",
+            "Wheat",
+            "Rice"
+          ],
+          "answer_index": 0,
+          "answer": "Chickpea (chana)",
+          "explanation": "Chickpea splits cleanly into two cotyledons.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Which of the following is a MONOCOT seed?",
+          "options": [
+            "Maize (corn)",
+            "Pea",
+            "Kidney bean (rajma)",
+            "Groundnut"
+          ],
+          "answer_index": 0,
+          "answer": "Maize (corn)",
+          "explanation": "Maize has a single cotyledon and does not split into two equal halves.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Why do we soak chickpea and maize seeds in water overnight before examining their cotyledons?",
+          "options": [
+            "To soften the seed coat so it can be peeled off easily without damaging the seed",
+            "To turn maize into a dicot",
+            "To make the seeds magnetic",
+            "To freeze the seeds"
+          ],
+          "answer_index": 0,
+          "answer": "To soften the seed coat so it can be peeled off easily without damaging the seed",
+          "explanation": "Soaking softens the outer coat for easy observation.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q06",
+          "question_number": 6
+        },
+        {
+          "question": "What is the general relationship between leaf venation and root system in plants?",
+          "options": [
+            "Reticulate venation pairs with taproots; parallel venation pairs with fibrous roots",
+            "Reticulate venation pairs with fibrous roots",
+            "Parallel venation pairs with taproots",
+            "There is no pattern at all"
+          ],
+          "answer_index": 0,
+          "answer": "Reticulate venation pairs with taproots; parallel venation pairs with fibrous roots",
+          "explanation": "Dicots have reticulate + taproot; monocots have parallel + fibrous.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q07",
+          "question_number": 7
+        },
+        {
+          "question": "A plant has seeds with TWO cotyledons. What leaf venation and root system does it most likely have?",
+          "options": [
+            "Reticulate venation and taproot",
+            "Parallel venation and fibrous root",
+            "Parallel venation and taproot",
+            "Reticulate venation and fibrous root"
+          ],
+          "answer_index": 0,
+          "answer": "Reticulate venation and taproot",
+          "explanation": "Dicots consistently pair 2 cotyledons + reticulate venation + taproot.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q08",
+          "question_number": 8
+        },
+        {
+          "question": "A plant has seeds with ONE cotyledon. What leaf venation and root system does it most likely have?",
+          "options": [
+            "Parallel venation and fibrous root",
+            "Reticulate venation and taproot",
+            "Reticulate venation and fibrous root",
+            "Parallel venation and taproot"
+          ],
+          "answer_index": 0,
+          "answer": "Parallel venation and fibrous root",
+          "explanation": "Monocots consistently pair 1 cotyledon + parallel venation + fibrous root.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Without uprooting a wild plant, how can you predict whether it has a taproot or fibrous root?",
+          "options": [
+            "By checking whether its leaves have reticulate or parallel venation",
+            "By measuring the temperature of the soil",
+            "By counting its flowers only",
+            "By smelling the air"
+          ],
+          "answer_index": 0,
+          "answer": "By checking whether its leaves have reticulate or parallel venation",
+          "explanation": "Leaf venation reliably predicts the underground root system.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Which set of features correctly describes a MAIZE plant?",
+          "options": [
+            "Monocot, parallel venation, fibrous roots",
+            "Dicot, reticulate venation, taproot",
+            "Monocot, reticulate venation, taproot",
+            "Dicot, parallel venation, fibrous roots"
+          ],
+          "answer_index": 0,
+          "answer": "Monocot, parallel venation, fibrous roots",
+          "explanation": "Maize is a classic monocot.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Which set of features correctly describes a PEA plant?",
+          "options": [
+            "Dicot, reticulate venation, taproot",
+            "Monocot, parallel venation, fibrous roots",
+            "Dicot, parallel venation, taproot",
+            "Monocot, reticulate venation, fibrous roots"
+          ],
+          "answer_index": 0,
+          "answer": "Dicot, reticulate venation, taproot",
+          "explanation": "Pea is a classic dicot.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Which of the following is a pair of MONOCOT plants?",
+          "options": [
+            "Wheat and rice",
+            "Chickpea and mango",
+            "Pea and hibiscus",
+            "Mustard and bean"
+          ],
+          "answer_index": 0,
+          "answer": "Wheat and rice",
+          "explanation": "Wheat and rice are both monocots.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which of the following is a pair of DICOT plants?",
+          "options": [
+            "Kidney bean and groundnut",
+            "Maize and wheat",
+            "Rice and grass",
+            "Banana and sugarcane"
+          ],
+          "answer_index": 0,
+          "answer": "Kidney bean and groundnut",
+          "explanation": "Beans and groundnuts split into two cotyledons.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q14",
+          "question_number": 14
+        },
+        {
+          "question": "If you find a fallen leaf with net-like veins under a tree, what can you infer about the tree?",
+          "options": [
+            "It is likely a dicot tree with a taproot system",
+            "It is a monocot herb",
+            "It has fibrous roots",
+            "It is an aquatic plant"
+          ],
+          "answer_index": 0,
+          "answer": "It is likely a dicot tree with a taproot system",
+          "explanation": "Net-like (reticulate) venation indicates a dicot with a taproot.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q15",
+          "question_number": 15
+        },
+        {
+          "question": "If you find a long narrow leaf with parallel veins, what can you infer about the plant's seeds?",
+          "options": [
+            "Its seeds likely have a single cotyledon (monocot)",
+            "Its seeds have two cotyledons",
+            "It has no seeds or roots",
+            "It has a deep taproot"
+          ],
+          "answer_index": 0,
+          "answer": "Its seeds likely have a single cotyledon (monocot)",
+          "explanation": "Parallel venation indicates a monocot plant.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Which of the following is NOT a terrestrial habitat?",
+          "options": [
+            "Coral reef (ocean)",
+            "Hot desert",
+            "Cold mountain",
+            "Tropical forest"
+          ],
+          "answer_index": 0,
+          "answer": "Coral reef (ocean)",
+          "explanation": "A coral reef is an aquatic (marine) habitat.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Which of the following is NOT an aquatic habitat?",
+          "options": [
+            "Grassland",
+            "Pond",
+            "River",
+            "Ocean"
+          ],
+          "answer_index": 0,
+          "answer": "Grassland",
+          "explanation": "Grassland is a terrestrial (land) habitat.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q18",
+          "question_number": 18
+        },
+        {
+          "question": "What does a habitat provide to the organisms living in it?",
+          "options": [
+            "Food, water, air, shelter, and suitable conditions to reproduce",
+            "Only sunlight",
+            "Only rocks",
+            "Only wind"
+          ],
+          "answer_index": 0,
+          "answer": "Food, water, air, shelter, and suitable conditions to reproduce",
+          "explanation": "A habitat meets all survival needs of its inhabitants.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Can two completely different organisms share the SAME habitat?",
+          "options": [
+            "Yes—for example, cacti, camels, and lizards all share a desert habitat",
+            "No, only one species can live in a habitat",
+            "Only plants can share a habitat",
+            "Only fish can share a habitat"
+          ],
+          "answer_index": 0,
+          "answer": "Yes—for example, cacti, camels, and lizards all share a desert habitat",
+          "explanation": "Habitats support entire communities of interacting plants and animals.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which habitat is characterized by very little rainfall and extreme temperatures?",
+          "options": [
+            "Desert",
+            "Rainforest",
+            "Pond",
+            "River"
+          ],
+          "answer_index": 0,
+          "answer": "Desert",
+          "explanation": "Deserts receive minimal rainfall and can be hot (Rajasthan) or cold (Ladakh).",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Which habitat is characterized by freezing winters, heavy snowfall, and steep rocky slopes?",
+          "options": [
+            "High mountains",
+            "Hot deserts",
+            "Tropical ponds",
+            "Oceans"
+          ],
+          "answer_index": 0,
+          "answer": "High mountains",
+          "explanation": "High mountain regions experience snow, cold winds, and steep terrain.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Why is a frog classified as an amphibian?",
+          "options": [
+            "Because it can live and survive both on land and in water",
+            "Because it can fly",
+            "Because it lives only in deserts",
+            "Because it has scales like a fish"
+          ],
+          "answer_index": 0,
+          "answer": "Because it can live and survive both on land and in water",
+          "explanation": "Amphibians inhabit both aquatic and terrestrial environments.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Which of these is a freshwater aquatic habitat?",
+          "options": [
+            "River and pond",
+            "Ocean",
+            "Desert",
+            "Mountain peak"
+          ],
+          "answer_index": 0,
+          "answer": "River and pond",
+          "explanation": "Ponds, lakes, and rivers contain freshwater; oceans contain saltwater.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Which of these is a marine (saltwater) habitat?",
+          "options": [
+            "Ocean",
+            "Pond",
+            "Forest",
+            "Grassland"
+          ],
+          "answer_index": 0,
+          "answer": "Ocean",
+          "explanation": "Oceans and seas are marine habitats.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q25",
+          "question_number": 25
+        },
+        {
+          "question": "What happens if an organism is moved to a habitat it is NOT adapted to?",
+          "options": [
+            "It will struggle to survive because its body features do not match the new conditions",
+            "It will instantly grow new organs in one minute",
+            "Nothing will happen",
+            "It will thrive better than before"
+          ],
+          "answer_index": 0,
+          "answer": "It will struggle to survive because its body features do not match the new conditions",
+          "explanation": "Adaptations are specialized for specific habitats.",
+          "topic_tag": "adaptations",
+          "id": "g6_ch02_qz_s03_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Which of these seeds will NOT split easily into two equal halves after soaking?",
+          "options": [
+            "Rice",
+            "Chickpea",
+            "Pea",
+            "Kidney bean"
+          ],
+          "answer_index": 0,
+          "answer": "Rice",
+          "explanation": "Rice is a monocot with one cotyledon.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Which of these seeds WILL split easily into two equal halves after soaking?",
+          "options": [
+            "Groundnut (peanut)",
+            "Wheat",
+            "Maize",
+            "Rice"
+          ],
+          "answer_index": 0,
+          "answer": "Groundnut (peanut)",
+          "explanation": "Groundnut is a dicot with two cotyledons.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q28",
+          "question_number": 28
+        },
+        {
+          "question": "What is the role of cotyledons when a seed begins to germinate?",
+          "options": [
+            "They provide stored food to the growing baby plant until it grows green leaves",
+            "They anchor the tree in soil",
+            "They attract bees",
+            "They make the seed float"
+          ],
+          "answer_index": 0,
+          "answer": "They provide stored food to the growing baby plant until it grows green leaves",
+          "explanation": "Cotyledons act as the baby plant's food pack.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which of the following is a dicot herb?",
+          "options": [
+            "Mustard",
+            "Grass",
+            "Wheat",
+            "Maize"
+          ],
+          "answer_index": 0,
+          "answer": "Mustard",
+          "explanation": "Mustard has a soft green stem, reticulate venation, taproot, and two cotyledons.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which of the following is a monocot plant?",
+          "options": [
+            "Sugarcane",
+            "Hibiscus",
+            "Mango",
+            "Rose"
+          ],
+          "answer_index": 0,
+          "answer": "Sugarcane",
+          "explanation": "Sugarcane has parallel venation, fibrous roots, and one cotyledon.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why do scientists check multiple features (stem, leaf, root, seed) when classifying plants?",
+          "options": [
+            "Checking multiple traits reveals deeper natural relationships, like monocots vs. dicots",
+            "One feature is illegal",
+            "Leaves never matter",
+            "Seeds are always invisible"
+          ],
+          "answer_index": 0,
+          "answer": "Checking multiple traits reveals deeper natural relationships, like monocots vs. dicots",
+          "explanation": "Multiple traits give a more accurate classification.",
+          "topic_tag": "classification",
+          "id": "g6_ch02_qz_s03_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which of these animals is adapted to live in a forest habitat?",
+          "options": [
+            "Tiger and monkey",
+            "Whale and shark",
+            "Camel and scorpion",
+            "Penguin and polar bear"
+          ],
+          "answer_index": 0,
+          "answer": "Tiger and monkey",
+          "explanation": "Tigers and monkeys are forest-dwelling animals.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of these is a cold desert region in India?",
+          "options": [
+            "Ladakh",
+            "Thar Desert (Rajasthan)",
+            "Kerala",
+            "Goa"
+          ],
+          "answer_index": 0,
+          "answer": "Ladakh",
+          "explanation": "Ladakh is a high-altitude cold desert in India.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Which of these is a hot desert region in India?",
+          "options": [
+            "Thar Desert (Rajasthan)",
+            "Ladakh",
+            "Silent Valley",
+            "Himalayas"
+          ],
+          "answer_index": 0,
+          "answer": "Thar Desert (Rajasthan)",
+          "explanation": "The Thar Desert in Rajasthan is India's hot desert.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q35",
+          "question_number": 35
+        },
+        {
+          "question": "In a pond habitat, where do lotus roots grow?",
+          "options": [
+            "Fixed in the muddy soil at the bottom of the pond",
+            "Floating in the air",
+            "On nearby trees",
+            "Inside fish"
+          ],
+          "answer_index": 0,
+          "answer": "Fixed in the muddy soil at the bottom of the pond",
+          "explanation": "Lotus is rooted in pond mud with long hollow stems reaching the surface.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which of the following correctly matches the plant with its seed type?",
+          "options": [
+            "Chickpea — Dicot",
+            "Wheat — Dicot",
+            "Maize — Dicot",
+            "Pea — Monocot"
+          ],
+          "answer_index": 0,
+          "answer": "Chickpea — Dicot",
+          "explanation": "Chickpea is a dicot; wheat and maize are monocots; pea is a dicot.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which of the following correctly matches the plant with its root system?",
+          "options": [
+            "Onion — Fibrous root",
+            "Mustard — Fibrous root",
+            "Grass — Taproot",
+            "Hibiscus — Fibrous root"
+          ],
+          "answer_index": 0,
+          "answer": "Onion — Fibrous root",
+          "explanation": "Onion is a monocot with fibrous roots.",
+          "topic_tag": "roots",
+          "id": "g6_ch02_qz_s03_q38",
+          "question_number": 38
+        },
+        {
+          "question": "A student pulls out a small weed and sees one main thick root with tiny side branches. What leaf venation will this weed likely have?",
+          "options": [
+            "Reticulate venation",
+            "Parallel venation",
+            "No veins",
+            "Circular venation"
+          ],
+          "answer_index": 0,
+          "answer": "Reticulate venation",
+          "explanation": "Taproot correlates with reticulate venation.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q39",
+          "question_number": 39
+        },
+        {
+          "question": "A student pulls out a weed and sees a tuft of thin, equal-sized roots. What leaf venation will this weed likely have?",
+          "options": [
+            "Parallel venation",
+            "Reticulate venation",
+            "Web-like venation",
+            "No veins"
+          ],
+          "answer_index": 0,
+          "answer": "Parallel venation",
+          "explanation": "Fibrous roots correlate with parallel venation.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of these is an example of biodiversity within a SINGLE habitat (a pond)?",
+          "options": [
+            "Lotus, duckweed, fish, frogs, dragonflies, and snails",
+            "Only water",
+            "Only one frog",
+            "Only mud"
+          ],
+          "answer_index": 0,
+          "answer": "Lotus, duckweed, fish, frogs, dragonflies, and snails",
+          "explanation": "A single pond supports diverse plants, amphibians, fish, and invertebrates.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s03_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Why do camels live in deserts while fish live in water?",
+          "options": [
+            "Each has body adaptations specifically suited to survive in its own habitat",
+            "Camels dislike water",
+            "Fish prefer sand",
+            "They live in the same habitat"
+          ],
+          "answer_index": 0,
+          "answer": "Each has body adaptations specifically suited to survive in its own habitat",
+          "explanation": "Habitat-specific adaptations determine where organisms can survive.",
+          "topic_tag": "adaptations",
+          "id": "g6_ch02_qz_s03_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which of these animals moves by using both its tail and fins?",
+          "options": [
+            "Fish",
+            "Pigeon",
+            "Goat",
+            "Ant"
+          ],
+          "answer_index": 0,
+          "answer": "Fish",
+          "explanation": "Fish use their tail fin for propulsion and steering.",
+          "topic_tag": "animal_movement",
+          "id": "g6_ch02_qz_s03_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which of these is a true statement about dicots?",
+          "options": [
+            "They have two cotyledons, reticulate venation, and taproots",
+            "They have one cotyledon and parallel venation",
+            "They only grow in oceans",
+            "They never have roots"
+          ],
+          "answer_index": 0,
+          "answer": "They have two cotyledons, reticulate venation, and taproots",
+          "explanation": "Defines the core dicot trait suite.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Which of these is a true statement about monocots?",
+          "options": [
+            "They have one cotyledon, parallel venation, and fibrous roots",
+            "They have two cotyledons and taproots",
+            "They are all tall woody trees",
+            "They have net-like veins"
+          ],
+          "answer_index": 0,
+          "answer": "They have one cotyledon, parallel venation, and fibrous roots",
+          "explanation": "Defines the core monocot trait suite.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q45",
+          "question_number": 45
+        },
+        {
+          "question": "What is the main reason aquatic habitats differ from terrestrial habitats?",
+          "options": [
+            "Organisms in aquatic habitats live surrounded by water and must obtain dissolved oxygen",
+            "Aquatic habitats have no sunlight",
+            "Terrestrial habitats have no air",
+            "Aquatic habitats have no living things"
+          ],
+          "answer_index": 0,
+          "answer": "Organisms in aquatic habitats live surrounded by water and must obtain dissolved oxygen",
+          "explanation": "Water medium and dissolved oxygen shape aquatic adaptations.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s03_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Which of these plants is a dicot tree?",
+          "options": [
+            "Neem",
+            "Coconut palm",
+            "Grass",
+            "Wheat"
+          ],
+          "answer_index": 0,
+          "answer": "Neem",
+          "explanation": "Neem is a dicot tree with reticulate venation and a taproot.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s03_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which of these plants is a monocot cereal crop?",
+          "options": [
+            "Rice",
+            "Chickpea",
+            "Pea",
+            "Mustard"
+          ],
+          "answer_index": 0,
+          "answer": "Rice",
+          "explanation": "Rice, wheat, and maize are monocot cereals.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s03_q48",
+          "question_number": 48
+        },
+        {
+          "question": "If a habitat is polluted with plastic and chemicals, what happens to its biodiversity?",
+          "options": [
+            "Biodiversity decreases as organisms get harmed or die",
+            "Biodiversity doubles",
+            "Animals become stronger",
+            "Nothing changes"
+          ],
+          "answer_index": 0,
+          "answer": "Biodiversity decreases as organisms get harmed or die",
+          "explanation": "Pollution degrades habitats and threatens living organisms.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s03_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Which of the following best describes 'grouping' in biology?",
+          "options": [
+            "Arranging organisms into categories based on observable shared characteristics",
+            "Putting organisms in random boxes",
+            "Giving every organism the same name",
+            "Ignoring differences"
+          ],
+          "answer_index": 0,
+          "answer": "Arranging organisms into categories based on observable shared characteristics",
+          "explanation": "Scientific grouping relies on shared observable features.",
+          "topic_tag": "classification",
+          "id": "g6_ch02_qz_s03_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "level": 4,
+      "title": "Level 4: Proficient — Adaptations (Desert, Mountain, Aquatic) & Conservation",
+      "difficulty": "Medium-Hard",
+      "recommended_time_minutes": 40,
+      "passing_score_percent": 75,
+      "questions": [
+        {
+          "question": "How does a cactus reduce water loss in a hot, dry desert?",
+          "options": [
+            "Its leaves are modified into spines to minimize transpiration",
+            "It has huge broad thin leaves",
+            "It sweats water constantly",
+            "It grows underwater"
+          ],
+          "answer_index": 0,
+          "answer": "Its leaves are modified into spines to minimize transpiration",
+          "explanation": "Spines drastically reduce surface area for water loss.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Since a cactus has spines instead of broad leaves, which part performs photosynthesis?",
+          "options": [
+            "Its thick, fleshy, green stem",
+            "Its dry spines",
+            "Its underground roots",
+            "Its flowers only"
+          ],
+          "answer_index": 0,
+          "answer": "Its thick, fleshy, green stem",
+          "explanation": "The green fleshy stem contains chlorophyll and stores water.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Why does a cactus have a thick waxy coating on its stem?",
+          "options": [
+            "To further prevent water from evaporating out of the stem",
+            "To make it slippery for fish",
+            "To absorb snow",
+            "To attract desert camels"
+          ],
+          "answer_index": 0,
+          "answer": "To further prevent water from evaporating out of the stem",
+          "explanation": "A waxy cuticle seals in precious stored water.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q03",
+          "question_number": 3
+        },
+        {
+          "question": "How do the long legs of a Rajasthan (hot-desert) camel help it?",
+          "options": [
+            "They keep its body high above the scorching hot desert sand",
+            "They help it climb snowy peaks",
+            "They help it swim",
+            "They make it shorter"
+          ],
+          "answer_index": 0,
+          "answer": "They keep its body high above the scorching hot desert sand",
+          "explanation": "Elevating the body away from hot sand reduces heat gain.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Why does a hot-desert camel have wide, padded feet/hooves?",
+          "options": [
+            "To spread its weight and walk on loose sand without sinking",
+            "To grip icy cliffs",
+            "To paddle in oceans",
+            "To dig through concrete"
+          ],
+          "answer_index": 0,
+          "answer": "To spread its weight and walk on loose sand without sinking",
+          "explanation": "Larger surface area reduces pressure on soft sand.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q05",
+          "question_number": 5
+        },
+        {
+          "question": "What is actually stored inside a camel's hump?",
+          "options": [
+            "Fat, which serves as a food/energy reserve when food is scarce",
+            "Gallons of liquid drinking water",
+            "Desert sand",
+            "Air bubbles"
+          ],
+          "answer_index": 0,
+          "answer": "Fat, which serves as a food/energy reserve when food is scarce",
+          "explanation": "A common myth is water—camels actually store fat in their humps.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q06",
+          "question_number": 6
+        },
+        {
+          "question": "How does a camel's body conserve water in the desert?",
+          "options": [
+            "It excretes very little urine, produces dry dung, and hardly sweats",
+            "It sweats heavily to cool down",
+            "It drinks saltwater",
+            "It breathes through gills"
+          ],
+          "answer_index": 0,
+          "answer": "It excretes very little urine, produces dry dung, and hardly sweats",
+          "explanation": "Minimizing water loss through urine, dung, and sweat lets camels go days without water.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q07",
+          "question_number": 7
+        },
+        {
+          "question": "How many humps does a cold-desert camel found in Ladakh have?",
+          "options": [
+            "Two humps",
+            "One hump",
+            "Three humps",
+            "Zero humps"
+          ],
+          "answer_index": 0,
+          "answer": "Two humps",
+          "explanation": "Ladakh's Bactrian camels have two humps, unlike Rajasthan's single-humped camels.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Why do Ladakh camels have shorter legs than Rajasthan camels?",
+          "options": [
+            "Shorter legs help them walk steadily on rocky, uneven mountain terrain",
+            "Because they live in oceans",
+            "Because they fly",
+            "Because sand is taller in Ladakh"
+          ],
+          "answer_index": 0,
+          "answer": "Shorter legs help them walk steadily on rocky, uneven mountain terrain",
+          "explanation": "Shorter legs provide better stability on cold-desert mountain slopes.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Why do Ladakh camels grow thick, long hair from head to neck?",
+          "options": [
+            "To insulate their bodies and stay warm during freezing cold winters",
+            "To protect them from hot sand",
+            "To help them swim",
+            "To store water"
+          ],
+          "answer_index": 0,
+          "answer": "To insulate their bodies and stay warm during freezing cold winters",
+          "explanation": "Thick fur traps body heat in sub-zero temperatures.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Why are deodar trees in snowy mountains conical in shape with sloping branches?",
+          "options": [
+            "So heavy snow slides off easily without breaking the branches",
+            "To collect as much snow as possible",
+            "To block sunlight from the ground",
+            "To look like desert cacti"
+          ],
+          "answer_index": 0,
+          "answer": "So heavy snow slides off easily without breaking the branches",
+          "explanation": "Conical crowns and sloping branches shed snow efficiently.",
+          "topic_tag": "mountain_adaptations",
+          "id": "g6_ch02_qz_s04_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Why do mountain trees like pine and deodar have needle-like leaves?",
+          "options": [
+            "Needle-like leaves shed snow easily and reduce water loss in cold, dry mountain winds",
+            "To catch rain like bowls",
+            "To float on ponds",
+            "To attract fish"
+          ],
+          "answer_index": 0,
+          "answer": "Needle-like leaves shed snow easily and reduce water loss in cold, dry mountain winds",
+          "explanation": "Narrow needles resist freezing and snow accumulation.",
+          "topic_tag": "mountain_adaptations",
+          "id": "g6_ch02_qz_s04_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Which adaptation helps mountain goats climb steep, rocky cliffs without slipping?",
+          "options": [
+            "Strong, specially shaped hooves",
+            "Webbed feet",
+            "Fins",
+            "Long desert legs"
+          ],
+          "answer_index": 0,
+          "answer": "Strong, specially shaped hooves",
+          "explanation": "Strong hooves provide grip on narrow rocky ledges.",
+          "topic_tag": "mountain_adaptations",
+          "id": "g6_ch02_qz_s04_q13",
+          "question_number": 13
+        },
+        {
+          "question": "How do snow leopards and yaks stay warm in freezing Himalayan habitats?",
+          "options": [
+            "They have thick fur coats (and thick skin/fat layers)",
+            "They have smooth hairless skin",
+            "They have gills",
+            "They shed all hair in winter"
+          ],
+          "answer_index": 0,
+          "answer": "They have thick fur coats (and thick skin/fat layers)",
+          "explanation": "Dense fur provides crucial thermal insulation.",
+          "topic_tag": "mountain_adaptations",
+          "id": "g6_ch02_qz_s04_q14",
+          "question_number": 14
+        },
+        {
+          "question": "What is the advantage of a fish's streamlined body shape?",
+          "options": [
+            "It reduces water resistance (drag), allowing smooth, fast swimming",
+            "It makes the fish heavier",
+            "It helps the fish walk on land",
+            "It helps the fish store fat"
+          ],
+          "answer_index": 0,
+          "answer": "It reduces water resistance (drag), allowing smooth, fast swimming",
+          "explanation": "Narrow tapered ends cut cleanly through water.",
+          "topic_tag": "aquatic_adaptations",
+          "id": "g6_ch02_qz_s04_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Why do fish have slippery scales covering their bodies?",
+          "options": [
+            "Scales protect the body and help them glide smoothly through water",
+            "Scales keep them warm in snow",
+            "Scales help them breathe air",
+            "Scales help them climb trees"
+          ],
+          "answer_index": 0,
+          "answer": "Scales protect the body and help them glide smoothly through water",
+          "explanation": "Protective scales reduce friction in water.",
+          "topic_tag": "aquatic_adaptations",
+          "id": "g6_ch02_qz_s04_q16",
+          "question_number": 16
+        },
+        {
+          "question": "How do fish obtain oxygen while underwater?",
+          "options": [
+            "Through gills that absorb oxygen dissolved in water",
+            "Through lungs like humans",
+            "Through their tail fin",
+            "Through their scales"
+          ],
+          "answer_index": 0,
+          "answer": "Through gills that absorb oxygen dissolved in water",
+          "explanation": "Gills are specialized respiratory organs for aquatic life.",
+          "topic_tag": "aquatic_adaptations",
+          "id": "g6_ch02_qz_s04_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Why does a fish die quickly if left out of water on dry land?",
+          "options": [
+            "Its gills cannot absorb oxygen directly from air; they only work in water",
+            "It gets too cold",
+            "It forgets how to move",
+            "Air has no oxygen"
+          ],
+          "answer_index": 0,
+          "answer": "Its gills cannot absorb oxygen directly from air; they only work in water",
+          "explanation": "Gills collapse in air and require water flow to extract dissolved oxygen.",
+          "topic_tag": "aquatic_adaptations",
+          "id": "g6_ch02_qz_s04_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Which two adaptations help a frog survive both on land and in water?",
+          "options": [
+            "Strong hind legs for hopping on land and webbed feet for swimming in water",
+            "Wings and fins",
+            "Spines and humps",
+            "Hooves and thick fur"
+          ],
+          "answer_index": 0,
+          "answer": "Strong hind legs for hopping on land and webbed feet for swimming in water",
+          "explanation": "Amphibians combine terrestrial and aquatic adaptations.",
+          "topic_tag": "aquatic_adaptations",
+          "id": "g6_ch02_qz_s04_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Which major Indian conservation program was launched in 1973 to save the Bengal tiger?",
+          "options": [
+            "Project Tiger",
+            "Project Elephant",
+            "Cheetah Reintroduction Project",
+            "Save Silent Valley"
+          ],
+          "answer_index": 0,
+          "answer": "Project Tiger",
+          "explanation": "Project Tiger (1973) established tiger reserves across India.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q20",
+          "question_number": 20
+        },
+        {
+          "question": "In which year was the Cheetah Reintroduction Project initiated in India?",
+          "options": [
+            "2022",
+            "1973",
+            "1990",
+            "2005"
+          ],
+          "answer_index": 0,
+          "answer": "2022",
+          "explanation": "India initiated the Cheetah Reintroduction Project in 2022.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q21",
+          "question_number": 21
+        },
+        {
+          "question": "The Great Indian Bustard is a critically endangered bird protected in habitats across:",
+          "options": [
+            "Gujarat, Rajasthan, and Maharashtra",
+            "Ladakh and Sikkim only",
+            "Kerala oceans",
+            "Antarctica"
+          ],
+          "answer_index": 0,
+          "answer": "Gujarat, Rajasthan, and Maharashtra",
+          "explanation": "Protected grassland/desert areas in these states help conserve the Great Indian Bustard.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q22",
+          "question_number": 22
+        },
+        {
+          "question": "What are 'Sacred Groves'?",
+          "options": [
+            "Undisturbed patches of forest traditionally protected by local communities",
+            "Commercial timber plantations",
+            "Concrete city parks",
+            "Zoos"
+          ],
+          "answer_index": 0,
+          "answer": "Undisturbed patches of forest traditionally protected by local communities",
+          "explanation": "Sacred groves are community-protected forest patches.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why are sacred groves often richer in rare native species than surrounding areas?",
+          "options": [
+            "Because local communities forbid cutting trees or harming wildlife inside them",
+            "Because they are watered by helicopters",
+            "Because no animals can enter them",
+            "Because they are made of plastic"
+          ],
+          "answer_index": 0,
+          "answer": "Because local communities forbid cutting trees or harming wildlife inside them",
+          "explanation": "Long-term community protection keeps these ecosystems intact.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Where did the famous 'Save Silent Valley' conservation movement take place?",
+          "options": [
+            "Kerala",
+            "Rajasthan",
+            "Ladakh",
+            "Gujarat"
+          ],
+          "answer_index": 0,
+          "answer": "Kerala",
+          "explanation": "Citizens in Kerala united to save Silent Valley's rainforest from a dam project.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q25",
+          "question_number": 25
+        },
+        {
+          "question": "What was the main threat to Silent Valley in Kerala?",
+          "options": [
+            "A proposed hydroelectric dam that would have flooded and destroyed the rainforest",
+            "A desert sandstorm",
+            "A snow avalanche",
+            "Overfishing in the ocean"
+          ],
+          "answer_index": 0,
+          "answer": "A proposed hydroelectric dam that would have flooded and destroyed the rainforest",
+          "explanation": "The movement successfully stopped the dam to preserve the rainforest.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q26",
+          "question_number": 26
+        },
+        {
+          "question": "What is the primary cause of biodiversity loss worldwide?",
+          "options": [
+            "Destruction and fragmentation of natural habitats by human activities",
+            "Planting native trees",
+            "Creating wildlife sanctuaries",
+            "Studying science"
+          ],
+          "answer_index": 0,
+          "answer": "Destruction and fragmentation of natural habitats by human activities",
+          "explanation": "Habitat loss removes food and shelter for countless species.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Why do hot-desert camels have long eyelashes and nostrils that can close?",
+          "options": [
+            "To protect their eyes and nose from blowing desert sand during sandstorms",
+            "To help them see underwater",
+            "To keep snow out",
+            "For decoration only"
+          ],
+          "answer_index": 0,
+          "answer": "To protect their eyes and nose from blowing desert sand during sandstorms",
+          "explanation": "Physical barriers shield sensitive eyes and airways from sand.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q28",
+          "question_number": 28
+        },
+        {
+          "question": "In what way do both a cactus and a camel adapt to the same challenge in a hot desert?",
+          "options": [
+            "Both have adaptations to conserve scarce water",
+            "Both have humps",
+            "Both have spines",
+            "Both have webbed feet"
+          ],
+          "answer_index": 0,
+          "answer": "Both have adaptations to conserve scarce water",
+          "explanation": "Water conservation is the central survival challenge of hot deserts.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which of the following is an example of an aquatic plant adaptation?",
+          "options": [
+            "Hollow, flexible stems in lotus that bend with water currents and keep leaves afloat",
+            "Sharp spines on a thick stem",
+            "Deep woody trunk for shedding snow",
+            "Humps for storing fat"
+          ],
+          "answer_index": 0,
+          "answer": "Hollow, flexible stems in lotus that bend with water currents and keep leaves afloat",
+          "explanation": "Aquatic plants have air-filled spaces and flexible stems for water life.",
+          "topic_tag": "aquatic_adaptations",
+          "id": "g6_ch02_qz_s04_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Why do desert plants often have roots that either go very deep or spread wide near the surface?",
+          "options": [
+            "To absorb every available drop of underground water or rare rainfall",
+            "To help the plant walk",
+            "To shed snow",
+            "To attract birds"
+          ],
+          "answer_index": 0,
+          "answer": "To absorb every available drop of underground water or rare rainfall",
+          "explanation": "Efficient water absorption is critical in arid soil.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Which pair of animals is correctly matched with its habitat?",
+          "options": [
+            "Snow leopard — Cold mountains; Camel — Desert",
+            "Fish — Desert; Camel — Ocean",
+            "Frog — Dry sand dune only; Shark — Forest",
+            "Yak — Ocean; Lotus — Mountain peak"
+          ],
+          "answer_index": 0,
+          "answer": "Snow leopard — Cold mountains; Camel — Desert",
+          "explanation": "Snow leopards inhabit cold mountains and camels inhabit deserts.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s04_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Why is protecting a species' natural habitat more effective than only keeping a few animals in a zoo?",
+          "options": [
+            "Natural habitats support entire breeding populations and interdependent food webs",
+            "Zoos have no food",
+            "Habitats are smaller than cages",
+            "Animals cannot eat in zoos"
+          ],
+          "answer_index": 0,
+          "answer": "Natural habitats support entire breeding populations and interdependent food webs",
+          "explanation": "In-situ conservation preserves the whole ecosystem.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which human activity directly harms aquatic habitats?",
+          "options": [
+            "Dumping plastic waste and factory chemicals into rivers and ponds",
+            "Planting trees along riverbanks",
+            "Saving water at home",
+            "Observing fish quietly"
+          ],
+          "answer_index": 0,
+          "answer": "Dumping plastic waste and factory chemicals into rivers and ponds",
+          "explanation": "Water pollution kills aquatic plants, fish, and amphibians.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q34",
+          "question_number": 34
+        },
+        {
+          "question": "How does a streamlined shape benefit both fish in water and birds in air?",
+          "options": [
+            "It reduces resistance (drag) from the surrounding fluid—water or air",
+            "It makes them heavier",
+            "It helps them store fat",
+            "It stops them from moving"
+          ],
+          "answer_index": 0,
+          "answer": "It reduces resistance (drag) from the surrounding fluid—water or air",
+          "explanation": "Streamlining minimizes drag in both water and air.",
+          "topic_tag": "aquatic_adaptations",
+          "id": "g6_ch02_qz_s04_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Which of the following is a difference between a hot desert (Rajasthan) and a cold desert (Ladakh)?",
+          "options": [
+            "Rajasthan has scorching heat and sand dunes; Ladakh has freezing temperatures and rocky mountains",
+            "Ladakh is underwater",
+            "Rajasthan has heavy snowfall",
+            "Both have identical weather"
+          ],
+          "answer_index": 0,
+          "answer": "Rajasthan has scorching heat and sand dunes; Ladakh has freezing temperatures and rocky mountains",
+          "explanation": "Both are dry (deserts), but differ drastically in temperature and terrain.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Why do camels in Ladakh shed their thick hair in summer and regrow it in winter?",
+          "options": [
+            "To stay cool in milder summers and insulated in freezing winters",
+            "Because they swim in summer",
+            "Because hair turns into spines",
+            "By accident"
+          ],
+          "answer_index": 0,
+          "answer": "To stay cool in milder summers and insulated in freezing winters",
+          "explanation": "Seasonal coat changes adapt them to shifting temperatures.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which of these is a protected area set aside specifically to conserve wildlife and habitats?",
+          "options": [
+            "National Park / Wildlife Sanctuary",
+            "Shopping Mall",
+            "Highway",
+            "Factory Zone"
+          ],
+          "answer_index": 0,
+          "answer": "National Park / Wildlife Sanctuary",
+          "explanation": "National parks and sanctuaries protect native biodiversity.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q38",
+          "question_number": 38
+        },
+        {
+          "question": "How do local traditions like sacred groves support modern science?",
+          "options": [
+            "They act as living conservation zones that preserve rare native species and genetic diversity",
+            "They replace schools",
+            "They destroy forests",
+            "They stop rain"
+          ],
+          "answer_index": 0,
+          "answer": "They act as living conservation zones that preserve rare native species and genetic diversity",
+          "explanation": "Traditional conservation practices align closely with ecological science.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Which feature of a rhododendron plant in mountain regions helps it survive strong mountain winds?",
+          "options": [
+            "Shorter height and smaller leaves compared to warmer regions",
+            "Very tall weak climbing stems",
+            "Broad floating leaves",
+            "No roots"
+          ],
+          "answer_index": 0,
+          "answer": "Shorter height and smaller leaves compared to warmer regions",
+          "explanation": "Compact growth and smaller leaves reduce wind damage in high mountains.",
+          "topic_tag": "mountain_adaptations",
+          "id": "g6_ch02_qz_s04_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Why do desert animals like lizards and rats often stay in burrows during the daytime?",
+          "options": [
+            "To escape the extreme daytime heat of the desert",
+            "To hide from rain",
+            "To swim underground",
+            "Because they cannot see sunlight"
+          ],
+          "answer_index": 0,
+          "answer": "To escape the extreme daytime heat of the desert",
+          "explanation": "Behavioral adaptations like burrowing help desert animals avoid peak heat.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Which of the following is an example of a behavioral adaptation rather than a body-part adaptation?",
+          "options": [
+            "Desert animals staying in cool burrows during the hot day and coming out at night",
+            "A fish having gills",
+            "A camel having wide padded feet",
+            "A deodar tree having a conical shape"
+          ],
+          "answer_index": 0,
+          "answer": "Desert animals staying in cool burrows during the hot day and coming out at night",
+          "explanation": "Burrowing during the day is a survival behavior; gills, feet, and shape are structural.",
+          "topic_tag": "adaptations",
+          "id": "g6_ch02_qz_s04_q42",
+          "question_number": 42
+        },
+        {
+          "question": "What happens to the hump of a camel when it goes many days without food?",
+          "options": [
+            "The hump shrinks/becomes limp as the stored fat is used up for energy",
+            "The hump turns into stone",
+            "The hump grows twice as big",
+            "The hump falls off"
+          ],
+          "answer_index": 0,
+          "answer": "The hump shrinks/becomes limp as the stored fat is used up for energy",
+          "explanation": "Using stored fat depletes the hump until the camel feeds again.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s04_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which of these plants is best adapted to a snowy mountain habitat?",
+          "options": [
+            "Pine",
+            "Cactus",
+            "Lotus",
+            "Watermelon"
+          ],
+          "answer_index": 0,
+          "answer": "Pine",
+          "explanation": "Pine and deodar are conical mountain evergreens.",
+          "topic_tag": "mountain_adaptations",
+          "id": "g6_ch02_qz_s04_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Which of these is a key reason why India has such rich biodiversity?",
+          "options": [
+            "India has diverse habitats—mountains, deserts, forests, grasslands, rivers, and coastlines",
+            "India has only one type of climate",
+            "India has no forests",
+            "India has only deserts"
+          ],
+          "answer_index": 0,
+          "answer": "India has diverse habitats—mountains, deserts, forests, grasslands, rivers, and coastlines",
+          "explanation": "Habitat diversity directly drives species diversity.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s04_q45",
+          "question_number": 45
+        },
+        {
+          "question": "What is the role of fins on the sides and underside of a fish?",
+          "options": [
+            "They help maintain body balance and steer smoothly",
+            "They absorb oxygen",
+            "They digest food",
+            "They store fat"
+          ],
+          "answer_index": 0,
+          "answer": "They help maintain body balance and steer smoothly",
+          "explanation": "Paired fins stabilize and steer the fish.",
+          "topic_tag": "aquatic_adaptations",
+          "id": "g6_ch02_qz_s04_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Why do aquatic plants like lotus have a waxy coating on their floating leaves?",
+          "options": [
+            "To repel water so the leaves don't rot or become waterlogged",
+            "To absorb desert sand",
+            "To freeze in winter",
+            "To attract camels"
+          ],
+          "answer_index": 0,
+          "answer": "To repel water so the leaves don't rot or become waterlogged",
+          "explanation": "Water-repellent leaves stay buoyant and dry on top.",
+          "topic_tag": "aquatic_adaptations",
+          "id": "g6_ch02_qz_s04_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which of the following is an endangered Indian species mentioned in Chapter 2?",
+          "options": [
+            "Great Indian Bustard",
+            "Housefly",
+            "Rock pigeon",
+            "Common crow"
+          ],
+          "answer_index": 0,
+          "answer": "Great Indian Bustard",
+          "explanation": "The Great Indian Bustard is critically endangered and protected.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q48",
+          "question_number": 48
+        },
+        {
+          "question": "How can students help conserve biodiversity in their own neighborhood?",
+          "options": [
+            "Plant native trees, avoid single-use plastics, and never harm wildlife",
+            "Cut down local shrubs",
+            "Pour soap into ponds",
+            "Catch wild birds"
+          ],
+          "answer_index": 0,
+          "answer": "Plant native trees, avoid single-use plastics, and never harm wildlife",
+          "explanation": "Everyday stewardship protects local ecosystems.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q49",
+          "question_number": 49
+        },
+        {
+          "question": "What is the central message of studying habitats and adaptations?",
+          "options": [
+            "Every organism is uniquely suited to its habitat, so protecting habitats is essential to protect life",
+            "All animals can live anywhere",
+            "Habitats don't matter",
+            "Only deserts have adaptations"
+          ],
+          "answer_index": 0,
+          "answer": "Every organism is uniquely suited to its habitat, so protecting habitats is essential to protect life",
+          "explanation": "Linking organisms to their habitats underscores why conservation matters.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s04_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "level": 5,
+      "title": "Level 5: Mastery — Assertion-Reason, Classification Puzzles & HOTS",
+      "difficulty": "Hard",
+      "recommended_time_minutes": 45,
+      "passing_score_percent": 80,
+      "questions": [
+        {
+          "question": "Assertion (A): A plant with parallel leaf venation will generally have a fibrous root system.\nReason (R): Monocot plants typically share the linked traits of one cotyledon, parallel venation, and fibrous roots.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Monocotyledons consistently exhibit this correlated set of traits.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch02_qz_s05_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Assertion (A): A camel's hump stores large quantities of liquid water for desert travel.\nReason (R): Camels can survive many days in hot deserts without drinking water.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is false (the hump stores fat, not liquid water); R is true because camels conserve water via minimal urine, dry dung, and little sweating.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch02_qz_s05_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Assertion (A): Deodar trees in snowy mountains have conical shapes and sloping branches.\nReason (R): This shape allows heavy snow to slide off easily without breaking the branches.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Conical crowns and sloping branches are direct structural adaptations to heavy snowfall.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch02_qz_s05_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Assertion (A): In a cactus plant, photosynthesis is carried out by its sharp spines.\nReason (R): Cactus leaves are modified into spines to reduce water loss.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is false (the fleshy green stem performs photosynthesis, not the spines); R is true.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch02_qz_s05_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Assertion (A): Sacred groves are important for biodiversity conservation.\nReason (R): Local communities protect sacred groves from tree-felling and hunting, preserving rare native species.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Community protection turns sacred groves into safe havens for native biodiversity.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch02_qz_s05_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Statement I: Chickpea, pea, and mango are dicotyledons.\nStatement II: All three of these plants generally have parallel venation and fibrous roots.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 2,
+          "answer": "Statement I is true, but Statement II is false",
+          "explanation": "Statement I is true; Statement II is false because dicots have reticulate venation and taproots.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch02_qz_s05_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Statement I: Camels found in Ladakh have two humps and thick long hair.\nStatement II: Camels found in Rajasthan have one hump and long legs with wide hooves.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both accurately contrast cold-desert (Ladakh) and hot-desert (Rajasthan) camels.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch02_qz_s05_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Statement I: Both climbers and creepers have strong, thick woody trunks.\nStatement II: Pumpkin is a creeper while money plant is a climber.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 3,
+          "answer": "Statement I is false, but Statement II is true",
+          "explanation": "Statement I is false (both have weak stems); Statement II is true.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch02_qz_s05_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Statement I: Fish use gills to absorb oxygen dissolved in water.\nStatement II: Frogs are amphibians that can live both on land and in water.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both statements are scientifically accurate.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch02_qz_s05_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Statement I: Project Tiger was launched in 2022 to reintroduce cheetahs to India.\nStatement II: The 'Save Silent Valley' movement took place in Kerala to protect a rainforest.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 3,
+          "answer": "Statement I is false, but Statement II is true",
+          "explanation": "Statement I is false (Project Tiger was launched in 1973 for tigers; Cheetah Reintroduction was 2022); Statement II is true.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch02_qz_s05_q10",
+          "question_number": 10
+        },
+        {
+          "question": "A student examines a mystery plant X: it has a soft green stem, long narrow leaves with parallel veins, and seeds that do NOT split into two halves. Which root system and classification match Plant X?",
+          "options": [
+            "Fibrous root; Monocot herb",
+            "Taproot; Dicot tree",
+            "Taproot; Monocot shrub",
+            "Fibrous root; Dicot climber"
+          ],
+          "answer_index": 0,
+          "answer": "Fibrous root; Monocot herb",
+          "explanation": "Soft green stem = herb; parallel veins + 1 cotyledon = monocot -> fibrous root.",
+          "topic_tag": "classification_puzzle",
+          "id": "g6_ch02_qz_s05_q11",
+          "question_number": 11
+        },
+        {
+          "question": "A student finds Plant Y climbing up a garden trellis. Its leaves show a net-like vein pattern, and its soaked seeds split into two equal halves. How is Plant Y classified?",
+          "options": [
+            "Dicot climber with a taproot",
+            "Monocot creeper with fibrous roots",
+            "Dicot tree with fibrous roots",
+            "Monocot climber with a taproot"
+          ],
+          "answer_index": 0,
+          "answer": "Dicot climber with a taproot",
+          "explanation": "Climbs with support = climber; net-like veins + 2 cotyledons = dicot -> taproot.",
+          "topic_tag": "classification_puzzle",
+          "id": "g6_ch02_qz_s05_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Why does a hot-desert camel NOT sink into loose sand, even though it is a very heavy animal?",
+          "options": [
+            "Its wide padded feet spread its body weight over a large area, reducing pressure on the sand",
+            "Its legs are hollow and filled with helium",
+            "Sand turns into solid rock under camels",
+            "Camels float above the ground"
+          ],
+          "answer_index": 0,
+          "answer": "Its wide padded feet spread its body weight over a large area, reducing pressure on the sand",
+          "explanation": "Physics meets Biology: Pressure = Force / Area; larger foot area lowers pressure on sand!",
+          "topic_tag": "hots_application",
+          "id": "g6_ch02_qz_s05_q13",
+          "question_number": 13
+        },
+        {
+          "question": "A gardener tries to transplant a 2-year-old hibiscus shrub and a clump of lawn grass. Why is the hibiscus much harder to pull out cleanly without breaking its roots?",
+          "options": [
+            "Hibiscus has a deep, woody taproot anchoring far below the surface, while grass has shallow fibrous roots",
+            "Grass has deeper roots than hibiscus",
+            "Hibiscus has no roots",
+            "Grass is a dicot tree"
+          ],
+          "answer_index": 0,
+          "answer": "Hibiscus has a deep, woody taproot anchoring far below the surface, while grass has shallow fibrous roots",
+          "explanation": "Deep taproots anchor firmly into deeper soil layers.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch02_qz_s05_q14",
+          "question_number": 14
+        },
+        {
+          "question": "If you place a potted cactus in a dark, constantly waterlogged swamp, which TWO of its desert adaptations will actually become disadvantages?",
+          "options": [
+            "Its water-storing fleshy stem may rot in excess water, and its spines/small photosynthetic area struggle in dim light",
+            "Its gills will stop working",
+            "Its conical branches will break",
+            "Its webbed feet will dry out"
+          ],
+          "answer_index": 0,
+          "answer": "Its water-storing fleshy stem may rot in excess water, and its spines/small photosynthetic area struggle in dim light",
+          "explanation": "Adaptations are trade-offs optimized for a specific habitat.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch02_qz_s05_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Why do both a snow leopard (mammal) and a Ladakh camel (mammal) have thick fur, whereas a Rajasthan camel has shorter hair?",
+          "options": [
+            "Temperature of the habitat—not just animal family—drives whether thick insulating fur is needed",
+            "Rajasthan camels are reptiles",
+            "Snow leopards live in hot deserts",
+            "Ladakh has no winter"
+          ],
+          "answer_index": 0,
+          "answer": "Temperature of the habitat—not just animal family—drives whether thick insulating fur is needed",
+          "explanation": "Environmental conditions shape adaptations even within the same animal group (camels).",
+          "topic_tag": "hots_application",
+          "id": "g6_ch02_qz_s05_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Match the plant with its correct combination:\n(P) Hibiscus — (1) Monocot, parallel venation, fibrous root\n(Q) Wheat — (2) Dicot, reticulate venation, taproot\n(R) Cactus — (3) Fleshy green stem, leaves reduced to spines\n(S) Deodar — (4) Conical shape, sloping branches",
+          "options": [
+            "P-2, Q-1, R-3, S-4",
+            "P-1, Q-2, R-3, S-4",
+            "P-2, Q-1, R-4, S-3",
+            "P-3, Q-4, R-1, S-2"
+          ],
+          "answer_index": 0,
+          "answer": "P-2, Q-1, R-3, S-4",
+          "explanation": "Hibiscus = dicot (2); Wheat = monocot (1); Cactus = desert (3); Deodar = mountain (4).",
+          "topic_tag": "matching",
+          "id": "g6_ch02_qz_s05_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Match the animal with its key adaptation:\n(P) Fish — (1) Webbed feet and strong hind legs\n(Q) Frog — (2) Streamlined body and gills\n(R) Rajasthan Camel — (3) Two humps and thick long hair\n(S) Ladakh Camel — (4) One hump and long legs",
+          "options": [
+            "P-2, Q-1, R-4, S-3",
+            "P-1, Q-2, R-3, S-4",
+            "P-2, Q-1, R-3, S-4",
+            "P-4, Q-3, R-2, S-1"
+          ],
+          "answer_index": 0,
+          "answer": "P-2, Q-1, R-4, S-3",
+          "explanation": "Fish (2), Frog (1), Rajasthan Camel (4), Ladakh Camel (3).",
+          "topic_tag": "matching",
+          "id": "g6_ch02_qz_s05_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on leaf venation and root system?",
+          "options": [
+            "Banana",
+            "Hibiscus",
+            "Mango",
+            "Peepal"
+          ],
+          "answer_index": 0,
+          "answer": "Banana",
+          "explanation": "Banana is a monocot (parallel venation, fibrous roots); hibiscus, mango, and peepal are dicots (reticulate, taproot).",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch02_qz_s05_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on seed cotyledons?",
+          "options": [
+            "Chickpea",
+            "Maize",
+            "Wheat",
+            "Rice"
+          ],
+          "answer_index": 0,
+          "answer": "Chickpea",
+          "explanation": "Chickpea is a dicot (2 cotyledons); maize, wheat, and rice are monocots (1 cotyledon).",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch02_qz_s05_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on habitat type?",
+          "options": [
+            "Pond",
+            "Desert",
+            "Forest",
+            "Mountain"
+          ],
+          "answer_index": 0,
+          "answer": "Pond",
+          "explanation": "Pond is an aquatic habitat; desert, forest, and mountain are terrestrial habitats.",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch02_qz_s05_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on stem type/habit?",
+          "options": [
+            "Pumpkin",
+            "Money plant",
+            "Pea",
+            "Grapevine"
+          ],
+          "answer_index": 0,
+          "answer": "Pumpkin",
+          "explanation": "Pumpkin is a creeper (spreads on ground); money plant, pea, and grapevine are climbers.",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch02_qz_s05_q22",
+          "question_number": 22
+        },
+        {
+          "question": "A student notices that rhododendron plants in the Nilgiris are taller with larger leaves, while rhododendrons in the high snowy Himalayas are shorter with smaller leaves. What does this prove?",
+          "options": [
+            "Even the same type of plant adapts its structure to suit local habitat conditions like wind and cold",
+            "Himalayan plants are fake",
+            "Nilgiris have no sunlight",
+            "Plants cannot adapt"
+          ],
+          "answer_index": 0,
+          "answer": "Even the same type of plant adapts its structure to suit local habitat conditions like wind and cold",
+          "explanation": "This real NCERT Curiosity observation shows how local climate shapes plant form.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch02_qz_s05_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why is a frog able to breathe both on land and in water, whereas a fish can only breathe in water?",
+          "options": [
+            "Frogs have lungs for air on land and moist skin that absorbs oxygen in water, while fish only have gills for water",
+            "Frogs have gills and wings",
+            "Fish have lungs that stay closed",
+            "Frogs do not need oxygen"
+          ],
+          "answer_index": 0,
+          "answer": "Frogs have lungs for air on land and moist skin that absorbs oxygen in water, while fish only have gills for water",
+          "explanation": "Dual respiratory adaptations enable amphibians to live in two habitats.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch02_qz_s05_q24",
+          "question_number": 24
+        },
+        {
+          "question": "In a grassland ecosystem, if all the grass suddenly died due to drought, what would happen to deer and tigers?",
+          "options": [
+            "Deer would starve without grass, and tigers would then decline due to lack of deer—showing interdependence",
+            "Only grass is affected; deer and tigers are fine",
+            "Tigers would start eating rocks",
+            "Deer would turn into fish"
+          ],
+          "answer_index": 0,
+          "answer": "Deer would starve without grass, and tigers would then decline due to lack of deer—showing interdependence",
+          "explanation": "Interdependence links plants, herbivores, and carnivores in a food web.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s05_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Why does tearing a peepal leaf produce a jagged, irregular edge compared to tearing a banana leaf?",
+          "options": [
+            "Peepal's crisscrossing reticulate vein network resists straight tears, whereas banana's parallel veins guide straight tears",
+            "Peepal leaves are made of plastic",
+            "Banana leaves have no veins",
+            "Peepal is a monocot"
+          ],
+          "answer_index": 0,
+          "answer": "Peepal's crisscrossing reticulate vein network resists straight tears, whereas banana's parallel veins guide straight tears",
+          "explanation": "Leaf venation geometry directly affects mechanical tearing.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch02_qz_s05_q26",
+          "question_number": 26
+        },
+        {
+          "question": "A farmer wants to prevent heavy monsoon rain from washing away the fertile soil on a sloped hillside. Which type of plant root system should be planted as ground cover?",
+          "options": [
+            "Plants with dense fibrous roots (like grass) to bind the topsoil",
+            "Only tall trees with no ground cover",
+            "Aquatic lotus plants",
+            "Desert cacti"
+          ],
+          "answer_index": 0,
+          "answer": "Plants with dense fibrous roots (like grass) to bind the topsoil",
+          "explanation": "Fibrous roots create a dense mat that holds topsoil against erosion.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch02_qz_s05_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Which of the following best explains why a cactus has a green stem instead of green leaves?",
+          "options": [
+            "It is a survival compromise: spines stop water loss, while the green stem takes over photosynthesis",
+            "Cacti don't need sunlight",
+            "Spines are too heavy to be green",
+            "Desert soil turns stems green"
+          ],
+          "answer_index": 0,
+          "answer": "It is a survival compromise: spines stop water loss, while the green stem takes over photosynthesis",
+          "explanation": "The stem takes on both food-making and water-storage duties.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s05_q28",
+          "question_number": 28
+        },
+        {
+          "question": "If a habitat's rainfall increases dramatically over thousands of years, turning a dry region into a lush forest, what happens to its biodiversity?",
+          "options": [
+            "Species adapted to forests will thrive and diversify, while strictly desert-adapted species may decline or move",
+            "Every desert species will remain unchanged forever",
+            "No plants will grow",
+            "All animals will become fish"
+          ],
+          "answer_index": 0,
+          "answer": "Species adapted to forests will thrive and diversify, while strictly desert-adapted species may decline or move",
+          "explanation": "Habitat shifts reshape which adaptations are favored.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s05_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Why did the 'Save Silent Valley' movement matter to all of India, not just local villages?",
+          "options": [
+            "Tropical rainforests like Silent Valley harbor rare endemic species, store carbon, and regulate regional water cycles",
+            "It was the only forest in the world",
+            "It had desert camels",
+            "It was a shopping district"
+          ],
+          "answer_index": 0,
+          "answer": "Tropical rainforests like Silent Valley harbor rare endemic species, store carbon, and regulate regional water cycles",
+          "explanation": "Biodiversity hotspots provide vital ecological services far beyond their borders.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s05_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which of the following is the BEST scientific reason to protect the Great Indian Bustard's grassland habitat?",
+          "options": [
+            "Grasslands are unique ecosystems with specialized species; protecting the bustard's habitat saves the entire grassland community",
+            "Bustards live in oceans",
+            "Grasslands are wastelands with no life",
+            "Bustards are trees"
+          ],
+          "answer_index": 0,
+          "answer": "Grasslands are unique ecosystems with specialized species; protecting the bustard's habitat saves the entire grassland community",
+          "explanation": "Conserving flagship species protects their entire ecosystem.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s05_q31",
+          "question_number": 31
+        },
+        {
+          "question": "A student classifies animals into Group A (pigeon, bat, butterfly) and Group B (fish, shark, whale). What criterion did the student use?",
+          "options": [
+            "Mode of movement / Habitat (Flying in air vs. Swimming in water)",
+            "Number of legs only",
+            "Color of skin",
+            "Whether they are plants"
+          ],
+          "answer_index": 0,
+          "answer": "Mode of movement / Habitat (Flying in air vs. Swimming in water)",
+          "explanation": "Group A flies in air; Group B swims in water.",
+          "topic_tag": "classification",
+          "id": "g6_ch02_qz_s05_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Another student puts 'whale' and 'bat' in the same group (mammals) and 'pigeon' in another (birds). What does this show about classification?",
+          "options": [
+            "Living organisms can be grouped in different valid ways depending on the chosen scientific criterion",
+            "One student must be completely wrong",
+            "Whales can fly",
+            "Bats are fish"
+          ],
+          "answer_index": 0,
+          "answer": "Living organisms can be grouped in different valid ways depending on the chosen scientific criterion",
+          "explanation": "Classification depends on the chosen criteria (movement/habitat vs. biological class).",
+          "topic_tag": "classification",
+          "id": "g6_ch02_qz_s05_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Why is a streamlined body shape found in fish, dolphins, AND penguins even though they are completely different types of animals?",
+          "options": [
+            "All three swim swiftly in water, so a streamlined shape is the best physical adaptation to reduce water drag",
+            "They are all fish",
+            "They all have gills",
+            "They all live in deserts"
+          ],
+          "answer_index": 0,
+          "answer": "All three swim swiftly in water, so a streamlined shape is the best physical adaptation to reduce water drag",
+          "explanation": "Similar physical challenges (moving through water) lead to similar adaptations.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch02_qz_s05_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Which statement about monocots and dicots is an EXCEPTION-AWARE scientific statement?",
+          "options": [
+            "Most monocots have parallel venation and fibrous roots, while most dicots have reticulate venation and taproots",
+            "100% of all plants on Earth follow only one rule with zero exceptions",
+            "Monocots never have leaves",
+            "Dicots never have seeds"
+          ],
+          "answer_index": 0,
+          "answer": "Most monocots have parallel venation and fibrous roots, while most dicots have reticulate venation and taproots",
+          "explanation": "Careful biology uses 'generally' or 'most' because nature occasionally has rare exceptions.",
+          "topic_tag": "plant_correlations",
+          "id": "g6_ch02_qz_s05_q35",
+          "question_number": 35
+        },
+        {
+          "question": "During a field trip, students count 15 different plant species and 22 animal species in a Sacred Grove, compared to only 4 plant species and 5 animal species in a nearby cleared plot. What does this data prove?",
+          "options": [
+            "Undisturbed, community-protected habitats support significantly higher biodiversity than cleared land",
+            "Cleared land has more biodiversity",
+            "Sacred groves harm plants",
+            "Animals avoid trees"
+          ],
+          "answer_index": 0,
+          "answer": "Undisturbed, community-protected habitats support significantly higher biodiversity than cleared land",
+          "explanation": "Direct species counts demonstrate the conservation value of sacred groves.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s05_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Why do desert camels excrete very dry dung and tiny amounts of concentrated urine?",
+          "options": [
+            "To reclaim and keep as much water inside their bodies as possible in an arid habitat",
+            "Because they drink too much water",
+            "Because they have gills",
+            "Because they live in snow"
+          ],
+          "answer_index": 0,
+          "answer": "To reclaim and keep as much water inside their bodies as possible in an arid habitat",
+          "explanation": "Water-reclaiming kidneys and digestion are vital desert adaptations.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s05_q37",
+          "question_number": 37
+        },
+        {
+          "question": "If you soak a bean seed and a wheat grain overnight and gently press both, what will you observe?",
+          "options": [
+            "The bean splits into two cotyledons (dicot), while the wheat stays as one piece (monocot)",
+            "Both split into four pieces",
+            "Wheat splits into two halves; bean stays as one",
+            "Neither softens in water"
+          ],
+          "answer_index": 0,
+          "answer": "The bean splits into two cotyledons (dicot), while the wheat stays as one piece (monocot)",
+          "explanation": "Direct hands-on test from NCERT Curiosity Chapter 2.",
+          "topic_tag": "seeds_cotyledons",
+          "id": "g6_ch02_qz_s05_q38",
+          "question_number": 38
+        },
+        {
+          "question": "A student says: 'A rose plant is a tree because it has a hard woody stem.' How would you gently correct them?",
+          "options": [
+            "A rose is a shrub, not a tree—its woody stems are thin and branch close to the ground rather than forming a tall, thick trunk",
+            "A rose is a herb",
+            "A rose has no stem",
+            "A rose is a creeper"
+          ],
+          "answer_index": 0,
+          "answer": "A rose is a shrub, not a tree—its woody stems are thin and branch close to the ground rather than forming a tall, thick trunk",
+          "explanation": "Distinguishes shrubs from trees accurately.",
+          "topic_tag": "plant_types",
+          "id": "g6_ch02_qz_s05_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Why are amphibians like frogs especially sensitive to water pollution?",
+          "options": [
+            "They live in water and breathe partly through their moist, permeable skin, which easily absorbs pollutants",
+            "They have thick fur",
+            "They live in hot deserts",
+            "They have hard shells"
+          ],
+          "answer_index": 0,
+          "answer": "They live in water and breathe partly through their moist, permeable skin, which easily absorbs pollutants",
+          "explanation": "Permeable skin makes amphibians key indicators of ecosystem health.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch02_qz_s05_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of the following pairs of adaptations BOTH help an organism deal with EXTREME COLD?",
+          "options": [
+            "Conical snow-shedding shape in deodar + thick fur in snow leopard",
+            "Spines in cactus + wide feet in Rajasthan camel",
+            "Gills in fish + webbed feet in frog",
+            "Long legs in Rajasthan camel + fleshy stem in cactus"
+          ],
+          "answer_index": 0,
+          "answer": "Conical snow-shedding shape in deodar + thick fur in snow leopard",
+          "explanation": "Both are cold-mountain adaptations.",
+          "topic_tag": "mountain_adaptations",
+          "id": "g6_ch02_qz_s05_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Which of the following pairs of adaptations BOTH help an organism deal with EXTREME HEAT & DRYNESS?",
+          "options": [
+            "Fleshy water-storing stem in cactus + minimal urine excretion in Rajasthan camel",
+            "Thick fur in Ladakh camel + conical shape in deodar",
+            "Gills in fish + streamlined body",
+            "Webbed feet in frog + hollow stem in lotus"
+          ],
+          "answer_index": 0,
+          "answer": "Fleshy water-storing stem in cactus + minimal urine excretion in Rajasthan camel",
+          "explanation": "Both are hot-desert water-conservation adaptations.",
+          "topic_tag": "desert_adaptations",
+          "id": "g6_ch02_qz_s05_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Why is it important to conserve even small, seemingly 'unimportant' organisms like earthworms and bees?",
+          "options": [
+            "Earthworms enrich soil and bees pollinate crops—losing them would collapse food chains and agriculture",
+            "They are the largest animals on Earth",
+            "They are only useful in zoos",
+            "They have no role in nature"
+          ],
+          "answer_index": 0,
+          "answer": "Earthworms enrich soil and bees pollinate crops—losing them would collapse food chains and agriculture",
+          "explanation": "Every organism plays an essential ecological role.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s05_q43",
+          "question_number": 43
+        },
+        {
+          "question": "A student groups organisms into: Set 1 (Cactus, Camel, Date Palm) and Set 2 (Deodar, Yak, Snow Leopard). What is the basis of this grouping?",
+          "options": [
+            "Habitat (Hot Desert vs. Cold Mountain)",
+            "Leaf venation",
+            "Number of cotyledons",
+            "Mode of flying"
+          ],
+          "answer_index": 0,
+          "answer": "Habitat (Hot Desert vs. Cold Mountain)",
+          "explanation": "Organisms are grouped by their shared habitat.",
+          "topic_tag": "habitats",
+          "id": "g6_ch02_qz_s05_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Why do trees in dense rainforests grow very tall with broad canopies at the top?",
+          "options": [
+            "To compete for and capture maximum sunlight above neighboring plants",
+            "To shed heavy snow",
+            "To avoid water",
+            "Because they have weak stems"
+          ],
+          "answer_index": 0,
+          "answer": "To compete for and capture maximum sunlight above neighboring plants",
+          "explanation": "Sunlight competition drives tall tree growth in dense forests.",
+          "topic_tag": "adaptations",
+          "id": "g6_ch02_qz_s05_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which conservation lesson connects Project Tiger (1973) and the Cheetah Reintroduction Project (2022)?",
+          "options": [
+            "Dedicated habitat protection and scientific management can help endangered or locally extinct wildlife recover",
+            "Big cats can live in cities without forests",
+            "Only plants need conservation",
+            "Habitats do not matter for predators"
+          ],
+          "answer_index": 0,
+          "answer": "Dedicated habitat protection and scientific management can help endangered or locally extinct wildlife recover",
+          "explanation": "Both projects highlight active wildlife and habitat restoration.",
+          "topic_tag": "conservation",
+          "id": "g6_ch02_qz_s05_q46",
+          "question_number": 46
+        },
+        {
+          "question": "If you observe a plant with a thick woody trunk, net-like leaf veins, and two-part seeds, which group does it belong to?",
+          "options": [
+            "Dicot tree",
+            "Monocot herb",
+            "Dicot creeper",
+            "Monocot shrub"
+          ],
+          "answer_index": 0,
+          "answer": "Dicot tree",
+          "explanation": "Trunk = tree; net-like veins + 2 cotyledons = dicot.",
+          "topic_tag": "classification_puzzle",
+          "id": "g6_ch02_qz_s05_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Why is the study of 'Diversity in the Living World' placed right after 'The Wonderful World of Science' in Grade 6?",
+          "options": [
+            "Because observing, questioning, and classifying living organisms around us is one of the best ways to practice scientific inquiry",
+            "Because there are no other topics in science",
+            "Because plants are the only things on Earth",
+            "By random chance"
+          ],
+          "answer_index": 0,
+          "answer": "Because observing, questioning, and classifying living organisms around us is one of the best ways to practice scientific inquiry",
+          "explanation": "Chapter 2 immediately applies Chapter 1's observation and inquiry skills to nature.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s05_q48",
+          "question_number": 48
+        },
+        {
+          "question": "A student designs a nature-walk chart with columns: Plant Name, Stem Type, Leaf Venation, Predicted Root Type. Why is 'Predicted Root Type' scientifically smart and eco-friendly?",
+          "options": [
+            "Students can predict root type from leaf venation without uprooting and killing healthy plants",
+            "Because plants don't have roots",
+            "Because roots are impossible to see",
+            "To avoid looking at leaves"
+          ],
+          "answer_index": 0,
+          "answer": "Students can predict root type from leaf venation without uprooting and killing healthy plants",
+          "explanation": "Using the venation-root correlation lets students study plants responsibly without harming them!",
+          "topic_tag": "hots_application",
+          "id": "g6_ch02_qz_s05_q49",
+          "question_number": 49
+        },
+        {
+          "question": "What is the most complete summary of Chapter 2: 'Diversity in the Living World'?",
+          "options": [
+            "Earth hosts rich biodiversity that we can classify by shared traits; organisms adapt to their habitats, and protecting habitats preserves life",
+            "All plants are herbs and all animals live in water",
+            "Only deserts and mountains have living things",
+            "Classification is only for seeds"
+          ],
+          "answer_index": 0,
+          "answer": "Earth hosts rich biodiversity that we can classify by shared traits; organisms adapt to their habitats, and protecting habitats preserves life",
+          "explanation": "Captures biodiversity, classification, adaptation, and conservation.",
+          "topic_tag": "biodiversity",
+          "id": "g6_ch02_qz_s05_q50",
+          "question_number": 50
+        }
+      ]
+    }
+  ]
+}

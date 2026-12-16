@@ -1,0 +1,953 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 2,
+    "chapter_title": "Diversity in the Living World",
+    "section": "foundation_olympiad",
+    "file_code": "C-6-2-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c2_01",
+      "title": "Taxonomy, Dichotomous Keys & Biological Classification",
+      "summary": "Beyond simple grouping by height or movement, biologists use a universal hierarchical system (Taxonomy) and branching identification tools (Dichotomous Keys) to classify life accurately.",
+      "detailed_notes": [
+        {
+          "term": "Taxonomy & Carolus Linnaeus",
+          "explanation": "Taxonomy is the science of naming, describing, and classifying organisms. Carolus Linnaeus introduced Binomial Nomenclature—giving every species a unique two-part Latin scientific name (Genus + species, e.g., Mangifera indica for mango, Panthera tigris for tiger)."
+        },
+        {
+          "term": "Dichotomous Key",
+          "explanation": "A step-by-step identification tool that offers pairs of contrasting choices (e.g., 'Reticulate venation' vs. 'Parallel venation') to narrow down and identify an unknown organism."
+        },
+        {
+          "term": "Artificial vs. Natural Classification",
+          "explanation": "Grouping whales and fish together because both swim is an artificial/habitat grouping. Natural biological classification groups whales with bats and humans (Mammals) because they share deeper evolutionary traits like lungs, warm blood, and mammary glands."
+        }
+      ],
+      "olympiad_key_point": "In Olympiad flowchart/key questions, trace one branching choice at a time and check every single trait before eliminating an option."
+    },
+    {
+      "id": "fo_c2_02",
+      "title": "Monocots vs. Dicots: Deep Matrix & Notable Exceptions",
+      "summary": "At the Foundation level, monocot and dicot differences extend beyond cotyledons, venation, and roots to flower petals and stem anatomy—along with a few famous exceptions.",
+      "detailed_notes": [
+        {
+          "term": "Complete Monocot Suite",
+          "explanation": "1 cotyledon, parallel leaf venation, fibrous root system, and floral parts (petals/sepals) usually in multiples of 3 (trimerous, e.g., lily, wheat, maize, banana)."
+        },
+        {
+          "term": "Complete Dicot Suite",
+          "explanation": "2 cotyledons, reticulate leaf venation, taproot system, and floral parts usually in multiples of 4 or 5 (tetramerous/pentamerous, e.g., hibiscus, mustard, pea, mango)."
+        },
+        {
+          "term": "Famous Botanical Exceptions",
+          "explanation": "Biology rarely has 100% rigid rules: Smilax and Dioscorea (yam) are monocots that show reticulate venation, while Calophyllum is a dicot with parallel-like veins. That is why textbooks say 'generally' or 'mostly'."
+        }
+      ],
+      "olympiad_key_point": "Always remember: Onion, garlic, banana, bamboo, and coconut palm are MONOCOTS; mustard, pea, hibiscus, rose, and banyan are DICOTS."
+    },
+    {
+      "id": "fo_c2_03",
+      "title": "Plant Structural Modifications (Roots, Stems & Leaves)",
+      "summary": "Plants modify their basic organs—roots, stems, and leaves—to store food, climb, conserve water, or provide extra mechanical support.",
+      "detailed_notes": [
+        {
+          "term": "Modified Roots",
+          "explanation": "Storage taproots store food (carrot, radish, turnip, beetroot). Prop roots grow downward from banyan branches into the soil like pillars to support the heavy canopy."
+        },
+        {
+          "term": "Modified Stems",
+          "explanation": "Underground food-storing stems include potato (tuber), ginger (rhizome), and onion (bulb)—these are STEMS, not roots! In cactus, the green fleshy stem is a phylloclade that stores water and performs photosynthesis."
+        },
+        {
+          "term": "Modified Leaves",
+          "explanation": "In cactus, leaves are modified into spines to reduce transpiration and deter herbivores. In pea plants, upper leaflets modify into coiled leaf tendrils that grip supports for climbing."
+        }
+      ],
+      "olympiad_key_point": "Classic NSO Trap: Potato, ginger, and onion grow underground, but they are modified STEMS (they have nodes/buds/'eyes'), whereas carrot, radish, and turnip are modified TAPROOTS."
+    },
+    {
+      "id": "fo_c2_04",
+      "title": "Biophysics of Adaptations: Pressure, Drag & Surface Area",
+      "summary": "Physical laws of pressure, fluid drag, and heat transfer directly explain why organisms evolve specific body shapes in deserts, mountains, and oceans.",
+      "detailed_notes": [
+        {
+          "term": "Camel Feet & Pressure (P = F / A)",
+          "explanation": "Pressure equals Force divided by Area. A hot-desert camel's broad, padded feet increase contact area (A), drastically lowering pressure (P) on loose sand so it does not sink."
+        },
+        {
+          "term": "Surface Area & Transpiration in Cacti",
+          "explanation": "Evaporation increases with exposed surface area. Replacing broad leaves with narrow spines minimizes surface area, slashing water loss in arid heat."
+        },
+        {
+          "term": "Streamlining & Fluid Drag",
+          "explanation": "A streamlined (fusiform) body tapers at both ends, allowing water or air to flow smoothly around fish, dolphins, penguins, and birds with minimal drag."
+        },
+        {
+          "term": "Cold-Climate Insulation",
+          "explanation": "Thick fur (snow leopard, yak, Ladakh camel) traps a layer of still air—a poor conductor of heat—preventing body heat from escaping into freezing mountain air."
+        }
+      ],
+      "olympiad_key_point": "Physics and Biology unite in adaptations: broad feet lower pressure, spines lower evaporation surface area, trapped air in fur lowers heat conduction, and streamlining lowers fluid drag."
+    },
+    {
+      "id": "fo_c2_05",
+      "title": "Types of Adaptations, Acclimatization & Convergent Evolution",
+      "summary": "Olympiads test the crucial distinction between long-term inherited adaptations and short-term temporary adjustments (acclimatization).",
+      "detailed_notes": [
+        {
+          "term": "Three Categories of Adaptation",
+          "explanation": "(1) Structural (physical body parts like gills, spines, webbed feet); (2) Physiological (internal body processes like camels producing concentrated urine); (3) Behavioral (actions like desert lizards burrowing by day or birds migrating in winter)."
+        },
+        {
+          "term": "Adaptation vs. Acclimatization",
+          "explanation": "Adaptation occurs over thousands of years across generations and is inherited (e.g., yak's thick fur). Acclimatization is a short-term, reversible adjustment by a single individual over days or weeks (e.g., a traveler's body producing more red blood cells after moving to high-altitude Ladakh)."
+        },
+        {
+          "term": "Convergent Evolution",
+          "explanation": "Unrelated organisms living in the same habitat independently develop similar adaptations—for example, fish (fishes), dolphins (mammals), and penguins (birds) all share streamlined bodies for swimming."
+        }
+      ],
+      "olympiad_key_point": "If a change happens in one individual within a few days/weeks (like adjusting to mountain altitude), it is ACCLIMATIZATION, not evolution/adaptation."
+    },
+    {
+      "id": "fo_c2_06",
+      "title": "Conservation Biology: In-Situ vs. Ex-Situ & Threat Categories",
+      "summary": "Protecting biodiversity requires combining habitat-level conservation (in-situ) with off-site rescue facilities (ex-situ) and tracking endangered species.",
+      "detailed_notes": [
+        {
+          "term": "In-Situ (On-Site) Conservation",
+          "explanation": "Protecting organisms within their natural habitats—such as National Parks, Wildlife Sanctuaries, Biosphere Reserves, Tiger Reserves (Project Tiger, 1973), and community-protected Sacred Groves."
+        },
+        {
+          "term": "Ex-Situ (Off-Site) Conservation",
+          "explanation": "Protecting threatened species outside their natural habitats—such as Zoological Parks (zoos), Botanical Gardens, and Seed Banks."
+        },
+        {
+          "term": "Endemic & Endangered Species",
+          "explanation": "Endemic species are found exclusively in one specific geographic region (e.g., lion-tailed macaque in the Western Ghats/Silent Valley). Critically endangered species (like the Great Indian Bustard) face an extremely high risk of extinction in the wild."
+        }
+      ],
+      "olympiad_key_point": "Sacred Groves, National Parks, and Project Tiger are IN-SITU conservation; Zoos, Botanical Gardens, and Seed Banks are EX-SITU conservation."
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g6_ch02_fo_hots_01",
+      "question_number": 1,
+      "topic": "Biophysics of Desert Adaptations (Pressure)",
+      "difficulty": "High",
+      "question": "A desert camel weighs 6000 N and has a total contact area of 0.20 m² across its four wide padded feet. A horse of the exact same weight (6000 N) has narrow hooves with a total contact area of only 0.05 m². Calculate the pressure exerted on desert sand by each animal (Pressure = Force / Area) and explain why the camel walks easily on soft sand while the horse sinks.",
+      "hint": "Divide 6000 N by each animal's total foot area in m².",
+      "model_answer": "Camel pressure = 6000 N / 0.20 m² = 30,000 N/m² (30 kPa). Horse pressure = 6000 N / 0.05 m² = 120,000 N/m² (120 kPa). Even though both animals have the exact same weight, the horse exerts FOUR TIMES more pressure on the sand because its hooves have one-fourth the contact area. The camel's broad padded feet distribute its weight over a much larger area, keeping pressure low enough not to sink into loose sand."
+    },
+    {
+      "id": "g6_ch02_fo_hots_02",
+      "question_number": 2,
+      "topic": "Adaptation vs. Acclimatization",
+      "difficulty": "High",
+      "question": "A student from Bengaluru travels to Leh (Ladakh) at 3,500 m altitude. For the first two days, they feel breathless while walking uphill, but after a week, they breathe comfortably. Meanwhile, a yak born and raised in Ladakh runs effortlessly on the same slopes from day one. Identify which phenomenon is shown by the student and which by the yak, and state two key differences between them.",
+      "hint": "Compare short-term reversible changes in an individual with inherited traits developed over generations.",
+      "model_answer": "The student shows ACCLIMATIZATION; the yak shows ADAPTATION. Differences: (1) Timescale: Acclimatization occurs rapidly over days or weeks in a single individual (e.g., increasing red blood cell production and breathing rate), whereas adaptation evolves over thousands of years across generations (e.g., yak's large lungs, thick fur, and specialized hemoglobin). (2) Inheritance: Acclimatization is temporary and reversible once the student returns to Bengaluru, whereas adaptations are permanent genetic traits passed to offspring."
+    },
+    {
+      "id": "g6_ch02_fo_hots_03",
+      "question_number": 3,
+      "topic": "Modified Organs — Stems vs. Roots",
+      "difficulty": "Medium-High",
+      "question": "Riya digs up a carrot, a potato, and an onion from a farm. Because all three grow underground, she labels all three as 'Modified Taproots.' Is she scientifically correct? Justify your answer for each vegetable.",
+      "hint": "Look for 'eyes' (buds/nodes) on potatoes and fibrous roots beneath onion bulbs.",
+      "model_answer": "Riya is only partly correct. (1) Carrot IS a modified taproot that stores food. (2) Potato is a modified underground STEM (tuber)—we know this because it has nodes ('eyes') with buds that sprout into new shoots, which true roots lack. (3) Onion is a modified underground STEM (bulb) made of fleshy overlapping leaf bases attached to a small disc-like stem, with fibrous roots growing from its bottom."
+    },
+    {
+      "id": "g6_ch02_fo_hots_04",
+      "question_number": 4,
+      "topic": "Aquatic Mammals vs. Fish (Natural Classification)",
+      "difficulty": "High",
+      "question": "Dolphins and sharks live in the same ocean habitat, have streamlined bodies, and use fins/flippers to swim fast. Yet biologists place dolphins in the same group as camels and bats, NOT with sharks. Explain why dolphins and sharks look so similar despite belonging to different groups.",
+      "hint": "Think about breathing organs (lungs vs. gills) and convergent evolution.",
+      "model_answer": "Dolphins and sharks look similar because of convergent evolution—both face the exact same physical challenge of moving fast through dense water, so both evolved streamlined bodies and fin-like structures to reduce water drag. However, internally they are fundamentally different: sharks are fish that breathe dissolved oxygen through gills and are cold-blooded, whereas dolphins are warm-blooded mammals that breathe air through lungs (via a blowhole), give birth to live young, and nurse them with milk—just like camels and bats."
+    },
+    {
+      "id": "g6_ch02_fo_hots_05",
+      "question_number": 5,
+      "topic": "Desert Plant Physiology & Experimental Proof",
+      "difficulty": "High",
+      "question": "Design a simple, non-destructive experiment using transparent polythene bags to prove that a broad-leaved garden plant (like hibiscus) loses much more water through its leaves than a desert cactus of similar size.",
+      "hint": "Tie dry transparent bags around each plant's stem/branch and leave both in the same sunlight.",
+      "model_answer": "Take a potted hibiscus plant and a potted cactus of comparable size. Water both soil pots, cover the soil with plastic so soil evaporation doesn't interfere, and tie a clean, dry, transparent polythene bag tightly around a leafy hibiscus branch and another identical bag around the cactus stem. Place both in the same sunny spot for 3–4 hours. Observation: The inside of the hibiscus bag becomes heavily fogged with water droplets (high transpiration), while the cactus bag shows little to no moisture. Conclusion: Broad leaves lose water rapidly, whereas cactus spines and waxy stems strongly conserve water."
+    },
+    {
+      "id": "g6_ch02_fo_hots_06",
+      "question_number": 6,
+      "topic": "Monocot-Dicot Correlation & Eco-Friendly Fieldwork",
+      "difficulty": "Medium-High",
+      "question": "During a botanical survey in a Sacred Grove where uprooting plants is strictly forbidden, a student must classify 20 unknown wild plants into Monocots and Dicots. Describe TWO non-destructive observations the student can use to classify them accurately.",
+      "hint": "Look at leaves and flowers without touching the roots.",
+      "model_answer": "Without uprooting any plant, the student can inspect: (1) Leaf Venation: Parallel veins strongly indicate a Monocot (and fibrous roots), while net-like/reticulate veins indicate a Dicot (and a taproot). (2) Flower Structure (if blooming): Petals/sepals in multiples of 3 (trimerous) indicate a Monocot, whereas multiples of 4 or 5 indicate a Dicot. Checking fallen seeds on the ground (1 vs. 2 cotyledons) is a third non-destructive check."
+    },
+    {
+      "id": "g6_ch02_fo_hots_07",
+      "question_number": 7,
+      "topic": "Hot Desert vs. Cold Desert Camels",
+      "difficulty": "Medium-High",
+      "question": "Both Rajasthan and Ladakh are classified as deserts, yet camels in these two regions have noticeably different leg lengths, fur thickness, and hump counts. Explain how each physical difference matches the specific environmental challenges of Rajasthan vs. Ladakh.",
+      "hint": "Compare hot flat sand dunes vs. freezing rocky mountain slopes.",
+      "model_answer": "Rajasthan (Hot Desert): Scorching flat sand dunes require LONG legs to keep the body away from radiating sand heat, WIDE padded hooves to avoid sinking in soft sand, thinner hair to avoid overheating, and ONE hump storing fat. Ladakh (Cold Desert): Freezing, steep rocky mountain terrain requires SHORTER, sturdier legs for balance on rocky slopes, THICK long hair from head to neck to trap heat in sub-zero winters, and TWO humps providing extra fat reserves during harsh food-scarce winters."
+    },
+    {
+      "id": "g6_ch02_fo_hots_08",
+      "question_number": 8,
+      "topic": "Mountain Tree Geometry & Water Balance",
+      "difficulty": "Medium-High",
+      "question": "In high snowy mountains, liquid water is often frozen in the soil for months, creating a 'cold drought' even when snow is everywhere. Besides shedding snow, how do the needle-like waxy leaves of deodar and pine trees help them survive this winter water shortage?",
+      "hint": "Compare the surface area of a pine needle to a broad mango leaf.",
+      "model_answer": "When soil water freezes, roots cannot easily absorb liquid water. Just like cactus spines in a hot desert, the narrow, needle-like shape and thick waxy coating of deodar and pine leaves greatly reduce surface area and water loss through transpiration, helping the trees stay evergreen and conserve internal water throughout freezing winters."
+    },
+    {
+      "id": "g6_ch02_fo_hots_09",
+      "question_number": 9,
+      "topic": "Trophic Cascades & Interdependence",
+      "difficulty": "High",
+      "question": "In a forest reserve under Project Tiger, suppose illegal hunting removes almost all the tigers. At first, a villager thinks, 'Great! Now the deer and forest will be completely safe and healthy!' Explain scientifically why removing top predators like tigers can actually DAMAGE the forest's plants and overall biodiversity.",
+      "hint": "What happens to the deer population when there are no predators, and what do deer eat?",
+      "model_answer": "Without tigers to keep herbivore numbers in check, the deer population will grow rapidly (overpopulation). Too many deer will overgraze young saplings, grasses, and shrubs faster than the forest can regrow. This destroys plant biodiversity, removes shelter for birds and insects, causes soil erosion, and eventually leads to starvation even among the deer themselves. Top predators maintain ecological balance across the entire food web."
+    },
+    {
+      "id": "g6_ch02_fo_hots_10",
+      "question_number": 10,
+      "topic": "In-Situ vs. Ex-Situ Conservation Strategy",
+      "difficulty": "Medium-High",
+      "question": "Compare Sacred Groves (in-situ) and Seed Banks/Zoos (ex-situ) as methods for conserving biodiversity. Why do conservation scientists say we need BOTH, with in-situ as the top priority?",
+      "hint": "Think about natural food webs vs. emergency backup when a habitat is already threatened.",
+      "model_answer": "In-situ conservation (like Sacred Groves and National Parks) is the top priority because it preserves entire functioning ecosystems—allowing plants, pollinators, predators, and soil organisms to interact and evolve naturally. However, ex-situ conservation (zoos, botanical gardens, seed banks) acts as an essential emergency backup for critically endangered species whose wild habitats are severely damaged, enabling captive breeding and later reintroduction into restored habitats."
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "Plant Modifications",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Which of the following groups contains ONLY modified underground STEMS and NO modified roots?",
+      "options": [
+        "Potato, ginger, onion",
+        "Carrot, radish, potato",
+        "Turnip, beetroot, ginger",
+        "Sweet potato, carrot, onion"
+      ],
+      "answer_index": 0,
+      "answer": "Potato, ginger, onion",
+      "explanation": "Potato (tuber), ginger (rhizome), and onion (bulb) are all modified stems. Carrot, radish, turnip, beetroot, and sweet potato are modified roots.",
+      "id": "g6_ch02_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Monocots vs Dicots",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "A student observes a flowering plant with 5 petals per flower, net-like leaf veins, and seeds that split into two halves. Which root system does this plant possess?",
+      "options": [
+        "Taproot system",
+        "Fibrous root system",
+        "No roots",
+        "Floating air roots only"
+      ],
+      "answer_index": 0,
+      "answer": "Taproot system",
+      "explanation": "Pentamerous flowers (5 petals), reticulate venation, and 2 cotyledons are classic dicot traits, which pair with a taproot system.",
+      "id": "g6_ch02_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "Monocots vs Dicots",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Select the group in which ALL plants are MONOCOTYLEDONS:",
+      "options": [
+        "Wheat, maize, banana, onion",
+        "Wheat, chickpea, banana, rice",
+        "Maize, mustard, grass, sugarcane",
+        "Onion, pea, hibiscus, wheat"
+      ],
+      "answer_index": 0,
+      "answer": "Wheat, maize, banana, onion",
+      "explanation": "Wheat, maize, banana, and onion are all monocots (1 cotyledon, parallel venation, fibrous roots). Chickpea, mustard, pea, and hibiscus are dicots.",
+      "id": "g6_ch02_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Biophysics of Adaptations",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Why do snowshoes worn by humans in deep snow mimic the natural foot adaptation of a hot-desert camel?",
+      "options": [
+        "Both increase contact surface area to reduce downward pressure on soft ground (snow or sand)",
+        "Both make the wearer lighter in mass",
+        "Both heat up the ground underneath",
+        "Both reduce surface area to dig deeper"
+      ],
+      "answer_index": 0,
+      "answer": "Both increase contact surface area to reduce downward pressure on soft ground (snow or sand)",
+      "explanation": "Pressure = Force / Area. Increasing area lowers pressure, preventing sinking into both soft snow and loose desert sand.",
+      "id": "g6_ch02_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Adaptation vs Acclimatization",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "A mountaineer from sea level spends two weeks at a Himalayan base camp, and their body increases red blood cell count to cope with thinner air. This temporary physiological change is called:",
+      "options": [
+        "Acclimatization",
+        "Evolutionary adaptation",
+        "Venation",
+        "Metamorphosis"
+      ],
+      "answer_index": 0,
+      "answer": "Acclimatization",
+      "explanation": "Short-term, reversible adjustments by an individual to a new environment are acclimatization, not inherited adaptation.",
+      "id": "g6_ch02_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Dolphins and whales are classified as aquatic mammals rather than fish.\nReason (R): Dolphins and whales breathe atmospheric air through lungs, are warm-blooded, and nurse their young with milk.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Despite having streamlined bodies like fish, dolphins and whales possess defining mammalian traits.",
+      "id": "g6_ch02_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Potato is classified as a modified root because it grows underground.\nReason (R): Potato tubers possess nodes ('eyes') with axillary buds that can sprout into new leafy shoots.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is false (potato is a modified STEM, not a root); R is true and actually proves why potato is a stem!",
+      "id": "g6_ch02_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Cactus plants lose very little water even in scorching hot deserts.\nReason (R): Their leaves are reduced to spines and their thick fleshy stems are covered with a waxy cuticle.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Both spines (minimal surface area) and the waxy stem cuticle drastically cut transpiration.",
+      "id": "g6_ch02_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Frogs can survive both underwater and on dry land.\nReason (R): Adult frogs breathe through gills underwater and lungs on land.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 2,
+      "answer": "A is true, but R is false",
+      "explanation": "A is true, but R is FALSE! Tadpoles have gills, whereas adult frogs breathe through moist SKIN underwater and lungs on land.",
+      "id": "g6_ch02_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: A Banyan tree's hanging prop roots grow down into the soil to provide extra mechanical support to its massive branches.\nStatement II: A pea plant's tendrils are modified structures that help its weak stem climb upward.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both prop roots in banyan and tendrils in pea are classic structural plant modifications.",
+      "id": "g6_ch02_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Sacred groves and National Parks are examples of ex-situ conservation.\nStatement II: Seed banks and zoos are examples of in-situ conservation.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 1,
+      "answer": "Both Statement I and Statement II are false",
+      "explanation": "Both are FALSE—they are swapped! Sacred groves & National Parks are IN-SITU (on-site); seed banks & zoos are EX-SITU (off-site).",
+      "id": "g6_ch02_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Types of Adaptations",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Desert kangaroo rats stay inside cool underground burrows during the hot day and come out to feed at night. What type of adaptation is this?",
+      "options": [
+        "Behavioral adaptation",
+        "Structural adaptation",
+        "Venation adaptation",
+        "Acclimatization"
+      ],
+      "answer_index": 0,
+      "answer": "Behavioral adaptation",
+      "explanation": "Nocturnal activity and burrowing are survival behaviors (behavioral adaptations).",
+      "id": "g6_ch02_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Types of Adaptations",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A camel's kidneys produce highly concentrated urine so very little water is wasted. What category of adaptation is this?",
+      "options": [
+        "Physiological adaptation",
+        "Behavioral adaptation",
+        "Classification",
+        "Artificial selection"
+      ],
+      "answer_index": 0,
+      "answer": "Physiological adaptation",
+      "explanation": "Internal metabolic or organ-function mechanisms (like concentrated urine) are physiological adaptations.",
+      "id": "g6_ch02_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Aquatic Adaptations",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why do submerged aquatic plants like Hydrilla and Vallisneria have thin, ribbon-like flexible leaves instead of broad stiff leaves?",
+      "options": [
+        "So flowing water currents pass smoothly through them without tearing the leaves",
+        "To shed heavy snow",
+        "To store fat",
+        "To climb trees"
+      ],
+      "answer_index": 0,
+      "answer": "So flowing water currents pass smoothly through them without tearing the leaves",
+      "explanation": "Narrow, flexible ribbon-like leaves bend with water currents without ripping.",
+      "id": "g6_ch02_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Aquatic Adaptations",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "In a floating aquatic plant like water lily or lotus, where are the stomata (tiny breathing pores) mainly located on the floating leaf?",
+      "options": [
+        "On the upper surface exposed to air",
+        "Only on the submerged lower surface",
+        "Inside the roots",
+        "On the petals only"
+      ],
+      "answer_index": 0,
+      "answer": "On the upper surface exposed to air",
+      "explanation": "Because the underside sits directly on water, stomata are located on the upper air-facing surface for gas exchange.",
+      "id": "g6_ch02_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Dichotomous Key",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Use this dichotomous key to identify Organism X:\n1a. Makes its own food -> Go to 2\n1b. Cannot make its own food -> Go to 3\n2a. Parallel venation -> Plant A\n2b. Reticulate venation -> Plant B\n3a. Has gills and fins -> Animal C\n3b. Has lungs and webbed feet -> Animal D\n\nOrganism X lives near a pond, eats insects, hops on land, and swims using webbed feet. What is X?",
+      "options": [
+        "Animal D (Frog)",
+        "Animal C (Fish)",
+        "Plant A (Grass)",
+        "Plant B (Lotus)"
+      ],
+      "answer_index": 0,
+      "answer": "Animal D (Frog)",
+      "explanation": "Cannot make own food (1b -> 3), has lungs and webbed feet (3b -> Animal D, a frog).",
+      "id": "g6_ch02_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I with Column II:\n(P) In-situ conservation — (1) Botanical garden / Seed bank\n(Q) Ex-situ conservation — (2) Sacred grove / National Park\n(R) Convergent evolution — (3) Streamlined body in fish, dolphin, and penguin\n(S) Behavioral adaptation — (4) Desert lizards resting in burrows at noon",
+      "options": [
+        "P-2, Q-1, R-3, S-4",
+        "P-1, Q-2, R-3, S-4",
+        "P-2, Q-1, R-4, S-3",
+        "P-3, Q-4, R-1, S-2"
+      ],
+      "answer_index": 0,
+      "answer": "P-2, Q-1, R-3, S-4",
+      "explanation": "In-situ = Sacred grove (2); Ex-situ = Seed bank (1); Convergent evolution = streamlined swimmers (3); Behavioral = burrowing (4).",
+      "id": "g6_ch02_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_1",
+      "question": "Match the Indian conservation milestone with its detail:\n(P) Project Tiger — (1) Rainforest saved in Kerala\n(Q) Cheetah Reintroduction — (2) Launched in 1973\n(R) Save Silent Valley — (3) Protected in Rajasthan, Gujarat & Maharashtra\n(S) Great Indian Bustard — (4) Initiated in 2022",
+      "options": [
+        "P-2, Q-4, R-1, S-3",
+        "P-4, Q-2, R-1, S-3",
+        "P-2, Q-4, R-3, S-1",
+        "P-1, Q-3, R-2, S-4"
+      ],
+      "answer_index": 0,
+      "answer": "P-2, Q-4, R-1, S-3",
+      "explanation": "Project Tiger (1973), Cheetah Reintroduction (2022), Silent Valley (Kerala), Great Indian Bustard (Rajasthan/Gujarat/Maharashtra).",
+      "id": "g6_ch02_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Taxonomy",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "In the scientific name 'Panthera tigris' (Bengal tiger), what do the first and second words represent respectively?",
+      "options": [
+        "Genus and Species",
+        "Habitat and Diet",
+        "Kingdom and Color",
+        "Root and Leaf"
+      ],
+      "answer_index": 0,
+      "answer": "Genus and Species",
+      "explanation": "In binomial nomenclature, the first capitalized word is the Genus and the second lowercase word is the species.",
+      "id": "g6_ch02_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Cold Adaptations",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why do snow leopards have thick fur even on the soles of their feet and a long thick tail?",
+      "options": [
+        "Furry paws insulate against freezing snow and act like snowshoes; the thick tail aids balance on cliffs and wraps around the face for warmth",
+        "To help them swim in warm oceans",
+        "To help them dig desert burrows",
+        "To shed heat in hot summers"
+      ],
+      "answer_index": 0,
+      "answer": "Furry paws insulate against freezing snow and act like snowshoes; the thick tail aids balance on cliffs and wraps around the face for warmth",
+      "explanation": "Every feature of a snow leopard is finely tuned for freezing, steep Himalayan cliffs.",
+      "id": "g6_ch02_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Plant Ecology",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Rhododendrons growing in the Nilgiri hills are taller with larger leaves, whereas rhododendrons in the high-altitude Sikkim Himalayas are short shrubs with smaller leaves. Which environmental factors best explain the compact Himalayan form?",
+      "options": [
+        "Strong icy winds, heavy snowfall, and lower temperatures at high altitude",
+        "Excess desert heat",
+        "Lack of gravity",
+        "Submerged pond water"
+      ],
+      "answer_index": 0,
+      "answer": "Strong icy winds, heavy snowfall, and lower temperatures at high altitude",
+      "explanation": "Short stature and smaller leaves reduce wind breakage and freezing stress in high mountains.",
+      "id": "g6_ch02_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Biodiversity Concepts",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A species found naturally ONLY in the Western Ghats of India and nowhere else in the world is called a(n):",
+      "options": [
+        "Endemic species",
+        "Extinct species",
+        "Ex-situ species",
+        "Monocot species"
+      ],
+      "answer_index": 0,
+      "answer": "Endemic species",
+      "explanation": "Endemic species are native and restricted to a single geographic region.",
+      "id": "g6_ch02_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Plant Anatomy",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Which of the following is a RARE botanical exception where a MONOCOT plant displays reticulate (net-like) venation?",
+      "options": [
+        "Smilax (or Dioscorea / yam)",
+        "Wheat",
+        "Maize",
+        "Grass"
+      ],
+      "answer_index": 0,
+      "answer": "Smilax (or Dioscorea / yam)",
+      "explanation": "Smilax and Dioscorea are famous Olympiad examples of monocots with reticulate venation.",
+      "id": "g6_ch02_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "Respiratory Adaptations",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "How do submerged fish extract oxygen from water while keeping water out of their digestive tract?",
+      "options": [
+        "Water enters the mouth and flows over thin, blood-rich gill filaments where dissolved oxygen diffuses into the blood before water exits through the gill covers",
+        "Fish swallow water into their stomachs to absorb air",
+        "Fish surface every 10 seconds to breathe through blowholes",
+        "Fish absorb oxygen through their tail fins"
+      ],
+      "answer_index": 0,
+      "answer": "Water enters the mouth and flows over thin, blood-rich gill filaments where dissolved oxygen diffuses into the blood before water exits through the gill covers",
+      "explanation": "Gills have a vast surface area of thin blood capillaries specialized for dissolved gas exchange.",
+      "id": "g6_ch02_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "Desert Adaptations",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why is a camel's body temperature able to fluctuate slightly (by several degrees) between cool desert nights and scorching desert days?",
+      "options": [
+        "It allows the camel to absorb heat during the day without wasting precious body water on sweating",
+        "Because camels are cold-blooded reptiles",
+        "Because camels have gills",
+        "Because camels live in snow"
+      ],
+      "answer_index": 0,
+      "answer": "It allows the camel to absorb heat during the day without wasting precious body water on sweating",
+      "explanation": "Allowing a slight safe rise in daytime body temperature is a remarkable physiological adaptation that saves water.",
+      "id": "g6_ch02_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Classification Logic",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Consider four plants: (1) Banyan, (2) Rose, (3) Tomato, (4) Pumpkin. If you group them into TWO sets: Set X = {Banyan, Rose} and Set Y = {Tomato, Pumpkin}, what criterion was used?",
+      "options": [
+        "Woody stems (Set X) vs. Soft/non-woody stems (Set Y)",
+        "Monocots vs. Dicots",
+        "Aquatic vs. Terrestrial",
+        "Parallel vs. Reticulate venation"
+      ],
+      "answer_index": 0,
+      "answer": "Woody stems (Set X) vs. Soft/non-woody stems (Set Y)",
+      "explanation": "Banyan (tree) and Rose (shrub) have hard woody stems; Tomato (herb) and Pumpkin (creeper) have soft green stems. All four are dicots!",
+      "id": "g6_ch02_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "Ecosystem Interdependence",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "In a forest, earthworms, fungi, and bacteria break down dead fallen leaves into nutrient-rich humus. Without these decomposers, what would happen to the forest's plant diversity?",
+      "options": [
+        "Dead plant matter would pile up and soil nutrients would be depleted, causing plants to decline",
+        "Plants would grow twice as fast without soil nutrients",
+        "Trees would turn into aquatic plants",
+        "Nothing would change"
+      ],
+      "answer_index": 0,
+      "answer": "Dead plant matter would pile up and soil nutrients would be depleted, causing plants to decline",
+      "explanation": "Decomposers recycle essential nutrients back into the soil, sustaining plant biodiversity.",
+      "id": "g6_ch02_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "HOTS Application",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A student brings a leafy branch of a desert plant and a leafy branch of a rainforest plant into a lab. Both are placed in identical dry air. Which plant will wilt FIRST, and why?",
+      "options": [
+        "The rainforest plant, because its broad thin leaves lack heavy water-conserving adaptations and lose water rapidly in dry air",
+        "The desert plant, because it has spines",
+        "Both will never wilt",
+        "Neither plant contains water"
+      ],
+      "answer_index": 0,
+      "answer": "The rainforest plant, because its broad thin leaves lack heavy water-conserving adaptations and lose water rapidly in dry air",
+      "explanation": "Rainforest plants are adapted to humid environments with broad leaves, so they lose water rapidly in dry air.",
+      "id": "g6_ch02_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "Conservation",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why does planting a 'monoculture' (thousands of the exact same non-native tree species) NOT restore true forest biodiversity?",
+      "options": [
+        "Native insects, birds, and mammals depend on a diverse mix of native trees, shrubs, and herbs for varied food and shelter",
+        "Trees cannot grow next to each other",
+        "Non-native trees do not make oxygen",
+        "Forests should have zero trees"
+      ],
+      "answer_index": 0,
+      "answer": "Native insects, birds, and mammals depend on a diverse mix of native trees, shrubs, and herbs for varied food and shelter",
+      "explanation": "True biodiversity requires varied native plant layers supporting complex local food webs.",
+      "id": "g6_ch02_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Look at the traits of four animals:\n• Animal 1: Streamlined body, gills, scales, fins\n• Animal 2: Streamlined body, lungs, blubber, flippers\n• Animal 3: Moist skin, webbed feet, lungs, lays eggs in water\n• Animal 4: Hollow bones, feathers, wings, lungs\nWhich two animals share the MOST similar habitat medium (water) despite belonging to different biological classes?",
+      "options": [
+        "Animal 1 (Fish) and Animal 2 (Aquatic Mammal/Dolphin)",
+        "Animal 1 (Fish) and Animal 4 (Bird)",
+        "Animal 2 (Dolphin) and Animal 4 (Bird)",
+        "Animal 3 (Frog) and Animal 4 (Bird)"
+      ],
+      "answer_index": 0,
+      "answer": "Animal 1 (Fish) and Animal 2 (Aquatic Mammal/Dolphin)",
+      "explanation": "Animal 1 (Fish) and Animal 2 (Dolphin/Whale) both live fully submerged in aquatic habitats and share streamlined bodies via convergent evolution.",
+      "id": "g6_ch02_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g6_ch02_fo_cs_01",
+      "title": "Case Study 1: Botanical Field Survey of Four Mystery Plants",
+      "scenario": "During an eco-club survey, students recorded non-destructive observations of four unknown plants (P, Q, R, and S) without uprooting any of them:\n\n• Plant P: Soft green stem (30 cm tall), parallel leaf venation, 3-petaled flowers\n• Plant Q: Hard woody stem branching near ground (1.2 m tall), reticulate venation, 5-petaled flowers\n• Plant R: Weak stem twining up a fence, reticulate venation, soaked seed splits into 2 halves\n• Plant S: Thick woody trunk (12 m tall), conical crown with sloping branches, needle-like leaves",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which two plants are MOST likely to have a TAPROOT system?",
+          "options": [
+            "Plant Q and Plant R",
+            "Plant P and Plant Q",
+            "Plant P and Plant R",
+            "Plant P only"
+          ],
+          "answer_index": 0,
+          "answer": "Plant Q and Plant R",
+          "explanation": "Both Plant Q and Plant R show reticulate venation (and dicot traits: 5 petals / 2 cotyledons), which strongly correlate with taproots.",
+          "id": "g6_ch02_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "How should Plant P and Plant R be classified by plant type and cotyledon group?",
+          "options": [
+            "Plant P = Monocot herb; Plant R = Dicot climber",
+            "Plant P = Dicot shrub; Plant R = Monocot creeper",
+            "Plant P = Monocot tree; Plant R = Dicot tree",
+            "Plant P = Dicot herb; Plant R = Monocot climber"
+          ],
+          "answer_index": 0,
+          "answer": "Plant P = Monocot herb; Plant R = Dicot climber",
+          "explanation": "Plant P has a soft green stem (herb) + parallel veins/3 petals (monocot). Plant R climbs with support (climber) + reticulate veins/2 cotyledons (dicot).",
+          "id": "g6_ch02_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which habitat is Plant S best adapted to, and what is the purpose of its conical crown?",
+          "options": [
+            "Snowy mountains; sloping branches allow heavy snow to slide off without breaking them",
+            "Hot desert; stores water inside needles",
+            "Freshwater pond; floats on water",
+            "Grassland; spreads along the ground"
+          ],
+          "answer_index": 0,
+          "answer": "Snowy mountains; sloping branches allow heavy snow to slide off without breaking them",
+          "explanation": "Conical crown + sloping branches + needle-like leaves are classic mountain conifer adaptations (like deodar/pine).",
+          "id": "g6_ch02_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch02_fo_cs_02",
+      "title": "Case Study 2: Transpiration Rate Experiment (Broad Leaf vs. Desert Plant)",
+      "scenario": "A student tested water loss from three potted plants of similar mass kept in the same sunny courtyard for 6 hours. The soil surface of all three pots was sealed with waterproof wrap so water could ONLY escape through the plant's aerial parts. Each pot was weighed at 9:00 AM and again at 3:00 PM:\n\n• Plant X (Broad-leaved Hibiscus): 9 AM = 1200 g | 3 PM = 1155 g\n• Plant Y (Thick-leaved Aloe/Succulent): 9 AM = 1200 g | 3 PM = 1192 g\n• Plant Z (Spiny Cactus): 9 AM = 1200 g | 3 PM = 1198 g",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "How much water did Plant X (Hibiscus) lose compared to Plant Z (Cactus) over the 6 hours?",
+          "options": [
+            "Plant X lost 45 g; Plant Z lost only 2 g",
+            "Plant X lost 2 g; Plant Z lost 45 g",
+            "Plant X lost 1155 g; Plant Z lost 1198 g",
+            "Both lost the exact same amount"
+          ],
+          "answer_index": 0,
+          "answer": "Plant X lost 45 g; Plant Z lost only 2 g",
+          "explanation": "Water lost = Initial mass - Final mass. Plant X: 1200 - 1155 = 45 g. Plant Z: 1200 - 1198 = 2 g.",
+          "id": "g6_ch02_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why did the student seal the soil surface of all three pots with waterproof wrap?",
+          "options": [
+            "To ensure mass loss came ONLY from plant transpiration and not from direct evaporation from the wet soil",
+            "To stop the roots from touching soil",
+            "To make the pots heavier",
+            "To keep sunlight off the leaves"
+          ],
+          "answer_index": 0,
+          "answer": "To ensure mass loss came ONLY from plant transpiration and not from direct evaporation from the wet soil",
+          "explanation": "Eliminating soil evaporation ensures a fair test measuring only plant water loss.",
+          "id": "g6_ch02_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "Which structural adaptation BEST explains why Plant Z lost more than 20 times less water than Plant X?",
+          "options": [
+            "Plant Z's leaves are reduced to spines and its fleshy stem has a thick waxy coating, minimizing transpiration",
+            "Plant Z had no water inside it at 9 AM",
+            "Plant X absorbed water from the sun",
+            "Plant Z was placed in a freezer"
+          ],
+          "answer_index": 0,
+          "answer": "Plant Z's leaves are reduced to spines and its fleshy stem has a thick waxy coating, minimizing transpiration",
+          "explanation": "Spines + waxy cuticle drastically cut water loss compared to broad hibiscus leaves.",
+          "id": "g6_ch02_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch02_fo_cs_03",
+      "title": "Case Study 3: Biodiversity Census — Sacred Grove vs. Cleared Land",
+      "scenario": "Students conducted a 1-hectare biodiversity count across three nearby plots in the Western Ghats:\n\n• Plot 1 (Community Sacred Grove): 42 native tree species, 38 butterfly/bee species, 11 frog species, moist humus-rich soil\n• Plot 2 (Single-Species Timber Plantation): 1 tree species, 9 butterfly/bee species, 2 frog species, dry leaf litter\n• Plot 3 (Cleared Construction Plot): 2 weed species, 3 insect species, 0 frog species, dry compacted soil",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What type of conservation is represented by Plot 1 (Sacred Grove)?",
+          "options": [
+            "In-situ (on-site) community conservation",
+            "Ex-situ conservation",
+            "Artificial zoo conservation",
+            "Aquatic conservation"
+          ],
+          "answer_index": 0,
+          "answer": "In-situ (on-site) community conservation",
+          "explanation": "Sacred groves protect native species directly within their natural forest habitat (in-situ).",
+          "id": "g6_ch02_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why did Plot 2 (Single-Species Plantation) have far fewer butterfly and frog species than Plot 1, even though Plot 2 still had plenty of trees?",
+          "options": [
+            "A single tree species cannot provide the diverse flowers, microhabitats, and moist understory needed by varied pollinators and amphibians",
+            "Butterflies cannot fly near tall trees",
+            "Frogs only live in concrete",
+            "Plot 2 had too many native tree species"
+          ],
+          "answer_index": 0,
+          "answer": "A single tree species cannot provide the diverse flowers, microhabitats, and moist understory needed by varied pollinators and amphibians",
+          "explanation": "Monoculture plantations lack the layered plant diversity and moist microhabitats of natural forests.",
+          "id": "g6_ch02_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "Why did frog populations drop to ZERO in Plot 3?",
+          "options": [
+            "Frogs are amphibians requiring moist, shaded habitats and clean water; dry, exposed compacted soil cannot support their moist skin or life cycle",
+            "Frogs migrated to the desert",
+            "Frogs only eat weeds",
+            "Frogs breathe dry dust"
+          ],
+          "answer_index": 0,
+          "answer": "Frogs are amphibians requiring moist, shaded habitats and clean water; dry, exposed compacted soil cannot support their moist skin or life cycle",
+          "explanation": "Amphibians are highly sensitive to habitat drying and destruction, making them strong bio-indicators of habitat health.",
+          "id": "g6_ch02_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Confusing Adaptation with Acclimatization",
+      "how_to_avoid": "Check the timescale: inherited over generations = Adaptation (yak's thick fur); temporary adjustment in one individual over days/weeks = Acclimatization (traveler adjusting to high altitude)."
+    },
+    {
+      "trap": "Thinking a Camel's Hump Stores Liquid Water",
+      "how_to_avoid": "Camels store FAT (energy reserve) in their humps, not water. They conserve water physiologically via minimal urine, dry dung, and minimal sweating."
+    },
+    {
+      "trap": "Calling Underground Vegetables like Potato, Ginger, and Onion 'Roots'",
+      "how_to_avoid": "Potato (tuber), ginger (rhizome), and onion (bulb) are modified STEMS. Carrot, radish, turnip, and beetroot are modified TAPROOTS."
+    },
+    {
+      "trap": "Thinking Cactus Spines Perform Photosynthesis",
+      "how_to_avoid": "Spines are modified leaves that stop water loss; the thick, fleshy GREEN STEM (phylloclade) performs photosynthesis and stores water."
+    },
+    {
+      "trap": "Grouping Whales and Dolphins with Fish",
+      "how_to_avoid": "Fish have gills and scales; whales and dolphins are aquatic MAMMALS with lungs and blowholes. Their shared streamlined body is an example of convergent evolution."
+    }
+  ]
+}
