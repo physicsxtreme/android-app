@@ -1,0 +1,2786 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 5,
+    "chapter_title": "Measurement of Length and Motion",
+    "section": "worksheets",
+    "file_code": "C-6-5-WS",
+    "total_sets": 10,
+    "questions_per_set": 25,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "worksheets": [
+    {
+      "set_number": 1,
+      "title": "Non-Standard Units & The Need for Standard Measurement",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the comparison of an unknown quantity with a known fixed quantity called?",
+          "options": [
+            "Measurement",
+            "Classification",
+            "Evaporation",
+            "Magnetism"
+          ],
+          "answer_index": 0,
+          "answer": "Measurement",
+          "explanation": "Measurement compares an unknown quantity with a known fixed unit.",
+          "id": "g6_ch05_ws_s01_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a NON-STANDARD unit of length used in ancient times?",
+          "options": [
+            "Metre",
+            "Centimetre",
+            "Handspan (balisht)",
+            "Kilometre"
+          ],
+          "answer_index": 2,
+          "answer": "Handspan (balisht)",
+          "explanation": "Handspan varies from person to person, making it non-standard.",
+          "id": "g6_ch05_ws_s01_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What is the length from a person's elbow to the tip of their middle finger called?",
+          "options": [
+            "Metre",
+            "Handspan",
+            "Cubit",
+            "Angula"
+          ],
+          "answer_index": 2,
+          "answer": "Cubit",
+          "explanation": "A cubit is an ancient body-part unit measured from elbow to fingertip.",
+          "id": "g6_ch05_ws_s01_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "In ancient India, the width of a single finger was used as a small unit of length called:",
+          "options": [
+            "Angula",
+            "Yard",
+            "Footstep",
+            "Kilometre"
+          ],
+          "answer_index": 0,
+          "answer": "Angula",
+          "explanation": "Angula (finger width) and dhanush were traditional Indian length units.",
+          "id": "g6_ch05_ws_s01_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why is a handspan NOT reliable as a standard unit of length?",
+          "options": [
+            "Because tables change size",
+            "Because hands cannot touch tables",
+            "Because handspans are too long",
+            "Because different people have different hand sizes"
+          ],
+          "answer_index": 3,
+          "answer": "Because different people have different hand sizes",
+          "explanation": "Body-part sizes differ from person to person, giving inconsistent measurements.",
+          "id": "g6_ch05_ws_s01_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Every measurement consists of which TWO essential parts?",
+          "options": [
+            "A weight and a temperature",
+            "A color and a shape",
+            "A name and a date",
+            "A numerical value (number) and a unit"
+          ],
+          "answer_index": 3,
+          "answer": "A numerical value (number) and a unit",
+          "explanation": "For example, in '15 cm', 15 is the number and cm is the unit.",
+          "id": "g6_ch05_ws_s01_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Two students measure the same classroom table using their handspans. Student A gets 8 handspans and Student B gets 10 handspans. Why did they get different numbers?",
+          "options": [
+            "Student B counted backward",
+            "The table shrank",
+            "Student A has a larger handspan than Student B",
+            "Wood stretches quickly"
+          ],
+          "answer_index": 2,
+          "answer": "Student A has a larger handspan than Student B",
+          "explanation": "A smaller handspan fits more times along the same table.",
+          "id": "g6_ch05_ws_s01_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why did scientists and traders worldwide adopt standard units of measurement?",
+          "options": [
+            "To ensure uniform, fair, and accurate measurements everywhere",
+            "Because people stopped having hands",
+            "To make shopping slower",
+            "To make math harder"
+          ],
+          "answer_index": 0,
+          "answer": "To ensure uniform, fair, and accurate measurements everywhere",
+          "explanation": "Standard units give the exact same value regardless of who measures.",
+          "id": "g6_ch05_ws_s01_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a STANDARD unit of length?",
+          "options": [
+            "Pace (stride)",
+            "Centimetre",
+            "Cubit",
+            "Foot length"
+          ],
+          "answer_index": 1,
+          "answer": "Centimetre",
+          "explanation": "Centimetre is a fixed, internationally accepted unit.",
+          "id": "g6_ch05_ws_s01_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "If someone tells you the length of a rope is '5' without mentioning any unit, why is the statement incomplete?",
+          "options": [
+            "Because numbers are optional",
+            "Because '5' could mean 5 mm, 5 cm, 5 m, or 5 km",
+            "Because ropes have no length",
+            "Because 5 is too small"
+          ],
+          "answer_index": 1,
+          "answer": "Because '5' could mean 5 mm, 5 cm, 5 m, or 5 km",
+          "explanation": "A measurement is meaningless without its unit.",
+          "id": "g6_ch05_ws_s01_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The known fixed quantity used for comparison in a measurement is called a ______.",
+          "answer": "unit",
+          "explanation": "Every measurement is expressed as a number times a unit.",
+          "id": "g6_ch05_ws_s01_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The distance between the tip of the thumb and the tip of the little finger of a stretched hand is called a ______.",
+          "answer": "handspan",
+          "explanation": "Also known as balisht.",
+          "id": "g6_ch05_ws_s01_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ is the length from the elbow to the tip of the middle finger.",
+          "answer": "cubit",
+          "explanation": "Traditional non-standard body-part unit.",
+          "id": "g6_ch05_ws_s01_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Body-part units like foot length and pace are called ______ units because they vary from person to person.",
+          "answer": "non-standard",
+          "explanation": "They do not give uniform results.",
+          "id": "g6_ch05_ws_s01_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In the measurement '20 cm', '20' is the numerical value and 'cm' is the ______.",
+          "answer": "unit",
+          "explanation": "Both parts are required.",
+          "id": "g6_ch05_ws_s01_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A handspan is a standard unit of length.",
+          "answer": false,
+          "explanation": "Handspans differ from person to person, so they are non-standard.",
+          "id": "g6_ch05_ws_s01_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Every measurement has two parts: a number and a unit.",
+          "answer": true,
+          "explanation": "Example: 12 m has number 12 and unit m.",
+          "id": "g6_ch05_ws_s01_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "If a child and an adult measure the same blackboard using their cubits, both will always get the exact same number.",
+          "answer": false,
+          "explanation": "The child has a shorter cubit and will count more cubits.",
+          "id": "g6_ch05_ws_s01_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Angula and dhanush were traditional units of length used in ancient India.",
+          "answer": true,
+          "explanation": "Highlighted in NCERT Curiosity Chapter 5.",
+          "id": "g6_ch05_ws_s01_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Standard units ensure that people around the world get the same measurement for the same object.",
+          "answer": true,
+          "explanation": "Uniformity is the main purpose of standard units.",
+          "id": "g6_ch05_ws_s01_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is measurement? Name its two essential parts.",
+          "model_answer": "Measurement is the comparison of an unknown quantity with a known fixed quantity called a unit. Its two parts are a numerical value (number) and a unit.",
+          "explanation": "Clear definition and components.",
+          "id": "g6_ch05_ws_s01_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why can't a pace or footstep be used as a standard unit of length?",
+          "model_answer": "Because the length of a pace or footstep differs from person to person depending on their height and leg length, so two people would get different measurements for the same distance.",
+          "explanation": "Explains non-standard limitation.",
+          "id": "g6_ch05_ws_s01_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Name four non-standard units of length used in ancient times.",
+          "model_answer": "Handspan (balisht), cubit, foot length, and angula (or pace/dhanush).",
+          "explanation": "Recalls traditional units.",
+          "id": "g6_ch05_ws_s01_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "A tailor measures a customer's shirt length using a metre scale instead of their handspan. Why is this better?",
+          "model_answer": "A metre scale uses standard units (cm/m), so the measurement is exact and repeatable even if another tailor stitches the shirt.",
+          "explanation": "Real-world application of standard units.",
+          "id": "g6_ch05_ws_s01_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is writing 'The pencil is 14' scientifically incorrect?",
+          "model_answer": "Because it omits the unit of measurement—without a unit like cm or mm, we cannot tell how long the pencil actually is.",
+          "explanation": "Reinforces unit importance.",
+          "id": "g6_ch05_ws_s01_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "title": "Standard Units of Length & The SI System",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the SI unit of length?",
+          "options": [
+            "Millimetre (mm)",
+            "Metre (m)",
+            "Kilometre (km)",
+            "Centimetre (cm)"
+          ],
+          "answer_index": 1,
+          "answer": "Metre (m)",
+          "explanation": "The International System of Units defines the metre (m) as the base unit of length.",
+          "id": "g6_ch05_ws_s02_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What does the abbreviation 'SI' stand for?",
+          "options": [
+            "Solar Index Units",
+            "Simple Instrument Units",
+            "International System of Units",
+            "Standard Indian Units"
+          ],
+          "answer_index": 2,
+          "answer": "International System of Units",
+          "explanation": "SI comes from the French 'Système International d'Unités'.",
+          "id": "g6_ch05_ws_s02_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which unit is BEST suited for measuring the distance between Bengaluru and Chennai?",
+          "options": [
+            "Millimetre (mm)",
+            "Centimetre (cm)",
+            "Kilometre (km)",
+            "Handspan"
+          ],
+          "answer_index": 2,
+          "answer": "Kilometre (km)",
+          "explanation": "Large distances between cities are measured in kilometres.",
+          "id": "g6_ch05_ws_s02_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which unit is BEST suited for measuring the thickness of a coin or a fingernail?",
+          "options": [
+            "Cubit",
+            "Millimetre (mm)",
+            "Kilometre (km)",
+            "Metre (m)"
+          ],
+          "answer_index": 1,
+          "answer": "Millimetre (mm)",
+          "explanation": "Very small lengths/thicknesses are measured in millimetres.",
+          "id": "g6_ch05_ws_s02_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which unit is MOST convenient for measuring the length of a classroom blackboard or a saree?",
+          "options": [
+            "Metre (m)",
+            "Angula",
+            "Millimetre (mm)",
+            "Kilometre (km)"
+          ],
+          "answer_index": 0,
+          "answer": "Metre (m)",
+          "explanation": "Metres are ideal for medium everyday lengths like rooms and cloth.",
+          "id": "g6_ch05_ws_s02_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which unit is MOST convenient for measuring the length of a pencil or a notebook?",
+          "options": [
+            "Light-year",
+            "Centimetre (cm)",
+            "Metre (m)",
+            "Kilometre (km)"
+          ],
+          "answer_index": 1,
+          "answer": "Centimetre (cm)",
+          "explanation": "Centimetres suit small everyday school items.",
+          "id": "g6_ch05_ws_s02_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is the CORRECT way to write 5 metres using SI symbol rules?",
+          "options": [
+            "5 m",
+            "5 ms",
+            "5 M",
+            "5 m."
+          ],
+          "answer_index": 0,
+          "answer": "5 m",
+          "explanation": "SI symbols use lowercase letters, a space after the number, no plural 's', and no full stop.",
+          "id": "g6_ch05_ws_s02_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is the CORRECT way to write 12 centimetres?",
+          "options": [
+            "12cm.",
+            "12 cm",
+            "12 cms",
+            "12 CM"
+          ],
+          "answer_index": 1,
+          "answer": "12 cm",
+          "explanation": "Always leave a space and write 'cm' in lowercase without 's' or a period.",
+          "id": "g6_ch05_ws_s02_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Arrange these units of length from SMALLEST to LARGEST:",
+          "options": [
+            "cm < mm < m < km",
+            "mm < cm < m < km",
+            "m < cm < mm < km",
+            "km < m < cm < mm"
+          ],
+          "answer_index": 1,
+          "answer": "mm < cm < m < km",
+          "explanation": "1 mm < 1 cm (10 mm) < 1 m (100 cm) < 1 km (1000 m).",
+          "id": "g6_ch05_ws_s02_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "On a standard 15 cm school ruler, what is the smallest division between two consecutive centimetre marks?",
+          "options": [
+            "1 kilometre",
+            "10 centimetres",
+            "1 metre (1 m)",
+            "1 millimetre (1 mm)"
+          ],
+          "answer_index": 3,
+          "answer": "1 millimetre (1 mm)",
+          "explanation": "Each centimetre is divided into 10 equal divisions of 1 mm each.",
+          "id": "g6_ch05_ws_s02_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The SI unit of length is the ______.",
+          "answer": "metre",
+          "explanation": "Symbol: m.",
+          "id": "g6_ch05_ws_s02_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The symbol for kilometre is ______.",
+          "answer": "km",
+          "explanation": "Written in lowercase without a full stop.",
+          "id": "g6_ch05_ws_s02_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The distance between two cities is measured in ______.",
+          "answer": "kilometres",
+          "explanation": "Also acceptable: km.",
+          "id": "g6_ch05_ws_s02_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The thickness of a thin coin is best measured in ______.",
+          "answer": "millimetres",
+          "explanation": "Also acceptable: mm.",
+          "id": "g6_ch05_ws_s02_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "When writing SI unit symbols, we should NEVER add the letter ______ to make them plural.",
+          "answer": "s",
+          "explanation": "Write '10 m', not '10 ms'.",
+          "id": "g6_ch05_ws_s02_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "The SI unit of length is the centimetre.",
+          "answer": false,
+          "explanation": "The SI unit of length is the metre (m).",
+          "id": "g6_ch05_ws_s02_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Writing '25 cms.' follows the correct SI rules.",
+          "answer": false,
+          "explanation": "It should be written as '25 cm'—no 's' and no trailing full stop.",
+          "id": "g6_ch05_ws_s02_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A millimetre is smaller than a centimetre.",
+          "answer": true,
+          "explanation": "1 cm = 10 mm.",
+          "id": "g6_ch05_ws_s02_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A kilometre is 1000 times larger than a metre.",
+          "answer": true,
+          "explanation": "1 km = 1000 m.",
+          "id": "g6_ch05_ws_s02_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "There should be a space between the number and the unit symbol, such as '8 m'.",
+          "answer": true,
+          "explanation": "Standard SI formatting rule.",
+          "id": "g6_ch05_ws_s02_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is the SI system of units, and what is the SI unit of length?",
+          "model_answer": "The SI (International System of Units) is the globally accepted standard system of measurement. The SI unit of length is the metre (m).",
+          "explanation": "Concise core definition.",
+          "id": "g6_ch05_ws_s02_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "List three rules for writing SI unit symbols correctly.",
+          "model_answer": "1. Write symbols in lowercase (e.g., m, cm, km). 2. Leave a space between the number and the symbol (e.g., 10 cm). 3. Never add 's' for plurals and do not put a full stop after a symbol (unless it ends a sentence).",
+          "explanation": "Exact NCERT Curiosity SI rules.",
+          "id": "g6_ch05_ws_s02_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Choose the most suitable unit (mm, cm, m, km) for each: (a) length of a sharpener, (b) height of a school building, (c) distance from Delhi to Mumbai, (d) thickness of a 5-rupee coin.",
+          "model_answer": "(a) cm (or mm), (b) m, (c) km, (d) mm.",
+          "explanation": "Applies scale sense.",
+          "id": "g6_ch05_ws_s02_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is '5 ms' an incorrect way to write '5 metres'?",
+          "model_answer": "Because SI symbols never take a plural 's'—in fact, 'ms' actually means millisecond in science! It must be written as '5 m'.",
+          "explanation": "Highlights why the rule matters.",
+          "id": "g6_ch05_ws_s02_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How many millimetre divisions are there between the 3 cm mark and the 4 cm mark on a standard school ruler?",
+          "model_answer": "There are 10 equal millimetre (mm) divisions between any two consecutive centimetre marks.",
+          "explanation": "Tests ruler literacy.",
+          "id": "g6_ch05_ws_s02_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "title": "Unit Conversions — km, m, cm, mm",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "How many centimetres are there in 1 metre?",
+          "options": [
+            "100 cm",
+            "50 cm",
+            "10 cm",
+            "1000 cm"
+          ],
+          "answer_index": 0,
+          "answer": "100 cm",
+          "explanation": "1 m = 100 cm.",
+          "id": "g6_ch05_ws_s03_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "How many millimetres are there in 1 centimetre?",
+          "options": [
+            "100 mm",
+            "5 mm",
+            "10 mm",
+            "1000 mm"
+          ],
+          "answer_index": 2,
+          "answer": "10 mm",
+          "explanation": "1 cm = 10 mm.",
+          "id": "g6_ch05_ws_s03_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "How many metres are there in 1 kilometre?",
+          "options": [
+            "1000 m",
+            "100 m",
+            "500 m",
+            "10 m"
+          ],
+          "answer_index": 0,
+          "answer": "1000 m",
+          "explanation": "1 km = 1000 m.",
+          "id": "g6_ch05_ws_s03_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How many millimetres are there in 1 metre?",
+          "options": [
+            "100 mm",
+            "10 mm",
+            "1000 mm",
+            "10,000 mm"
+          ],
+          "answer_index": 2,
+          "answer": "1000 mm",
+          "explanation": "1 m = 100 cm = 100 × 10 mm = 1000 mm.",
+          "id": "g6_ch05_ws_s03_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Convert 3.5 m into centimetres:",
+          "options": [
+            "0.35 cm",
+            "3500 cm",
+            "35 cm",
+            "350 cm"
+          ],
+          "answer_index": 3,
+          "answer": "350 cm",
+          "explanation": "3.5 × 100 = 350 cm.",
+          "id": "g6_ch05_ws_s03_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Convert 450 cm into metres:",
+          "options": [
+            "45 m",
+            "0.45 m",
+            "4.5 m",
+            "4500 m"
+          ],
+          "answer_index": 2,
+          "answer": "4.5 m",
+          "explanation": "450 ÷ 100 = 4.5 m.",
+          "id": "g6_ch05_ws_s03_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Convert 2.4 km into metres:",
+          "options": [
+            "2400 m",
+            "240 m",
+            "24,000 m",
+            "24 m"
+          ],
+          "answer_index": 0,
+          "answer": "2400 m",
+          "explanation": "2.4 × 1000 = 2400 m.",
+          "id": "g6_ch05_ws_s03_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Convert 75 mm into centimetres:",
+          "options": [
+            "7.5 cm",
+            "75 cm",
+            "750 cm",
+            "0.75 cm"
+          ],
+          "answer_index": 0,
+          "answer": "7.5 cm",
+          "explanation": "75 ÷ 10 = 7.5 cm.",
+          "id": "g6_ch05_ws_s03_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "The height of a student is 1.48 m. What is their height in centimetres and millimetres?",
+          "options": [
+            "148 cm and 14.8 mm",
+            "1480 cm and 148 mm",
+            "148 cm and 1480 mm",
+            "14.8 cm and 148 mm"
+          ],
+          "answer_index": 2,
+          "answer": "148 cm and 1480 mm",
+          "explanation": "1.48 m = 148 cm = 1480 mm.",
+          "id": "g6_ch05_ws_s03_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following lengths is the LONGEST?",
+          "options": [
+            "40 m",
+            "0.05 km",
+            "20,000 mm",
+            "3500 cm"
+          ],
+          "answer_index": 1,
+          "answer": "0.05 km",
+          "explanation": "Convert all to metres: 0.05 km = 50 m; 40 m; 3500 cm = 35 m; 20,000 mm = 20 m. So 0.05 km (50 m) is longest!",
+          "id": "g6_ch05_ws_s03_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "1 m = ______ cm.",
+          "answer": "100",
+          "explanation": "Standard metric conversion.",
+          "id": "g6_ch05_ws_s03_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "1 km = ______ m.",
+          "answer": "1000",
+          "explanation": "Kilo means thousand.",
+          "id": "g6_ch05_ws_s03_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "1 cm = ______ mm.",
+          "answer": "10",
+          "explanation": "Ten millimetres make one centimetre.",
+          "id": "g6_ch05_ws_s03_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "5.2 m = ______ cm.",
+          "answer": "520",
+          "explanation": "5.2 × 100 = 520 cm.",
+          "id": "g6_ch05_ws_s03_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "3200 m = ______ km.",
+          "answer": "3.2",
+          "explanation": "3200 ÷ 1000 = 3.2 km.",
+          "id": "g6_ch05_ws_s03_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "1 m is equal to 1000 mm.",
+          "answer": true,
+          "explanation": "1 m = 100 cm = 1000 mm.",
+          "id": "g6_ch05_ws_s03_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "250 cm is greater than 3 m.",
+          "answer": false,
+          "explanation": "250 cm = 2.5 m, which is less than 3 m.",
+          "id": "g6_ch05_ws_s03_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "0.5 km is equal to 500 m.",
+          "answer": true,
+          "explanation": "0.5 × 1000 = 500 m.",
+          "id": "g6_ch05_ws_s03_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "8.5 cm is equal to 85 mm.",
+          "answer": true,
+          "explanation": "8.5 × 10 = 85 mm.",
+          "id": "g6_ch05_ws_s03_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "To convert metres into kilometres, we multiply by 1000.",
+          "answer": false,
+          "explanation": "To convert m to km, we DIVIDE by 1000.",
+          "id": "g6_ch05_ws_s03_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Convert 1.65 m into (a) centimetres and (b) millimetres.",
+          "model_answer": "(a) 1.65 × 100 = 165 cm. (b) 165 × 10 = 1650 mm.",
+          "explanation": "Step-by-step metric conversion.",
+          "id": "g6_ch05_ws_s03_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "The distance between Radha's home and her school is 3250 m. Express this distance in kilometres.",
+          "model_answer": "3250 m ÷ 1000 = 3.25 km.",
+          "explanation": "Classic NCERT numerical.",
+          "id": "g6_ch05_ws_s03_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Arrange the following lengths in increasing order: 1 m, 1 cm, 1 km, 1 mm.",
+          "model_answer": "1 mm < 1 cm < 1 m < 1 km.",
+          "explanation": "Tests relative magnitude.",
+          "id": "g6_ch05_ws_s03_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "A ribbon is 2 m 45 cm long. Express its total length in (a) cm and (b) m.",
+          "model_answer": "(a) (2 × 100) + 45 = 245 cm. (b) 245 ÷ 100 = 2.45 m.",
+          "explanation": "Mixed-unit conversion.",
+          "id": "g6_ch05_ws_s03_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Compare 1500 mm and 1.2 m. Which one is longer, and by how many centimetres?",
+          "model_answer": "1500 mm = 150 cm; 1.2 m = 120 cm. Therefore, 1500 mm is longer by 150 − 120 = 30 cm.",
+          "explanation": "Multi-step comparison.",
+          "id": "g6_ch05_ws_s03_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "title": "Correct Way of Measuring Length & Parallax Error",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "How should a ruler be placed when measuring the length of a straight pencil?",
+          "options": [
+            "In direct contact with the pencil and strictly parallel to its length",
+            "Held 5 cm above the pencil",
+            "Placed perpendicular to the pencil",
+            "Tilted at a 45° angle"
+          ],
+          "answer_index": 0,
+          "answer": "In direct contact with the pencil and strictly parallel to its length",
+          "explanation": "Parallel contact ensures an accurate measurement.",
+          "id": "g6_ch05_ws_s04_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Where should your eye be positioned while reading a measurement on a ruler?",
+          "options": [
+            "Directly vertically above the mark being read",
+            "Underneath the table",
+            "Far to the right of the mark",
+            "Far to the left of the mark"
+          ],
+          "answer_index": 0,
+          "answer": "Directly vertically above the mark being read",
+          "explanation": "Viewing straight down (perpendicular) prevents parallax error.",
+          "id": "g6_ch05_ws_s04_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What is the reading error caused by viewing a scale marking from an angle (left or right) called?",
+          "options": [
+            "Parallax error",
+            "Thermal error",
+            "Magnetic error",
+            "Zero error"
+          ],
+          "answer_index": 0,
+          "answer": "Parallax error",
+          "explanation": "Parallax error shifts the apparent position of the mark.",
+          "id": "g6_ch05_ws_s04_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Three students (A on the left, B directly above, C on the right) read the length of a pencil on a ruler. Whose reading is MOST accurate?",
+          "options": [
+            "Student A (from the left)",
+            "All three get the exact same reading",
+            "Student B (directly vertically above the mark)",
+            "Student C (from the right)"
+          ],
+          "answer_index": 2,
+          "answer": "Student B (directly vertically above the mark)",
+          "explanation": "Only Student B avoids parallax error.",
+          "id": "g6_ch05_ws_s04_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "If you place a ruler tilted slightly at an angle against a wooden block, how will your measured length compare to the true length?",
+          "options": [
+            "It will be negative",
+            "It will be zero",
+            "It will be slightly GREATER than the true length",
+            "It will be exact"
+          ],
+          "answer_index": 2,
+          "answer": "It will be slightly GREATER than the true length",
+          "explanation": "A slanted line across the ends is longer than the straight parallel length.",
+          "id": "g6_ch05_ws_s04_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why should you NOT use a stretchy rubber band to measure the length of a notebook?",
+          "options": [
+            "Because rubber is transparent",
+            "Because rubber is too colorful",
+            "Because rubber is non-magnetic",
+            "Because its length changes whenever it is stretched slightly"
+          ],
+          "answer_index": 3,
+          "answer": "Because its length changes whenever it is stretched slightly",
+          "explanation": "A measuring tool must have a fixed, non-stretchable length.",
+          "id": "g6_ch05_ws_s04_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What is the smallest length you can read directly on a standard school centimetre ruler?",
+          "options": [
+            "1 m",
+            "1 mm (0.1 cm)",
+            "10 cm",
+            "1 cm"
+          ],
+          "answer_index": 1,
+          "answer": "1 mm (0.1 cm)",
+          "explanation": "The smallest division on a school ruler is 1 mm.",
+          "id": "g6_ch05_ws_s04_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which precaution is MOST important when measuring with a wooden metre scale whose ends are slightly worn?",
+          "options": [
+            "Throw the scale away immediately",
+            "Start from a clear full mark (like 1.0 cm) instead of the worn 0 cm edge, and subtract it from the final reading",
+            "Add 1.0 cm to the final reading",
+            "Guess the missing zero mark"
+          ],
+          "answer_index": 1,
+          "answer": "Start from a clear full mark (like 1.0 cm) instead of the worn 0 cm edge, and subtract it from the final reading",
+          "explanation": "Starting at a clear mark and subtracting avoids zero error.",
+          "id": "g6_ch05_ws_s04_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "A student measures the length of a desk three times and gets 120.1 cm, 120.0 cm, and 120.2 cm. What is the best way to report the length?",
+          "options": [
+            "Take the average of the three readings: 120.1 cm",
+            "Ignore all readings",
+            "Pick the biggest number only",
+            "Add all three together"
+          ],
+          "answer_index": 0,
+          "answer": "Take the average of the three readings: 120.1 cm",
+          "explanation": "Averaging repeated trials reduces small random reading errors.",
+          "id": "g6_ch05_ws_s04_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following tools is BEST for measuring the length of a straight 10 cm pencil?",
+          "options": [
+            "A thermometer",
+            "A weighing balance",
+            "A 50 m surveyor's tape",
+            "A 15 cm plastic or wooden ruler"
+          ],
+          "answer_index": 3,
+          "answer": "A 15 cm plastic or wooden ruler",
+          "explanation": "A 15 cm ruler has fine 1 mm divisions suited for a pencil.",
+          "id": "g6_ch05_ws_s04_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Viewing a ruler mark from an angle instead of directly above causes ______ error.",
+          "answer": "parallax",
+          "explanation": "A classic lab measurement error.",
+          "id": "g6_ch05_ws_s04_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To avoid parallax error, keep your eye directly ______ above the mark being read.",
+          "answer": "vertically",
+          "explanation": "Also acceptable: perpendicularly.",
+          "id": "g6_ch05_ws_s04_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "When measuring a straight object, the scale must be placed ______ to its length.",
+          "answer": "parallel",
+          "explanation": "Tilting the scale gives an inaccurate reading.",
+          "id": "g6_ch05_ws_s04_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Each centimetre on a standard ruler is divided into ______ equal millimetre divisions.",
+          "answer": "10",
+          "explanation": "1 cm = 10 mm.",
+          "id": "g6_ch05_ws_s04_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The smallest division that a standard school ruler can measure is ______ mm.",
+          "answer": "1",
+          "explanation": "Also acceptable: 0.1 cm.",
+          "id": "g6_ch05_ws_s04_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Looking at a ruler mark from the left side gives the most accurate reading.",
+          "answer": false,
+          "explanation": "You must look directly vertically above the mark.",
+          "id": "g6_ch05_ws_s04_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Placing a ruler slanted at an angle gives a false measurement.",
+          "answer": true,
+          "explanation": "The scale must be parallel to the object.",
+          "id": "g6_ch05_ws_s04_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Parallax error can be avoided by keeping the eye directly above the reading mark.",
+          "answer": true,
+          "explanation": "Perpendicular viewing eliminates parallax.",
+          "id": "g6_ch05_ws_s04_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A stretchy elastic tape is ideal for accurate length measurements.",
+          "answer": false,
+          "explanation": "Stretching alters the scale markings.",
+          "id": "g6_ch05_ws_s04_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Repeating a measurement and taking the average improves reliability.",
+          "answer": true,
+          "explanation": "Averaging minimizes small random errors.",
+          "id": "g6_ch05_ws_s04_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is parallax error, and how can you avoid it while using a ruler?",
+          "model_answer": "Parallax error is an apparent shift in a scale reading caused by looking at the mark from an angle (left or right). It is avoided by keeping your eye directly vertically above the mark being read.",
+          "explanation": "Clear definition and prevention.",
+          "id": "g6_ch05_ws_s04_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "List three precautions to follow while measuring the length of a wooden block with a metre scale.",
+          "model_answer": "1. Place the scale in contact with and parallel to the block. 2. If the 0 cm mark is broken, start at a clear full mark and subtract it from the final reading. 3. Keep your eye directly vertically above the reading mark to avoid parallax error.",
+          "explanation": "Core NCERT measurement checklist.",
+          "id": "g6_ch05_ws_s04_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is a wooden ruler tilted at an angle unable to give the true length of a box?",
+          "model_answer": "Because the slanted path across the box is longer than the straight edge, causing you to record a reading larger than the true length.",
+          "explanation": "Explains alignment error.",
+          "id": "g6_ch05_ws_s04_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should a measuring tape be made of non-stretchable cloth or flexible plastic rather than elastic rubber?",
+          "model_answer": "Because elastic stretches when pulled, changing the distance between markings and making measurements inaccurate and inconsistent.",
+          "explanation": "Explains tool material requirement.",
+          "id": "g6_ch05_ws_s04_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "If your eye is positioned to the right of the 5.0 cm mark while reading a ruler, will your reading be exact? Explain.",
+          "model_answer": "No, viewing from an angle introduces parallax error, making the object's edge appear shifted against the scale markings.",
+          "explanation": "Applies parallax concept.",
+          "id": "g6_ch05_ws_s04_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "title": "Broken-Zero Ruler Calculations & Scale Reading",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "The zero mark of a ruler is broken. A student aligns one end of a pencil at 2.0 cm and reads the other end at 14.5 cm. What is the true length of the pencil?",
+          "options": [
+            "14.5 cm",
+            "12.5 cm",
+            "13.5 cm",
+            "16.5 cm"
+          ],
+          "answer_index": 1,
+          "answer": "12.5 cm",
+          "explanation": "True length = Final reading − Initial reading = 14.5 − 2.0 = 12.5 cm.",
+          "id": "g6_ch05_ws_s05_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "While measuring a knitting needle with a broken ruler, the reading at one end is 3.0 cm and at the other end is 33.1 cm. What is the length of the needle?",
+          "options": [
+            "29.9 cm",
+            "36.1 cm",
+            "33.1 cm",
+            "30.1 cm"
+          ],
+          "answer_index": 3,
+          "answer": "30.1 cm",
+          "explanation": "33.1 cm − 3.0 cm = 30.1 cm (classic NCERT problem!).",
+          "id": "g6_ch05_ws_s05_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "One end of a wooden stick is placed at 1.4 cm on a ruler, and the other end is at 9.8 cm. What is the length of the stick?",
+          "options": [
+            "11.2 cm",
+            "8.6 cm",
+            "9.8 cm",
+            "8.4 cm"
+          ],
+          "answer_index": 3,
+          "answer": "8.4 cm",
+          "explanation": "9.8 − 1.4 = 8.4 cm.",
+          "id": "g6_ch05_ws_s05_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "A paperclip starts at 4.5 cm and ends at 7.3 cm on a ruler. What is its length in MILLIMETRES?",
+          "options": [
+            "73 mm",
+            "32 mm",
+            "2.8 mm",
+            "28 mm"
+          ],
+          "answer_index": 3,
+          "answer": "28 mm",
+          "explanation": "Length = 7.3 − 4.5 = 2.8 cm = 28 mm.",
+          "id": "g6_ch05_ws_s05_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "A student aligns an eraser at 1.0 cm and reads the other end at 5.6 cm, but forgets to subtract 1.0 cm and writes '5.6 cm'. By how much is their answer wrong?",
+          "options": [
+            "Too high by 1.0 cm",
+            "Too low by 1.0 cm",
+            "Too high by 4.6 cm",
+            "Exact"
+          ],
+          "answer_index": 0,
+          "answer": "Too high by 1.0 cm",
+          "explanation": "True length is 4.6 cm, so 5.6 cm is 1.0 cm too high.",
+          "id": "g6_ch05_ws_s05_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "On a broken ruler, a matchstick starts at 2.2 cm and has a true length of 4.3 cm. At which mark does its other end lie?",
+          "options": [
+            "2.1 cm",
+            "6.1 cm",
+            "6.5 cm",
+            "4.3 cm"
+          ],
+          "answer_index": 2,
+          "answer": "6.5 cm",
+          "explanation": "Final mark = Initial mark + True length = 2.2 + 4.3 = 6.5 cm.",
+          "id": "g6_ch05_ws_s05_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "A student stacks 20 identical coins vertically and measures the total height from 1.0 cm to 5.0 cm on a ruler. What is the thickness of ONE coin?",
+          "options": [
+            "2 mm (0.2 cm)",
+            "4 mm",
+            "5 mm",
+            "0.5 mm"
+          ],
+          "answer_index": 0,
+          "answer": "2 mm (0.2 cm)",
+          "explanation": "Total height = 5.0 − 1.0 = 4.0 cm = 40 mm. Thickness of 1 coin = 40 mm ÷ 20 = 2 mm!",
+          "id": "g6_ch05_ws_s05_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "A student measures the thickness of 100 pages (sheets) of a book as 1.0 cm. What is the thickness of ONE sheet?",
+          "options": [
+            "1 mm",
+            "10 mm",
+            "0.1 mm",
+            "0.01 mm"
+          ],
+          "answer_index": 2,
+          "answer": "0.1 mm",
+          "explanation": "1.0 cm = 10 mm. 10 mm ÷ 100 sheets = 0.1 mm per sheet.",
+          "id": "g6_ch05_ws_s05_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "A thin copper wire is wound tightly 25 times around a pencil. The 25 turns span from 2.0 cm to 4.5 cm on a ruler. What is the thickness (diameter) of the wire?",
+          "options": [
+            "2.5 mm",
+            "0.5 mm",
+            "25 mm",
+            "1 mm (0.1 cm)"
+          ],
+          "answer_index": 3,
+          "answer": "1 mm (0.1 cm)",
+          "explanation": "Total width = 4.5 − 2.0 = 2.5 cm = 25 mm. Diameter = 25 mm ÷ 25 turns = 1 mm!",
+          "id": "g6_ch05_ws_s05_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which formula ALWAYS gives the true length when using a ruler with a broken zero end?",
+          "options": [
+            "True Length = Final reading × Initial reading",
+            "True Length = Final reading ÷ 2",
+            "True Length = Final reading + Initial reading",
+            "True Length = Final reading − Initial reading"
+          ],
+          "answer_index": 3,
+          "answer": "True Length = Final reading − Initial reading",
+          "explanation": "Subtracting the starting mark removes the offset.",
+          "id": "g6_ch05_ws_s05_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If an object starts at 2.5 cm and ends at 11.0 cm on a ruler, its true length is ______ cm.",
+          "answer": "8.5",
+          "explanation": "11.0 − 2.5 = 8.5 cm.",
+          "id": "g6_ch05_ws_s05_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If an object starts at 1.0 cm and ends at 6.4 cm, its length in millimetres is ______ mm.",
+          "answer": "54",
+          "explanation": "6.4 − 1.0 = 5.4 cm = 54 mm.",
+          "id": "g6_ch05_ws_s05_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To measure the thickness of a single sheet of paper accurately with a normal ruler, we measure a stack of many sheets and ______ by the number of sheets.",
+          "answer": "divide",
+          "explanation": "Reduces measurement error dramatically.",
+          "id": "g6_ch05_ws_s05_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If 10 identical coins stacked together have a height of 2.5 cm, the thickness of one coin is ______ mm.",
+          "answer": "2.5",
+          "explanation": "2.5 cm = 25 mm; 25 ÷ 10 = 2.5 mm.",
+          "id": "g6_ch05_ws_s05_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If a pencil of length 15.0 cm starts at the 2.0 cm mark on a broken ruler, its other end will reach the ______ cm mark.",
+          "answer": "17.0",
+          "explanation": "2.0 + 15.0 = 17.0 cm (also acceptable: 17).",
+          "id": "g6_ch05_ws_s05_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A ruler with a broken 0 cm end is completely useless and can never measure length accurately.",
+          "answer": false,
+          "explanation": "You can start at any clear mark (e.g., 1.0 cm) and subtract it from the final reading.",
+          "id": "g6_ch05_ws_s05_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "If a crayon spans from 3.0 cm to 10.5 cm, its length is 10.5 cm.",
+          "answer": false,
+          "explanation": "Its true length is 10.5 − 3.0 = 7.5 cm.",
+          "id": "g6_ch05_ws_s05_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Measuring 50 tightly wound turns of a thin wire and dividing by 50 is a smart way to find the wire's diameter.",
+          "answer": true,
+          "explanation": "Classic physics lab technique for tiny thicknesses.",
+          "id": "g6_ch05_ws_s05_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "If a rod starts at 1.5 cm and ends at 8.5 cm, its length is 7.0 cm.",
+          "answer": true,
+          "explanation": "8.5 − 1.5 = 7.0 cm.",
+          "id": "g6_ch05_ws_s05_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "To find the true length on a broken ruler, you ADD the initial reading to the final reading.",
+          "answer": false,
+          "explanation": "You SUBTRACT the initial reading from the final reading.",
+          "id": "g6_ch05_ws_s05_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "A broken ruler is used to measure a pen. One end is at 2.3 cm and the other end is at 16.8 cm. Calculate the true length of the pen in cm and mm.",
+          "model_answer": "True length = 16.8 cm − 2.3 cm = 14.5 cm. In millimetres: 14.5 × 10 = 145 mm.",
+          "explanation": "Direct broken-zero calculation.",
+          "id": "g6_ch05_ws_s05_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain how you can find the thickness of ONE 5-rupee coin using only an ordinary 15 cm school ruler.",
+          "model_answer": "Stack 10 (or 20) identical 5-rupee coins neatly on top of each other, measure the total height of the stack in mm using the ruler, and divide the total height by the number of coins.",
+          "explanation": "Practical indirect measurement method.",
+          "id": "g6_ch05_ws_s05_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "A thin string is wound tightly 30 times side-by-side around a pencil, covering from 1.0 cm to 7.0 cm on a ruler. Find the thickness of the string in mm.",
+          "model_answer": "Total width = 7.0 cm − 1.0 cm = 6.0 cm = 60 mm. Thickness of string = 60 mm ÷ 30 = 2 mm.",
+          "explanation": "Multi-step wire/string thickness calculation.",
+          "id": "g6_ch05_ws_s05_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "A student measures a 12.0 cm rod starting from the 1.5 cm mark on a broken ruler. What reading should they see at the other end?",
+          "model_answer": "Final reading = Initial reading + True length = 1.5 cm + 12.0 cm = 13.5 cm.",
+          "explanation": "Reverse broken-ruler problem.",
+          "id": "g6_ch05_ws_s05_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is measuring a stack of 100 sheets of paper and dividing by 100 much more accurate than trying to measure 1 single sheet with a ruler?",
+          "model_answer": "Because 1 single sheet (≈ 0.1 mm) is far thinner than the smallest 1 mm division on a ruler, so measuring 100 sheets together gives a clear readable length (≈ 10 mm) that can be divided accurately.",
+          "explanation": "Explains measurement precision.",
+          "id": "g6_ch05_ws_s05_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 6,
+      "title": "Measuring Curved Lines & Choosing the Right Tool",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which tool is BEST for a tailor to measure a person's waist or chest?",
+          "options": [
+            "A rigid wooden metre rod",
+            "A 15 cm plastic ruler",
+            "A flexible measuring tape",
+            "A magnetic compass"
+          ],
+          "answer_index": 2,
+          "answer": "A flexible measuring tape",
+          "explanation": "Flexible measuring tapes wrap smoothly around curved surfaces.",
+          "id": "g6_ch05_ws_s06_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "How can you accurately measure the length of a curved line drawn on a sheet of paper using a straight ruler?",
+          "options": [
+            "Lay a non-stretchable thread carefully along the curve, mark both ends, and then measure the straightened thread on the ruler",
+            "Place the straight ruler diagonally across the two endpoints",
+            "Estimate it by eye",
+            "Use an elastic rubber band"
+          ],
+          "answer_index": 0,
+          "answer": "Lay a non-stretchable thread carefully along the curve, mark both ends, and then measure the straightened thread on the ruler",
+          "explanation": "The thread method transfers a curved path onto a straight scale.",
+          "id": "g6_ch05_ws_s06_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Why must the thread used to measure a curved line be NON-STRETCHABLE?",
+          "options": [
+            "If the thread stretches when pulled along the ruler, the measured length will be falsely larger than the curve",
+            "Because stretchy thread shrinks to zero",
+            "Because stretchy thread is invisible",
+            "Because non-stretchable thread is magnetic"
+          ],
+          "answer_index": 0,
+          "answer": "If the thread stretches when pulled along the ruler, the measured length will be falsely larger than the curve",
+          "explanation": "Stretching distorts the length.",
+          "id": "g6_ch05_ws_s06_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which tool is BEST for measuring the girth (circumference) of a thick banyan tree trunk?",
+          "options": [
+            "A glass thermometer",
+            "A flexible measuring tape (or long non-stretchable rope + metre scale)",
+            "A 15 cm school ruler",
+            "A wooden 1 m rod directly"
+          ],
+          "answer_index": 1,
+          "answer": "A flexible measuring tape (or long non-stretchable rope + metre scale)",
+          "explanation": "A flexible tape wraps cleanly around the circular trunk.",
+          "id": "g6_ch05_ws_s06_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "A cloth merchant sells 5 metres of cotton fabric. Which measuring instrument do cloth merchants commonly use?",
+          "options": [
+            "A 15 cm school ruler",
+            "A divider",
+            "A 10 cm thread",
+            "A rigid 1-metre metal rod"
+          ],
+          "answer_index": 3,
+          "answer": "A rigid 1-metre metal rod",
+          "explanation": "A 1-metre metal rod lets cloth sellers measure flat cloth quickly and accurately.",
+          "id": "g6_ch05_ws_s06_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What is another classroom instrument (found in a geometry box) that can be used step-by-step to measure a curved line?",
+          "options": [
+            "A sharpener",
+            "A divider",
+            "An eraser",
+            "A protractor"
+          ],
+          "answer_index": 1,
+          "answer": "A divider",
+          "explanation": "Stepping a divider set to a small fixed span (e.g., 1 cm) along a curve estimates its length.",
+          "id": "g6_ch05_ws_s06_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why does measuring a curved river on a map with a straight ruler from start to finish give a WRONG answer?",
+          "options": [
+            "Because rulers don't work on paper",
+            "Because a straight line measures only the shortest direct distance, ignoring all the bends and curves of the river",
+            "Because rivers are straight",
+            "Because maps have no scale"
+          ],
+          "answer_index": 1,
+          "answer": "Because a straight line measures only the shortest direct distance, ignoring all the bends and curves of the river",
+          "explanation": "Curved paths are always longer than the straight-line distance between their endpoints.",
+          "id": "g6_ch05_ws_s06_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "While using the thread method on a curved line AB, where should you place the starting knot of the thread?",
+          "options": [
+            "Right on point A (the start of the curve)",
+            "Anywhere off the paper",
+            "At the middle of the curve",
+            "5 cm past point A"
+          ],
+          "answer_index": 0,
+          "answer": "Right on point A (the start of the curve)",
+          "explanation": "Aligning the knot exactly at A ensures the entire curve is traced.",
+          "id": "g6_ch05_ws_s06_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "If you want to measure the length of a curved sports running track (400 m), which tool is most practical?",
+          "options": [
+            "A handspan",
+            "A 15 cm plastic ruler",
+            "A long flexible surveyor's measuring tape (or measuring wheel)",
+            "A sewing needle"
+          ],
+          "answer_index": 2,
+          "answer": "A long flexible surveyor's measuring tape (or measuring wheel)",
+          "explanation": "Long flexible tapes or measuring wheels handle large curved outdoor distances.",
+          "id": "g6_ch05_ws_s06_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "A student traces a curved line with a cotton thread from a knot to an ink mark, then stretches it along a broken ruler from 2.0 cm to 19.5 cm. What is the length of the curved line?",
+          "options": [
+            "17.5 cm",
+            "21.5 cm",
+            "18.5 cm",
+            "19.5 cm"
+          ],
+          "answer_index": 0,
+          "answer": "17.5 cm",
+          "explanation": "19.5 cm − 2.0 cm = 17.5 cm.",
+          "id": "g6_ch05_ws_s06_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A tailor uses a ______ measuring tape to measure curved body parts like the waist.",
+          "answer": "flexible",
+          "explanation": "Conforms to curved surfaces.",
+          "id": "g6_ch05_ws_s06_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A curved line on paper can be measured using a non-stretchable ______ and a metre scale.",
+          "answer": "thread",
+          "explanation": "Also acceptable: string.",
+          "id": "g6_ch05_ws_s06_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "We should NEVER use an ______ string to measure a curved line because its length changes when pulled.",
+          "answer": "elastic",
+          "explanation": "Also acceptable: stretchy.",
+          "id": "g6_ch05_ws_s06_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The length of a curved line between points A and B is always ______ than the straight-line distance between A and B.",
+          "answer": "greater",
+          "explanation": "Also acceptable: longer.",
+          "id": "g6_ch05_ws_s06_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To measure the girth of a tree trunk, we wrap a flexible ______ around it.",
+          "answer": "measuring tape",
+          "explanation": "Also acceptable: tape or rope.",
+          "id": "g6_ch05_ws_s06_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A rigid straight metre rod can directly measure the exact girth of a round tree trunk.",
+          "answer": false,
+          "explanation": "A rigid rod cannot bend around a circular trunk; a flexible tape is needed.",
+          "id": "g6_ch05_ws_s06_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Using a non-stretchable thread and a ruler is an accurate way to measure a curved line.",
+          "answer": true,
+          "explanation": "Standard NCERT Curiosity method.",
+          "id": "g6_ch05_ws_s06_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "An elastic rubber band gives a very accurate measurement of a curved path.",
+          "answer": false,
+          "explanation": "Elastic stretches and causes major errors.",
+          "id": "g6_ch05_ws_s06_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A divider from a geometry box can also be used to step along and measure a curved line.",
+          "answer": true,
+          "explanation": "Small fixed steps approximate curved length.",
+          "id": "g6_ch05_ws_s06_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A cloth merchant typically uses a 1-metre metal rod to measure flat fabric.",
+          "answer": true,
+          "explanation": "Fast and accurate for straight lengths of cloth.",
+          "id": "g6_ch05_ws_s06_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe step-by-step how to measure the length of a curved line AB using a thread and a ruler.",
+          "model_answer": "Tie a small knot near one end of a non-stretchable thread and place it at point A. Hold the thread carefully along the entire curved path bit by bit until you reach point B, and make an ink mark on the thread at B. Now stretch the thread straight along a ruler and measure the distance between the knot and the ink mark.",
+          "explanation": "Exact NCERT Curiosity method.",
+          "id": "g6_ch05_ws_s06_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does a tailor use a flexible measuring tape while a cloth merchant uses a rigid 1-metre metal rod?",
+          "model_answer": "A tailor must measure curved body surfaces (chest, waist, arms), which requires a flexible tape, whereas a cloth merchant measures flat, straight lengths of fabric on a counter, where a rigid metre rod is faster and easier.",
+          "explanation": "Connects tool design to task.",
+          "id": "g6_ch05_ws_s06_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should you NOT use an elastic cord instead of a cotton thread to measure a curved line?",
+          "model_answer": "Because an elastic cord stretches differently while tracing the curve versus when held against the ruler, giving an inaccurate measurement.",
+          "explanation": "Highlights constant-length requirement.",
+          "id": "g6_ch05_ws_s06_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How would you measure the circumference (outer boundary) of a circular dinner plate using a thread and a ruler?",
+          "model_answer": "Wrap a non-stretchable thread snugly once around the outer rim of the plate, mark where the thread overlaps the starting point, then lay the thread straight along a ruler to read the circumference.",
+          "explanation": "Applies thread method to a 3D circular object.",
+          "id": "g6_ch05_ws_s06_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "A curved hiking trail starts at Camp A and ends at Camp B. The straight-line distance on a map is 2.0 km, while the thread measurement along the winding trail is 3.4 km. Which distance will a hiker actually walk, and why?",
+          "model_answer": "The hiker will walk 3.4 km, because they must follow the actual winding curved path rather than flying in a straight line.",
+          "explanation": "Connects curved measurement to real life.",
+          "id": "g6_ch05_ws_s06_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "title": "Reference Point, Position, Rest & Motion",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is a fixed point or object used to describe the position of another object called?",
+          "options": [
+            "Parallax point",
+            "Zero mark",
+            "Reference point",
+            "Magnetic pole"
+          ],
+          "answer_index": 2,
+          "answer": "Reference point",
+          "explanation": "Position is always described relative to a reference point.",
+          "id": "g6_ch05_ws_s07_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "When is an object said to be in MOTION?",
+          "options": [
+            "When it is very heavy",
+            "When its position changes with respect to a reference point as time passes",
+            "When its color changes",
+            "When its position stays fixed forever"
+          ],
+          "answer_index": 1,
+          "answer": "When its position changes with respect to a reference point as time passes",
+          "explanation": "Change in position over time relative to a reference point defines motion.",
+          "id": "g6_ch05_ws_s07_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "When is an object said to be at REST?",
+          "options": [
+            "When its position does NOT change with respect to a reference point as time passes",
+            "When it moves in a straight line",
+            "When it swings back and forth",
+            "When it moves in a circle"
+          ],
+          "answer_index": 0,
+          "answer": "When its position does NOT change with respect to a reference point as time passes",
+          "explanation": "Unchanged position relative to a reference point means rest.",
+          "id": "g6_ch05_ws_s07_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "A passenger sits inside a moving train. Relative to a tree outside on the platform, the passenger is:",
+          "options": [
+            "At rest",
+            "In circular motion",
+            "Oscillating",
+            "In motion"
+          ],
+          "answer_index": 3,
+          "answer": "In motion",
+          "explanation": "The passenger's position relative to the tree changes continuously.",
+          "id": "g6_ch05_ws_s07_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "That SAME passenger sits inside the moving train. Relative to the person sitting right next to them on the same seat, the passenger is:",
+          "options": [
+            "At rest",
+            "Moving backward",
+            "Spinning",
+            "In motion"
+          ],
+          "answer_index": 0,
+          "answer": "At rest",
+          "explanation": "Their distance from their fellow passenger does not change, so they are at rest relative to each other!",
+          "id": "g6_ch05_ws_s07_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What does the train example above prove about rest and motion?",
+          "options": [
+            "Rest and motion are always identical for everyone",
+            "Trains never move",
+            "Reference points are unnecessary",
+            "Rest and motion are relative—they depend on the chosen reference point"
+          ],
+          "answer_index": 3,
+          "answer": "Rest and motion are relative—they depend on the chosen reference point",
+          "explanation": "The same object can be at rest relative to one reference point and in motion relative to another.",
+          "id": "g6_ch05_ws_s07_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "On a highway, a milestone reads 'Bengaluru 40 km'. What is the reference point for this distance?",
+          "options": [
+            "The driver's seat",
+            "Bengaluru",
+            "The Sun",
+            "The car's steering wheel"
+          ],
+          "answer_index": 1,
+          "answer": "Bengaluru",
+          "explanation": "Kilometre stones measure distance from a fixed city/town reference point.",
+          "id": "g6_ch05_ws_s07_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "You pass a milestone reading 'Delhi 80 km', and 15 minutes later you pass 'Delhi 60 km'. What can you conclude?",
+          "options": [
+            "You are moving TOWARD Delhi and have covered 20 km",
+            "Delhi moved 20 km",
+            "You are moving AWAY from Delhi",
+            "You are at rest"
+          ],
+          "answer_index": 0,
+          "answer": "You are moving TOWARD Delhi and have covered 20 km",
+          "explanation": "Decreasing distance to the reference point means you are approaching it: 80 − 60 = 20 km.",
+          "id": "g6_ch05_ws_s07_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following objects is at REST relative to the Earth's surface?",
+          "options": [
+            "A rolling football",
+            "A swinging pendulum",
+            "A parked bicycle on a school stand",
+            "A flying bird"
+          ],
+          "answer_index": 2,
+          "answer": "A parked bicycle on a school stand",
+          "explanation": "A parked bicycle does not change position relative to the ground.",
+          "id": "g6_ch05_ws_s07_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Two friends walk side-by-side at the exact same speed in a straight line. Relative to EACH OTHER, they are:",
+          "options": [
+            "Oscillating",
+            "At rest",
+            "In circular motion",
+            "Moving fast apart"
+          ],
+          "answer_index": 1,
+          "answer": "At rest",
+          "explanation": "Since the distance and direction between them do not change, they are at rest relative to each other.",
+          "id": "g6_ch05_ws_s07_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A fixed object or location used to describe the position of another object is called a ______ point.",
+          "answer": "reference",
+          "explanation": "Essential for defining position and motion.",
+          "id": "g6_ch05_ws_s07_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "An object is in ______ if its position changes with respect to a reference point over time.",
+          "answer": "motion",
+          "explanation": "Core definition of motion.",
+          "id": "g6_ch05_ws_s07_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "An object is at ______ if its position does not change with respect to a reference point over time.",
+          "answer": "rest",
+          "explanation": "Core definition of rest.",
+          "id": "g6_ch05_ws_s07_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Rest and motion are ______ terms because they depend on the chosen reference point.",
+          "answer": "relative",
+          "explanation": "Key physics insight in NCERT Curiosity Chapter 5.",
+          "id": "g6_ch05_ws_s07_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A passenger sitting in a moving bus is at rest relative to the bus driver, but in ______ relative to a roadside tree.",
+          "answer": "motion",
+          "explanation": "Classic example of relative motion.",
+          "id": "g6_ch05_ws_s07_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "An object can be at rest relative to one reference point and in motion relative to another at the exact same time.",
+          "answer": true,
+          "explanation": "Rest and motion are relative.",
+          "id": "g6_ch05_ws_s07_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "A house built on the ground is in motion relative to the tree planted in its yard.",
+          "answer": false,
+          "explanation": "Its position relative to the yard tree does not change, so it is at rest.",
+          "id": "g6_ch05_ws_s07_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Without a reference point, we cannot accurately state whether an object is moving or where it is located.",
+          "answer": true,
+          "explanation": "Position requires a point of comparison.",
+          "id": "g6_ch05_ws_s07_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A passenger sitting in a moving train is in motion relative to their own seat.",
+          "answer": false,
+          "explanation": "Their position relative to their seat does not change, so they are at rest.",
+          "id": "g6_ch05_ws_s07_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Earth itself is in motion around the Sun even though buildings on Earth appear at rest to us.",
+          "answer": true,
+          "explanation": "Relative to the Sun, Earth and everything on it are in motion.",
+          "id": "g6_ch05_ws_s07_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define 'reference point' with one everyday example.",
+          "model_answer": "A reference point is a fixed location or object used to describe the position of another object. Example: saying 'My house is 500 m East of the school gate' uses the school gate as the reference point.",
+          "explanation": "Clear definition + example.",
+          "id": "g6_ch05_ws_s07_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Distinguish between 'rest' and 'motion' using the idea of a reference point.",
+          "model_answer": "An object is at rest if its position does not change with respect to a reference point as time passes. It is in motion if its position changes with respect to a reference point as time passes.",
+          "explanation": "Standard physics definitions.",
+          "id": "g6_ch05_ws_s07_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain with an example why rest and motion are called 'relative.'",
+          "model_answer": "A student sitting inside a moving school bus is at rest relative to their classmate sitting beside them (their positions don't change relative to each other), but the same student is in motion relative to a shop on the roadside.",
+          "explanation": "Classic NCERT Curiosity explanation.",
+          "id": "g6_ch05_ws_s07_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "A car passes a highway milestone reading 'Mysuru 50 km' and later passes 'Mysuru 35 km'. Is the car moving toward or away from Mysuru, and how far did it travel?",
+          "model_answer": "The car is moving TOWARD Mysuru (distance decreased), and it travelled 50 km − 35 km = 15 km.",
+          "explanation": "Applies reference-point distance reasoning.",
+          "id": "g6_ch05_ws_s07_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why do trees outside a moving train window appear to rush backward when you sit inside the train?",
+          "model_answer": "Because you are using the moving train as your reference frame—as the train moves forward past stationary trees, the trees' positions shift backward relative to you.",
+          "explanation": "Relatable everyday relative-motion observation.",
+          "id": "g6_ch05_ws_s07_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "title": "Linear (Rectilinear) & Circular Motion",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Motion of an object along a straight line is called:",
+          "options": [
+            "Random motion",
+            "Linear (rectilinear) motion",
+            "Circular motion",
+            "Oscillatory motion"
+          ],
+          "answer_index": 1,
+          "answer": "Linear (rectilinear) motion",
+          "explanation": "Linear/rectilinear motion follows a straight-line path.",
+          "id": "g6_ch05_ws_s08_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an example of LINEAR (rectilinear) motion?",
+          "options": [
+            "An apple falling straight down from a tree",
+            "A swinging pendulum",
+            "A child on a merry-go-round",
+            "Blades of a ceiling fan"
+          ],
+          "answer_index": 0,
+          "answer": "An apple falling straight down from a tree",
+          "explanation": "A freely falling apple moves along a straight vertical line.",
+          "id": "g6_ch05_ws_s08_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Soldiers marching in a straight parade exhibit:",
+          "options": [
+            "Linear (rectilinear) motion",
+            "Oscillatory motion",
+            "Rotational motion",
+            "Circular motion"
+          ],
+          "answer_index": 0,
+          "answer": "Linear (rectilinear) motion",
+          "explanation": "Marching along a straight road is linear motion.",
+          "id": "g6_ch05_ws_s08_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Motion of an object along a circular path around a fixed center is called:",
+          "options": [
+            "Random motion",
+            "Circular motion",
+            "Linear motion",
+            "Oscillatory motion"
+          ],
+          "answer_index": 1,
+          "answer": "Circular motion",
+          "explanation": "In circular motion, the object stays at a fixed distance from a center.",
+          "id": "g6_ch05_ws_s08_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an example of CIRCULAR motion?",
+          "options": [
+            "A stone tied to a string and whirled around in a circle",
+            "A car moving on a straight highway",
+            "A sprinter running a 100 m straight race",
+            "A fruit falling straight down"
+          ],
+          "answer_index": 0,
+          "answer": "A stone tied to a string and whirled around in a circle",
+          "explanation": "The whirling stone traces a circular path at a constant radius.",
+          "id": "g6_ch05_ws_s08_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "The tip of the second hand of a wall clock exhibits:",
+          "options": [
+            "Linear motion",
+            "Random motion",
+            "No motion",
+            "Circular motion (and periodic motion)"
+          ],
+          "answer_index": 3,
+          "answer": "Circular motion (and periodic motion)",
+          "explanation": "The tip moves along a circular path, repeating every 60 seconds.",
+          "id": "g6_ch05_ws_s08_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "A child sitting on a spinning merry-go-round is in:",
+          "options": [
+            "Rest relative to the ground",
+            "Circular motion",
+            "Linear motion",
+            "Oscillatory motion"
+          ],
+          "answer_index": 1,
+          "answer": "Circular motion",
+          "explanation": "The child moves along a circular path around the central axis.",
+          "id": "g6_ch05_ws_s08_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is NOT an example of linear motion?",
+          "options": [
+            "A ceiling fan's spinning blades",
+            "A train moving on a straight track",
+            "A coin dropped vertically from a hand",
+            "A bullet fired straight from a barrel"
+          ],
+          "answer_index": 0,
+          "answer": "A ceiling fan's spinning blades",
+          "explanation": "Fan blades move in circular/rotational motion, not straight-line motion.",
+          "id": "g6_ch05_ws_s08_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "In circular motion, what stays constant between the moving object and the center of the circle?",
+          "options": [
+            "The direction of movement",
+            "Nothing",
+            "The distance (radius) from the center",
+            "The color of the object"
+          ],
+          "answer_index": 2,
+          "answer": "The distance (radius) from the center",
+          "explanation": "Every point on a circle is at an equal distance (radius) from its center.",
+          "id": "g6_ch05_ws_s08_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "A drawer being pulled straight out of a study table moves in:",
+          "options": [
+            "Circular motion",
+            "Linear motion",
+            "Periodic motion",
+            "Oscillatory motion"
+          ],
+          "answer_index": 1,
+          "answer": "Linear motion",
+          "explanation": "The drawer slides along a straight-line track.",
+          "id": "g6_ch05_ws_s08_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Motion along a straight-line path is called ______ (or rectilinear) motion.",
+          "answer": "linear",
+          "explanation": "Examples: falling stone, straight-track train.",
+          "id": "g6_ch05_ws_s08_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Motion along a circular path around a fixed center is called ______ motion.",
+          "answer": "circular",
+          "explanation": "Examples: merry-go-round, clock-hand tips.",
+          "id": "g6_ch05_ws_s08_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "An eraser dropped straight down from a desk exhibits ______ motion.",
+          "answer": "linear",
+          "explanation": "Also acceptable: rectilinear.",
+          "id": "g6_ch05_ws_s08_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A stone tied to a thread and whirled in a circle exhibits ______ motion.",
+          "answer": "circular",
+          "explanation": "Radius stays constant.",
+          "id": "g6_ch05_ws_s08_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In circular motion, the distance of the moving object from the center remains ______.",
+          "answer": "constant",
+          "explanation": "Also acceptable: fixed or the same.",
+          "id": "g6_ch05_ws_s08_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A car driving along a straight highway is in circular motion.",
+          "answer": false,
+          "explanation": "Driving along a straight road is linear (rectilinear) motion.",
+          "id": "g6_ch05_ws_s08_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "The blades of a spinning electric fan exhibit circular/rotational motion.",
+          "answer": true,
+          "explanation": "Points on the blades trace circular paths around the hub.",
+          "id": "g6_ch05_ws_s08_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A 100 m sprinter running along a straight track is in linear motion.",
+          "answer": true,
+          "explanation": "Straight-line path = linear motion.",
+          "id": "g6_ch05_ws_s08_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A child on a merry-go-round moves in a straight line.",
+          "answer": false,
+          "explanation": "A merry-go-round moves in a circular path.",
+          "id": "g6_ch05_ws_s08_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "The tip of a clock's minute hand moves in circular motion.",
+          "answer": true,
+          "explanation": "It traces a circle every 60 minutes.",
+          "id": "g6_ch05_ws_s08_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define linear (rectilinear) motion and give three everyday examples.",
+          "model_answer": "Linear motion is the movement of an object along a straight-line path. Examples: (1) An apple falling straight down, (2) a train moving on a straight track, (3) soldiers marching in a straight parade.",
+          "explanation": "Clear definition + examples.",
+          "id": "g6_ch05_ws_s08_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Define circular motion and give three everyday examples.",
+          "model_answer": "Circular motion is the movement of an object along a circular path around a fixed center. Examples: (1) A child on a merry-go-round, (2) a stone whirled on a string, (3) the tip of a clock's hand.",
+          "explanation": "Clear definition + examples.",
+          "id": "g6_ch05_ws_s08_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "What is the key difference between the path of an object in linear motion and one in circular motion?",
+          "model_answer": "In linear motion, the object moves along a straight line without changing direction, whereas in circular motion, the object continuously changes direction to stay at a fixed distance from a center.",
+          "explanation": "Contrasts geometry of paths.",
+          "id": "g6_ch05_ws_s08_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Classify the following into linear or circular motion: (a) A lift going straight up, (b) A Ferris wheel (giant wheel), (c) A bowling ball rolling straight down a lane, (d) Blades of a windmill.",
+          "model_answer": "(a) Linear, (b) Circular, (c) Linear, (d) Circular.",
+          "explanation": "Direct classification practice.",
+          "id": "g6_ch05_ws_s08_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "If you whirl a stone tied to a string in a circle and the string suddenly snaps, does the stone continue in a circle? What happens?",
+          "model_answer": "No, once the string snaps, the stone no longer moves in a circle—it flies off along a straight line!",
+          "explanation": "Great conceptual physics link.",
+          "id": "g6_ch05_ws_s08_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "title": "Oscillatory, Periodic & Combined Motion",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Repeated to-and-fro (back-and-forth) motion of an object about a fixed mean position is called:",
+          "options": [
+            "Oscillatory motion",
+            "Linear motion",
+            "Random motion",
+            "Circular motion"
+          ],
+          "answer_index": 0,
+          "answer": "Oscillatory motion",
+          "explanation": "Oscillatory motion swings back and forth around a central rest position.",
+          "id": "g6_ch05_ws_s09_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an example of OSCILLATORY motion?",
+          "options": [
+            "A car on a straight highway",
+            "A child swinging on a playground swing",
+            "A merry-go-round",
+            "A stone dropped from a roof"
+          ],
+          "answer_index": 1,
+          "answer": "A child swinging on a playground swing",
+          "explanation": "A swing moves to-and-fro about its lowest central position.",
+          "id": "g6_ch05_ws_s09_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Motion that repeats itself after regular, equal intervals of time is called:",
+          "options": [
+            "Linear motion",
+            "Non-periodic motion",
+            "Random motion",
+            "Periodic motion"
+          ],
+          "answer_index": 3,
+          "answer": "Periodic motion",
+          "explanation": "Periodicity means repeating at exact, equal time intervals.",
+          "id": "g6_ch05_ws_s09_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is BOTH oscillatory AND periodic?",
+          "options": [
+            "The swinging pendulum of a wall clock",
+            "A stone falling straight down",
+            "A car accelerating on a straight road",
+            "A butterfly fluttering randomly"
+          ],
+          "answer_index": 0,
+          "answer": "The swinging pendulum of a wall clock",
+          "explanation": "A clock pendulum swings to-and-fro (oscillatory) in equal time intervals (periodic).",
+          "id": "g6_ch05_ws_s09_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is CIRCULAR and PERIODIC (but NOT oscillatory)?",
+          "options": [
+            "A marching soldier",
+            "A plucked guitar string",
+            "A child on a swing",
+            "Earth revolving around the Sun"
+          ],
+          "answer_index": 3,
+          "answer": "Earth revolving around the Sun",
+          "explanation": "Earth orbits in a nearly circular path repeating every 365¼ days (periodic), not back-and-forth.",
+          "id": "g6_ch05_ws_s09_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "A bicycle moving forward along a straight road shows which TWO types of motion simultaneously?",
+          "options": [
+            "The bicycle as a whole moves in LINEAR motion, while its wheels spin in CIRCULAR (rotational) motion",
+            "Only oscillatory motion",
+            "Only linear motion",
+            "No motion at all"
+          ],
+          "answer_index": 0,
+          "answer": "The bicycle as a whole moves in LINEAR motion, while its wheels spin in CIRCULAR (rotational) motion",
+          "explanation": "Rolling wheels combine linear translation with circular rotation!",
+          "id": "g6_ch05_ws_s09_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "A sewing machine needle moving rapidly up and down exhibits:",
+          "options": [
+            "Oscillatory and periodic motion",
+            "Circular motion",
+            "Random motion",
+            "Rest"
+          ],
+          "answer_index": 0,
+          "answer": "Oscillatory and periodic motion",
+          "explanation": "The needle moves repeatedly up-and-down in equal intervals.",
+          "id": "g6_ch05_ws_s09_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which musical instrument part shows very fast oscillatory motion (vibrations) when played?",
+          "options": [
+            "A bicycle tyre",
+            "A wooden stand",
+            "A stone wall",
+            "A plucked guitar string or struck tabla membrane"
+          ],
+          "answer_index": 3,
+          "answer": "A plucked guitar string or struck tabla membrane",
+          "explanation": "Fast to-and-fro vibrations are rapid oscillatory motion.",
+          "id": "g6_ch05_ws_s09_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "A football rolling along a straight grassy field exhibits:",
+          "options": [
+            "Both linear (forward) motion and circular/rotational (spinning) motion",
+            "Only circular motion",
+            "Only oscillatory motion",
+            "Only rest"
+          ],
+          "answer_index": 0,
+          "answer": "Both linear (forward) motion and circular/rotational (spinning) motion",
+          "explanation": "A rolling ball translates forward while rotating about its center.",
+          "id": "g6_ch05_ws_s09_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Is EVERY periodic motion necessarily oscillatory?",
+          "options": [
+            "No—for example, the hands of a clock or Earth orbiting the Sun are periodic and circular, NOT oscillatory",
+            "Yes, because circles are straight lines",
+            "Yes, all periodic motion is oscillatory",
+            "No, periodic motion never repeats"
+          ],
+          "answer_index": 0,
+          "answer": "No—for example, the hands of a clock or Earth orbiting the Sun are periodic and circular, NOT oscillatory",
+          "explanation": "Important distinction: oscillatory = to-and-fro; periodic = repeats in equal time intervals.",
+          "id": "g6_ch05_ws_s09_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To-and-fro motion of an object about a fixed mean position is called ______ motion.",
+          "answer": "oscillatory",
+          "explanation": "Examples: swing, pendulum, plucked string.",
+          "id": "g6_ch05_ws_s09_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Motion that repeats itself after equal intervals of time is called ______ motion.",
+          "answer": "periodic",
+          "explanation": "Examples: clock pendulum, Earth's rotation.",
+          "id": "g6_ch05_ws_s09_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A rolling bicycle wheel on a straight road shows both circular (rotational) motion and ______ motion.",
+          "answer": "linear",
+          "explanation": "Classic example of combined motion.",
+          "id": "g6_ch05_ws_s09_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A plucked guitar string performs very fast oscillatory motion called ______.",
+          "answer": "vibration",
+          "explanation": "Also acceptable: vibratory motion.",
+          "id": "g6_ch05_ws_s09_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The motion of a child on a playground swing is ______ motion.",
+          "answer": "oscillatory",
+          "explanation": "Also acceptable: periodic.",
+          "id": "g6_ch05_ws_s09_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A swinging pendulum is an example of oscillatory motion.",
+          "answer": true,
+          "explanation": "It moves to-and-fro about its central mean position.",
+          "id": "g6_ch05_ws_s09_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "An object can only exhibit one type of motion at a time.",
+          "answer": false,
+          "explanation": "Many objects—like a rolling ball or Earth—exhibit two types of motion simultaneously.",
+          "id": "g6_ch05_ws_s09_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "The motion of Earth rotating on its axis every 24 hours is periodic motion.",
+          "answer": true,
+          "explanation": "It repeats after equal 24-hour intervals.",
+          "id": "g6_ch05_ws_s09_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A butterfly flying randomly from flower to flower is an example of periodic motion.",
+          "answer": false,
+          "explanation": "Random flight does not repeat in equal time intervals.",
+          "id": "g6_ch05_ws_s09_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Both oscillatory motion and circular motion can be periodic if they repeat in equal intervals of time.",
+          "answer": true,
+          "explanation": "Clock pendulums and clock hands are both periodic!",
+          "id": "g6_ch05_ws_s09_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define oscillatory motion and periodic motion, giving one example of each.",
+          "model_answer": "Oscillatory motion is repeated to-and-fro motion about a fixed mean position (e.g., a child on a swing). Periodic motion is motion that repeats after equal intervals of time (e.g., Earth revolving around the Sun or a clock pendulum).",
+          "explanation": "Clear definitions with distinct examples.",
+          "id": "g6_ch05_ws_s09_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Give two examples of objects that perform MORE THAN ONE type of motion at the same time, and name the motions.",
+          "model_answer": "1. A bicycle moving on a straight road: wheels perform circular/rotational motion while moving forward in linear motion. 2. A drill bit boring into wood: spins in circular motion while advancing straight in linear motion.",
+          "explanation": "Demonstrates combined motion.",
+          "id": "g6_ch05_ws_s09_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain with an example why all circular motions that repeat regularly are periodic, even though they are NOT oscillatory.",
+          "model_answer": "The tip of a clock's second hand repeats its circular path every 60 seconds (so it is periodic), but it moves continuously around a circle in one direction rather than swinging back and forth (so it is not oscillatory).",
+          "explanation": "Sharpens a classic Grade 6 distinction.",
+          "id": "g6_ch05_ws_s09_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Identify the type of motion in: (a) A plucked sitar string, (b) A ceiling fan, (c) A pendulum clock, (d) A car on a straight highway.",
+          "model_answer": "(a) Oscillatory/vibratory, (b) Circular/rotational, (c) Oscillatory and periodic, (d) Linear (rectilinear).",
+          "explanation": "Mixed motion classification.",
+          "id": "g6_ch05_ws_s09_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is the motion of a playground swing considered oscillatory, and when does it stop being strictly periodic?",
+          "model_answer": "It is oscillatory because it moves to-and-fro about its lowest mean position. It stops being strictly periodic if someone pushes it irregularly or when friction slows and stops it.",
+          "explanation": "Nuanced real-world observation.",
+          "id": "g6_ch05_ws_s09_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "title": "Comprehensive Chapter Review & Mixed Application",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "A student measures a curved ribbon using a cotton thread and stretches it on a broken ruler from 1.5 cm to 26.5 cm. What is the length of the ribbon in METRES?",
+          "options": [
+            "0.265 m",
+            "25 m",
+            "2.5 m",
+            "0.25 m"
+          ],
+          "answer_index": 3,
+          "answer": "0.25 m",
+          "explanation": "Length = 26.5 − 1.5 = 25.0 cm = 25 ÷ 100 = 0.25 m.",
+          "id": "g6_ch05_ws_s10_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following statements contains TWO errors in SI symbol writing?",
+          "options": [
+            "'The road is 4 km long'",
+            "'The hall is 12 Ms. wide'",
+            "'The hall is 12 m wide'",
+            "'The pencil is 15 cm long'"
+          ],
+          "answer_index": 1,
+          "answer": "'The hall is 12 Ms. wide'",
+          "explanation": "'12 Ms.' uses capital M, plural 's', and a trailing full stop! It should be '12 m'.",
+          "id": "g6_ch05_ws_s10_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "A bus travels along a straight highway. A pendulum hangs from the bus ceiling and swings gently back and forth. Which combination of motions is happening?",
+          "options": [
+            "All three are only circular motion",
+            "Bus: linear motion | Wheels: circular + linear motion | Pendulum: oscillatory motion",
+            "Bus: oscillatory | Wheels: linear only",
+            "All three are at rest"
+          ],
+          "answer_index": 1,
+          "answer": "Bus: linear motion | Wheels: circular + linear motion | Pendulum: oscillatory motion",
+          "explanation": "Integrates all three major motion types in one scene.",
+          "id": "g6_ch05_ws_s10_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Three students measure the length of a 10.0 cm bar:\n• Student 1 uses a handspan.\n• Student 2 uses a ruler tilted at 30°.\n• Student 3 uses a broken ruler from 2.0 cm to 12.0 cm looking straight down.\nWho gets the exact correct measurement?",
+          "options": [
+            "Student 3 only (12.0 − 2.0 = 10.0 cm)",
+            "Student 1 only",
+            "All three",
+            "Student 2 only"
+          ],
+          "answer_index": 0,
+          "answer": "Student 3 only (12.0 − 2.0 = 10.0 cm)",
+          "explanation": "Only Student 3 uses a standard unit, proper alignment, perpendicular viewing, and broken-zero subtraction!",
+          "id": "g6_ch05_ws_s10_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an INCORRECT match?",
+          "options": [
+            "1 m = 100 cm",
+            "1 cm = 10 mm",
+            "1 km = 100 m",
+            "1 m = 1000 mm"
+          ],
+          "answer_index": 2,
+          "answer": "1 km = 100 m",
+          "explanation": "1 km = 1000 m, not 100 m.",
+          "id": "g6_ch05_ws_s10_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "A child sits on a spinning merry-go-round. Relative to the child sitting right opposite on the SAME merry-go-round, they are _____; relative to their parent standing on the ground, they are in _____.",
+          "options": [
+            "at rest; circular motion",
+            "in circular motion; rest",
+            "oscillating; linear motion",
+            "in linear motion; rest"
+          ],
+          "answer_index": 0,
+          "answer": "at rest; circular motion",
+          "explanation": "Combines relative motion with circular motion!",
+          "id": "g6_ch05_ws_s10_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "To measure the thickness of a thin hair or fine wire (≈ 0.5 mm) using a normal centimetre ruler, which method works best?",
+          "options": [
+            "Use a handspan",
+            "Wind 20 tight turns side-by-side on a pencil, measure total width in mm, and divide by 20",
+            "Place one strand on the ruler and guess",
+            "Use a kilometre stone"
+          ],
+          "answer_index": 1,
+          "answer": "Wind 20 tight turns side-by-side on a pencil, measure total width in mm, and divide by 20",
+          "explanation": "Multi-turn winding magnifies tiny thicknesses into readable lengths.",
+          "id": "g6_ch05_ws_s10_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is BOTH periodic AND circular?",
+          "options": [
+            "The tip of a clock's minute hand",
+            "A falling apple",
+            "A plucked guitar string",
+            "A child on a swing"
+          ],
+          "answer_index": 0,
+          "answer": "The tip of a clock's minute hand",
+          "explanation": "Moves in a circle and repeats every 60 minutes.",
+          "id": "g6_ch05_ws_s10_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "If you walk 1.5 km to a park and 1500 m back home along the same road, what total distance did you walk in kilometres?",
+          "options": [
+            "1.65 km",
+            "3.0 km",
+            "1501.5 km",
+            "30 km"
+          ],
+          "answer_index": 1,
+          "answer": "3.0 km",
+          "explanation": "1500 m = 1.5 km; Total = 1.5 + 1.5 = 3.0 km.",
+          "id": "g6_ch05_ws_s10_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why is a standard SI system of units vital for space missions and international science?",
+          "options": [
+            "Because engineers and scientists across different countries must share exact, identical measurements so parts fit and calculations work",
+            "Because only one country uses metres",
+            "Because space has no lengths",
+            "Because local units are too long to spell"
+          ],
+          "answer_index": 0,
+          "answer": "Because engineers and scientists across different countries must share exact, identical measurements so parts fit and calculations work",
+          "explanation": "Unit mismatches can literally crash spacecraft—uniform SI units keep global science accurate.",
+          "id": "g6_ch05_ws_s10_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "1.8 km is equal to ______ m.",
+          "answer": "1800",
+          "explanation": "1.8 × 1000 = 1800 m.",
+          "id": "g6_ch05_ws_s10_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A rod aligned from 3.2 cm to 15.7 cm on a broken ruler has a true length of ______ cm.",
+          "answer": "12.5",
+          "explanation": "15.7 − 3.2 = 12.5 cm.",
+          "id": "g6_ch05_ws_s10_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Looking at a ruler from an angle causes ______ error.",
+          "answer": "parallax",
+          "explanation": "Avoid by looking vertically down.",
+          "id": "g6_ch05_ws_s10_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A spinning top moving forward across a floor exhibits both rotational/circular motion and ______ motion.",
+          "answer": "linear",
+          "explanation": "Combined motion.",
+          "id": "g6_ch05_ws_s10_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A passenger in a moving train is at ______ relative to the train's floor, but in ______ relative to the railway station.",
+          "answer": "rest, motion",
+          "explanation": "Relative nature of rest and motion.",
+          "id": "g6_ch05_ws_s10_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "1000 cm is equal to 1 km.",
+          "answer": false,
+          "explanation": "1000 cm = 10 m; 1 km = 1000 m = 100,000 cm.",
+          "id": "g6_ch05_ws_s10_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "A non-stretchable thread and a ruler can be used together to measure a curved line accurately.",
+          "answer": true,
+          "explanation": "Standard curved-line technique.",
+          "id": "g6_ch05_ws_s10_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "All oscillatory motions are linear motions.",
+          "answer": false,
+          "explanation": "A swinging pendulum follows a curved arc, not a straight line.",
+          "id": "g6_ch05_ws_s10_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "The SI unit symbol for metre is written as 'm' (lowercase, no plural 's').",
+          "answer": true,
+          "explanation": "Standard SI rule.",
+          "id": "g6_ch05_ws_s10_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A rolling bicycle wheel undergoes both circular (rotational) and linear motion at the same time.",
+          "answer": true,
+          "explanation": "Classic combined motion.",
+          "id": "g6_ch05_ws_s10_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "A student measures a pencil on a broken ruler from 1.5 cm to 16.0 cm. Express the pencil's true length in (a) cm, (b) mm, and (c) m.",
+          "model_answer": "True length = 16.0 − 1.5 = 14.5 cm. (a) 14.5 cm, (b) 14.5 × 10 = 145 mm, (c) 14.5 ÷ 100 = 0.145 m.",
+          "explanation": "Combines broken-ruler math with unit conversions.",
+          "id": "g6_ch05_ws_s10_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why a tailor, a cloth merchant, and a highway engineer all use DIFFERENT instruments to measure length.",
+          "model_answer": "Each matches the tool to the scale and shape: a tailor uses a flexible tape for curved body measurements, a cloth merchant uses a rigid 1 m rod for flat fabric, and a highway engineer uses long surveyor's tapes or odometer wheels for kilometres.",
+          "explanation": "Connects tool choice to context.",
+          "id": "g6_ch05_ws_s10_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Give one example each of: (a) Linear motion, (b) Circular motion, (c) Oscillatory motion, and (d) Combined motion.",
+          "model_answer": "(a) Falling apple, (b) Merry-go-round, (c) Swinging pendulum, (d) Rolling bicycle wheel on a straight road.",
+          "explanation": "Comprehensive motion summary.",
+          "id": "g6_ch05_ws_s10_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "A boy sits inside a moving car looking at his backpack on the seat beside him and at a lamppost outside. State whether the backpack and lamppost are at rest or in motion relative to the boy.",
+          "model_answer": "Relative to the boy, the backpack is at REST (distance does not change), while the lamppost is in MOTION (its position changes continuously relative to the boy).",
+          "explanation": "Tests reference-frame understanding.",
+          "id": "g6_ch05_ws_s10_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Summarize the three most important habits for taking accurate length measurements in a science lab.",
+          "model_answer": "1. Use a standard SI scale (ruler/tape) suited to the object (straight vs. curved). 2. Align the scale parallel and subtract any non-zero starting mark on a broken ruler. 3. Keep your eye directly vertically above the mark to avoid parallax error.",
+          "explanation": "Synthesizes measurement mastery.",
+          "id": "g6_ch05_ws_s10_q25",
+          "question_number": 25
+        }
+      ]
+    }
+  ]
+}
