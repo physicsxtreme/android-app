@@ -1,0 +1,965 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 5,
+    "chapter_title": "Measurement of Length and Motion",
+    "section": "foundation_olympiad",
+    "file_code": "C-6-5-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c5_01",
+      "title": "SI Prefixes, Powers of 10 & Scale of the Universe",
+      "summary": "Beyond km, m, cm, and mm, physics uses standardized powers-of-10 prefixes to measure everything from microscopic cells and atoms to astronomical distances.",
+      "detailed_notes": [
+        {
+          "term": "Sub-multiples of the Metre",
+          "explanation": "1 decimetre (dm) = 10⁻¹ m = 0.1 m; 1 centimetre (cm) = 10⁻² m = 0.01 m; 1 millimetre (mm) = 10⁻³ m = 0.001 m; 1 micrometre (μm, micron) = 10⁻⁶ m (used for cells and bacteria); 1 nanometre (nm) = 10⁻⁹ m (used for molecules and light wavelengths)."
+        },
+        {
+          "term": "Multiples of the Metre",
+          "explanation": "1 decametre (dam) = 10 m; 1 hectometre (hm) = 100 m; 1 kilometre (km) = 10³ m = 1000 m; 1 megametre (Mm) = 10⁶ m."
+        },
+        {
+          "term": "Astronomical Units of Length",
+          "explanation": "For cosmic distances, kilometres are too small. 1 Astronomical Unit (AU) ≈ 1.5 × 10¹¹ m (average Earth–Sun distance). 1 Light-Year (ly) ≈ 9.46 × 10¹⁵ m (distance light travels in vacuum in 1 year—note: light-year is a unit of DISTANCE, not time!)."
+        },
+        {
+          "term": "Fundamental Invariance Law (n₁u₁ = n₂u₂)",
+          "explanation": "For a fixed physical length, numerical value (n) is inversely proportional to unit size (u): n × u = constant. Smaller unit → larger number (e.g., 2 m = 200 cm = 2000 mm)."
+        }
+      ],
+      "olympiad_key_point": "Classic NSO Trap: A 'light-year' measures DISTANCE (≈ 9.46 × 10¹² km), NOT time! Also remember: 1 m = 10⁶ μm = 10⁹ nm."
+    },
+    {
+      "id": "fo_c5_02",
+      "title": "Least Count, Zero Error & Parallax Geometry",
+      "summary": "Every measuring instrument has a limit to how finely it can read, and understanding instrument errors separates good lab work from Olympiad mastery.",
+      "detailed_notes": [
+        {
+          "term": "Least Count (LC)",
+          "explanation": "The smallest measurement that an instrument can read directly and accurately. For a standard school centimetre ruler, Least Count = 1 mm = 0.1 cm. A vernier caliper has a finer least count (typically 0.1 mm = 0.01 cm)."
+        },
+        {
+          "term": "Zero Error & Broken-Scale Correction",
+          "explanation": "When a ruler's 0 cm mark is broken or offset, starting at a clear mark x₁ and reading x₂ gives True Length = x₂ − x₁. If a ruler has an unprinted plastic margin before 0 cm and you align an object with the plastic edge, your reading is systematically TOO SMALL."
+        },
+        {
+          "term": "Direction of Parallax Error",
+          "explanation": "On a thick ruler whose markings sit above the object: viewing from the LEFT of the right-end mark shifts the reading HIGHER than true; viewing from the RIGHT shifts the reading LOWER than true. Viewing vertically (90°) eliminates parallax."
+        },
+        {
+          "term": "Shrunk vs. Expanded Scale Paradox",
+          "explanation": "If a metal ruler expands slightly in hot summer weather (each marked '1 cm' is actually slightly longer than 1 true cm), it reads slightly LESS than the true length. If a wooden rod shrinks, it reads slightly MORE than the true length."
+        }
+      ],
+      "olympiad_key_point": "Remember the Shrunk/Expanded Scale rule: Longer scale markings → smaller reading; Shorter scale markings → larger reading (n₁u₁ = n₂u₂)."
+    },
+    {
+      "id": "fo_c5_03",
+      "title": "Indirect Measurement Techniques in Physics",
+      "summary": "When an object is too tiny, too round, or too curved to measure directly with a 1 mm ruler, physicists use clever indirect methods.",
+      "detailed_notes": [
+        {
+          "term": "Multi-Turn Winding Method (Thin Wires / Strings)",
+          "explanation": "Wind N tight, touching turns of thin wire around a pencil, measure the total width L on a ruler, and compute Diameter d = L ÷ N. Dividing by N also divides any reading error by N!"
+        },
+        {
+          "term": "Stack Method (Coins / Paper Sheets)",
+          "explanation": "Measure a stack of N identical sheets or coins and divide total height by N. Watch out for book puzzles: 1 physical sheet of paper has TWO numbered pages (front and back), so Number of sheets = Number of pages ÷ 2!"
+        },
+        {
+          "term": "Parallel-Block Method (Spheres & Cylinders)",
+          "explanation": "Place a sphere (or a row of N identical touching marbles) between two vertical wooden blocks resting on a ruler. Read inner edges x₁ and x₂: Diameter = (x₂ − x₁) ÷ N."
+        },
+        {
+          "term": "Curved Paths & Map Scales",
+          "explanation": "Trace curved paths with a non-stretchable cotton thread or small fixed divider steps. On maps, Actual Distance = Map Length × Scale Factor (e.g., 1 cm = 25 km)."
+        }
+      ],
+      "olympiad_key_point": "Always check whether a book problem gives 'pages' or 'sheets'! A 200-page book has only 100 physical sheets of paper (plus 2 covers if mentioned)."
+    },
+    {
+      "id": "fo_c5_04",
+      "title": "Distance vs. Displacement & Reference Frames",
+      "summary": "At the Foundation level, describing motion accurately requires distinguishing total path length (distance) from straight-line change in position (displacement).",
+      "detailed_notes": [
+        {
+          "term": "Distance (Scalar)",
+          "explanation": "The total actual path length travelled by an object, regardless of direction. Distance is always positive (or zero at rest) and NEVER decreases during motion."
+        },
+        {
+          "term": "Displacement (Vector)",
+          "explanation": "The shortest straight-line distance from the initial position to the final position, along with direction. If an object returns to its starting point (like 1 full lap around a circular track), Distance = circumference (2πr), while Displacement = 0!"
+        },
+        {
+          "term": "Key Inequality",
+          "explanation": "Distance ≥ Magnitude of Displacement. They are equal ONLY when an object moves along a straight line in ONE direction without turning back."
+        },
+        {
+          "term": "Relative Motion & Trajectories",
+          "explanation": "Not only are rest and motion relative to the reference frame, even the SHAPE of a moving object's path (trajectory) depends on the observer—a coin tossed straight up in a moving train looks vertical to the passenger, but curved (parabolic) to a platform observer."
+        }
+      ],
+      "olympiad_key_point": "After 1 full round of a circular track of radius r: Distance = 2πr, Displacement = 0. After half a round: Distance = πr, Displacement = 2r (diameter)."
+    },
+    {
+      "id": "fo_c5_05",
+      "title": "Translatory, Rotational, Rolling & Curvilinear Motion",
+      "summary": "Foundation physics refines Grade 6 motion categories to cleanly separate pure rotation, circular revolution, rectilinear translation, and rolling.",
+      "detailed_notes": [
+        {
+          "term": "Translatory Motion (Rectilinear vs. Curvilinear)",
+          "explanation": "Every particle of the body moves through the same distance in the same time. If the path is straight, it is Rectilinear (linear) motion; if the path is curved (like a car turning on a winding hill road), it is Curvilinear motion."
+        },
+        {
+          "term": "Rotational vs. Circular (Revolutional) Motion",
+          "explanation": "In Rotational motion, the axis of rotation passes THROUGH the body itself (e.g., Earth spinning on its axis, a ceiling fan, a spinning top). In Circular/Revolutional motion, the body as a whole moves around an external center (e.g., Earth orbiting the Sun, a stone whirled on a string)."
+        },
+        {
+          "term": "Rolling Motion (Combined)",
+          "explanation": "A wheel of circumference C = 2πr rolling without slipping on a straight road rotates around its axle while its center advances linearly. In N full rotations, Linear Distance = N × C."
+        }
+      ],
+      "olympiad_key_point": "Distinguish Spinning vs. Orbiting: Earth spinning on its axis = Rotational; Earth orbiting the Sun = Circular/Revolutional; a rolling wheel = Rotational + Rectilinear!"
+    },
+    {
+      "id": "fo_c5_06",
+      "title": "Oscillatory & Periodic Motion: Time Period & Pendulum Rules",
+      "summary": "Simple pendulums and vibrating objects introduce time period (T) and frequency—core building blocks of Grade 7–11 physics.",
+      "detailed_notes": [
+        {
+          "term": "One Complete Oscillation",
+          "explanation": "For a pendulum with mean position O and extremes A (left) and B (right), one complete oscillation is A → O → B → O → A (or O → A → O → B → O). Moving from A to B is only HALF an oscillation!"
+        },
+        {
+          "term": "Time Period (T)",
+          "explanation": "The time taken to complete ONE full oscillation: T = Total Time ÷ Number of Oscillations. Timing 20 oscillations and dividing by 20 minimizes human stopwatch reaction-time error."
+        },
+        {
+          "term": "Periodic vs. Oscillatory Venn Rule",
+          "explanation": "Some motions are Oscillatory & Periodic (wall-clock pendulum); some are Circular & Periodic but NOT oscillatory (clock hands, Earth's orbit); some are Oscillatory & NON-periodic (a tree branch swaying in irregular gusts of wind)."
+        }
+      ],
+      "olympiad_key_point": "Common NSO Trap: Going from Left Extreme (A) to Right Extreme (B) is only HALF an oscillation (T/2), NOT a full oscillation (T)!"
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g6_ch05_fo_hots_01",
+      "question_number": 1,
+      "topic": "Book Sheet Thickness (Pages vs. Sheets & Covers)",
+      "difficulty": "High",
+      "question": "A science textbook has pages numbered from 1 to 400, plus a front cover and a back cover each 2.0 mm thick. When closed tightly, a student measures the book's total thickness on a broken ruler from 1.5 cm to 4.3 cm. Calculate the thickness of ONE physical sheet of paper in millimetres.",
+      "hint": "Subtract the broken-ruler start mark, subtract both covers, and remember 1 sheet = 2 numbered pages!",
+      "model_answer": "Total thickness of closed book = 4.3 cm − 1.5 cm = 2.8 cm = 28.0 mm. Thickness of both covers = 2 × 2.0 mm = 4.0 mm. Thickness of paper stack alone = 28.0 mm − 4.0 mm = 24.0 mm. Since each physical sheet has 2 numbered pages (front and back), number of sheets = 400 ÷ 2 = 200 sheets. Thickness of 1 sheet = 24.0 mm ÷ 200 = 0.12 mm."
+    },
+    {
+      "id": "g6_ch05_fo_hots_02",
+      "question_number": 2,
+      "topic": "Distance vs. Displacement on a Circular Track",
+      "difficulty": "High",
+      "question": "An athlete runs along a circular track of radius r = 70 m (take π ≈ 22/7, so circumference = 2 × π × r = 440 m). Calculate BOTH the total distance travelled AND the magnitude of displacement after: (a) 1 full lap, (b) 0.5 lap (halfway around), and (c) 2.5 laps.",
+      "hint": "Distance = laps × circumference; Displacement = straight-line distance between start and finish.",
+      "model_answer": "(a) After 1 full lap: Distance = 440 m; Displacement = 0 m (athlete returns to the exact starting point). (b) After 0.5 lap: Distance = 0.5 × 440 = 220 m; Displacement = diameter of the circle = 2 × 70 m = 140 m. (c) After 2.5 laps: Distance = 2.5 × 440 = 1100 m (1.1 km); Displacement = diameter = 140 m (2 full laps bring the athlete back to start, and the extra 0.5 lap puts them diametrically opposite)."
+    },
+    {
+      "id": "g6_ch05_fo_hots_03",
+      "question_number": 3,
+      "topic": "Thermal Expansion & Faulty Scale Paradox",
+      "difficulty": "High",
+      "question": "A metal metre scale is calibrated accurately at 20 °C. On a scorching hot afternoon at 45 °C, the metal scale expands slightly so that its '100 cm' mark is actually 100.5 cm long in true length. If a carpenter uses this expanded metal scale at 45 °C to measure a wooden beam whose TRUE length is 100.5 cm, what reading will the scale show? Explain whether an expanded scale over-reads or under-reads true lengths.",
+      "hint": "Use n₁u₁ = n₂u₂: when each marked unit gets slightly larger, does the numerical reading go up or down?",
+      "model_answer": "Since the distance from 0 cm to the 100 cm mark on the expanded scale is now 100.5 true cm, a beam of true length 100.5 cm fits exactly from 0 to the 100 cm mark—so the scale reads 100.0 cm! Therefore, an expanded scale always UNDER-READS (gives a reading slightly smaller than the true length), whereas a shrunk scale OVER-READS."
+    },
+    {
+      "id": "g6_ch05_fo_hots_04",
+      "question_number": 4,
+      "topic": "Rolling Wheel Kinematics",
+      "difficulty": "Medium-High",
+      "question": "A bicycle wheel has a diameter of 70 cm (circumference ≈ 220 cm = 2.2 m). A rider cycles straight down a 1.1 km road without the tyres slipping. (a) How many complete rotations does each wheel make? (b) Name the two types of motion performed simultaneously by the wheel.",
+      "hint": "Convert 1.1 km to metres first, then divide by the circumference (2.2 m).",
+      "model_answer": "(a) Total distance = 1.1 km = 1100 m. In 1 complete rotation without slipping, the wheel advances by 1 circumference = 2.2 m. Number of rotations = 1100 m ÷ 2.2 m = 500 complete rotations. (b) Each wheel performs Rotational (circular) motion about its axle AND Rectilinear (linear) motion forward along the road."
+    },
+    {
+      "id": "g6_ch05_fo_hots_05",
+      "question_number": 5,
+      "topic": "Measuring Tiny Wire Diameter & Error Reduction",
+      "difficulty": "Medium-High",
+      "question": "A student wants to find the diameter of a fine copper wire (true diameter = 0.6 mm) using a school ruler (least count = 1 mm). (a) Why can't they measure a single strand directly? (b) They wind 50 tight touching turns around a pencil and read from 2.0 cm to 5.0 cm. Calculate the wire's diameter. (c) What happens to their calculated diameter if they accidentally leave tiny air gaps between the turns?",
+      "hint": "Think about whether air gaps make the measured span L larger or smaller.",
+      "model_answer": "(a) 0.6 mm is smaller than the ruler's 1 mm least count, so a single strand cannot be read directly. (b) Total width L = 5.0 − 2.0 = 3.0 cm = 30 mm. Diameter = 30 mm ÷ 50 = 0.6 mm. (c) Leaving air gaps increases the measured total width L, which makes the calculated diameter (L ÷ 50) falsely LARGER than the true wire diameter."
+    },
+    {
+      "id": "g6_ch05_fo_hots_06",
+      "question_number": 6,
+      "topic": "Pendulum Oscillation Timing & Half-Swing Trap",
+      "difficulty": "High",
+      "question": "A pendulum swings between Left Extreme (A), Mean Position (O), and Right Extreme (B). A student starts a stopwatch when the bob passes Mean Position O moving right, and stops it when the bob reaches Right Extreme B for the very first time, recording 0.40 s. (a) What fraction of a full oscillation is O → B? (b) Calculate the pendulum's full time period T. (c) How many complete oscillations will it make in 1 minute (60 s)?",
+      "hint": "One full oscillation has 4 equal quarter-segments: O → B, B → O, O → A, A → O.",
+      "model_answer": "(a) O → B is exactly ONE-QUARTER (1/4) of a complete oscillation! (b) Full time period T = 4 × 0.40 s = 1.60 s. (c) In 60 s, number of complete oscillations = 60 ÷ 1.60 = 37.5 oscillations (so 37 complete oscillations)."
+    },
+    {
+      "id": "g6_ch05_fo_hots_07",
+      "question_number": 7,
+      "topic": "Relative Motion & Multi-Observer Trajectories",
+      "difficulty": "High",
+      "question": "Two trains, Express A and Express B, run on parallel straight tracks. Express A moves North at 80 km/h, and Express B moves North at 80 km/h right alongside it. A boy in Express A tosses an apple straight up and catches it. Describe the motion of (a) Express B relative to Express A, (b) the tossed apple relative to the boy, and (c) the tossed apple relative to a stationmaster standing on the ground.",
+      "hint": "Remember that both speed and trajectory shape depend on the reference frame!",
+      "model_answer": "(a) Express B is at REST relative to Express A (both move at the same speed in the same direction, so their relative position stays fixed). (b) Relative to the boy, the apple moves straight up and straight down (vertical linear motion). (c) Relative to the stationary stationmaster, the apple moves forward at 80 km/h while going up and down—tracing a forward-curving arc (parabolic curvilinear path)!"
+    },
+    {
+      "id": "g6_ch05_fo_hots_08",
+      "question_number": 8,
+      "topic": "Measuring a Sphere's Diameter with Wooden Blocks",
+      "difficulty": "Medium-High",
+      "question": "A student places 5 identical glass marbles in a tight straight row between two vertical wooden blocks on a ruler. The inner face of Block 1 aligns with 1.8 cm, and the inner face of Block 2 aligns with 9.3 cm. Calculate the diameter AND the radius of ONE marble in millimetres.",
+      "hint": "Subtract the two readings, divide by 5 for diameter, then divide by 2 for radius.",
+      "model_answer": "Total length of 5 marbles = 9.3 cm − 1.8 cm = 7.5 cm = 75 mm. Diameter of 1 marble = 75 mm ÷ 5 = 15 mm (1.5 cm). Radius of 1 marble = 15 mm ÷ 2 = 7.5 mm."
+    },
+    {
+      "id": "g6_ch05_fo_hots_09",
+      "question_number": 9,
+      "topic": "SI Unit Conversions Across Cosmic & Microscopic Scales",
+      "difficulty": "Medium-High",
+      "question": "A human red blood cell has a diameter of 8 micrometres (8 μm, where 1 m = 10⁶ μm), and a city bus is 8 metres (8 m) long. How many red blood cells lined up edge-to-edge would equal the length of ONE city bus?",
+      "hint": "Convert 8 m into micrometres and divide by 8 μm.",
+      "model_answer": "Length of bus = 8 m = 8 × 10⁶ μm = 8,000,000 μm. Number of red blood cells = 8,000,000 μm ÷ 8 μm = 1,000,000 (1 million or 10⁶) red blood cells!"
+    },
+    {
+      "id": "g6_ch05_fo_hots_10",
+      "question_number": 10,
+      "topic": "Designing a Fair Comparison of Curved-Line Methods",
+      "difficulty": "Medium-High",
+      "question": "A student measures the exact same S-shaped curve on paper using three methods: (1) a non-stretchable cotton thread, (2) a divider set to a large 5 cm step, and (3) a divider set to a tiny 0.5 cm step. Which two methods will agree closely, and why will Method (2) significantly UNDERESTIMATE the curve's length?",
+      "hint": "Think about cutting corners across bends when steps are too large.",
+      "model_answer": "Method (1) (cotton thread) and Method (3) (tiny 0.5 cm divider steps) will agree closely. Method (2) (large 5 cm divider steps) cuts straight across the bends of the S-curve as long straight chords instead of following the curved arc—since a straight line is always shorter than a curve between two points, large steps significantly underestimate the true curved length."
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "SI Prefixes",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "1 micrometre (1 μm) is equal to how many millimetres (mm)?",
+      "options": [
+        "0.01 mm (10⁻² mm)",
+        "0.001 mm (10⁻³ mm)",
+        "1000 mm (10³ mm)",
+        "0.1 mm (10⁻¹ mm)"
+      ],
+      "answer_index": 1,
+      "answer": "0.001 mm (10⁻³ mm)",
+      "explanation": "1 m = 10³ mm = 10⁶ μm, so 1 mm = 10³ μm, meaning 1 μm = 10⁻³ mm = 0.001 mm.",
+      "id": "g6_ch05_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Astronomical Units",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which physical quantity is measured in 'light-years'?",
+      "options": [
+        "Brightness of stars",
+        "Speed of light",
+        "Distance (length)",
+        "Time"
+      ],
+      "answer_index": 2,
+      "answer": "Distance (length)",
+      "explanation": "A light-year is the distance light travels in vacuum in one year (≈ 9.46 × 10¹² km)—it is a unit of DISTANCE, not time!",
+      "id": "g6_ch05_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "Unit Invariance",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "When the same length L is expressed in two different units u₁ and u₂ as L = n₁u₁ = n₂u₂, if u₁ > u₂, then:",
+      "options": [
+        "n₁ < n₂ (larger unit has smaller numerical value)",
+        "n₁ × n₂ = 1",
+        "n₁ = n₂",
+        "n₁ > n₂"
+      ],
+      "answer_index": 0,
+      "answer": "n₁ < n₂ (larger unit has smaller numerical value)",
+      "explanation": "Numerical value is inversely proportional to unit size: e.g., 1 m = 100 cm (m > cm, so 1 < 100).",
+      "id": "g6_ch05_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Least Count",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "What is the 'least count' of a standard 15 cm school ruler where every 1 cm is divided into 10 equal parts?",
+      "options": [
+        "1 cm",
+        "10 mm",
+        "0.01 mm",
+        "1 mm (0.1 cm)"
+      ],
+      "answer_index": 3,
+      "answer": "1 mm (0.1 cm)",
+      "explanation": "Least count = smallest readable division = 1 cm ÷ 10 = 0.1 cm = 1 mm.",
+      "id": "g6_ch05_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Book Sheet Puzzle",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A book has pages numbered 1 to 500 (excluding covers). The total thickness of the paper stack (without covers) is 2.5 cm. What is the thickness of ONE physical sheet of paper?",
+      "options": [
+        "0.50 mm",
+        "0.20 mm",
+        "0.05 mm",
+        "0.10 mm"
+      ],
+      "answer_index": 3,
+      "answer": "0.10 mm",
+      "explanation": "500 numbered pages = 250 physical sheets! 2.5 cm = 25 mm. Thickness = 25 mm ÷ 250 sheets = 0.10 mm.",
+      "id": "g6_ch05_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Distance vs Displacement",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "A runner completes 1.5 laps around a circular track of radius 35 m (use π = 22/7, circumference = 220 m). What are the runner's Distance and Displacement respectively?",
+      "options": [
+        "Distance = 330 m; Displacement = 70 m",
+        "Distance = 70 m; Displacement = 330 m",
+        "Distance = 220 m; Displacement = 35 m",
+        "Distance = 330 m; Displacement = 0 m"
+      ],
+      "answer_index": 0,
+      "answer": "Distance = 330 m; Displacement = 70 m",
+      "explanation": "Distance = 1.5 × 220 = 330 m. After 1.5 laps, the runner is diametrically opposite the start, so Displacement = diameter = 2 × 35 = 70 m!",
+      "id": "g6_ch05_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Distance vs Displacement",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "An ant walks 3 m East, then turns 90° North and walks 4 m. What are the ant's total Distance and straight-line Displacement?",
+      "options": [
+        "Distance = 5 m; Displacement = 7 m",
+        "Distance = 7 m; Displacement = 7 m",
+        "Distance = 7 m; Displacement = 5 m",
+        "Distance = 7 m; Displacement = 1 m"
+      ],
+      "answer_index": 2,
+      "answer": "Distance = 7 m; Displacement = 5 m",
+      "explanation": "Distance = 3 + 4 = 7 m. By the right-triangle (Pythagorean) rule: Displacement = √(3² + 4²) = √(9 + 16) = √25 = 5 m!",
+      "id": "g6_ch05_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Pendulum Time Period",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A simple pendulum takes 0.5 seconds to move from its Mean Position (O) to its Right Extreme (B). What is its full Time Period (T) for 1 complete oscillation?",
+      "options": [
+        "4.0 seconds",
+        "0.5 seconds",
+        "2.0 seconds",
+        "1.0 second"
+      ],
+      "answer_index": 2,
+      "answer": "2.0 seconds",
+      "explanation": "O → B is 1/4 of a complete oscillation (O → B → O → A → O). Therefore T = 4 × 0.5 s = 2.0 s!",
+      "id": "g6_ch05_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Faulty Scale Physics",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A steel measuring tape is accurate at 20 °C. On a freezing winter day at −10 °C, the steel tape shrinks slightly so every marked '100 cm' is actually only 99.8 cm long. If you measure a true 100.0 cm table with this shrunk tape, the tape will read:",
+      "options": [
+        "Slightly MORE than 100.0 cm (≈ 100.2 cm)",
+        "Exactly 100.0 cm",
+        "Zero",
+        "Slightly LESS than 100.0 cm"
+      ],
+      "answer_index": 0,
+      "answer": "Slightly MORE than 100.0 cm (≈ 100.2 cm)",
+      "explanation": "Shorter scale units fit slightly MORE times into the same true length (100.0 ÷ 0.998 ≈ 100.2 cm).",
+      "id": "g6_ch05_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): For an object moving along a curved path, the distance travelled is always greater than the magnitude of its displacement.\nReason (R): A straight line is the shortest possible path between any two points.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Because displacement is the straight-line path and distance follows the longer curved path, Distance > Displacement on any curve.",
+      "id": "g6_ch05_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): The displacement of an object after completing 3 full laps around a circular track is zero.\nReason (R): The distance travelled by the object after 3 full laps is also zero.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 2,
+      "answer": "A is true, but R is false",
+      "explanation": "A is true (start and end points coincide, so displacement = 0); R is FALSE (distance = 3 × circumference ≠ 0)!",
+      "id": "g6_ch05_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A 'light-year' is used by astronomers to measure extremely long intervals of time.\nReason (R): Light travels at approximately 3 × 10⁸ m/s in vacuum.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (a light-year measures DISTANCE, not time); R is true.",
+      "id": "g6_ch05_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Timing 20 complete oscillations of a pendulum and dividing by 20 gives a more accurate time period than timing just 1 oscillation.\nReason (R): Dividing by 20 reduces the effect of human stopwatch start/stop reaction-time error by a factor of 20.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Spreading fixed reaction-time error across 20 cycles shrinks the error per cycle by 20×.",
+      "id": "g6_ch05_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Earth spinning on its own axis is rotational motion, while Earth orbiting the Sun is circular/revolutional motion.\nStatement II: Both of Earth's motions are periodic.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both accurately distinguish rotational vs. revolutional motion and recognize their periodicity.",
+      "id": "g6_ch05_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: A car turning smoothly around a curved hill road is in rectilinear motion.\nStatement II: A bullet fired straight horizontally from a barrel is in rectilinear motion.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 3,
+      "answer": "Statement I is false, but Statement II is true",
+      "explanation": "Statement I is false (a curved road path is curvilinear motion, not rectilinear); Statement II is true.",
+      "id": "g6_ch05_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Rolling Wheel Math",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A circular measuring wheel has a circumference of 0.5 m. A surveyor rolls it straight along a playground boundary and counts 180 full clicks (rotations). What is the length of the boundary?",
+      "options": [
+        "90 m",
+        "45 m",
+        "360 m",
+        "180 m"
+      ],
+      "answer_index": 0,
+      "answer": "90 m",
+      "explanation": "Distance = Rotations × Circumference = 180 × 0.5 m = 90 m!",
+      "id": "g6_ch05_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Unit / Concept) with Column II (Value / Meaning):\n(P) 1 micrometre (μm) — (1) Distance light travels in 1 year\n(Q) 1 nanometre (nm) — (2) 10⁻⁶ m (used for cells)\n(R) 1 light-year (ly) — (3) Smallest division readable on a scale\n(S) Least count — (4) 10⁻⁹ m (used for molecules)",
+      "options": [
+        "P-1, Q-3, R-2, S-4",
+        "P-2, Q-4, R-1, S-3",
+        "P-2, Q-4, R-3, S-1",
+        "P-4, Q-2, R-1, S-3"
+      ],
+      "answer_index": 1,
+      "answer": "P-2, Q-4, R-1, S-3",
+      "explanation": "1 μm = 10⁻⁶ m (2); 1 nm = 10⁻⁹ m (4); 1 ly = light distance in 1 yr (1); Least count (3).",
+      "id": "g6_ch05_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Motion) with Column II (Exact Classification):\n(P) Spinning top staying at one spot — (1) Curvilinear translatory motion\n(Q) Car taking a smooth bend on a road — (2) Rotational motion\n(R) Swinging wall-clock pendulum — (3) Combined (rotational + rectilinear)\n(S) Screw being turned into a straight plank — (4) Oscillatory and periodic",
+      "options": [
+        "P-2, Q-1, R-3, S-4",
+        "P-1, Q-2, R-4, S-3",
+        "P-4, Q-3, R-1, S-2",
+        "P-2, Q-1, R-4, S-3"
+      ],
+      "answer_index": 3,
+      "answer": "P-2, Q-1, R-4, S-3",
+      "explanation": "Spinning top (2), Car bend (1), Pendulum (4), Screw (3).",
+      "id": "g6_ch05_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Indirect Measurement",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Six identical spherical beads are lined up touching in a straight row between two vertical wooden blocks on a ruler. Block 1 is at 3.2 cm and Block 2 is at 10.4 cm. What is the RADIUS of one bead?",
+      "options": [
+        "0.6 cm (6 mm)",
+        "1.2 cm (12 mm)",
+        "7.2 cm",
+        "3.6 cm"
+      ],
+      "answer_index": 0,
+      "answer": "0.6 cm (6 mm)",
+      "explanation": "Total of 6 diameters = 10.4 − 3.2 = 7.2 cm. Diameter of 1 bead = 7.2 ÷ 6 = 1.2 cm. Radius = 1.2 ÷ 2 = 0.6 cm (6 mm)!",
+      "id": "g6_ch05_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Parallax Direction",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A thick wooden ruler sits flat on a table. The left end of a 10.0 cm rod is aligned at 0.0 cm. A student views the right end from an angle to the LEFT of the 10.0 cm mark (instead of vertically above). What will their reading look like?",
+      "options": [
+        "Slightly LESS than 10.0 cm (e.g., 9.8 cm)",
+        "0.0 cm",
+        "Slightly GREATER than 10.0 cm (e.g., 10.2 cm)",
+        "Exactly 10.0 cm"
+      ],
+      "answer_index": 2,
+      "answer": "Slightly GREATER than 10.0 cm (e.g., 10.2 cm)",
+      "explanation": "Viewing from the left projects the rod's right edge rightward onto a slightly higher scale mark!",
+      "id": "g6_ch05_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Relative Motion",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A bus moves East at 40 km/h. A boy walks from the back of the bus toward the front at 4 km/h relative to the bus. What is the boy's speed relative to a tree standing outside on the road?",
+      "options": [
+        "4 km/h East",
+        "40 km/h East",
+        "36 km/h East",
+        "44 km/h East"
+      ],
+      "answer_index": 3,
+      "answer": "44 km/h East",
+      "explanation": "Same-direction velocities add up: 40 + 4 = 44 km/h East!",
+      "id": "g6_ch05_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Relative Motion",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "In the same bus moving East at 40 km/h, if the boy now walks from the front toward the BACK of the bus at 4 km/h relative to the bus, what is his speed relative to the roadside tree?",
+      "options": [
+        "36 km/h East",
+        "44 km/h East",
+        "0 km/h",
+        "4 km/h West"
+      ],
+      "answer_index": 0,
+      "answer": "36 km/h East",
+      "explanation": "Opposite-direction velocities subtract: 40 − 4 = 36 km/h East!",
+      "id": "g6_ch05_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Map Scale Math",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "On a road map with scale '1 cm = 15 km', a student uses a cotton thread to trace a winding highway and measures the straightened thread on a broken ruler from 2.0 cm to 10.4 cm. What is the actual highway distance?",
+      "options": [
+        "84 km",
+        "126 km",
+        "156 km",
+        "12.6 km"
+      ],
+      "answer_index": 1,
+      "answer": "126 km",
+      "explanation": "Thread length = 10.4 − 2.0 = 8.4 cm. Actual distance = 8.4 × 15 km = 126 km!",
+      "id": "g6_ch05_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "Precision & Averaging",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Four students measure the length of a lab table and record: 150.2 cm, 150.4 cm, 150.3 cm, and 142.0 cm. Before calculating the class average, what is the smartest scientific step?",
+      "options": [
+        "Add all four lengths together",
+        "Assume the true length is 142.0 cm",
+        "Check why 142.0 cm is a huge outlier (e.g., broken-zero subtraction mistake or misread 152 vs 142) and exclude or re-measure it",
+        "Average all four blindly"
+      ],
+      "answer_index": 2,
+      "answer": "Check why 142.0 cm is a huge outlier (e.g., broken-zero subtraction mistake or misread 152 vs 142) and exclude or re-measure it",
+      "explanation": "Investigating clear outliers prevents gross mistakes from skewing the average.",
+      "id": "g6_ch05_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "Motion Classification",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which of the following is an example of OSCILLATORY motion that is NON-PERIODIC?",
+      "options": [
+        "A child swinging irregularly while someone pushes them at random intervals",
+        "A tuning fork humming steadily",
+        "Earth revolving around the Sun",
+        "A wall-clock pendulum"
+      ],
+      "answer_index": 0,
+      "answer": "A child swinging irregularly while someone pushes them at random intervals",
+      "explanation": "Random pushes break equal time intervals (non-periodic), while the to-and-fro path remains oscillatory.",
+      "id": "g6_ch05_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Scale Conversion",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "How many centimetres are in 1 kilometre?",
+      "options": [
+        "100,000 cm (10⁵ cm)",
+        "10,000 cm (10⁴ cm)",
+        "1,000,000 cm (10⁶ cm)",
+        "1000 cm (10³ cm)"
+      ],
+      "answer_index": 0,
+      "answer": "100,000 cm (10⁵ cm)",
+      "explanation": "1 km = 1000 m = 1000 × 100 cm = 100,000 cm (10⁵ cm).",
+      "id": "g6_ch05_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "Curved Line Accuracy",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why does stepping a divider set to 0.5 cm give a much more accurate curved-line length than stepping the same divider set to 4.0 cm?",
+      "options": [
+        "Shorter straight chords hug tight bends closely, whereas long 4.0 cm chords cut across curves and underestimate the true length",
+        "0.5 cm dividers stretch like rubber",
+        "Dividers only work on straight lines",
+        "4.0 cm dividers overestimate the curve"
+      ],
+      "answer_index": 0,
+      "answer": "Shorter straight chords hug tight bends closely, whereas long 4.0 cm chords cut across curves and underestimate the true length",
+      "explanation": "Smaller chord segments closely approximate the true arc length.",
+      "id": "g6_ch05_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "Oscillatory Physics",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A pendulum bob swings from Left Extreme (A) → Mean (O) → Right Extreme (B) → Mean (O) → Left Extreme (A). If the arc length from O to B is 6 cm, what total DISTANCE does the bob travel in ONE complete oscillation?",
+      "options": [
+        "12 cm",
+        "0 cm",
+        "24 cm",
+        "6 cm"
+      ],
+      "answer_index": 2,
+      "answer": "24 cm",
+      "explanation": "One complete oscillation covers 4 equal quarter-arcs (A→O, O→B, B→O, O→A): 4 × 6 cm = 24 cm! (While displacement = 0 cm!)",
+      "id": "g6_ch05_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "SI Rules",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which of the following SI expressions violates an official SI symbol writing rule?",
+      "options": [
+        "15 mm",
+        "15 km",
+        "15 Km",
+        "1500 m"
+      ],
+      "answer_index": 2,
+      "answer": "15 Km",
+      "explanation": "The prefix kilo must ALWAYS be lowercase 'k' → '15 km', never '15 Km'!",
+      "id": "g6_ch05_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A student winds 40 tight turns of a wire on a pencil; the turns cover from 1.2 cm to 3.6 cm on a broken ruler. Then the student stacks 15 identical coins; the stack covers from 1.0 cm to 4.0 cm. How many times thicker is ONE coin compared to ONE wire diameter?",
+      "options": [
+        "They have the exact same thickness",
+        "About 3.33 times thicker (Coin = 2.0 mm; Wire = 0.6 mm → 2.0 ÷ 0.6 = 3.33)",
+        "2 times thicker",
+        "5 times thicker"
+      ],
+      "answer_index": 1,
+      "answer": "About 3.33 times thicker (Coin = 2.0 mm; Wire = 0.6 mm → 2.0 ÷ 0.6 = 3.33)",
+      "explanation": "Wire = (3.6 − 1.2) cm ÷ 40 = 24 mm ÷ 40 = 0.6 mm. Coin = (4.0 − 1.0) cm ÷ 15 = 30 mm ÷ 15 = 2.0 mm. Ratio = 2.0 ÷ 0.6 = 3.33!",
+      "id": "g6_ch05_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g6_ch05_fo_cs_01",
+      "title": "Case Study 1: The Precision Lab Challenge (Wires, Marbles & Books)",
+      "scenario": "In a Grade 6 Physics Olympiad workshop, students were given ONLY a broken 15 cm ruler (starting cleanly at 1.0 cm, with 1 mm least count) and two wooden blocks to measure three tricky objects:\n\n• Task 1 (Copper Wire): 50 tightly wound touching turns around a pencil spanned from 1.0 cm to 4.5 cm.\n• Task 2 (Glass Marbles): 4 identical touching marbles between the two wooden blocks spanned from 2.0 cm to 9.2 cm.\n• Task 3 (Science Workbook): 200 numbered pages (excluding covers) spanned from 1.0 cm to 2.2 cm.",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What is the diameter of the copper wire in Task 1?",
+          "options": [
+            "0.7 mm",
+            "7.0 mm",
+            "0.9 mm",
+            "3.5 mm"
+          ],
+          "answer_index": 0,
+          "answer": "0.7 mm",
+          "explanation": "Total span = 4.5 − 1.0 = 3.5 cm = 35 mm. Diameter = 35 mm ÷ 50 turns = 0.7 mm!",
+          "id": "g6_ch05_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What is the diameter of ONE glass marble in Task 2?",
+          "options": [
+            "2.3 cm",
+            "7.2 cm",
+            "1.8 cm (18 mm)",
+            "0.9 cm"
+          ],
+          "answer_index": 2,
+          "answer": "1.8 cm (18 mm)",
+          "explanation": "Total span = 9.2 − 2.0 = 7.2 cm. Diameter of 1 marble = 7.2 cm ÷ 4 = 1.8 cm (18 mm).",
+          "id": "g6_ch05_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "What is the thickness of ONE physical sheet of paper in Task 3 (remember: 200 numbered pages = 100 physical sheets)?",
+          "options": [
+            "0.22 mm",
+            "1.2 mm",
+            "0.12 mm",
+            "0.06 mm"
+          ],
+          "answer_index": 2,
+          "answer": "0.12 mm",
+          "explanation": "Total span = 2.2 − 1.0 = 1.2 cm = 12 mm. 200 pages = 100 physical sheets → 12 mm ÷ 100 = 0.12 mm!",
+          "id": "g6_ch05_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch05_fo_cs_02",
+      "title": "Case Study 2: School Sports Day — Circular Track & Pendulum Timer",
+      "scenario": "During Sports Day, an oval/circular running track has a radius of 70 m (circumference = 440 m). Runner A runs 1 full lap back to the Start line. Runner B runs 1.5 laps and stops directly across the circle from the Start line. Meanwhile, at the science exhibition booth nearby, a large pendulum swings steadily, completing 25 full oscillations in 50 seconds.",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Compare the Distance and Displacement of Runner A (1 full lap) and Runner B (1.5 laps):",
+          "options": [
+            "Runner A: Distance = 0 m, Displacement = 440 m | Runner B: Distance = 660 m, Displacement = 0 m",
+            "Runner A: Distance = 440 m, Displacement = 0 m | Runner B: Distance = 660 m, Displacement = 140 m",
+            "Both have 0 displacement",
+            "Runner B has 440 m distance and 70 m displacement"
+          ],
+          "answer_index": 1,
+          "answer": "Runner A: Distance = 440 m, Displacement = 0 m | Runner B: Distance = 660 m, Displacement = 140 m",
+          "explanation": "Runner A returns to start (Disp = 0, Dist = 440 m). Runner B covers 1.5 × 440 = 660 m and ends diametrically opposite (Disp = 2r = 140 m)!",
+          "id": "g6_ch05_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What is the Time Period (T) of the exhibition pendulum (25 oscillations in 50 seconds)?",
+          "options": [
+            "0.5 seconds",
+            "2.0 seconds",
+            "1250 seconds",
+            "25 seconds"
+          ],
+          "answer_index": 1,
+          "answer": "2.0 seconds",
+          "explanation": "T = Total time ÷ Number of oscillations = 50 s ÷ 25 = 2.0 s.",
+          "id": "g6_ch05_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "How long does that same pendulum (T = 2.0 s) take to swing from its Left Extreme (A) to its Right Extreme (B)?",
+          "options": [
+            "4.0 seconds",
+            "1.0 second (half a time period)",
+            "2.0 seconds",
+            "0.5 seconds"
+          ],
+          "answer_index": 1,
+          "answer": "1.0 second (half a time period)",
+          "explanation": "Left Extreme → Right Extreme is HALF of a full oscillation: T ÷ 2 = 2.0 ÷ 2 = 1.0 s!",
+          "id": "g6_ch05_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch05_fo_cs_03",
+      "title": "Case Study 3: Highway Milestones & Relative Motion on a School Trip",
+      "scenario": "A school bus travels along a straight national highway toward Mysuru. Students look out the window at roadside milestones and record:\n• 9:00 AM: Milestone reads 'Mysuru 110 km'\n• 9:30 AM: Milestone reads 'Mysuru 80 km'\n• 10:00 AM: Milestone reads 'Mysuru 50 km'\nDuring the ride, a student sits beside their classmate holding a water bottle, while another school bus travels right beside them in the adjacent lane at the exact same speed.",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What is the reference point used by the highway milestones, and how many METRES did the bus travel between 9:00 AM and 10:00 AM?",
+          "options": [
+            "Reference point = Mysuru; Distance = 160,000 m",
+            "Reference point = Mysuru; Distance travelled = 60,000 m (60 km)",
+            "Reference point = The bus; Distance = 50,000 m",
+            "Reference point = 9:00 AM; Distance = 600 m"
+          ],
+          "answer_index": 1,
+          "answer": "Reference point = Mysuru; Distance travelled = 60,000 m (60 km)",
+          "explanation": "110 km − 50 km = 60 km = 60 × 1000 = 60,000 m toward Mysuru.",
+          "id": "g6_ch05_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Relative to the student inside the bus, which two objects are at REST?",
+          "options": [
+            "Only the milestones",
+            "The roadside milestones AND the trees",
+            "Nothing is at rest",
+            "Their classmate sitting beside them AND the second bus travelling alongside at the exact same speed"
+          ],
+          "answer_index": 3,
+          "answer": "Their classmate sitting beside them AND the second bus travelling alongside at the exact same speed",
+          "explanation": "Neither the classmate nor the parallel same-speed bus changes position relative to the student!",
+          "id": "g6_ch05_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which combination of motions is exhibited by the bus's rolling tyres along this straight highway?",
+          "options": [
+            "Only oscillatory motion",
+            "Only circular motion with zero forward travel",
+            "Random motion",
+            "Rotational (circular) motion about their axles AND rectilinear (linear) motion forward along the highway"
+          ],
+          "answer_index": 3,
+          "answer": "Rotational (circular) motion about their axles AND rectilinear (linear) motion forward along the highway",
+          "explanation": "Rolling tyres on a straight road combine rotational and rectilinear motion.",
+          "id": "g6_ch05_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Thinking 'Light-Year' Is a Unit of Time",
+      "how_to_avoid": "Despite having the word 'year', a light-year measures DISTANCE (the distance light travels in vacuum in 1 year ≈ 9.46 × 10¹² km)."
+    },
+    {
+      "trap": "Dividing Book Thickness by 'Pages' Instead of 'Physical Sheets'",
+      "how_to_avoid": "Each sheet of paper has TWO numbered pages (front and back). Always divide numbered pages by 2 to get physical sheets—and don't forget to subtract front and back covers if included!"
+    },
+    {
+      "trap": "Counting Left Extreme → Right Extreme as 1 Full Pendulum Oscillation",
+      "how_to_avoid": "One complete oscillation is a full round trip (A → O → B → O → A). A → B is only HALF an oscillation (T/2), and O → B is only ONE-QUARTER (T/4)!"
+    },
+    {
+      "trap": "Assuming Every Periodic Motion Is Oscillatory (or Vice Versa)",
+      "how_to_avoid": "Clock hands and Earth's orbit are circular & periodic (NOT oscillatory). A branch swaying in irregular gusts is oscillatory & NON-periodic."
+    },
+    {
+      "trap": "Confusing Distance with Displacement on Closed Loops",
+      "how_to_avoid": "Distance = total path length covered (always > 0 if you moved). Displacement = straight-line shift from start to finish (equals 0 whenever you return to the starting point!)."
+    }
+  ]
+}
