@@ -1,0 +1,957 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 6,
+    "chapter_title": "Materials Around Us",
+    "section": "foundation_olympiad",
+    "file_code": "C-6-6-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c6_01",
+      "title": "Density, Floating, Sinking & Liquid Layering",
+      "summary": "Beyond mass and volume individually, their ratio—density—explains why heavy wooden logs float while tiny iron nails sink, and why oil always floats on water.",
+      "detailed_notes": [
+        {
+          "term": "Density Formula (ρ = Mass ÷ Volume)",
+          "explanation": "Density measures how tightly matter is packed into a given volume: Density = Mass ÷ Volume. Common units are g/cm³ (or g/mL) and kg/m³ (SI unit). Remember: 1 g/cm³ = 1000 kg/m³."
+        },
+        {
+          "term": "Water as the Reference Benchmark",
+          "explanation": "Pure water has a density of 1.0 g/cm³ (1000 kg/m³). An insoluble solid or immiscible liquid with density < 1.0 g/cm³ floats on water (e.g., cork ≈ 0.24 g/cm³, mustard oil ≈ 0.91 g/cm³, ice ≈ 0.92 g/cm³); one with density > 1.0 g/cm³ sinks (e.g., iron ≈ 7.8 g/cm³, glass ≈ 2.5 g/cm³)."
+        },
+        {
+          "term": "Average Density & Hollow Shapes",
+          "explanation": "A solid iron nail sinks (7.8 g/cm³ > 1.0 g/cm³), but a hollow steel ship encloses a huge volume of air so its overall average density (Total Mass ÷ Total Volume) is less than seawater, allowing it to float!"
+        }
+      ],
+      "olympiad_key_point": "Floating or sinking depends on DENSITY (Mass ÷ Volume), NOT on mass alone! Adding salt to water increases water's density, which is why an egg floats in salty water."
+    },
+    {
+      "id": "fo_c6_02",
+      "title": "Mohs Hardness Scale & Scratch-Test Logic",
+      "summary": "Hardness is a relative property systematically ranked from 1 (softest) to 10 (hardest) on the Mohs scale—a favorite topic in NSO and Foundation exams.",
+      "detailed_notes": [
+        {
+          "term": "The Mohs Scratch Principle",
+          "explanation": "Mineral A is harder than Mineral B if A can scratch B without B being able to scratch A. Key benchmarks: Talc (1), Gypsum/Chalk (2), Fingernail (≈ 2.5), Copper coin (≈ 3.5), Iron nail / Glass (≈ 5.5), Steel file (≈ 6.5), Quartz (7), Diamond (10)."
+        },
+        {
+          "term": "Hardness vs. Brittleness",
+          "explanation": "Hardness means resistance to scratching/indentation, NOT resistance to shattering! Glass and diamond are very hard, yet brittle (they shatter under sharp impact), whereas iron is hard AND tough (malleable)."
+        },
+        {
+          "term": "Soft Metal Exceptions",
+          "explanation": "While most metals (iron, steel, copper) are hard, alkali metals like sodium and potassium are soft enough to cut with a butter knife, and mercury is a liquid metal at room temperature."
+        }
+      ],
+      "olympiad_key_point": "Do not confuse HARD with UNBREAKABLE: glass is harder than copper (glass scratches copper), yet glass is brittle and shatters when dropped!"
+    },
+    {
+      "id": "fo_c6_03",
+      "title": "Solutions, Saturation, Miscibility & Temperature Effects",
+      "summary": "Understanding solute, solvent, saturation, and opposite temperature trends for solids vs. gases unlocks advanced Olympiad solubility questions.",
+      "detailed_notes": [
+        {
+          "term": "Solute + Solvent = Solution",
+          "explanation": "The substance that dissolves is the solute (e.g., salt, sugar); the liquid that dissolves it is the solvent (e.g., water). Dissolving is a physical change where mass is strictly conserved: Mass of Solution = Mass of Solvent + Mass of Solute."
+        },
+        {
+          "term": "Saturated Solution",
+          "explanation": "A solution that has dissolved the maximum possible amount of solute at a given temperature, so any extra solute settles undissolved at the bottom."
+        },
+        {
+          "term": "Temperature Effect: Solids vs. Gases",
+          "explanation": "For most SOLIDS (like sugar), solubility INCREASES as water gets hotter. For GASES (like oxygen and CO₂), solubility DECREASES as water gets hotter—which is why warm soda goes flat quickly and warm ponds hold less dissolved oxygen for fish!"
+        },
+        {
+          "term": "Miscible vs. Immiscible Liquids",
+          "explanation": "Miscible liquids mix uniformly in all proportions (water + vinegar, water + alcohol); immiscible liquids form separate layers (water + oil, water + kerosene)."
+        }
+      ],
+      "olympiad_key_point": "Opposite Temperature Rule: Heating water dissolves MORE solid sugar, but LESS oxygen/CO₂ gas!"
+    },
+    {
+      "id": "fo_c6_04",
+      "title": "Optics of Transparency: Transmission, Scattering & Thickness",
+      "summary": "Whether a material appears transparent, translucent, or opaque depends on how its internal structure transmits, scatters, or absorbs light—and on its thickness.",
+      "detailed_notes": [
+        {
+          "term": "Transparent (Direct Transmission)",
+          "explanation": "Light rays pass straight through without significant scattering, forming sharp images (clear glass, clean water, air)."
+        },
+        {
+          "term": "Translucent (Diffused Scattering)",
+          "explanation": "Microscopic rough surfaces or suspended particles scatter light rays in many directions, letting light through while blurring images (frosted glass, butter paper, fog, thin clouds)."
+        },
+        {
+          "term": "Opaque (Absorption / Reflection)",
+          "explanation": "Light is completely absorbed or reflected; zero light passes through (metals, wood, brick, milk). Even ultrathin metal foil is opaque because free electrons reflect light."
+        },
+        {
+          "term": "Thickness Effect",
+          "explanation": "A thin sheet of translucent butter paper lets light pass, but a thick stack of 20 sheets becomes opaque. Similarly, shallow water is transparent, but the deep ocean floor is pitch dark."
+        }
+      ],
+      "olympiad_key_point": "State of matter does NOT determine transparency: solids can be transparent (glass, ice), and liquids can be opaque (milk, muddy water)!"
+    },
+    {
+      "id": "fo_c6_05",
+      "title": "Volume by Water Displacement (Sinking, Floating & Soluble Solids)",
+      "summary": "Measuring the volume of irregular objects using a measuring cylinder requires adapting the method when the solid floats or dissolves in water.",
+      "detailed_notes": [
+        {
+          "term": "Standard Sinking Insoluble Solid",
+          "explanation": "Volume of solid = Final water level (V₂) − Initial water level (V₁). Remember: 1 mL = 1 cm³."
+        },
+        {
+          "term": "Floating Insoluble Solid (e.g., Cork or Wax)",
+          "explanation": "A floating solid displaces only its submerged part. To measure its full volume, gently push it completely underwater with a thin needle (negligible volume) or tie it to a known-volume sinker and subtract the sinker's volume."
+        },
+        {
+          "term": "Water-Soluble Solid (e.g., Sugar Cube or Rock Salt)",
+          "explanation": "Water cannot be used because the solid dissolves! Instead, use a liquid in which the solid is INSOLUBLE and sinks—such as kerosene or cooking oil—and apply V₂ − V₁."
+        }
+      ],
+      "olympiad_key_point": "Never use water displacement for sugar or salt—use cooking oil or kerosene instead! And remember: 1 m³ = 1000 L = 1,000,000 cm³ (mL)."
+    },
+    {
+      "id": "fo_c6_06",
+      "title": "Particle Nature of Matter, Compressibility & Matter vs. Energy",
+      "summary": "Classifying matter vs. non-matter and comparing solids, liquids, and gases sets up the particle model studied in Grades 7–9.",
+      "detailed_notes": [
+        {
+          "term": "Matter vs. Energy / Abstract Concepts",
+          "explanation": "Matter = anything with mass and volume (solids, liquids, gases, air, steam, smoke). Non-matter = forms of energy (light, heat, sound, electricity), shadows, vacuum, and abstract thoughts/feelings."
+        },
+        {
+          "term": "Compressibility Test (Syringe Experiment)",
+          "explanation": "Solids and liquids have closely packed particles, so they are practically incompressible. Gases have huge empty spaces between particles, so they compress easily in a sealed syringe."
+        },
+        {
+          "term": "Conservation of Mass & Volume",
+          "explanation": "Reshaping a solid clay lump or pouring a liquid into a different container changes SHAPE, not volume or mass. Freezing/melting in a sealed container conserves mass."
+        }
+      ],
+      "olympiad_key_point": "Smoke (tiny solid ash + gases) and steam (gaseous water) ARE matter; shadows, light, heat, and sound are NOT matter."
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g6_ch06_fo_hots_01",
+      "question_number": 1,
+      "topic": "Density Calculation & Floating/Sinking Prediction",
+      "difficulty": "High",
+      "question": "A student measures three insoluble solid blocks:\n• Block A: Mass = 180 g, Volume = 200 cm³\n• Block B: Mass = 540 g, Volume = 200 cm³\n• Block C: Mass = 156 g, Volume = 20 cm³\n(a) Calculate the density (Mass ÷ Volume in g/cm³) of each block. (b) Which block(s) will float in pure water (density = 1.0 g/cm³) and which will sink? (c) Which block is likely made of iron (density ≈ 7.8 g/cm³)?",
+      "hint": "Divide Mass (g) by Volume (cm³) for each block and compare with 1.0 g/cm³.",
+      "model_answer": "(a) Density of Block A = 180 ÷ 200 = 0.90 g/cm³. Density of Block B = 540 ÷ 200 = 2.70 g/cm³ (aluminum!). Density of Block C = 156 ÷ 20 = 7.80 g/cm³. (b) Block A (0.90 g/cm³ < 1.0 g/cm³) will FLOAT in water; Block B (2.70 g/cm³) and Block C (7.80 g/cm³) will SINK. (c) Block C (7.80 g/cm³) is made of iron."
+    },
+    {
+      "id": "g6_ch06_fo_hots_02",
+      "question_number": 2,
+      "topic": "Volume of a Floating Object Using a Sinker",
+      "difficulty": "High",
+      "question": "A student wants to find the volume of an irregular piece of cork that floats on water. First, they put 50 mL of water in a measuring cylinder. Next, they submerge a solid iron sinker alone, and the water level rises to 68 mL. Finally, they tie the cork to the iron sinker with a thin thread and submerge BOTH completely, and the water level rises to 93 mL. Calculate the volume of (a) the iron sinker and (b) the cork.",
+      "hint": "Subtract initial water (50 mL) to get the sinker's volume, then subtract the sinker+water level (68 mL) from the final level (93 mL).",
+      "model_answer": "(a) Volume of iron sinker = 68 mL − 50 mL = 18 mL (18 cm³). (b) When both sinker and cork are fully submerged, total displaced volume = 93 mL − 50 mL = 43 mL. Therefore, Volume of cork = 43 mL − 18 mL = 25 mL (or directly 93 mL − 68 mL = 25 mL)."
+    },
+    {
+      "id": "g6_ch06_fo_hots_03",
+      "question_number": 3,
+      "topic": "Measuring Volume of a Water-Soluble Solid",
+      "difficulty": "High",
+      "question": "A student tries to measure the volume of a lump of rock salt by dropping it into 60 mL of water in a measuring cylinder. After 2 minutes, the water level is barely 61 mL and the salt lump has shrunk to half its size. Explain why this method failed and describe a modified liquid-displacement method that works accurately.",
+      "hint": "Choose a liquid in which rock salt is insoluble and sinks.",
+      "model_answer": "The method failed because rock salt is SOLUBLE in water—it dissolved into the spaces between water molecules instead of displacing its solid volume cleanly. Modified Method: Pour 60 mL of kerosene or cooking oil (liquids in which salt is completely insoluble and sinks) into a dry measuring cylinder, gently submerge the rock salt lump, and read the new level V₂. The true volume of the rock salt is V₂ − 60 mL."
+    },
+    {
+      "id": "g6_ch06_fo_hots_04",
+      "question_number": 4,
+      "topic": "Opposite Temperature Effects on Solid vs. Gas Solubility",
+      "difficulty": "High",
+      "question": "During a hot summer afternoon, a student observes TWO events: (1) Sugar dissolves much faster in hot tea than in iced tea, and (2) A glass of cold soda left in the warm sun rapidly loses its fizzy bubbles and goes flat. Explain why warming water had OPPOSITE effects on solubility in these two cases.",
+      "hint": "Compare solid solubility vs. gas solubility as temperature increases.",
+      "model_answer": "In Case (1), sugar is a SOLID—raising water temperature increases particle motion and allows water to dissolve MORE solid sugar and dissolve it faster. In Case (2), the fizz comes from dissolved carbon dioxide GAS—raising temperature gives gas molecules enough energy to escape from the liquid into the air, so GAS solubility DECREASES with increasing temperature."
+    },
+    {
+      "id": "g6_ch06_fo_hots_05",
+      "question_number": 5,
+      "topic": "Mass Conservation & Solution Density",
+      "difficulty": "Medium-High",
+      "question": "An empty beaker weighs 120 g. A student pours 200 mL of pure water (mass = 200 g) into it and dissolves 40 g of common salt completely. (a) What is the total mass of the beaker + salty water? (b) If the liquid volume stays essentially 200 mL, calculate the new density of the salty water (in g/mL) and explain why a raw egg (density ≈ 1.08 g/mL) sinks in pure water yet floats in this salty water.",
+      "hint": "Add all masses for (a); divide solution mass (240 g) by 200 mL for (b).",
+      "model_answer": "(a) Total mass = 120 g (beaker) + 200 g (water) + 40 g (salt) = 360 g. (b) Mass of salty water alone = 240 g; Volume ≈ 200 mL. Density of salty water = 240 g ÷ 200 mL = 1.20 g/mL. Since the raw egg's density (1.08 g/mL) is greater than pure water (1.00 g/mL) it sinks in pure water, but because 1.08 g/mL is LESS than the salty water (1.20 g/mL), it floats in the salty water!"
+    },
+    {
+      "id": "g6_ch06_fo_hots_06",
+      "question_number": 6,
+      "topic": "Mohs Scratch-Test Logic",
+      "difficulty": "Medium-High",
+      "question": "Four unknown minerals (W, X, Y, Z) are tested by scratching them against each other:\n• Y scratches W, X, and Z.\n• W scratches Z, but is scratched by X.\n• Z cannot scratch any of the others.\nArrange W, X, Y, and Z in INCREASING order of hardness (softest to hardest). If X is an iron nail (Mohs ≈ 5.5), could W be a diamond (Mohs 10)? Explain.",
+      "hint": "Start from the one that cannot scratch anything (softest) and work upward.",
+      "model_answer": "Increasing order (softest to hardest): Z < W < X < Y. Reasoning: Z scratches nothing (softest); W scratches Z but loses to X; X beats W and Z but loses to Y; Y scratches all three (hardest). No, W CANNOT be a diamond—because X (iron nail, Mohs 5.5) scratches W, W must be softer than 5.5, whereas diamond is 10 (the hardest natural material)."
+    },
+    {
+      "id": "g6_ch06_fo_hots_07",
+      "question_number": 7,
+      "topic": "Multi-Property Material Engineering",
+      "difficulty": "Medium-High",
+      "question": "An engineer is designing a reusable thermal lunchbox with a see-through lid. Explain why NO SINGLE material can do the entire job, and suggest a smart combination of THREE materials (e.g., steel, hard plastic/rubber, clear glass/acrylic) specifying which property of each material makes it ideal.",
+      "hint": "Match inner food container, leak-proof gasket, and see-through lid to specific properties.",
+      "model_answer": "No single material is simultaneously transparent, unbreakable, soft enough to seal leaks, and a good structural metal. Smart 3-material combination: (1) Stainless steel inner body: hard, durable, rust-resistant, non-toxic, and insoluble. (2) Clear hard plastic/acrylic lid: transparent (so you can see food inside) and shatter-resistant. (3) Soft rubber/silicone gasket ring: soft and compressible to form a watertight leak-proof seal."
+    },
+    {
+      "id": "g6_ch06_fo_hots_08",
+      "question_number": 8,
+      "topic": "Separating a 4-Component Mixture Using Material Properties",
+      "difficulty": "High",
+      "question": "A beaker contains a messy mixture of FOUR substances: (1) iron filings, (2) sand, (3) common salt, and (4) mustard oil—all mixed with water! Outline a logical 4-step plan using material properties from Chapters 4 and 6 to separate all four substances.",
+      "hint": "Use floating layer separation, magnetism, solubility/filtration, and evaporation.",
+      "model_answer": "Step 1 (Separate Mustard Oil): Let the mixture settle; immiscible mustard oil floats as the top layer and can be carefully decanted/skimmed off. Step 2 (Separate Iron Filings): Move a magnet (wrapped in plastic) through the settled solids to pull out magnetic iron filings. Step 3 (Separate Sand): Filter the remaining salty water + sand through filter paper; insoluble sand stays on the paper while clear salty water passes through. Step 4 (Recover Salt): Evaporate the water from the clear filtrate to leave solid common salt behind."
+    },
+    {
+      "id": "g6_ch06_fo_hots_09",
+      "question_number": 9,
+      "topic": "Proving Air Is Matter (Mass + Volume)",
+      "difficulty": "Medium-High",
+      "question": "A younger sibling argues: 'Air cannot be matter because I can wave my hand right through it and I can't see it!' Design TWO simple home experiments—one proving air occupies space (volume) and one proving air has mass—to convince them scientifically.",
+      "hint": "Use an inverted glass in water (or balloon) for volume, and a balanced stick with two balloons for mass.",
+      "model_answer": "Experiment 1 (Proving Volume): Stuff a dry crumpled tissue into the bottom of a dry glass tumbler and push the tumbler straight upside down into a bucket of water. Pull it straight out—the tissue is still completely dry! Invisible air occupied the space inside the glass and kept water out. Experiment 2 (Proving Mass): Inflate two identical balloons equally and hang them on opposite ends of a balanced ruler suspended at its center. Prick one balloon—the ruler tilts down toward the still-inflated balloon, proving the trapped air inside has real mass."
+    },
+    {
+      "id": "g6_ch06_fo_hots_10",
+      "question_number": 10,
+      "topic": "Cubic Metre to Litre & Mass Calculation",
+      "difficulty": "High",
+      "question": "A rectangular underground rainwater harvesting tank measures 2 m long, 1.5 m wide, and 2 m deep. (a) Calculate its volume in cubic metres (m³). (b) Convert this capacity into litres (L), given 1 m³ = 1000 L. (c) If 1 L of clean rainwater has a mass of 1 kg, what is the total mass of water (in kg) when the tank is completely full?",
+      "hint": "Volume of a cuboid = Length × Width × Depth.",
+      "model_answer": "(a) Volume = 2 m × 1.5 m × 2 m = 6.0 m³. (b) Capacity in litres = 6.0 m³ × 1000 L/m³ = 6000 L. (c) Total mass of water = 6000 L × 1 kg/L = 6000 kg (6 metric tonnes!)."
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "Density",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "A solid metal cube has a mass of 216 g and a volume of 80 cm³. What is its density in g/cm³, and will it float or sink in water (density = 1.0 g/cm³)?",
+      "options": [
+        "0.37 g/cm³; it will float",
+        "2.7 g/cm³; it will float",
+        "27 g/cm³; it will sink",
+        "2.7 g/cm³; it will sink"
+      ],
+      "answer_index": 3,
+      "answer": "2.7 g/cm³; it will sink",
+      "explanation": "Density = 216 g ÷ 80 cm³ = 2.7 g/cm³ (aluminum). Since 2.7 > 1.0, it sinks in water.",
+      "id": "g6_ch06_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Density",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Which of the following correctly relates the two common units of density: g/cm³ and kg/m³?",
+      "options": [
+        "1 g/cm³ = 100 kg/m³",
+        "1 kg/m³ = 1000 g/cm³",
+        "1 g/cm³ = 10 kg/m³",
+        "1 g/cm³ = 1000 kg/m³"
+      ],
+      "answer_index": 3,
+      "answer": "1 g/cm³ = 1000 kg/m³",
+      "explanation": "1 g/cm³ = (10⁻³ kg) ÷ (10⁻⁶ m³) = 10³ kg/m³ = 1000 kg/m³.",
+      "id": "g6_ch06_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "Floating & Sinking",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Three immiscible liquids—Liquid A (0.8 g/cm³), Liquid B (1.0 g/cm³), and Liquid C (1.4 g/cm³)—are poured into a tall cylinder. A solid plastic bead of density 1.1 g/cm³ is dropped in. Where will the bead come to rest?",
+      "options": [
+        "Dissolved in Liquid B",
+        "Floating on top of Liquid A (0.8)",
+        "Sunk all the way to the bottom of Liquid C (1.4)",
+        "Floating at the boundary between Liquid B (1.0) and Liquid C (1.4)"
+      ],
+      "answer_index": 3,
+      "answer": "Floating at the boundary between Liquid B (1.0) and Liquid C (1.4)",
+      "explanation": "Since 1.1 > 0.8 and 1.1 > 1.0, the bead sinks through A and B; since 1.1 < 1.4, it floats on top of C!",
+      "id": "g6_ch06_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Mohs Hardness",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "On the Mohs hardness scale, Diamond is 10, Quartz is 7, Glass is 5.5, and Copper is 3.5. Which statement is TRUE?",
+      "options": [
+        "Quartz can scratch both Glass and Copper, but cannot scratch Diamond",
+        "Diamond is softer than Quartz",
+        "Glass can scratch Quartz",
+        "Copper can scratch Glass"
+      ],
+      "answer_index": 0,
+      "answer": "Quartz can scratch both Glass and Copper, but cannot scratch Diamond",
+      "explanation": "A higher Mohs number scratches any lower Mohs number: 10 > 7 > 5.5 > 3.5.",
+      "id": "g6_ch06_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Hardness vs Brittleness",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A glass plate can scratch a copper coin, yet if you drop both onto a concrete floor, the glass shatters while the copper coin stays intact. What does this demonstrate?",
+      "options": [
+        "Copper is harder than glass",
+        "Glass is HARDER than copper, but glass is BRITTLE while copper is tough/malleable",
+        "Hardness and unbreakability mean the exact same thing",
+        "Glass is soft like cotton"
+      ],
+      "answer_index": 1,
+      "answer": "Glass is HARDER than copper, but glass is BRITTLE while copper is tough/malleable",
+      "explanation": "Hardness (scratch resistance) and brittleness (shattering under shock) are distinct material properties.",
+      "id": "g6_ch06_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Temperature & Solubility",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "How does increasing the temperature of water generally affect the solubility of (i) solid sugar and (ii) oxygen gas?",
+      "options": [
+        "(i) Solid sugar solubility INCREASES; (ii) Oxygen gas solubility DECREASES",
+        "(i) Solid sugar decreases; (ii) Oxygen gas increases",
+        "Both increase",
+        "Both decrease"
+      ],
+      "answer_index": 0,
+      "answer": "(i) Solid sugar solubility INCREASES; (ii) Oxygen gas solubility DECREASES",
+      "explanation": "Warming increases most solid solubilities but decreases gas solubilities in water.",
+      "id": "g6_ch06_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Saturated Solution",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A student dissolves salt in 100 mL of water at 25 °C until no more salt can dissolve and extra crystals sit at the bottom. What is this solution called, and how can they dissolve those extra crystals WITHOUT adding more water?",
+      "options": [
+        "An insoluble mixture; freeze the water",
+        "A saturated solution; gently heat the water to increase salt's solubility",
+        "A translucent solution; add oil",
+        "A pure solvent; stop stirring"
+      ],
+      "answer_index": 1,
+      "answer": "A saturated solution; gently heat the water to increase salt's solubility",
+      "explanation": "Heating a saturated solid-in-liquid solution usually allows more solute to dissolve.",
+      "id": "g6_ch06_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Water Displacement",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A student wants to measure the volume of a 10 g lump of rock salt using a measuring cylinder. Which liquid should they put in the cylinder?",
+      "options": [
+        "Vinegar",
+        "Lemon juice",
+        "Warm tap water",
+        "Kerosene or cooking oil (in which rock salt is insoluble and sinks)"
+      ],
+      "answer_index": 3,
+      "answer": "Kerosene or cooking oil (in which rock salt is insoluble and sinks)",
+      "explanation": "Rock salt dissolves in water, vinegar, and lemon juice, so an oil/kerosene medium must be used.",
+      "id": "g6_ch06_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Volume Conversions",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A swimming pool holds 50 cubic metres (50 m³) of water. How many LITRES of water is this?",
+      "options": [
+        "500 L",
+        "50,000 L",
+        "500,000 L",
+        "5000 L"
+      ],
+      "answer_index": 1,
+      "answer": "50,000 L",
+      "explanation": "1 m³ = 1000 L → 50 m³ = 50 × 1000 = 50,000 L.",
+      "id": "g6_ch06_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A solid iron nail sinks in water, whereas a massive steel ship floats on water.\nReason (R): The hollow hull of the ship encloses a large volume of air, making the ship's average density less than the density of water.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Average density (Total Mass ÷ Total Volume) < 1.0 g/cm³ enables steel ships to float.",
+      "id": "g6_ch06_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): During a severe summer heatwave, fish in shallow warm ponds sometimes gasp near the surface.\nReason (R): The solubility of oxygen gas in water decreases as water temperature increases.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Warmer water holds less dissolved oxygen, stressing aquatic life.",
+      "id": "g6_ch06_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): All liquids are transparent.\nReason (R): Clean water and vinegar allow light to pass through them clearly.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (milk, mercury, and muddy water are opaque liquids); R is true.",
+      "id": "g6_ch06_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Smoke from a campfire is classified as matter, whereas the heat felt from the campfire is NOT matter.\nReason (R): Smoke consists of tiny solid particles and gases having mass and volume, whereas heat is a form of energy with no mass or volume.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Cleanly distinguishes particulate/gaseous matter from thermal energy.",
+      "id": "g6_ch06_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: 1 mL is equal to 1 cm³.\nStatement II: 1 m³ is equal to 1000 L.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both are exact, fundamental metric volume identities.",
+      "id": "g6_ch06_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: When 15 g of salt dissolves completely in 150 g of water, the mass of the resulting solution is 165 g.\nStatement II: Dissolving salt in water increases the density of the water.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Mass is conserved (150 + 15 = 165 g) while volume barely changes, so density increases!",
+      "id": "g6_ch06_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I with Column II:\n(P) Miscible liquids — (1) Water and mustard oil\n(Q) Immiscible liquids — (2) Water and vinegar\n(R) Saturated solution — (3) Maximum solute dissolved at that temperature\n(S) Non-matter — (4) Sunlight, sound, and shadows",
+      "options": [
+        "P-2, Q-1, R-4, S-3",
+        "P-1, Q-2, R-3, S-4",
+        "P-3, Q-4, R-1, S-2",
+        "P-2, Q-1, R-3, S-4"
+      ],
+      "answer_index": 3,
+      "answer": "P-2, Q-1, R-3, S-4",
+      "explanation": "Miscible (2), Immiscible (1), Saturated solution (3), Non-matter (4).",
+      "id": "g6_ch06_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Exception / Special Case) with Column II (Example):\n(P) Soft metal cut with a knife — (1) Milk\n(Q) Opaque liquid — (2) Sodium / Potassium\n(R) Transparent solid — (3) Clear glass / Ice\n(S) Hard yet brittle material — (4) Window glass",
+      "options": [
+        "P-4, Q-1, R-3, S-2",
+        "P-1, Q-2, R-3, S-4",
+        "P-2, Q-3, R-1, S-4",
+        "P-2, Q-1, R-3, S-4"
+      ],
+      "answer_index": 3,
+      "answer": "P-2, Q-1, R-3, S-4",
+      "explanation": "Soft metal (2), Opaque liquid (1), Transparent solid (3), Hard yet brittle (4).",
+      "id": "g6_ch06_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Density Calculation",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A wooden block measures 5 cm × 4 cm × 2 cm and has a mass of 32 g. What is its density, and will it float or sink in water?",
+      "options": [
+        "0.8 g/cm³; it will float in water",
+        "1.25 g/cm³; it will sink in water",
+        "0.8 g/cm³; it will sink in water",
+        "3.2 g/cm³; it will sink in water"
+      ],
+      "answer_index": 0,
+      "answer": "0.8 g/cm³; it will float in water",
+      "explanation": "Volume = 5 × 4 × 2 = 40 cm³. Density = 32 g ÷ 40 cm³ = 0.8 g/cm³ < 1.0 g/cm³ → floats!",
+      "id": "g6_ch06_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Floating Displacement",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A measuring cylinder contains 40 mL of water. A stone sinker alone raises the level to 55 mL. When a floating wooden cork is tied to the sinker and both are submerged completely, the level rises to 78 mL. What is the volume of the cork?",
+      "options": [
+        "15 mL",
+        "23 mL (23 cm³)",
+        "38 mL",
+        "33 mL"
+      ],
+      "answer_index": 1,
+      "answer": "23 mL (23 cm³)",
+      "explanation": "Sinker = 55 − 40 = 15 mL. Cork + Sinker = 78 − 40 = 38 mL. Cork alone = 38 − 15 = 23 mL (or 78 − 55 = 23 mL).",
+      "id": "g6_ch06_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Compressibility",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Three identical sealed syringes are filled with: Syringe 1 = chalk powder (solid), Syringe 2 = water (liquid), Syringe 3 = air (gas). Which plunger can be pushed inward noticeably?",
+      "options": [
+        "Syringe 3 (air) only, because gases have large empty spaces between particles and are compressible",
+        "Syringe 1 (chalk powder) only",
+        "All three equally",
+        "Syringe 2 (water) only"
+      ],
+      "answer_index": 0,
+      "answer": "Syringe 3 (air) only, because gases have large empty spaces between particles and are compressible",
+      "explanation": "Gases are highly compressible; solids and liquids are nearly incompressible.",
+      "id": "g6_ch06_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Optical Thickness",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why does a single thin sheet of tissue paper appear translucent, while a thick stack of 50 sheets of the exact same tissue paper appears opaque?",
+      "options": [
+        "Stacking changes tissue paper into iron",
+        "Tissue paper dissolves when stacked",
+        "Each sheet scatters and absorbs part of the light, so across 50 layers virtually zero light passes all the way through",
+        "Light speeds up through 50 sheets"
+      ],
+      "answer_index": 2,
+      "answer": "Each sheet scatters and absorbs part of the light, so across 50 layers virtually zero light passes all the way through",
+      "explanation": "Transmittance drops exponentially with material thickness.",
+      "id": "g6_ch06_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Conservation of Volume",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "A child molds a 50 cm³ solid sphere of modeling clay into a long thin snake without losing any clay. What is the new volume of the clay snake?",
+      "options": [
+        "100 cm³",
+        "0 cm³",
+        "Exactly 50 cm³",
+        "25 cm³"
+      ],
+      "answer_index": 2,
+      "answer": "Exactly 50 cm³",
+      "explanation": "Changing the shape of a solid does not change its volume or mass.",
+      "id": "g6_ch06_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Mixture Separation",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A student shakes 50 mL of water, 50 mL of vinegar, and 50 mL of kerosene in a tall glass cylinder and lets it rest. What is the volume of the TOP layer and the BOTTOM layer respectively?",
+      "options": [
+        "Top layer = 100 mL; Bottom layer = 50 mL",
+        "Top layer = 50 mL (kerosene); Bottom layer = 100 mL (water + vinegar mixed)",
+        "One single layer of 150 mL",
+        "Three layers of 50 mL each"
+      ],
+      "answer_index": 1,
+      "answer": "Top layer = 50 mL (kerosene); Bottom layer = 100 mL (water + vinegar mixed)",
+      "explanation": "Vinegar and water are miscible (50 + 50 = 100 mL bottom layer), while immiscible kerosene (50 mL) floats on top!",
+      "id": "g6_ch06_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "Dichotomous Key",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Use this key to identify Substance X:\n1a. Has mass and occupies space → Go to 2\n1b. No mass and no volume → Non-matter (A)\n2a. Dissolves completely in water → Soluble (B)\n2b. Does not dissolve in water → Go to 3\n3a. Transparent and hard → Material (C)\n3b. Opaque, lustrous, and hard → Material (D)\n\nWhich letter corresponds to a clean COPPER COIN?",
+      "options": [
+        "Material (D)",
+        "Non-matter (A)",
+        "Material (C)",
+        "Soluble (B)"
+      ],
+      "answer_index": 0,
+      "answer": "Material (D)",
+      "explanation": "Matter (1a → 2), insoluble in water (2b → 3), opaque + lustrous + hard (3b → Material D).",
+      "id": "g6_ch06_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "Tarnishing Chemistry",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why does a gold ring stay shiny for decades, whereas an iron gate rusts and turns dull reddish-brown in a single rainy season?",
+      "options": [
+        "Gold barely reacts with air and moisture, whereas iron reacts readily with oxygen and moisture to form dull rust",
+        "Gold is not a metal",
+        "Iron is soluble in rain",
+        "Gold is painted plastic"
+      ],
+      "answer_index": 0,
+      "answer": "Gold barely reacts with air and moisture, whereas iron reacts readily with oxygen and moisture to form dull rust",
+      "explanation": "Chemical reactivity with air/moisture determines how quickly a metal loses surface lustre.",
+      "id": "g6_ch06_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Real-World Materials",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why are laboratory beakers and test tubes made of special borosilicate glass instead of ordinary opaque metal?",
+      "options": [
+        "Glass is softer than cotton",
+        "Clear glass is transparent (so chemical reactions and liquid levels are visible), insoluble, and heat-resistant",
+        "Glass is magnetic",
+        "Metal dissolves in water"
+      ],
+      "answer_index": 1,
+      "answer": "Clear glass is transparent (so chemical reactions and liquid levels are visible), insoluble, and heat-resistant",
+      "explanation": "Transparency + chemical inertness + thermal resistance make lab glass ideal.",
+      "id": "g6_ch06_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "Mass vs Volume",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Two solid cubes have the EXACT SAME MASS (100 g): Cube 1 is made of cork (low density) and Cube 2 is made of lead (very high density). Which cube has the LARGER VOLUME?",
+      "options": [
+        "Cork has zero volume",
+        "Cube 2 (lead) has a much larger volume",
+        "Cube 1 (cork) has a much larger volume",
+        "Both cubes have the exact same volume"
+      ],
+      "answer_index": 2,
+      "answer": "Cube 1 (cork) has a much larger volume",
+      "explanation": "Since Volume = Mass ÷ Density, for the same 100 g mass, lower density (cork) requires a much larger volume!",
+      "id": "g6_ch06_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "SI Units",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which of the following is the official SI base unit for Mass and the official SI derived unit for Volume respectively?",
+      "options": [
+        "gram (g) and litre (L)",
+        "kilogram (kg) and millilitre (mL)",
+        "kilogram (kg) and cubic metre (m³)",
+        "pound (lb) and gallon (gal)"
+      ],
+      "answer_index": 2,
+      "answer": "kilogram (kg) and cubic metre (m³)",
+      "explanation": "SI unit of mass = kg; SI unit of volume = m³.",
+      "id": "g6_ch06_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "Matter Classification",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Look at the list: (1) Steam, (2) Rainbow, (3) Echo, (4) Fog, (5) Vacuum, (6) Oxygen. Which items are MATTER?",
+      "options": [
+        "(2) Rainbow, (3) Echo, and (5) Vacuum",
+        "(1) Steam, (2) Rainbow, and (6) Oxygen",
+        "All six items",
+        "(1) Steam, (4) Fog, and (6) Oxygen only"
+      ],
+      "answer_index": 3,
+      "answer": "(1) Steam, (4) Fog, and (6) Oxygen only",
+      "explanation": "Steam (gas), fog (tiny liquid water droplets in air), and oxygen (gas) are matter; rainbow (light), echo (sound), and vacuum (empty space) are not matter!",
+      "id": "g6_ch06_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "An empty 500 mL measuring flask weighs 150 g. Filled completely with pure water (density = 1.0 g/mL), it weighs 650 g. Emptied, dried, and filled completely with an unknown Liquid X, it weighs 550 g. What is the density of Liquid X, and if Liquid X is immiscible with water, will it float or sink on water?",
+      "options": [
+        "0.80 g/mL; it will FLOAT on water",
+        "1.10 g/mL; it will SINK in water",
+        "0.80 g/mL; it will SINK in water",
+        "1.30 g/mL; it will SINK in water"
+      ],
+      "answer_index": 0,
+      "answer": "0.80 g/mL; it will FLOAT on water",
+      "explanation": "Mass of Liquid X = 550 − 150 = 400 g in 500 mL. Density = 400 ÷ 500 = 0.80 g/mL < 1.0 g/mL → floats on water!",
+      "id": "g6_ch06_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g6_ch06_fo_cs_01",
+      "title": "Case Study 1: The Mystery Density & Displacement Lab",
+      "scenario": "A Grade 6 Olympiad team was given four solid objects (P, Q, R, S) and a measuring cylinder containing 50 mL of pure water (density = 1.0 g/mL). They measured each object's mass on a digital balance and submerged each one completely to record the new water level:\n\n• Object P: Mass = 45 g | Water level rose from 50 mL to 65 mL\n• Object Q: Mass = 16 g | Water level (pushed fully under with a thin pin) rose from 50 mL to 70 mL\n• Object R: Mass = 78 g | Water level rose from 50 mL to 60 mL\n• Object S: Mass = 20 g | Dissolved completely in 1 minute!",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Calculate the density of Object P and Object R:",
+          "options": [
+            "Object P = 0.69 g/mL; Object R = 1.3 g/mL",
+            "Object P = 3.0 g/mL; Object R = 7.8 g/mL",
+            "Both have density 1.0 g/mL",
+            "Object P = 15 g/mL; Object R = 10 g/mL"
+          ],
+          "answer_index": 1,
+          "answer": "Object P = 3.0 g/mL; Object R = 7.8 g/mL",
+          "explanation": "Object P: V = 65 − 50 = 15 mL → Density = 45 ÷ 15 = 3.0 g/mL. Object R: V = 60 − 50 = 10 mL → Density = 78 ÷ 10 = 7.8 g/mL (iron!).",
+          "id": "g6_ch06_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why did the team have to push Object Q completely underwater with a thin pin, and what is Object Q's density?",
+          "options": [
+            "Object Q has density 1.25 g/mL",
+            "Object Q is too heavy to sink",
+            "Object Q dissolved in water",
+            "Object Q floats because its density is 0.8 g/mL (16 g ÷ 20 mL < 1.0 g/mL)"
+          ],
+          "answer_index": 3,
+          "answer": "Object Q floats because its density is 0.8 g/mL (16 g ÷ 20 mL < 1.0 g/mL)",
+          "explanation": "V = 70 − 50 = 20 mL; Density = 16 ÷ 20 = 0.8 g/mL < 1.0 g/mL, so it floats unless pushed under!",
+          "id": "g6_ch06_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "What could Object S be (mass 20 g, dissolved completely), and what was the mass of the water + Object S solution (50 mL water = 50 g)?",
+          "options": [
+            "A piece of chalk; total mass = 50 g",
+            "A piece of wood; total mass = 30 g",
+            "A soluble solid like rock salt or sugar; total solution mass = 70 g",
+            "A glass marble; total mass = 50 g"
+          ],
+          "answer_index": 2,
+          "answer": "A soluble solid like rock salt or sugar; total solution mass = 70 g",
+          "explanation": "Soluble solid (salt/sugar) + conserved mass = 50 g + 20 g = 70 g!",
+          "id": "g6_ch06_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch06_fo_cs_02",
+      "title": "Case Study 2: Designing a Multi-Layer Liquid & Solid Column",
+      "scenario": "In a science fair demo, a student carefully pours three immiscible liquids (100 mL each) into a tall transparent glass jar without stirring:\n• Honey: density = 1.42 g/mL\n• Colored Water: density = 1.00 g/mL\n• Mustard Oil: density = 0.91 g/mL\nNext, the student gently drops three small insoluble solids into the jar: an iron bolt (7.8 g/mL), a grape (1.15 g/mL), and a dry cork (0.24 g/mL).",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "From TOP to BOTTOM, in what order do the three liquid layers arrange themselves?",
+          "options": [
+            "All three mix into one single layer",
+            "Colored Water (top) → Mustard Oil (middle) → Honey (bottom)",
+            "Honey (top) → Colored Water (middle) → Mustard Oil (bottom)",
+            "Mustard Oil (top) → Colored Water (middle) → Honey (bottom)"
+          ],
+          "answer_index": 3,
+          "answer": "Mustard Oil (top) → Colored Water (middle) → Honey (bottom)",
+          "explanation": "Least dense floats at the top (0.91), middle (1.00), densest at the bottom (1.42).",
+          "id": "g6_ch06_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "Where will the GRAPE (density = 1.15 g/mL) come to rest inside this column?",
+          "options": [
+            "Floating on top of the Honey layer (between Colored Water and Honey)",
+            "Hovering in air above the jar",
+            "Sunk to the very bottom of the Honey",
+            "Floating on top of the Mustard Oil"
+          ],
+          "answer_index": 0,
+          "answer": "Floating on top of the Honey layer (between Colored Water and Honey)",
+          "explanation": "1.15 > 0.91 (sinks through oil) and 1.15 > 1.00 (sinks through water), but 1.15 < 1.42 (floats on top of honey)!",
+          "id": "g6_ch06_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Where will the dry cork (0.24 g/mL) and the iron bolt (7.8 g/mL) end up?",
+          "options": [
+            "Both sink to the bottom",
+            "Both float on top",
+            "Iron bolt floats on water",
+            "Cork floats on top of Mustard Oil; Iron bolt sinks to the bottom of the Honey"
+          ],
+          "answer_index": 3,
+          "answer": "Cork floats on top of Mustard Oil; Iron bolt sinks to the bottom of the Honey",
+          "explanation": "Cork (0.24 < 0.91) floats at the very top; iron (7.8 > 1.42) sinks to the very bottom.",
+          "id": "g6_ch06_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch06_fo_cs_03",
+      "title": "Case Study 3: Testing Four Mystery Kitchen Materials",
+      "scenario": "Four unlabeled materials (M1, M2, M3, M4) from a kitchen were tested across four properties:\n\n• M1: Lustrous = Yes | Hard = Yes | Transparency = Opaque | Solubility in water = Insoluble\n• M2: Lustrous = No | Hard = Yes | Transparency = Transparent | Solubility in water = Insoluble\n• M3: Lustrous = No | Hard = Soft (scratched by fingernail) | Transparency = Translucent | Solubility in water = Insoluble\n• M4: Lustrous = No | Hard = Crumbles easily | Transparency = Opaque in bulk | Solubility in water = Completely soluble",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which material is MOST likely a stainless-steel spoon (or aluminum foil), and which is a clear glass tumbler?",
+          "options": [
+            "M3 = Stainless steel; M4 = Clear glass",
+            "M4 = Stainless steel; M2 = Clear glass",
+            "M2 = Stainless steel; M1 = Clear glass",
+            "M1 = Stainless steel / aluminum; M2 = Clear glass tumbler"
+          ],
+          "answer_index": 3,
+          "answer": "M1 = Stainless steel / aluminum; M2 = Clear glass tumbler",
+          "explanation": "M1 is lustrous, hard, opaque, insoluble (metal); M2 is hard, transparent, insoluble (clear glass).",
+          "id": "g6_ch06_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which everyday kitchen item BEST matches M3 (non-lustrous, soft, translucent, insoluble)?",
+          "options": [
+            "Common salt",
+            "Iron pan",
+            "Butter paper (waxed parchment paper)",
+            "Clean drinking water"
+          ],
+          "answer_index": 2,
+          "answer": "Butter paper (waxed parchment paper)",
+          "explanation": "Butter paper is soft, translucent, non-lustrous, and insoluble in water.",
+          "id": "g6_ch06_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "If M4 is stirred into 200 mL of water and completely disappears, what could M4 be, and what happens to the total mass of the glass of water?",
+          "options": [
+            "M4 is chalk powder; mass drops to zero",
+            "M4 is mustard oil; mass doubles",
+            "M4 could be sugar or common salt; the total mass increases by the exact mass of M4 added",
+            "M4 is sand; mass stays the same"
+          ],
+          "answer_index": 2,
+          "answer": "M4 could be sugar or common salt; the total mass increases by the exact mass of M4 added",
+          "explanation": "Soluble kitchen solids like salt/sugar dissolve completely while conserving total mass.",
+          "id": "g6_ch06_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Thinking '1 kg of Iron Is Heavier Than 1 kg of Cotton'",
+      "how_to_avoid": "1 kg = 1 kg! Both have the EXACT same mass; iron just has a much higher density (so 1 kg of cotton occupies a much larger volume)."
+    },
+    {
+      "trap": "Assuming Heating Water Always Increases Solubility for Everything",
+      "how_to_avoid": "Warming water increases solubility for most SOLIDS (like sugar), but DECREASES solubility for GASES (like oxygen and CO₂ in soda/ponds)!"
+    },
+    {
+      "trap": "Using Water Displacement to Measure the Volume of Sugar or Salt",
+      "how_to_avoid": "Water-soluble solids dissolve in water! Always use a liquid in which the solid is insoluble (like cooking oil or kerosene) for displacement."
+    },
+    {
+      "trap": "Confusing 'Hard' with 'Unbreakable' (e.g., Glass vs. Copper)",
+      "how_to_avoid": "Hardness is resistance to scratching (glass scratches copper, so glass is harder), whereas brittleness is shattering under impact."
+    },
+    {
+      "trap": "Thinking Invisible Gases (Air, Steam) or Smoke Are NOT Matter",
+      "how_to_avoid": "Apply the two-part test: Does it have mass and occupy space? Air, steam, and smoke pass BOTH (Matter). Light, heat, sound, shadows, and thoughts fail BOTH (Non-Matter)."
+    }
+  ]
+}
