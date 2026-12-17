@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 6,
+    "chapter_title": "Materials Around Us",
+    "section": "chapter_summary",
+    "file_code": "C-6-6-CS",
+    "version": "1.0"
+  },
+  "overview": "This chapter explores the vast variety of objects around us and the materials they are made of. Students learn how and why we group (classify) materials based on observable properties—such as appearance (lustre), hardness, transparency, and solubility in water—and understand how choosing the right material makes everyday objects useful. It also introduces the fundamental scientific concepts of mass, volume, and matter.",
+  "subtopics": [
+    {
+      "id": "sub_6_1",
+      "title": "Objects, Materials & The Need for Classification",
+      "content": "Everything we see around us—chairs, books, tumblers, pens, and toys—is an object made from one or more materials such as wood, metal, plastic, glass, clay, rubber, or paper. A single material (like plastic or wood) can be used to make many different objects, and a single object (like a pen or a bicycle) can be made by combining several different materials. We choose a specific material for an object based on its properties and the purpose the object must serve—for example, a tumbler for holding water is made of glass, steel, or clay, never cloth, because cloth cannot hold water. Grouping objects or materials based on shared similarities and differences is called classification, which makes studying and organizing them much easier.",
+      "key_takeaways": [
+        "Any substance used to create an object is called a material.",
+        "One material can make many objects, and one object can be made of multiple materials.",
+        "Materials are chosen for an object based on their properties and the object's intended use.",
+        "Classification groups materials by shared properties to make study and daily organization systematic."
+      ]
+    },
+    {
+      "id": "sub_6_2",
+      "title": "Appearance: Lustrous and Non-Lustrous Materials",
+      "content": "Materials look different from one another. Materials that have a shiny surface are called lustrous materials—typically metals such as iron, copper, aluminum, gold, and silver. Materials that do not have a shiny surface are called non-lustrous materials, such as wood, paper, rubber, cardboard, and chalk. Over time, some metals lose their shine and appear dull because they react with air and moisture in the environment (tarnishing); however, rubbing them with sandpaper or cutting them freshly reveals their original lustre.",
+      "key_takeaways": [
+        "Lustrous materials have a shiny appearance (mostly metals like iron, copper, aluminum, gold).",
+        "Non-lustrous materials look dull (e.g., wood, paper, rubber, jute, chalk).",
+        "Not all shiny objects are metals—polished plastic or coated paper can shine without being metallic.",
+        "Freshly cut or rubbed metal surfaces show true metallic lustre even if the outer layer had tarnished."
+      ]
+    },
+    {
+      "id": "sub_6_3",
+      "title": "Hardness and Softness",
+      "content": "When you press different materials with your hands, some compress or scratch easily while others resist compression. Materials that can be compressed or scratched easily are called soft materials (e.g., cotton, sponge, rubber eraser, candle wax). Materials that are difficult to compress or scratch are called hard materials (e.g., iron, stone, wood, diamond). Hardness is a relative property—for example, rubber is harder than a sponge, yet softer than iron.",
+      "key_takeaways": [
+        "Soft materials can be compressed or scratched easily (e.g., sponge, cotton, clay).",
+        "Hard materials resist compression and scratching (e.g., iron, stone, wood).",
+        "Hardness is relative—a material can be hard compared to one substance and soft compared to another."
+      ]
+    },
+    {
+      "id": "sub_6_4",
+      "title": "Transparency: Transparent, Translucent & Opaque",
+      "content": "Materials behave differently when light falls on them, allowing us to classify them into three groups. Transparent materials allow light to pass through completely so objects behind them can be seen clearly (e.g., clear glass, clean water, air, clear plastic). Translucent materials allow only some light to pass through, so objects behind them appear blurred or unclear (e.g., butter paper, oiled paper, frosted glass). Opaque materials do not allow light to pass through at all, so nothing can be seen through them (e.g., wood, cardboard, metals, brick walls).",
+      "key_takeaways": [
+        "Transparent: Objects behind are seen clearly (e.g., glass, clean water, air).",
+        "Translucent: Objects behind are seen partially/blurrily (e.g., butter paper, frosted glass).",
+        "Opaque: Objects behind cannot be seen at all (e.g., wood, cardboard, metal)."
+      ]
+    },
+    {
+      "id": "sub_6_5",
+      "title": "Solubility in Water: Solids, Liquids & Gases",
+      "content": "Water plays a vital role in our body and daily life because it can dissolve a large number of substances. Solid materials that completely disappear (dissolve) when stirred in water are called soluble in water (e.g., sugar, common salt, glucose, ORS powder). Solids that do not dissolve and settle down or float are called insoluble in water (e.g., sand, chalk powder, sawdust). Similarly, some liquids mix completely with water (like vinegar and lemon juice), while others do not mix and form a separate layer (like mustard oil or coconut oil). Gases can also dissolve in water—for example, oxygen dissolved in water is essential for the survival of fish and other aquatic organisms.",
+      "key_takeaways": [
+        "Soluble solids dissolve completely in water (e.g., salt, sugar); insoluble solids do not (e.g., sand, chalk powder, sawdust).",
+        "Some liquids mix with water (vinegar, lemon juice), while oils do not mix and float as a separate layer.",
+        "Gases like oxygen dissolve in water, enabling aquatic animals and plants to breathe underwater."
+      ]
+    },
+    {
+      "id": "sub_6_6",
+      "title": "Mass, Volume & Understanding Matter",
+      "content": "Every material object around us has two fundamental properties: mass and volume. Mass is the measure of the amount of matter in an object—heavier objects have more mass, and lighter objects have less mass. The SI unit of mass is the kilogram (kg), while smaller masses are measured in grams (g), where 1 kg = 1000 g. Volume is the amount of space occupied by an object. Liquid volumes are commonly measured in litres (L) and millilitres (mL), where 1 L = 1000 mL, and the SI unit of volume is the cubic metre (m³). Anything that has mass and occupies space (has volume) is called matter. Solids, liquids, and gases—including invisible air—are all matter, whereas things like thoughts, feelings, light, and shadows are NOT matter.",
+      "key_takeaways": [
+        "Mass measures the amount of matter in an object; its SI unit is the kilogram (kg), and 1 kg = 1000 g.",
+        "Volume measures the space occupied by an object; its SI unit is the cubic metre (m³), and 1 L = 1000 mL.",
+        "Matter is anything that has mass and occupies space (volume)—including air, water, and all solid objects."
+      ]
+    }
+  ],
+  "chapter_glossary": [
+    {
+      "term": "Material",
+      "definition": "Any substance (such as wood, glass, metal, plastic, or clay) used to make an object."
+    },
+    {
+      "term": "Classification",
+      "definition": "The method of arranging or grouping objects and materials based on shared similarities and differences."
+    },
+    {
+      "term": "Lustre",
+      "definition": "The natural shine present on the surface of certain materials, especially freshly cut or polished metals."
+    },
+    {
+      "term": "Transparent",
+      "definition": "A material through which objects can be seen clearly (e.g., clear glass, clean water, air)."
+    },
+    {
+      "term": "Translucent",
+      "definition": "A material through which objects can be seen only partially or blurrily (e.g., butter paper, frosted glass)."
+    },
+    {
+      "term": "Opaque",
+      "definition": "A material through which objects cannot be seen at all (e.g., wood, metal, cardboard)."
+    },
+    {
+      "term": "Soluble",
+      "definition": "A substance that completely dissolves (disappears) when mixed in a liquid like water (e.g., salt, sugar)."
+    },
+    {
+      "term": "Insoluble",
+      "definition": "A substance that does not dissolve in a liquid like water even after stirring (e.g., sand, chalk powder, sawdust)."
+    },
+    {
+      "term": "Mass",
+      "definition": "The amount of matter contained in an object; its SI unit is the kilogram (kg)."
+    },
+    {
+      "term": "Volume",
+      "definition": "The amount of three-dimensional space occupied by an object; its SI unit is the cubic metre (m³)."
+    },
+    {
+      "term": "Matter",
+      "definition": "Anything that has mass and occupies space (volume)."
+    }
+  ]
+}

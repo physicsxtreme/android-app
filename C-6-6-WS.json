@@ -1,0 +1,2786 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 6,
+    "chapter_title": "Materials Around Us",
+    "section": "worksheets",
+    "file_code": "C-6-6-WS",
+    "total_sets": 10,
+    "questions_per_set": 25,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "worksheets": [
+    {
+      "set_number": 1,
+      "title": "Objects, Materials & Choosing the Right Material",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Any substance used to make an object is called a:",
+          "options": [
+            "Planet",
+            "Motion",
+            "Shadow",
+            "Material"
+          ],
+          "answer_index": 3,
+          "answer": "Material",
+          "explanation": "Wood, metal, plastic, glass, and clay are materials used to make objects.",
+          "id": "g6_ch06_ws_s01_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Why can a tumbler for holding drinking water NOT be made out of cotton cloth?",
+          "options": [
+            "Because cloth is harder than iron",
+            "Because cloth is too heavy",
+            "Because cloth allows water to seep right through it",
+            "Because cloth is shiny"
+          ],
+          "answer_index": 2,
+          "answer": "Because cloth allows water to seep right through it",
+          "explanation": "A tumbler must be made of a waterproof material like glass, steel, or clay.",
+          "id": "g6_ch06_ws_s01_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which single material can be used to make a chair, a table, a pencil, and a cricket bat?",
+          "options": [
+            "Water",
+            "Wood",
+            "Glass",
+            "Paper"
+          ],
+          "answer_index": 1,
+          "answer": "Wood",
+          "explanation": "One material (wood) can be crafted into many different everyday objects.",
+          "id": "g6_ch06_ws_s01_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following objects is typically made by combining MORE THAN ONE material?",
+          "options": [
+            "A bicycle (metal frame, rubber tyres, plastic seat/grips)",
+            "A single sheet of paper",
+            "A plain wooden block",
+            "A pure glass marble"
+          ],
+          "answer_index": 0,
+          "answer": "A bicycle (metal frame, rubber tyres, plastic seat/grips)",
+          "explanation": "A bicycle combines steel, rubber, plastic, and leather for different parts.",
+          "id": "g6_ch06_ws_s01_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What determines which material should be chosen to make a particular object?",
+          "options": [
+            "Random guessing",
+            "Only whether it is expensive",
+            "Only the color of the material",
+            "The properties of the material and the purpose the object must serve"
+          ],
+          "answer_index": 3,
+          "answer": "The properties of the material and the purpose the object must serve",
+          "explanation": "Material properties must match the object's function.",
+          "id": "g6_ch06_ws_s01_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which material is BEST suited for making a transparent windowpane?",
+          "options": [
+            "Cardboard",
+            "Wood",
+            "Clear glass",
+            "Brick"
+          ],
+          "answer_index": 2,
+          "answer": "Clear glass",
+          "explanation": "Glass is transparent, allowing sunlight into the room while blocking wind and rain.",
+          "id": "g6_ch06_ws_s01_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why are cooking pots usually made of metal while their handles are made of wood or hard plastic?",
+          "options": [
+            "Plastic conducts heat better than copper",
+            "Metals cannot hold water",
+            "Wood melts faster than steel",
+            "Metals conduct heat well to cook food, while wood/plastic protect our hands from burns"
+          ],
+          "answer_index": 3,
+          "answer": "Metals conduct heat well to cook food, while wood/plastic protect our hands from burns",
+          "explanation": "Different parts of one object use materials with different properties.",
+          "id": "g6_ch06_ws_s01_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following objects can be made from PLASTIC?",
+          "options": [
+            "Only tyres",
+            "Only windowpanes",
+            "Bucket, comb, water bottle, and pen body",
+            "Only food"
+          ],
+          "answer_index": 2,
+          "answer": "Bucket, comb, water bottle, and pen body",
+          "explanation": "Plastic is lightweight, waterproof, and easily molded into many objects.",
+          "id": "g6_ch06_ws_s01_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why are cricket balls and footballs made of leather or rubber instead of glass?",
+          "options": [
+            "Because rubber is transparent",
+            "Because leather dissolves in water",
+            "Because leather and rubber are durable and flexible, whereas glass would shatter on impact",
+            "Because glass is too soft"
+          ],
+          "answer_index": 2,
+          "answer": "Because leather and rubber are durable and flexible, whereas glass would shatter on impact",
+          "explanation": "Durability and bounce are essential for sports balls.",
+          "id": "g6_ch06_ws_s01_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "In ancient India, traditional earthen pots (matkas) and bowls were made from:",
+          "options": [
+            "Baked clay (terracotta)",
+            "Plastic",
+            "Aluminum foil",
+            "Nylon"
+          ],
+          "answer_index": 0,
+          "answer": "Baked clay (terracotta)",
+          "explanation": "Baked clay is a traditional natural material used for pottery.",
+          "id": "g6_ch06_ws_s01_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Any substance used to create an object is called a ______.",
+          "answer": "material",
+          "explanation": "Examples: wood, glass, metal, plastic.",
+          "id": "g6_ch06_ws_s01_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A tumbler used to hold water cannot be made of ______ because water will leak through it.",
+          "answer": "cloth",
+          "explanation": "Also acceptable: paper.",
+          "id": "g6_ch06_ws_s01_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A single ______ like wood or plastic can be used to make many different objects.",
+          "answer": "material",
+          "explanation": "One material → many objects.",
+          "id": "g6_ch06_ws_s01_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A single object like a pen or bicycle can be made from ______ different materials.",
+          "answer": "several",
+          "explanation": "Also acceptable: many or multiple.",
+          "id": "g6_ch06_ws_s01_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "We choose a material for an object based on its ______ and the purpose of the object.",
+          "answer": "properties",
+          "explanation": "Properties dictate usefulness.",
+          "id": "g6_ch06_ws_s01_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Every object around us is made of only one single material.",
+          "answer": false,
+          "explanation": "Many objects (like pens, spectacles, and bicycles) combine several materials.",
+          "id": "g6_ch06_ws_s01_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "A tumbler for drinking water can be made of glass, steel, or plastic.",
+          "answer": true,
+          "explanation": "All three are waterproof and hold liquids well.",
+          "id": "g6_ch06_ws_s01_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Paper is the best material for making a cooking pan.",
+          "answer": false,
+          "explanation": "Paper burns easily and cannot hold liquids over a flame.",
+          "id": "g6_ch06_ws_s01_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "One material, such as steel, can be used to make spoons, knives, plates, and bicycle frames.",
+          "answer": true,
+          "explanation": "One material serves many objects.",
+          "id": "g6_ch06_ws_s01_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "The properties of a material decide how useful it is for a specific job.",
+          "answer": true,
+          "explanation": "Core principle of Chapter 6.",
+          "id": "g6_ch06_ws_s01_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is a material? Give three examples of common materials around you.",
+          "model_answer": "A material is any substance used to make an object. Examples: wood, plastic, glass, iron, cotton, clay (any three).",
+          "explanation": "Clear definition + examples.",
+          "id": "g6_ch06_ws_s01_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why a drinking tumbler is made of glass or steel, and NOT of cloth.",
+          "model_answer": "A tumbler must hold liquids without leaking. Glass and steel are waterproof and rigid, whereas cloth has tiny pores that let water pass right through.",
+          "explanation": "Direct NCERT Curiosity activity.",
+          "id": "g6_ch06_ws_s01_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Give one example of (a) one material used to make three different objects, and (b) one object made from three different materials.",
+          "model_answer": "(a) Wood: chair, table, pencil. (b) Bicycle: metal (frame), rubber (tyres), plastic/leather (seat).",
+          "explanation": "Demonstrates both relationships.",
+          "id": "g6_ch06_ws_s01_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are school shoes made of leather, canvas, or rubber rather than glass or paper?",
+          "model_answer": "Shoes must be flexible, durable, and protective while walking; glass would break dangerously and paper would tear or get ruined in rain.",
+          "explanation": "Connects properties to daily use.",
+          "id": "g6_ch06_ws_s01_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Name two materials that could be used to make a lunchbox and state why they are suitable.",
+          "model_answer": "Stainless steel or food-grade plastic, because both are sturdy, waterproof, non-toxic, and easy to wash.",
+          "explanation": "Practical material selection.",
+          "id": "g6_ch06_ws_s01_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "title": "Classification & Grouping of Materials",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "The method of arranging or grouping objects and materials based on shared similarities and differences is called:",
+          "options": [
+            "Classification",
+            "Magnetism",
+            "Measurement",
+            "Evaporation"
+          ],
+          "answer_index": 0,
+          "answer": "Classification",
+          "explanation": "Classification organizes objects systematically.",
+          "id": "g6_ch06_ws_s02_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Why do shopkeepers arrange groceries, soaps, and biscuits on separate shelves in a store?",
+          "options": [
+            "To hide items from buyers",
+            "Because all items are made of glass",
+            "To make the store look empty",
+            "So items are easy to locate, compare, and manage quickly"
+          ],
+          "answer_index": 3,
+          "answer": "So items are easy to locate, compare, and manage quickly",
+          "explanation": "Everyday classification saves time and brings order.",
+          "id": "g6_ch06_ws_s02_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Why do librarians group books by subject (Science, History, Fiction) on different shelves?",
+          "options": [
+            "To make books heavier",
+            "Because books are all identical",
+            "So readers can find the exact book they need easily",
+            "So no one can read them"
+          ],
+          "answer_index": 2,
+          "answer": "So readers can find the exact book they need easily",
+          "explanation": "Classification helps organize large collections.",
+          "id": "g6_ch06_ws_s02_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a scientific property used to group materials?",
+          "options": [
+            "Its price tag only",
+            "Which day it was bought",
+            "Hardness, lustre, transparency, and solubility",
+            "Who owns it"
+          ],
+          "answer_index": 2,
+          "answer": "Hardness, lustre, transparency, and solubility",
+          "explanation": "Observable physical properties form the basis of scientific classification.",
+          "id": "g6_ch06_ws_s02_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "If you group a wooden chair, a wooden pencil, and a wooden door together, what property did you use?",
+          "options": [
+            "Their color only",
+            "Their exact size",
+            "Whether they dissolve in water",
+            "The material they are made of (wood)"
+          ],
+          "answer_index": 3,
+          "answer": "The material they are made of (wood)",
+          "explanation": "All three share the same base material: wood.",
+          "id": "g6_ch06_ws_s02_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "If you group a cricket ball, a marble, a globe, and an orange together, what property did you use?",
+          "options": [
+            "Their lustre",
+            "The material they are made of",
+            "Their shape (spherical/round)",
+            "Whether they are edible"
+          ],
+          "answer_index": 2,
+          "answer": "Their shape (spherical/round)",
+          "explanation": "Objects can be classified by shape, material, color, or other properties.",
+          "id": "g6_ch06_ws_s02_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an ODD ONE OUT based on being made of wood?",
+          "options": [
+            "Wooden bullock-cart wheel",
+            "Wooden chair",
+            "Steel spoon",
+            "Wooden table"
+          ],
+          "answer_index": 2,
+          "answer": "Steel spoon",
+          "explanation": "Steel spoon is metal; the others are made of wood.",
+          "id": "g6_ch06_ws_s02_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an ODD ONE OUT based on being edible (food)?",
+          "options": [
+            "Orange",
+            "Plastic toy",
+            "Sugar",
+            "Apple"
+          ],
+          "answer_index": 1,
+          "answer": "Plastic toy",
+          "explanation": "Plastic toy is non-edible; the others are edible.",
+          "id": "g6_ch06_ws_s02_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Can the same set of objects be grouped in MORE THAN ONE valid way?",
+          "options": [
+            "Yes—for example, by material, by shape, by color, or by transparency",
+            "No, there is only one possible grouping ever",
+            "Only metals can be grouped",
+            "Only liquids can be grouped"
+          ],
+          "answer_index": 0,
+          "answer": "Yes—for example, by material, by shape, by color, or by transparency",
+          "explanation": "Classification depends on the chosen property/criterion.",
+          "id": "g6_ch06_ws_s02_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "How does classifying materials help scientists?",
+          "options": [
+            "It reduces the number of materials on Earth",
+            "It stops experiments",
+            "It makes materials disappear",
+            "It helps them study patterns in material behavior and predict how similar materials will act"
+          ],
+          "answer_index": 3,
+          "answer": "It helps them study patterns in material behavior and predict how similar materials will act",
+          "explanation": "Grouping reveals patterns and simplifies scientific study.",
+          "id": "g6_ch06_ws_s02_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Grouping objects or materials based on shared similarities and differences is called ______.",
+          "answer": "classification",
+          "explanation": "Also acceptable: sorting or grouping.",
+          "id": "g6_ch06_ws_s02_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In a kitchen, spices, grains, and utensils are kept in separate sections—this is an everyday example of ______.",
+          "answer": "classification",
+          "explanation": "Brings order and convenience.",
+          "id": "g6_ch06_ws_s02_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Objects can be grouped based on properties such as shape, color, hardness, lustre, and ______.",
+          "answer": "transparency",
+          "explanation": "Also acceptable: solubility or material.",
+          "id": "g6_ch06_ws_s02_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Grouping materials makes it much easier to ______ and study their properties.",
+          "answer": "locate",
+          "explanation": "Also acceptable: identify or understand.",
+          "id": "g6_ch06_ws_s02_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A wooden ruler, a wooden door, and a wooden bench belong to the same group based on their ______.",
+          "answer": "material",
+          "explanation": "All are made of wood.",
+          "id": "g6_ch06_ws_s02_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Classification is only useful inside a science laboratory and never in daily life.",
+          "answer": false,
+          "explanation": "We use classification daily in kitchens, libraries, shops, and wardrobes.",
+          "id": "g6_ch06_ws_s02_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Objects can be classified using more than one criterion (such as shape or material).",
+          "answer": true,
+          "explanation": "Multiple valid groupings exist depending on the chosen property.",
+          "id": "g6_ch06_ws_s02_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "All objects made of glass must have the exact same shape.",
+          "answer": false,
+          "explanation": "Glass can be shaped into tumblers, windowpanes, marbles, and lenses.",
+          "id": "g6_ch06_ws_s02_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Grouping materials helps us notice patterns in how they behave.",
+          "answer": true,
+          "explanation": "Core scientific benefit of classification.",
+          "id": "g6_ch06_ws_s02_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A steel plate, an iron nail, and an aluminum pan can all be grouped together as 'metal objects'.",
+          "answer": true,
+          "explanation": "All three are made of metals.",
+          "id": "g6_ch06_ws_s02_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is classification? Give two everyday examples where classification is used.",
+          "model_answer": "Classification is the process of grouping objects or materials based on shared similarities and differences. Examples: (1) Arranging books by subject in a library, (2) Organizing groceries on separate shelves in a supermarket.",
+          "explanation": "Clear definition + relatable examples.",
+          "id": "g6_ch06_ws_s02_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "State two benefits of classifying materials in science.",
+          "model_answer": "1. It makes studying a huge variety of materials easier and more systematic. 2. It helps us spot patterns and choose the right material for a given purpose.",
+          "explanation": "Explains scientific value.",
+          "id": "g6_ch06_ws_s02_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Give two different ways to group these objects: Glass marble, wooden block, steel ball, plastic cube.",
+          "model_answer": "Way 1 (By shape): Round (glass marble, steel ball) vs. Cubical (wooden block, plastic cube). Way 2 (By transparency): Transparent (glass marble) vs. Opaque (wooden block, steel ball, plastic cube).",
+          "explanation": "Shows flexibility of classification criteria.",
+          "id": "g6_ch06_ws_s02_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Find the odd one out and give a reason: Chair, Bed, Table, Baby, Cupboard.",
+          "model_answer": "Baby is the odd one out because a baby is a living being, whereas chair, bed, table, and cupboard are non-living wooden furniture.",
+          "explanation": "Classic NCERT classification puzzle.",
+          "id": "g6_ch06_ws_s02_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does a chemist's shop (pharmacy) classify and arrange medicines alphabetically or by category?",
+          "model_answer": "So that the exact medicine needed by a patient can be found quickly and without dangerous mix-ups.",
+          "explanation": "Real-world importance of classification.",
+          "id": "g6_ch06_ws_s02_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "title": "Appearance: Lustrous & Non-Lustrous Materials",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the natural shine present on the surface of certain materials (especially metals) called?",
+          "options": [
+            "Volume",
+            "Mass",
+            "Solubility",
+            "Lustre"
+          ],
+          "answer_index": 3,
+          "answer": "Lustre",
+          "explanation": "Lustre refers to a shiny surface appearance.",
+          "id": "g6_ch06_ws_s03_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Materials that have a shiny surface are called:",
+          "options": [
+            "Non-lustrous materials",
+            "Opaque materials",
+            "Insoluble materials",
+            "Lustrous materials"
+          ],
+          "answer_index": 3,
+          "answer": "Lustrous materials",
+          "explanation": "Metals like gold, silver, copper, and aluminum are lustrous.",
+          "id": "g6_ch06_ws_s03_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Materials that look dull and do NOT have a shiny surface are called:",
+          "options": [
+            "Soluble materials",
+            "Non-lustrous materials",
+            "Lustrous materials",
+            "Transparent materials"
+          ],
+          "answer_index": 1,
+          "answer": "Non-lustrous materials",
+          "explanation": "Wood, paper, chalk, and rubber are non-lustrous.",
+          "id": "g6_ch06_ws_s03_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a LUSTROUS material?",
+          "options": [
+            "Cardboard",
+            "Rubber eraser",
+            "Chalk piece",
+            "Copper wire"
+          ],
+          "answer_index": 3,
+          "answer": "Copper wire",
+          "explanation": "Copper is a lustrous metal.",
+          "id": "g6_ch06_ws_s03_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a NON-LUSTROUS material?",
+          "options": [
+            "Wood",
+            "Aluminum",
+            "Silver",
+            "Gold"
+          ],
+          "answer_index": 0,
+          "answer": "Wood",
+          "explanation": "Wood is naturally dull (non-lustrous).",
+          "id": "g6_ch06_ws_s03_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why do some old iron or copper utensils lose their shine and look dull over time?",
+          "options": [
+            "Because they lose their mass",
+            "Because they react with air and moisture in the environment (tarnishing/rusting)",
+            "Because they dissolve in air",
+            "Because they turn into wood"
+          ],
+          "answer_index": 1,
+          "answer": "Because they react with air and moisture in the environment (tarnishing/rusting)",
+          "explanation": "Exposure to air and moisture forms a dull oxide/tarnish layer on metals.",
+          "id": "g6_ch06_ws_s03_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "How can you check whether a dull-looking old metal rod is actually lustrous?",
+          "options": [
+            "Leave it in the dark",
+            "Wrap it in paper",
+            "Drop it in water",
+            "Rub its surface with sandpaper or look at a freshly cut surface"
+          ],
+          "answer_index": 3,
+          "answer": "Rub its surface with sandpaper or look at a freshly cut surface",
+          "explanation": "Removing the tarnished outer layer reveals the bright metallic lustre underneath.",
+          "id": "g6_ch06_ws_s03_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which statement about shiny objects is TRUE?",
+          "options": [
+            "Not all shiny objects are metals—some plastics and coated papers are polished to look shiny",
+            "Metals never lose their shine",
+            "Every shiny object in the world is a metal",
+            "Wood is a metal"
+          ],
+          "answer_index": 0,
+          "answer": "Not all shiny objects are metals—some plastics and coated papers are polished to look shiny",
+          "explanation": "NCERT Curiosity warns that shine alone does not prove an object is metal.",
+          "id": "g6_ch06_ws_s03_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which group contains ONLY lustrous metals?",
+          "options": [
+            "Rubber, plastic, chalk, jute",
+            "Wood, paper, gold, silver",
+            "Iron, copper, aluminum, gold",
+            "Copper, cardboard, cotton, iron"
+          ],
+          "answer_index": 2,
+          "answer": "Iron, copper, aluminum, gold",
+          "explanation": "Iron, copper, aluminum, and gold are all lustrous metals.",
+          "id": "g6_ch06_ws_s03_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which property makes gold and silver popular for making jewelry?",
+          "options": [
+            "Their solubility in water",
+            "Their softness like cotton",
+            "Their transparency",
+            "Their bright, lasting lustre (shine)"
+          ],
+          "answer_index": 3,
+          "answer": "Their bright, lasting lustre (shine)",
+          "explanation": "Gold and silver resist tarnishing and keep a brilliant shine.",
+          "id": "g6_ch06_ws_s03_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The natural shine on the surface of metals is called ______.",
+          "answer": "lustre",
+          "explanation": "Key appearance property.",
+          "id": "g6_ch06_ws_s03_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Materials that have a shiny appearance are called ______ materials.",
+          "answer": "lustrous",
+          "explanation": "Examples: iron, copper, aluminum, gold.",
+          "id": "g6_ch06_ws_s03_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Materials like wood, paper, and chalk that look dull are called ______ materials.",
+          "answer": "non-lustrous",
+          "explanation": "They lack metallic shine.",
+          "id": "g6_ch06_ws_s03_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Metals often lose their shine over time due to the action of air and ______ on them.",
+          "answer": "moisture",
+          "explanation": "Also acceptable: water.",
+          "id": "g6_ch06_ws_s03_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To observe the true lustre of an old tarnished metal rod, we can rub it with ______.",
+          "answer": "sandpaper",
+          "explanation": "Or inspect a freshly cut surface.",
+          "id": "g6_ch06_ws_s03_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "All metals are non-lustrous.",
+          "answer": false,
+          "explanation": "Metals are typically lustrous.",
+          "id": "g6_ch06_ws_s03_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Cardboard, jute, and cotton are non-lustrous materials.",
+          "answer": true,
+          "explanation": "They have dull surfaces.",
+          "id": "g6_ch06_ws_s03_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Every shiny object we see in a shop is definitely made of metal.",
+          "answer": false,
+          "explanation": "Polished plastics, glass, and glossy coated papers also shine.",
+          "id": "g6_ch06_ws_s03_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A freshly cut surface of an iron or aluminum rod shows bright metallic lustre.",
+          "answer": true,
+          "explanation": "Fresh surfaces have not yet tarnished.",
+          "id": "g6_ch06_ws_s03_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Exposure to air and moisture can make copper and iron appear dull over time.",
+          "answer": true,
+          "explanation": "Tarnishing/rusting dulls the outer surface.",
+          "id": "g6_ch06_ws_s03_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Differentiate between lustrous and non-lustrous materials with two examples of each.",
+          "model_answer": "Lustrous materials have a shiny surface (e.g., copper, aluminum, gold). Non-lustrous materials have a dull surface without shine (e.g., wood, paper, rubber, chalk).",
+          "explanation": "Clear contrast + examples.",
+          "id": "g6_ch06_ws_s03_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does an old copper vessel look dull, and how can its shine be restored?",
+          "model_answer": "It looks dull because copper reacts with air and moisture over time to form a tarnished layer. Rubbing or polishing it (e.g., with sandpaper or lemon/tamarind) removes the dull layer and restores its metallic lustre.",
+          "explanation": "Connects science to daily kitchen observation.",
+          "id": "g6_ch06_ws_s03_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "A student sees a shiny plastic toy car and says, 'It shines, so it must be made of metal!' Is the student correct? Explain.",
+          "model_answer": "No. Although metals are lustrous, some non-metals like polished plastic, glass, or glossy coated paper can also appear shiny.",
+          "explanation": "Addresses an explicit NCERT Curiosity caution.",
+          "id": "g6_ch06_ws_s03_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Sort the following into lustrous and non-lustrous: Silver spoon, wooden block, aluminum foil, chalk stick, gold ring, cotton ball.",
+          "model_answer": "Lustrous: Silver spoon, aluminum foil, gold ring. Non-lustrous: Wooden block, chalk stick, cotton ball.",
+          "explanation": "Direct sorting practice.",
+          "id": "g6_ch06_ws_s03_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should we inspect the freshly cut end of a metal wire rather than its old outer surface when testing for lustre?",
+          "model_answer": "Because the old outer surface may have tarnished due to air and moisture, whereas the freshly cut surface reveals the true natural shine of the metal.",
+          "explanation": "Good lab technique.",
+          "id": "g6_ch06_ws_s03_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "title": "Hardness & Softness of Materials",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Materials that can be compressed or scratched easily are called:",
+          "options": [
+            "Soft materials",
+            "Hard materials",
+            "Transparent materials",
+            "Soluble materials"
+          ],
+          "answer_index": 0,
+          "answer": "Soft materials",
+          "explanation": "Cotton, sponge, and clay compress easily.",
+          "id": "g6_ch06_ws_s04_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Materials that are difficult to compress or scratch are called:",
+          "options": [
+            "Soft materials",
+            "Hard materials",
+            "Liquid materials",
+            "Translucent materials"
+          ],
+          "answer_index": 1,
+          "answer": "Hard materials",
+          "explanation": "Iron, stone, and wood resist compression and scratching.",
+          "id": "g6_ch06_ws_s04_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a SOFT material?",
+          "options": [
+            "Sponge",
+            "Granite stone",
+            "Steel key",
+            "Iron nail"
+          ],
+          "answer_index": 0,
+          "answer": "Sponge",
+          "explanation": "A sponge compresses easily when pressed.",
+          "id": "g6_ch06_ws_s04_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a HARD material?",
+          "options": [
+            "Iron",
+            "Candle wax",
+            "Foam",
+            "Cotton"
+          ],
+          "answer_index": 0,
+          "answer": "Iron",
+          "explanation": "Iron resists compression and scratching.",
+          "id": "g6_ch06_ws_s04_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which statement about hardness is TRUE?",
+          "options": [
+            "Every material is either 100% hard or 100% soft with no in-between",
+            "Hardness is a relative property—a material can be harder than one substance yet softer than another",
+            "All metals are softer than cotton",
+            "All solids are hard"
+          ],
+          "answer_index": 1,
+          "answer": "Hardness is a relative property—a material can be harder than one substance yet softer than another",
+          "explanation": "For example, rubber is harder than sponge, yet softer than iron.",
+          "id": "g6_ch06_ws_s04_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "How can you test in class whether a piece of chalk is softer than an iron key?",
+          "options": [
+            "Drop both in water",
+            "Hold both up to light",
+            "Weigh both",
+            "Try gently scratching the chalk with the iron key—the iron key scratches the chalk easily"
+          ],
+          "answer_index": 3,
+          "answer": "Try gently scratching the chalk with the iron key—the iron key scratches the chalk easily",
+          "explanation": "A harder material can scratch a softer material.",
+          "id": "g6_ch06_ws_s04_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why are pillows and mattresses filled with soft materials like cotton or foam?",
+          "options": [
+            "Because they are transparent",
+            "Because they are harder than wood",
+            "Because they dissolve in water",
+            "Because soft materials compress gently to provide comfort and cushioning"
+          ],
+          "answer_index": 3,
+          "answer": "Because soft materials compress gently to provide comfort and cushioning",
+          "explanation": "Softness matches the comfort purpose of bedding.",
+          "id": "g6_ch06_ws_s04_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why are hammers and axes made of hard iron/steel instead of rubber or clay?",
+          "options": [
+            "Because hard metals withstand strong impacts without deforming or breaking",
+            "Because rubber is transparent",
+            "Because clay is too lustrous",
+            "Because iron is softer than wood"
+          ],
+          "answer_index": 0,
+          "answer": "Because hard metals withstand strong impacts without deforming or breaking",
+          "explanation": "Tools that strike or cut need high hardness.",
+          "id": "g6_ch06_ws_s04_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of these lists is arranged from SOFTEST to HARDEST?",
+          "options": [
+            "Wood < Cotton < Iron < Rubber eraser",
+            "Rubber eraser < Iron < Cotton < Wood",
+            "Iron < Wood < Rubber eraser < Cotton",
+            "Cotton < Rubber eraser < Wood < Iron"
+          ],
+          "answer_index": 3,
+          "answer": "Cotton < Rubber eraser < Wood < Iron",
+          "explanation": "Cotton is softest, followed by rubber, wood, and hard iron.",
+          "id": "g6_ch06_ws_s04_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which natural substance is famous for being the hardest known natural material?",
+          "options": [
+            "Wax",
+            "Chalk",
+            "Cotton",
+            "Diamond"
+          ],
+          "answer_index": 3,
+          "answer": "Diamond",
+          "explanation": "Diamond is extremely hard and can scratch glass and steel.",
+          "id": "g6_ch06_ws_s04_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Materials that can be compressed or scratched easily are called ______ materials.",
+          "answer": "soft",
+          "explanation": "Examples: cotton, sponge, wax.",
+          "id": "g6_ch06_ws_s04_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Materials that are difficult to compress or scratch are called ______ materials.",
+          "answer": "hard",
+          "explanation": "Examples: iron, stone, wood.",
+          "id": "g6_ch06_ws_s04_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Hardness is a ______ property because a material like rubber is harder than sponge yet softer than iron.",
+          "answer": "relative",
+          "explanation": "Highlighted in NCERT Curiosity Chapter 6.",
+          "id": "g6_ch06_ws_s04_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Cotton and sponge are examples of ______ materials.",
+          "answer": "soft",
+          "explanation": "Easily compressed by hand.",
+          "id": "g6_ch06_ws_s04_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Iron and stone are examples of ______ materials.",
+          "answer": "hard",
+          "explanation": "Resist compression and scratching.",
+          "id": "g6_ch06_ws_s04_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "All solid materials are hard.",
+          "answer": false,
+          "explanation": "Solids like cotton, sponge, foam, and candle wax are soft.",
+          "id": "g6_ch06_ws_s04_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "A rubber eraser is harder than a sponge, yet softer than an iron nail.",
+          "answer": true,
+          "explanation": "Demonstrates relative hardness.",
+          "id": "g6_ch06_ws_s04_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A harder material can scratch a softer material.",
+          "answer": true,
+          "explanation": "Scratching is a classic test of relative hardness.",
+          "id": "g6_ch06_ws_s04_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A hammer head should be made of a soft material like sponge.",
+          "answer": false,
+          "explanation": "Hammers must be hard (iron/steel) to drive nails.",
+          "id": "g6_ch06_ws_s04_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Candle wax can be scratched easily with a fingernail or key, so it is relatively soft.",
+          "answer": true,
+          "explanation": "Wax is a soft solid.",
+          "id": "g6_ch06_ws_s04_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Differentiate between hard and soft materials with two examples of each.",
+          "model_answer": "Hard materials are difficult to compress or scratch (e.g., iron, stone, wood). Soft materials can be compressed or scratched easily (e.g., sponge, cotton, candle wax).",
+          "explanation": "Clear definitions + examples.",
+          "id": "g6_ch06_ws_s04_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain with an example what it means to say that 'hardness is a relative property.'",
+          "model_answer": "A material may be hard compared to one substance and soft compared to another. For example, a rubber eraser is harder than a soft sponge, but much softer than an iron key.",
+          "explanation": "Directly addresses NCERT Curiosity concept.",
+          "id": "g6_ch06_ws_s04_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you compare the hardness of wood, chalk, and iron using a simple scratch test?",
+          "model_answer": "Try scratching each with the others: iron scratches both wood and chalk; wood scratches chalk; chalk cannot scratch wood or iron. Thus, iron is hardest, wood is medium, and chalk is softest.",
+          "explanation": "Applies scratch-test logic.",
+          "id": "g6_ch06_ws_s04_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are car seats made with a hard metal frame covered by soft foam?",
+          "model_answer": "The hard metal frame provides strong structural support and safety, while the soft foam compresses gently to give passengers comfort.",
+          "explanation": "Shows combining hard and soft materials in one object.",
+          "id": "g6_ch06_ws_s04_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Sort these into hard and soft materials: Cotton, stone, sponge, steel spoon, candle wax, brick.",
+          "model_answer": "Hard: Stone, steel spoon, brick. Soft: Cotton, sponge, candle wax.",
+          "explanation": "Direct classification practice.",
+          "id": "g6_ch06_ws_s04_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "title": "Transparency: Transparent, Translucent & Opaque",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Materials through which objects can be seen CLEARLY are called:",
+          "options": [
+            "Opaque materials",
+            "Translucent materials",
+            "Lustrous materials",
+            "Transparent materials"
+          ],
+          "answer_index": 3,
+          "answer": "Transparent materials",
+          "explanation": "Clear glass, clean water, and air are transparent.",
+          "id": "g6_ch06_ws_s05_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Materials through which objects can be seen, but NOT clearly (blurry), are called:",
+          "options": [
+            "Soluble materials",
+            "Opaque materials",
+            "Transparent materials",
+            "Translucent materials"
+          ],
+          "answer_index": 3,
+          "answer": "Translucent materials",
+          "explanation": "Butter paper and frosted glass let only some light through.",
+          "id": "g6_ch06_ws_s05_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Materials through which we CANNOT see at all are called:",
+          "options": [
+            "Opaque materials",
+            "Transparent materials",
+            "Translucent materials",
+            "Soft materials"
+          ],
+          "answer_index": 0,
+          "answer": "Opaque materials",
+          "explanation": "Wood, cardboard, and metals block light completely.",
+          "id": "g6_ch06_ws_s05_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a TRANSPARENT material?",
+          "options": [
+            "Wood",
+            "Clear glass",
+            "Cardboard",
+            "Butter paper"
+          ],
+          "answer_index": 1,
+          "answer": "Clear glass",
+          "explanation": "Light passes straight through clear glass so objects behind are clearly visible.",
+          "id": "g6_ch06_ws_s05_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a TRANSLUCENT material?",
+          "options": [
+            "Clean air",
+            "Iron sheet",
+            "Frosted glass and butter paper",
+            "Brick wall"
+          ],
+          "answer_index": 2,
+          "answer": "Frosted glass and butter paper",
+          "explanation": "Frosted glass and butter paper scatter light, making images blurry.",
+          "id": "g6_ch06_ws_s05_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an OPAQUE material?",
+          "options": [
+            "Oiled paper",
+            "Cardboard and wood",
+            "Glass tumbler",
+            "Clear water"
+          ],
+          "answer_index": 1,
+          "answer": "Cardboard and wood",
+          "explanation": "Cardboard and wood block all light.",
+          "id": "g6_ch06_ws_s05_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why do shopkeepers often store biscuits, sweets, and chocolates in TRANSPARENT glass or clear plastic jars?",
+          "options": [
+            "To block light",
+            "Because glass is heavier",
+            "So customers can easily see the items inside without opening every jar",
+            "Because opaque jars dissolve"
+          ],
+          "answer_index": 2,
+          "answer": "So customers can easily see the items inside without opening every jar",
+          "explanation": "Classic NCERT everyday application of transparency.",
+          "id": "g6_ch06_ws_s05_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why are bathroom windows often made of TRANSLUCENT frosted glass instead of clear transparent glass?",
+          "options": [
+            "Frosted glass lets natural daylight enter the room while still maintaining privacy",
+            "Frosted glass blocks all light completely",
+            "Frosted glass is made of wood",
+            "Clear glass cannot stop wind"
+          ],
+          "answer_index": 0,
+          "answer": "Frosted glass lets natural daylight enter the room while still maintaining privacy",
+          "explanation": "Translucent glass balances light and privacy.",
+          "id": "g6_ch06_ws_s05_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "What happens to a sheet of opaque white paper if you rub a few drops of cooking oil on it?",
+          "options": [
+            "It becomes completely transparent like crystal",
+            "It becomes harder than iron",
+            "It dissolves",
+            "It becomes translucent, allowing some light to pass through"
+          ],
+          "answer_index": 3,
+          "answer": "It becomes translucent, allowing some light to pass through",
+          "explanation": "Oiled paper is a classic classroom example of a translucent material.",
+          "id": "g6_ch06_ws_s05_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why are doors and walls of a bedroom made of OPAQUE materials like wood and brick?",
+          "options": [
+            "To block light and provide complete privacy and security",
+            "Because bricks dissolve in water",
+            "To let people see right through",
+            "Because wood is translucent"
+          ],
+          "answer_index": 0,
+          "answer": "To block light and provide complete privacy and security",
+          "explanation": "Opaque materials prevent visibility for privacy.",
+          "id": "g6_ch06_ws_s05_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Materials through which objects can be seen clearly are called ______ materials.",
+          "answer": "transparent",
+          "explanation": "Examples: glass, air, clean water.",
+          "id": "g6_ch06_ws_s05_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Materials through which objects can be seen only partially or blurrily are called ______ materials.",
+          "answer": "translucent",
+          "explanation": "Examples: butter paper, frosted glass.",
+          "id": "g6_ch06_ws_s05_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Materials through which we cannot see at all are called ______ materials.",
+          "answer": "opaque",
+          "explanation": "Examples: wood, metal, cardboard.",
+          "id": "g6_ch06_ws_s05_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Clear air and clean water are examples of ______ materials.",
+          "answer": "transparent",
+          "explanation": "Light passes clearly through both.",
+          "id": "g6_ch06_ws_s05_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Butter paper and frosted glass are examples of ______ materials.",
+          "answer": "translucent",
+          "explanation": "Light passes partially through them.",
+          "id": "g6_ch06_ws_s05_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Clean water and air are opaque materials.",
+          "answer": false,
+          "explanation": "Both clean water and air are transparent.",
+          "id": "g6_ch06_ws_s05_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Wood, cardboard, and metals are opaque materials.",
+          "answer": true,
+          "explanation": "None of these allows light to pass through.",
+          "id": "g6_ch06_ws_s05_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "We can read small printed words clearly through a sheet of butter paper held 10 cm away.",
+          "answer": false,
+          "explanation": "Butter paper is translucent, so objects behind it look blurred.",
+          "id": "g6_ch06_ws_s05_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Spectacle lenses are made of transparent glass or clear plastic.",
+          "answer": true,
+          "explanation": "They must let light pass clearly for sharp vision.",
+          "id": "g6_ch06_ws_s05_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Rubbing oil on a sheet of paper turns it from opaque to translucent.",
+          "answer": true,
+          "explanation": "Oil fills air gaps between paper fibres, letting some light pass.",
+          "id": "g6_ch06_ws_s05_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define transparent, translucent, and opaque materials, giving one example of each.",
+          "model_answer": "Transparent: allows light to pass completely so objects are seen clearly (e.g., clear glass). Translucent: allows some light so objects look blurred (e.g., butter paper). Opaque: blocks light completely so nothing is seen through it (e.g., wood).",
+          "explanation": "Core three-way classification.",
+          "id": "g6_ch06_ws_s05_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why do sweet-shop owners prefer transparent glass display cases instead of wooden boxes?",
+          "model_answer": "Because transparent glass lets customers clearly see the sweets and snacks inside while keeping them protected from dust and flies.",
+          "explanation": "Everyday application.",
+          "id": "g6_ch06_ws_s05_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is frosted glass a smart choice for bathroom windows?",
+          "model_answer": "Because frosted glass is translucent—it lets bright natural daylight into the bathroom while preventing anyone from seeing clearly through it, ensuring privacy.",
+          "explanation": "Connects translucency to design.",
+          "id": "g6_ch06_ws_s05_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "If you shine a torchlight through your closed palm in a dark room, you see a faint reddish glow. Is your palm transparent, translucent, or opaque?",
+          "model_answer": "Your palm is slightly translucent (or mostly opaque with very weak translucency to strong light), because a tiny fraction of red light passes through without letting you see any object clearly.",
+          "explanation": "Fun NCERT-style observation.",
+          "id": "g6_ch06_ws_s05_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Classify the following as transparent, translucent, or opaque: Air, brick wall, frosted glass, clean water, steel plate, butter paper.",
+          "model_answer": "Transparent: Air, clean water. Translucent: Frosted glass, butter paper. Opaque: Brick wall, steel plate.",
+          "explanation": "Direct classification practice.",
+          "id": "g6_ch06_ws_s05_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 6,
+      "title": "Solubility of Solids in Water",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "A solid substance that completely disappears (dissolves) when stirred in water is called:",
+          "options": [
+            "Soluble in water",
+            "Lustrous",
+            "Insoluble in water",
+            "Opaque"
+          ],
+          "answer_index": 0,
+          "answer": "Soluble in water",
+          "explanation": "Salt and sugar are soluble in water.",
+          "id": "g6_ch06_ws_s06_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "A solid substance that does NOT dissolve in water even after stirring is called:",
+          "options": [
+            "Insoluble in water",
+            "Soluble in water",
+            "Soft",
+            "Transparent"
+          ],
+          "answer_index": 0,
+          "answer": "Insoluble in water",
+          "explanation": "Sand, chalk powder, and sawdust are insoluble in water.",
+          "id": "g6_ch06_ws_s06_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following solids is SOLUBLE in water?",
+          "options": [
+            "Sawdust",
+            "Common salt and sugar",
+            "Chalk powder",
+            "Sand"
+          ],
+          "answer_index": 1,
+          "answer": "Common salt and sugar",
+          "explanation": "Salt and sugar dissolve completely to form clear solutions.",
+          "id": "g6_ch06_ws_s06_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following solids is INSOLUBLE in water?",
+          "options": [
+            "Sugar",
+            "Sand and chalk powder",
+            "ORS powder",
+            "Glucose"
+          ],
+          "answer_index": 1,
+          "answer": "Sand and chalk powder",
+          "explanation": "Sand and chalk powder do not dissolve in water.",
+          "id": "g6_ch06_ws_s06_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What happens when you stir a teaspoon of sand in a glass of water and let it stand?",
+          "options": [
+            "The water turns into solid rock",
+            "The sand disappears completely",
+            "The sand does not dissolve and settles down at the bottom of the glass",
+            "The sand turns into salt"
+          ],
+          "answer_index": 2,
+          "answer": "The sand does not dissolve and settles down at the bottom of the glass",
+          "explanation": "Sand is insoluble and heavier than water, so it settles at the bottom.",
+          "id": "g6_ch06_ws_s06_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What happens when you stir a teaspoon of sawdust in water?",
+          "options": [
+            "Sawdust dissolves completely",
+            "Sawdust turns into sugar",
+            "Nothing can be seen",
+            "Sawdust does not dissolve and mostly floats on the surface of the water"
+          ],
+          "answer_index": 3,
+          "answer": "Sawdust does not dissolve and mostly floats on the surface of the water",
+          "explanation": "Sawdust is insoluble in water.",
+          "id": "g6_ch06_ws_s06_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why is ORS (Oral Rehydration Solution) easy to prepare at home in an emergency?",
+          "options": [
+            "Because oil mixes with water",
+            "Because sand dissolves in water",
+            "Because water is opaque",
+            "Because salt and sugar are both soluble in water and dissolve quickly to replace lost fluids and minerals"
+          ],
+          "answer_index": 3,
+          "answer": "Because salt and sugar are both soluble in water and dissolve quickly to replace lost fluids and minerals",
+          "explanation": "NCERT Curiosity highlights ORS as a practical example of soluble solids.",
+          "id": "g6_ch06_ws_s06_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which pair of solids are BOTH soluble in water?",
+          "options": [
+            "Glucose and common salt",
+            "Chalk powder and sugar",
+            "Iron filings and salt",
+            "Sand and sawdust"
+          ],
+          "answer_index": 0,
+          "answer": "Glucose and common salt",
+          "explanation": "Both glucose and salt dissolve completely in water.",
+          "id": "g6_ch06_ws_s06_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which pair of solids are BOTH insoluble in water?",
+          "options": [
+            "Salt and ORS powder",
+            "Chalk powder and sawdust",
+            "Glucose and sugar",
+            "Sugar and salt"
+          ],
+          "answer_index": 1,
+          "answer": "Chalk powder and sawdust",
+          "explanation": "Neither chalk powder nor sawdust dissolves in water.",
+          "id": "g6_ch06_ws_s06_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Does water dissolve EVERY solid substance on Earth?",
+          "options": [
+            "No, water dissolves nothing",
+            "Only in winter",
+            "No—water dissolves many substances, but many others like sand, wood, and plastic are insoluble",
+            "Yes, water dissolves everything including rocks and glass"
+          ],
+          "answer_index": 2,
+          "answer": "No—water dissolves many substances, but many others like sand, wood, and plastic are insoluble",
+          "explanation": "Water is a great solvent, but not every solid is soluble in it.",
+          "id": "g6_ch06_ws_s06_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Solids like sugar and salt that disappear completely in water are called ______ in water.",
+          "answer": "soluble",
+          "explanation": "They form a clear solution.",
+          "id": "g6_ch06_ws_s06_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Solids like sand and chalk powder that do not dissolve in water are called ______ in water.",
+          "answer": "insoluble",
+          "explanation": "They remain visible as separate particles.",
+          "id": "g6_ch06_ws_s06_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "When sugar dissolves in water, the resulting clear liquid tastes ______.",
+          "answer": "sweet",
+          "explanation": "Sugar is still present even though it is invisible!",
+          "id": "g6_ch06_ws_s06_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "ORS powder contains salt and ______ which are both soluble in water.",
+          "answer": "sugar",
+          "explanation": "Also acceptable: glucose.",
+          "id": "g6_ch06_ws_s06_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "When stirred in water, ______ settles at the bottom because it is insoluble.",
+          "answer": "sand",
+          "explanation": "Also acceptable: chalk powder.",
+          "id": "g6_ch06_ws_s06_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Sugar and common salt are insoluble in water.",
+          "answer": false,
+          "explanation": "Both sugar and salt are soluble in water.",
+          "id": "g6_ch06_ws_s06_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "When salt dissolves in water, it vanishes forever and is no longer inside the glass.",
+          "answer": false,
+          "explanation": "It breaks into tiny invisible particles distributed throughout the water—you can still taste it!",
+          "id": "g6_ch06_ws_s06_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Chalk powder dissolves completely in water to form a crystal-clear solution.",
+          "answer": false,
+          "explanation": "Chalk powder is insoluble and makes water cloudy before settling.",
+          "id": "g6_ch06_ws_s06_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Sawdust is insoluble in water.",
+          "answer": true,
+          "explanation": "Sawdust does not dissolve in water.",
+          "id": "g6_ch06_ws_s06_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Water plays an important role in our body because it can dissolve many nutrients and substances.",
+          "answer": true,
+          "explanation": "Key NCERT Curiosity takeaway.",
+          "id": "g6_ch06_ws_s06_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Differentiate between soluble and insoluble solids in water with two examples of each.",
+          "model_answer": "Soluble solids dissolve completely in water (e.g., common salt, sugar, glucose). Insoluble solids do not dissolve in water even after stirring (e.g., sand, chalk powder, sawdust).",
+          "explanation": "Clear contrast + examples.",
+          "id": "g6_ch06_ws_s06_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "When you dissolve a spoon of sugar in water, you can no longer see the sugar. How can you prove the sugar is still in the water?",
+          "model_answer": "By tasting a drop of the water—it tastes sweet! (Or by evaporating the water, which leaves the solid sugar behind.)",
+          "explanation": "Proves dissolved matter still exists.",
+          "id": "g6_ch06_ws_s06_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "You are given two white powders: one is common salt and the other is chalk powder. How can you tell which is which WITHOUT tasting them?",
+          "model_answer": "Stir a small pinch of each powder in separate glasses of clean water. The powder that dissolves completely to leave clear water is salt; the one that stays cloudy and settles at the bottom is chalk powder.",
+          "explanation": "Applies solubility to safe lab identification.",
+          "id": "g6_ch06_ws_s06_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is solubility in water important for preparing drinks like lemonade (shikanji) or ORS?",
+          "model_answer": "Because sugar, salt, and lemon juice dissolve evenly in water so every sip delivers uniform taste, energy, and hydration.",
+          "explanation": "Connects solubility to daily life.",
+          "id": "g6_ch06_ws_s06_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Sort the following into soluble and insoluble in water: Glucose, sand, common salt, sawdust, sugar, iron filings.",
+          "model_answer": "Soluble: Glucose, common salt, sugar. Insoluble: Sand, sawdust, iron filings.",
+          "explanation": "Direct sorting practice.",
+          "id": "g6_ch06_ws_s06_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "title": "Solubility of Liquids & Gases in Water",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which of the following liquids mixes COMPLETELY with water?",
+          "options": [
+            "Coconut oil",
+            "Kerosene",
+            "Vinegar and lemon juice",
+            "Mustard oil"
+          ],
+          "answer_index": 2,
+          "answer": "Vinegar and lemon juice",
+          "explanation": "Vinegar and lemon juice are miscible (mix completely) with water.",
+          "id": "g6_ch06_ws_s07_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following liquids does NOT mix with water and forms a separate floating layer?",
+          "options": [
+            "Vinegar",
+            "Milk",
+            "Mustard oil",
+            "Lemon juice"
+          ],
+          "answer_index": 2,
+          "answer": "Mustard oil",
+          "explanation": "Oils do not mix with water and float on top.",
+          "id": "g6_ch06_ws_s07_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "When you stir a spoonful of coconut oil into a glass of water and let it rest for 2 minutes, what do you observe?",
+          "options": [
+            "The water turns solid",
+            "The oil disappears completely",
+            "The oil sinks to the bottom like sand",
+            "The coconut oil separates and floats as a distinct layer on top of the water"
+          ],
+          "answer_index": 3,
+          "answer": "The coconut oil separates and floats as a distinct layer on top of the water",
+          "explanation": "Oil is immiscible with water and less dense, so it floats on top.",
+          "id": "g6_ch06_ws_s07_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Can GASES dissolve in water?",
+          "options": [
+            "Only oil dissolves gases",
+            "Only solids dissolve in water",
+            "No—gases can never dissolve in liquids",
+            "Yes—some gases like oxygen and carbon dioxide dissolve in water"
+          ],
+          "answer_index": 3,
+          "answer": "Yes—some gases like oxygen and carbon dioxide dissolve in water",
+          "explanation": "Dissolved gases in water are vital for nature and everyday drinks.",
+          "id": "g6_ch06_ws_s07_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which gas dissolved in pond, river, and ocean water is ESSENTIAL for fish and aquatic animals to breathe?",
+          "options": [
+            "Helium",
+            "Sand",
+            "Oxygen",
+            "Oil vapour"
+          ],
+          "answer_index": 2,
+          "answer": "Oxygen",
+          "explanation": "Fish use gills to absorb dissolved oxygen from water.",
+          "id": "g6_ch06_ws_s07_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which gas is dissolved under pressure in fizzy carbonated soft drinks (soda water)?",
+          "options": [
+            "Carbon dioxide",
+            "Iron",
+            "Oxygen",
+            "Nitrogen"
+          ],
+          "answer_index": 0,
+          "answer": "Carbon dioxide",
+          "explanation": "Dissolved carbon dioxide creates the fizzy bubbles when you open a soda bottle.",
+          "id": "g6_ch06_ws_s07_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which pair of liquids will BOTH mix completely with water?",
+          "options": [
+            "Kerosene and vinegar",
+            "Mustard oil and coconut oil",
+            "Vinegar and milk",
+            "Petrol and lemon juice"
+          ],
+          "answer_index": 2,
+          "answer": "Vinegar and milk",
+          "explanation": "Both vinegar and milk mix evenly with water.",
+          "id": "g6_ch06_ws_s07_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which pair of liquids will BOTH form separate layers when added to water?",
+          "options": [
+            "Vinegar and water",
+            "Milk and lemon juice",
+            "Lemon juice and vinegar",
+            "Mustard oil and kerosene"
+          ],
+          "answer_index": 3,
+          "answer": "Mustard oil and kerosene",
+          "explanation": "Both mustard oil and kerosene do not mix with water.",
+          "id": "g6_ch06_ws_s07_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why do tiny air bubbles appear on the inside walls of a glass of cold tap water left standing in a warm room?",
+          "options": [
+            "The glass is leaking air",
+            "Water is turning into salt",
+            "Light creates bubbles from nothing",
+            "Dissolved gases (air) come out of solution as the water warms up"
+          ],
+          "answer_index": 3,
+          "answer": "Dissolved gases (air) come out of solution as the water warms up",
+          "explanation": "Warm water holds less dissolved gas than cold water.",
+          "id": "g6_ch06_ws_s07_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "What would happen to fish in a pond if NO oxygen could dissolve in water?",
+          "options": [
+            "Fish and other aquatic organisms would not be able to breathe and would die",
+            "Fish would fly out",
+            "Fish would start breathing sand",
+            "Nothing would happen"
+          ],
+          "answer_index": 0,
+          "answer": "Fish and other aquatic organisms would not be able to breathe and would die",
+          "explanation": "Dissolved oxygen sustains all aquatic animal life.",
+          "id": "g6_ch06_ws_s07_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Liquids like vinegar and lemon juice ______ completely with water.",
+          "answer": "mix",
+          "explanation": "Also acceptable: dissolve.",
+          "id": "g6_ch06_ws_s07_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Liquids like mustard oil and coconut oil do not mix with water and form a separate ______ on top.",
+          "answer": "layer",
+          "explanation": "Oils are immiscible with water.",
+          "id": "g6_ch06_ws_s07_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "______ gas dissolved in water is essential for the survival of fish and aquatic animals.",
+          "answer": "Oxygen",
+          "explanation": "Absorbed by fish through gills.",
+          "id": "g6_ch06_ws_s07_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Fizzy soft drinks contain ______ dioxide gas dissolved in water.",
+          "answer": "carbon",
+          "explanation": "Escapes as bubbles when opened.",
+          "id": "g6_ch06_ws_s07_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Besides solids, both ______ and gases can dissolve in water.",
+          "answer": "liquids",
+          "explanation": "Water dissolves many solids, liquids, and gases.",
+          "id": "g6_ch06_ws_s07_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Mustard oil mixes completely with water when stirred hard.",
+          "answer": false,
+          "explanation": "Oil separates back out into a distinct floating layer.",
+          "id": "g6_ch06_ws_s07_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Vinegar and lemon juice mix completely with water.",
+          "answer": true,
+          "explanation": "Both are miscible with water.",
+          "id": "g6_ch06_ws_s07_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "No gas can ever dissolve in water.",
+          "answer": false,
+          "explanation": "Gases like oxygen and carbon dioxide dissolve in water.",
+          "id": "g6_ch06_ws_s07_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Fish depend on oxygen dissolved in water to survive.",
+          "answer": true,
+          "explanation": "Essential biological fact in NCERT Curiosity Chapter 6.",
+          "id": "g6_ch06_ws_s07_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Coconut oil sinks to the bottom of a glass of water.",
+          "answer": false,
+          "explanation": "Coconut oil floats on top of water.",
+          "id": "g6_ch06_ws_s07_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Give two examples of liquids that mix completely with water and two liquids that do NOT mix with water.",
+          "model_answer": "Mix completely: vinegar, lemon juice (or milk). Do not mix: mustard oil, coconut oil (or kerosene).",
+          "explanation": "Standard NCERT examples.",
+          "id": "g6_ch06_ws_s07_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is the solubility of oxygen gas in water so important for life on Earth?",
+          "model_answer": "Because fish and other aquatic animals and plants rely on oxygen dissolved in water to breathe and survive underwater.",
+          "explanation": "Key ecological link.",
+          "id": "g6_ch06_ws_s07_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe what you observe when you mix a spoonful of mustard oil with water in a glass and leave it undisturbed for 5 minutes.",
+          "model_answer": "At first, stirring breaks the oil into tiny droplets, but after 5 minutes of standing, the oil separates completely and floats as a yellow layer on top of the water.",
+          "explanation": "Accurate lab observation.",
+          "id": "g6_ch06_ws_s07_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you prove that a bottle of soda water contains a dissolved gas?",
+          "model_answer": "When you open the cap, the pressure drops and you immediately hear a fizz and see tiny bubbles of dissolved carbon dioxide gas rising rapidly through the liquid.",
+          "explanation": "Relatable everyday proof.",
+          "id": "g6_ch06_ws_s07_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why do oil spills from ships in the ocean harm marine birds and sea life so severely?",
+          "model_answer": "Because oil does not mix with seawater—it spreads as a thick floating layer on the surface, coating birds' feathers and blocking oxygen exchange with the water below.",
+          "explanation": "Connects immiscibility to environmental science.",
+          "id": "g6_ch06_ws_s07_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "title": "Mass & Volume — Concepts, Units & Conversions",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the measure of the amount of matter contained in an object called?",
+          "options": [
+            "Lustre",
+            "Mass",
+            "Volume",
+            "Transparency"
+          ],
+          "answer_index": 1,
+          "answer": "Mass",
+          "explanation": "Heavier objects have more mass; lighter objects have less mass.",
+          "id": "g6_ch06_ws_s08_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What is the SI unit of mass?",
+          "options": [
+            "Metre (m)",
+            "Gram (g)",
+            "Kilogram (kg)",
+            "Litre (L)"
+          ],
+          "answer_index": 2,
+          "answer": "Kilogram (kg)",
+          "explanation": "The kilogram (kg) is the standard SI base unit of mass.",
+          "id": "g6_ch06_ws_s08_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "How many grams are there in 1 kilogram?",
+          "options": [
+            "500 g",
+            "1000 g",
+            "100 g",
+            "10 g"
+          ],
+          "answer_index": 1,
+          "answer": "1000 g",
+          "explanation": "1 kg = 1000 g.",
+          "id": "g6_ch06_ws_s08_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "What is the amount of space occupied by an object called?",
+          "options": [
+            "Length",
+            "Mass",
+            "Volume",
+            "Hardness"
+          ],
+          "answer_index": 2,
+          "answer": "Volume",
+          "explanation": "Volume measures three-dimensional space occupied by matter.",
+          "id": "g6_ch06_ws_s08_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What is the SI unit of volume?",
+          "options": [
+            "Cubic metre (m³)",
+            "Litre (L)",
+            "Kilogram (kg)",
+            "Square metre (m²)"
+          ],
+          "answer_index": 0,
+          "answer": "Cubic metre (m³)",
+          "explanation": "The SI unit of volume is the cubic metre (m³), while litres (L) and mL are common for liquids.",
+          "id": "g6_ch06_ws_s08_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "How many millilitres (mL) are there in 1 litre (L)?",
+          "options": [
+            "10 mL",
+            "1000 mL",
+            "500 mL",
+            "100 mL"
+          ],
+          "answer_index": 1,
+          "answer": "1000 mL",
+          "explanation": "1 L = 1000 mL.",
+          "id": "g6_ch06_ws_s08_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "A water bottle label says '500 mL'. How many litres of water does it hold?",
+          "options": [
+            "0.05 L",
+            "50 L",
+            "0.5 L (half a litre)",
+            "5 L"
+          ],
+          "answer_index": 2,
+          "answer": "0.5 L (half a litre)",
+          "explanation": "500 mL ÷ 1000 = 0.5 L.",
+          "id": "g6_ch06_ws_s08_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Convert 2.5 kg into grams:",
+          "options": [
+            "25 g",
+            "250 g",
+            "2500 g",
+            "25,000 g"
+          ],
+          "answer_index": 2,
+          "answer": "2500 g",
+          "explanation": "2.5 × 1000 = 2500 g.",
+          "id": "g6_ch06_ws_s08_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Two identical paper cups are filled—Cup A half-full with water, Cup B completely full with water. Which cup has MORE mass and MORE volume of water?",
+          "options": [
+            "Cup B has both more mass and more volume of water",
+            "Cup A has more mass",
+            "Both have identical mass",
+            "Neither has volume"
+          ],
+          "answer_index": 0,
+          "answer": "Cup B has both more mass and more volume of water",
+          "explanation": "More water means both more matter (mass) and more space occupied (volume).",
+          "id": "g6_ch06_ws_s08_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is the CORRECT way to write the symbols for kilogram, gram, litre, and millilitre?",
+          "options": [
+            "kg, g, L, mL",
+            "Kg, gm, lt, ml",
+            "kgs, gs, Ls, mLs",
+            "KG, G, l., ml."
+          ],
+          "answer_index": 0,
+          "answer": "kg, g, L, mL",
+          "explanation": "NCERT Curiosity notes: kg, g, L (capital L avoids confusion with '1'), and mL—no plural 's' or full stop.",
+          "id": "g6_ch06_ws_s08_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The amount of matter in an object is called its ______.",
+          "answer": "mass",
+          "explanation": "Measured in kg or g.",
+          "id": "g6_ch06_ws_s08_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The SI unit of mass is the ______ (kg).",
+          "answer": "kilogram",
+          "explanation": "1 kg = 1000 g.",
+          "id": "g6_ch06_ws_s08_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The amount of space occupied by an object is called its ______.",
+          "answer": "volume",
+          "explanation": "Measured in m³, L, or mL.",
+          "id": "g6_ch06_ws_s08_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "1 litre (L) = ______ millilitres (mL).",
+          "answer": "1000",
+          "explanation": "Standard liquid volume conversion.",
+          "id": "g6_ch06_ws_s08_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The SI unit of volume is the ______ metre (m³).",
+          "answer": "cubic",
+          "explanation": "1 m × 1 m × 1 m = 1 m³.",
+          "id": "g6_ch06_ws_s08_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "1 kg is equal to 100 g.",
+          "answer": false,
+          "explanation": "1 kg = 1000 g.",
+          "id": "g6_ch06_ws_s08_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Volume is the amount of space occupied by an object.",
+          "answer": true,
+          "explanation": "Core definition of volume.",
+          "id": "g6_ch06_ws_s08_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A 1 L bottle holds 1000 mL of water.",
+          "answer": true,
+          "explanation": "1 L = 1000 mL.",
+          "id": "g6_ch06_ws_s08_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "In SI notation, 5 kilograms should be written as '5 kgs.'",
+          "answer": false,
+          "explanation": "It should be written as '5 kg'—lowercase, space, no 's', no full stop.",
+          "id": "g6_ch06_ws_s08_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Two objects of the exact same size (volume) can have different masses—for example, a cup of sand is heavier than a cup of cotton.",
+          "answer": true,
+          "explanation": "Different materials pack different amounts of matter into the same volume.",
+          "id": "g6_ch06_ws_s08_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define 'mass' and 'volume' and state the SI unit of each.",
+          "model_answer": "Mass is the amount of matter in an object; its SI unit is the kilogram (kg). Volume is the amount of space occupied by an object; its SI unit is the cubic metre (m³).",
+          "explanation": "Core NCERT Curiosity definitions.",
+          "id": "g6_ch06_ws_s08_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Convert (a) 3.4 kg into grams, and (b) 750 mL into litres.",
+          "model_answer": "(a) 3.4 × 1000 = 3400 g. (b) 750 ÷ 1000 = 0.75 L.",
+          "explanation": "Standard unit conversions.",
+          "id": "g6_ch06_ws_s08_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "A student has two identical 200 mL cups: one is filled with dry pebbles and the other is filled with cotton balls. Do they have the same volume? Do they have the same mass?",
+          "model_answer": "Both occupy the same volume (200 mL), because they fill identical cups. However, the cup of pebbles has a much greater mass (it feels much heavier) than the cup of cotton.",
+          "explanation": "Distinguishes mass from volume clearly.",
+          "id": "g6_ch06_ws_s08_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is the symbol for litre written as capital 'L' (and millilitre as 'mL') rather than lowercase 'l'?",
+          "model_answer": "Because lowercase 'l' looks almost identical to the number '1' or capital 'I' in print, so capital 'L' prevents misreading.",
+          "explanation": "Practical SI writing rule.",
+          "id": "g6_ch06_ws_s08_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "If you pour 1 L of water from a tall narrow bottle into a wide shallow bowl, does the VOLUME of the water change? Explain.",
+          "model_answer": "No, the volume of the water remains exactly 1 L—only its shape changes to match the container, while the amount of space it occupies stays the same.",
+          "explanation": "Fundamental conservation of liquid volume.",
+          "id": "g6_ch06_ws_s08_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "title": "Understanding Matter vs. Non-Matter",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Anything that has mass and occupies space (has volume) is called:",
+          "options": [
+            "Thought",
+            "Matter",
+            "Light",
+            "Shadow"
+          ],
+          "answer_index": 1,
+          "answer": "Matter",
+          "explanation": "Mass and volume are the two defining properties of matter.",
+          "id": "g6_ch06_ws_s09_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an example of MATTER?",
+          "options": [
+            "Sunlight",
+            "A shadow on a wall",
+            "Happiness",
+            "Air inside a balloon"
+          ],
+          "answer_index": 3,
+          "answer": "Air inside a balloon",
+          "explanation": "Air has mass and occupies space inside the balloon, so air IS matter!",
+          "id": "g6_ch06_ws_s09_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is NOT matter?",
+          "options": [
+            "Light, sound, and thoughts",
+            "Air",
+            "Water",
+            "Iron"
+          ],
+          "answer_index": 0,
+          "answer": "Light, sound, and thoughts",
+          "explanation": "Light, sound, heat, shadows, and thoughts have no mass and occupy no space.",
+          "id": "g6_ch06_ws_s09_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How can you prove with a simple balloon experiment that invisible AIR has volume (occupies space)?",
+          "options": [
+            "Pop the balloon",
+            "Paint the balloon",
+            "Blow air into a flat balloon—it inflates and expands, showing air takes up space inside",
+            "Drop it in sand"
+          ],
+          "answer_index": 2,
+          "answer": "Blow air into a flat balloon—it inflates and expands, showing air takes up space inside",
+          "explanation": "An inflating balloon directly demonstrates that air occupies space.",
+          "id": "g6_ch06_ws_s09_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "How can you prove using two balloons and a balanced stick that invisible AIR has mass?",
+          "options": [
+            "Freeze the balloon",
+            "Balance two inflated balloons on opposite ends of a stick, then prick one—the stick tilts down on the side of the still-inflated balloon!",
+            "Hold one balloon in the dark",
+            "Draw a face on the balloon"
+          ],
+          "answer_index": 1,
+          "answer": "Balance two inflated balloons on opposite ends of a stick, then prick one—the stick tilts down on the side of the still-inflated balloon!",
+          "explanation": "The inflated balloon is slightly heavier than the deflated one, proving air has mass!",
+          "id": "g6_ch06_ws_s09_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which group contains ONLY examples of matter?",
+          "options": [
+            "Happiness, oxygen, sand, glass",
+            "Light, air, water, iron",
+            "Shadow, wood, plastic, milk",
+            "Water, air, wood, salt"
+          ],
+          "answer_index": 3,
+          "answer": "Water, air, wood, salt",
+          "explanation": "Water (liquid), air (gas), wood and salt (solids) all have mass and volume.",
+          "id": "g6_ch06_ws_s09_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which group contains ONLY things that are NOT matter?",
+          "options": [
+            "Water, shadow, anger, light",
+            "Air, sunlight, sound, heat",
+            "Sunlight, shadow, sound, love",
+            "Steam, light, shadow, thought"
+          ],
+          "answer_index": 2,
+          "answer": "Sunlight, shadow, sound, love",
+          "explanation": "None of sunlight, shadow, sound, or love has mass or occupies space.",
+          "id": "g6_ch06_ws_s09_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why is STEAM (water vapour) classified as matter even though we often cannot see it clearly?",
+          "options": [
+            "Because it is water in gaseous form—it still has mass and occupies space",
+            "Because it is a shadow",
+            "Because it is bright like light",
+            "Actually, steam is not matter"
+          ],
+          "answer_index": 0,
+          "answer": "Because it is water in gaseous form—it still has mass and occupies space",
+          "explanation": "All three states—solid, liquid, and gas—are forms of matter.",
+          "id": "g6_ch06_ws_s09_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "If you push an empty dry glass straight upside down into a bucket of water, water does not enter the glass. What does this prove about air?",
+          "options": [
+            "Water dislikes glass",
+            "Air is matter that occupies the space inside the glass and pushes water out",
+            "Air has no volume",
+            "Glass is waterproof to air"
+          ],
+          "answer_index": 1,
+          "answer": "Air is matter that occupies the space inside the glass and pushes water out",
+          "explanation": "Classic proof that invisible air occupies space.",
+          "id": "g6_ch06_ws_s09_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following statements is TRUE about all materials around us?",
+          "options": [
+            "Shadows are solid matter",
+            "Gases are not matter",
+            "All materials—solids, liquids, and gases—are forms of matter",
+            "Only heavy solids are matter"
+          ],
+          "answer_index": 2,
+          "answer": "All materials—solids, liquids, and gases—are forms of matter",
+          "explanation": "Everything made of material substances is matter.",
+          "id": "g6_ch06_ws_s09_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Anything that has ______ and occupies space is called matter.",
+          "answer": "mass",
+          "explanation": "Also acceptable: volume (if phrasing reversed).",
+          "id": "g6_ch06_ws_s09_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Air is ______ because it has mass and occupies space inside an inflated balloon.",
+          "answer": "matter",
+          "explanation": "Gases are matter just like solids and liquids.",
+          "id": "g6_ch06_ws_s09_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Sunlight, sound, and shadows are ______ matter because they have no mass and occupy no space.",
+          "answer": "not",
+          "explanation": "Distinguishes energy/ideas from matter.",
+          "id": "g6_ch06_ws_s09_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "All materials around us—whether solid, liquid, or ______—are forms of matter.",
+          "answer": "gas",
+          "explanation": "The three common states of matter.",
+          "id": "g6_ch06_ws_s09_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A deflated balloon weighs slightly ______ than an identical inflated balloon because air has mass.",
+          "answer": "less",
+          "explanation": "Proves air has mass.",
+          "id": "g6_ch06_ws_s09_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Air is NOT matter because we cannot see it.",
+          "answer": false,
+          "explanation": "Air has both mass and volume, so it IS matter.",
+          "id": "g6_ch06_ws_s09_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Sunlight and shadows are examples of matter.",
+          "answer": false,
+          "explanation": "Neither has mass nor occupies space.",
+          "id": "g6_ch06_ws_s09_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Water, milk, oil, and oxygen gas are all examples of matter.",
+          "answer": true,
+          "explanation": "All liquids and gases are matter.",
+          "id": "g6_ch06_ws_s09_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Thoughts and feelings like kindness or anger are forms of matter.",
+          "answer": false,
+          "explanation": "Abstract emotions and thoughts have no mass or volume.",
+          "id": "g6_ch06_ws_s09_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Every object made of wood, plastic, glass, or metal is matter.",
+          "answer": true,
+          "explanation": "All material objects have mass and occupy space.",
+          "id": "g6_ch06_ws_s09_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define 'matter' and give one example each of solid, liquid, and gaseous matter.",
+          "model_answer": "Matter is anything that has mass and occupies space (has volume). Solid: iron/wood; Liquid: water/milk; Gas: air/oxygen.",
+          "explanation": "Clear definition + all three states.",
+          "id": "g6_ch06_ws_s09_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are sunlight, sound, and thoughts NOT considered matter?",
+          "model_answer": "Because they do not have mass and do not occupy three-dimensional space (volume).",
+          "explanation": "Direct test of matter criteria.",
+          "id": "g6_ch06_ws_s09_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe a simple experiment to show that air occupies space.",
+          "model_answer": "Invert a dry, empty glass tumbler vertically into a bucket of water. Water does not fill the glass because invisible air occupies the space inside. When you tilt the glass, air escapes as bubbles and water rushes in.",
+          "explanation": "Classic NCERT proof.",
+          "id": "g6_ch06_ws_s09_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you demonstrate that air has mass using two identical balloons and a metre stick?",
+          "model_answer": "Inflate two identical balloons equally and tie one to each end of a balanced stick suspended at its center. Carefully prick one balloon to release its air—the stick tilts down toward the intact inflated balloon, proving the trapped air has mass.",
+          "explanation": "Classic balance demonstration.",
+          "id": "g6_ch06_ws_s09_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Classify the following into Matter and Non-Matter: Chair, air, shadow, milk, happiness, steam, sunlight, salt.",
+          "model_answer": "Matter: Chair, air, milk, steam, salt. Non-Matter: Shadow, happiness, sunlight.",
+          "explanation": "Comprehensive sorting check.",
+          "id": "g6_ch06_ws_s09_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "title": "Comprehensive Chapter Review & Mixed Application",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which combination of properties BEST describes a clean glass windowpane?",
+          "options": [
+            "Hard, transparent, insoluble in water, non-lustrous/smooth",
+            "Soft, opaque, soluble in water",
+            "Hard, opaque, magnetic",
+            "Soft, translucent, soluble in water"
+          ],
+          "answer_index": 0,
+          "answer": "Hard, transparent, insoluble in water, non-lustrous/smooth",
+          "explanation": "Glass is hard, transparent, and insoluble in water.",
+          "id": "g6_ch06_ws_s10_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which combination of properties BEST describes a fresh copper wire?",
+          "options": [
+            "Non-lustrous, translucent, soluble in water",
+            "Soft, opaque, dissolves in water",
+            "Hard, lustrous, opaque, insoluble in water",
+            "Soft, transparent, soluble in water"
+          ],
+          "answer_index": 2,
+          "answer": "Hard, lustrous, opaque, insoluble in water",
+          "explanation": "Copper is a hard, lustrous, opaque, water-insoluble metal.",
+          "id": "g6_ch06_ws_s10_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "A student tests an unknown white powder X: it is non-lustrous, soft to crush, opaque in bulk, and dissolves completely in water to give a clear salty liquid. What is Powder X?",
+          "options": [
+            "Sawdust",
+            "Sand",
+            "Common salt",
+            "Chalk powder"
+          ],
+          "answer_index": 2,
+          "answer": "Common salt",
+          "explanation": "Only common salt dissolves completely to give a clear salty solution.",
+          "id": "g6_ch06_ws_s10_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "A shopkeeper wants a container to store cooking oil so they can see how much oil is left without opening it, and the container must not break if dropped. Which material is BEST?",
+          "options": [
+            "Chalk",
+            "Cardboard",
+            "Transparent hard plastic",
+            "Cotton cloth"
+          ],
+          "answer_index": 2,
+          "answer": "Transparent hard plastic",
+          "explanation": "Transparent plastic is waterproof, shatter-resistant, and lets you see the oil level.",
+          "id": "g6_ch06_ws_s10_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an INCORRECT match?",
+          "options": [
+            "Butter paper — Transparent",
+            "Wood — Opaque",
+            "Clean water — Transparent",
+            "Sugar — Soluble in water"
+          ],
+          "answer_index": 0,
+          "answer": "Butter paper — Transparent",
+          "explanation": "Butter paper is translucent, not transparent.",
+          "id": "g6_ch06_ws_s10_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "A student pours 250 mL of water, 50 mL of mustard oil, and 1 spoon of sugar into a clear jar, stirs well, and lets it stand for 5 minutes. What will they see?",
+          "options": [
+            "Sugar floats on top of the oil",
+            "Oil sinks to the bottom",
+            "Sugar disappears into the clear water at the bottom, while mustard oil floats as a separate yellow layer on top",
+            "Everything mixes into one uniform yellow liquid"
+          ],
+          "answer_index": 2,
+          "answer": "Sugar disappears into the clear water at the bottom, while mustard oil floats as a separate yellow layer on top",
+          "explanation": "Combines solid solubility (sugar) with liquid immiscibility (oil)!",
+          "id": "g6_ch06_ws_s10_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Four identical 500 mL jars are completely filled with: Jar 1 = water, Jar 2 = sand, Jar 3 = cotton, Jar 4 = air. Which statement is TRUE?",
+          "options": [
+            "All four have the exact same mass",
+            "Only Jar 2 has volume",
+            "Jar 4 contains no matter at all",
+            "All four jars contain the exact same VOLUME (500 mL) of matter, but different MASSES"
+          ],
+          "answer_index": 3,
+          "answer": "All four jars contain the exact same VOLUME (500 mL) of matter, but different MASSES",
+          "explanation": "Identical jar volume = 500 mL for all four, while mass varies drastically (sand > water > cotton > air).",
+          "id": "g6_ch06_ws_s10_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a CORRECT conversion?",
+          "options": [
+            "2.25 kg = 2250 g and 1.5 L = 1500 mL",
+            "2.25 kg = 225 g and 1.5 L = 150 mL",
+            "2.25 kg = 22,500 g and 1.5 L = 15 mL",
+            "2.25 kg = 2.25 g and 1.5 L = 1500 mL"
+          ],
+          "answer_index": 0,
+          "answer": "2.25 kg = 2250 g and 1.5 L = 1500 mL",
+          "explanation": "1 kg = 1000 g and 1 L = 1000 mL.",
+          "id": "g6_ch06_ws_s10_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why does rubbing an old dull iron rod with sandpaper restore its shine, whereas rubbing a dull wooden stick with sandpaper does NOT give it metallic lustre?",
+          "options": [
+            "Because wood turns into glass",
+            "Because sandpaper only works on iron",
+            "Because iron is a lustrous metal whose shine was only hidden by surface rust/tarnish, whereas wood is inherently non-lustrous",
+            "Because iron is soft"
+          ],
+          "answer_index": 2,
+          "answer": "Because iron is a lustrous metal whose shine was only hidden by surface rust/tarnish, whereas wood is inherently non-lustrous",
+          "explanation": "Distinguishes intrinsic metallic lustre from non-lustrous wood.",
+          "id": "g6_ch06_ws_s10_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why is water's ability to dissolve both solids (like nutrients) and gases (like oxygen) essential for life?",
+          "options": [
+            "Because water is opaque",
+            "Dissolved nutrients nourish our cells and blood, while dissolved oxygen lets fish and aquatic life breathe underwater",
+            "Because oil mixes with water",
+            "Because water dissolves rocks instantly"
+          ],
+          "answer_index": 1,
+          "answer": "Dissolved nutrients nourish our cells and blood, while dissolved oxygen lets fish and aquatic life breathe underwater",
+          "explanation": "Synthesizes solubility's biological importance.",
+          "id": "g6_ch06_ws_s10_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Clear glass is ______, butter paper is ______, and wood is opaque.",
+          "answer": "transparent, translucent",
+          "explanation": "Recalls all three optical categories.",
+          "id": "g6_ch06_ws_s10_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "1.6 kg = ______ g, and 2.4 L = ______ mL.",
+          "answer": "1600, 2400",
+          "explanation": "Multiply by 1000 for both.",
+          "id": "g6_ch06_ws_s10_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Metals like iron and copper are ______, whereas wood and chalk are non-lustrous.",
+          "answer": "lustrous",
+          "explanation": "Appearance classification.",
+          "id": "g6_ch06_ws_s10_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Salt and sugar are ______ in water, whereas sand and sawdust are insoluble.",
+          "answer": "soluble",
+          "explanation": "Solubility classification.",
+          "id": "g6_ch06_ws_s10_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Anything that has mass and occupies ______ is called matter.",
+          "answer": "space",
+          "explanation": "Also acceptable: volume.",
+          "id": "g6_ch06_ws_s10_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "All shiny objects are metals.",
+          "answer": false,
+          "explanation": "Polished plastic, glass, and glossy paper also shine.",
+          "id": "g6_ch06_ws_s10_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Hardness is a relative property.",
+          "answer": true,
+          "explanation": "Rubber is harder than sponge yet softer than iron.",
+          "id": "g6_ch06_ws_s10_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Oxygen gas can dissolve in water, allowing fish to breathe.",
+          "answer": true,
+          "explanation": "Essential for aquatic life.",
+          "id": "g6_ch06_ws_s10_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Air is not matter because it is transparent and invisible.",
+          "answer": false,
+          "explanation": "Air has mass and volume, so it IS matter.",
+          "id": "g6_ch06_ws_s10_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "500 mL is equal to 0.5 L.",
+          "answer": true,
+          "explanation": "500 ÷ 1000 = 0.5 L.",
+          "id": "g6_ch06_ws_s10_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "You are given four materials: glass, wood, butter paper, and iron. State one property that makes each material uniquely useful for a specific everyday object.",
+          "model_answer": "Glass: transparent (windowpanes/spectacles). Wood: hard, opaque, poor heat conductor (furniture/pot handles). Butter paper: translucent (tracing/diffusing light). Iron: very hard and lustrous (tools/bridges/nails).",
+          "explanation": "Links properties directly to applications.",
+          "id": "g6_ch06_ws_s10_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "A student mixes salt, sand, and mustard oil in a beaker of water, stirs well, and lets it settle. Describe the three layers/parts they will observe.",
+          "model_answer": "Top layer: floating yellow mustard oil (insoluble/immiscible liquid). Middle layer: clear salty water (salt is soluble in water). Bottom layer: settled sand (insoluble, heavier solid).",
+          "explanation": "Integrates solid and liquid solubility.",
+          "id": "g6_ch06_ws_s10_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it scientifically wrong to say 'An empty glass tumbler has nothing inside it'?",
+          "model_answer": "Because the 'empty' tumbler is actually filled with invisible air, and air is matter that has mass and occupies space.",
+          "explanation": "Reinforces air as matter.",
+          "id": "g6_ch06_ws_s10_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Compare a 1 L bottle of water and a 1 L bottle of cooking oil in terms of (a) volume, (b) solubility with each other, and (c) whether both are matter.",
+          "model_answer": "(a) Both have the exact same volume (1 L = 1000 mL). (b) They do not mix with each other (oil floats on water). (c) Both are matter because both have mass and occupy space.",
+          "explanation": "Integrates volume, solubility, and matter.",
+          "id": "g6_ch06_ws_s10_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "List four physical properties scientists use to classify materials around us, with one example for each.",
+          "model_answer": "1. Appearance/Lustre (copper vs. wood). 2. Hardness (iron vs. sponge). 3. Transparency (glass vs. cardboard). 4. Solubility in water (salt vs. sand).",
+          "explanation": "Complete chapter synthesis.",
+          "id": "g6_ch06_ws_s10_q25",
+          "question_number": 25
+        }
+      ]
+    }
+  ]
+}
