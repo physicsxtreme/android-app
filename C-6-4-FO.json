@@ -1,0 +1,957 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 4,
+    "chapter_title": "Exploring Magnets",
+    "section": "foundation_olympiad",
+    "file_code": "C-6-4-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c4_01",
+      "title": "Domain Theory of Magnetism & Demagnetization Physics",
+      "summary": "Inside magnetic metals like iron, nickel, and cobalt, billions of atoms form microscopic magnetized clusters called magnetic domains.",
+      "detailed_notes": [
+        {
+          "term": "Unmagnetized Iron vs. Magnetized Bar",
+          "explanation": "In unmagnetized iron, magnetic domains point in completely random directions, so their magnetic effects cancel out. When stroked in one direction or placed in a strong magnetic field, domains align in the same direction, producing a strong North pole at one end and a South pole at the other."
+        },
+        {
+          "term": "Soft Iron vs. Hard Steel",
+          "explanation": "Soft iron's domains align very easily in an external field and scramble back easily when the field is removed (ideal for temporary magnets, electromagnets, and magnetic keepers). Hard steel's domains resist alignment at first, but once aligned, they stay locked in place (ideal for permanent magnets and compass needles)."
+        },
+        {
+          "term": "Curie Temperature & Thermal Demagnetization",
+          "explanation": "Heating a magnet gives atoms violent thermal vibrations. Above a critical temperature called the Curie temperature (≈ 770 °C for iron), thermal energy completely scrambles all domain alignment, destroying magnetism."
+        },
+        {
+          "term": "Mechanical Shock (Hammering / Dropping)",
+          "explanation": "Repeated hard impacts jar the crystal lattice and knock aligned domains back into random orientations, weakening the magnet."
+        }
+      ],
+      "olympiad_key_point": "Domain theory explains EVERY chapter rule in one picture: why breaking a magnet creates new poles, why one-way stroking magnetizes iron, and why heating or hammering destroys magnetism."
+    },
+    {
+      "id": "fo_c4_02",
+      "title": "Magnetic Field Lines & Their Universal Properties",
+      "summary": "A magnetic field is the invisible region around a magnet where its magnetic force can be detected. Physicists map it using imaginary curves called magnetic field lines.",
+      "detailed_notes": [
+        {
+          "term": "Closed Continuous Loops",
+          "explanation": "Outside a magnet, magnetic field lines emerge from the North pole and curve around to enter the South pole (N → S). Inside the magnet, they continue from South back to North (S → N), forming unbroken closed loops."
+        },
+        {
+          "term": "Field Density = Field Strength",
+          "explanation": "Where field lines are crowded tightly together (near the N and S poles), the magnetic field is strongest. Where lines spread far apart (far from the magnet or near the side midpoint), the field is weak."
+        },
+        {
+          "term": "Two Field Lines NEVER Intersect",
+          "explanation": "A compass needle's North tip always aligns tangent to the field line at that point. If two field lines crossed, a compass placed at the intersection would have to point in two different directions at once—which is impossible."
+        },
+        {
+          "term": "Neutral Point",
+          "explanation": "A point where the magnetic field of a bar magnet is equal and exactly opposite to Earth's horizontal magnetic field, cancelling out to zero net horizontal field."
+        }
+      ],
+      "olympiad_key_point": "Classic NSO Question: Outside a bar magnet, field lines run N → S; INSIDE the magnet, they run S → N. A compass placed directly above a bar magnet's center points toward the magnet's South pole!"
+    },
+    {
+      "id": "fo_c4_03",
+      "title": "Earth as a Giant Magnet: Geographic vs. Magnetic Poles",
+      "summary": "Earth behaves as if an enormous bar magnet were buried tilted inside its core, generating a protective magnetic field stretching far into space.",
+      "detailed_notes": [
+        {
+          "term": "Reversed Polarity Naming",
+          "explanation": "Since unlike poles attract, the North-seeking pole of a compass needle points toward Earth's Geographic North ONLY because Earth's magnetic SOUTH pole lies near Geographic North (and Earth's magnetic NORTH pole lies near Geographic South)."
+        },
+        {
+          "term": "Magnetic Declination",
+          "explanation": "Earth's magnetic axis is tilted slightly (≈ 11°) relative to its geographic rotation axis. The small angle between true Geographic North and Magnetic North at a location is called magnetic declination."
+        },
+        {
+          "term": "Magnetic Dip (Inclination)",
+          "explanation": "Near Earth's equator, magnetic field lines run nearly horizontal. As you travel toward the magnetic poles, field lines dip steeply downward into Earth—pointing nearly vertically (90°) right at the magnetic poles, where horizontal compasses stop working."
+        }
+      ],
+      "olympiad_key_point": "Remember: Geographic North ≈ Magnetic South; Geographic South ≈ Magnetic North. That is why a compass's N-pole is attracted toward Geographic North."
+    },
+    {
+      "id": "fo_c4_04",
+      "title": "Cutting Magnets: Crosswise vs. Lengthwise & Pole Formulas",
+      "summary": "Olympiad puzzles frequently test what happens to pole count, polarity, and attraction/repulsion when magnets are cut in different ways.",
+      "detailed_notes": [
+        {
+          "term": "Crosswise Cuts (Perpendicular to N–S Axis)",
+          "explanation": "Making k crosswise cuts splits a bar magnet into n = k + 1 pieces. Total poles = 2n, and newly created poles = 2k = 2(n − 1). Across every crosswise cut, opposite poles (S facing N) appear, so the pieces attract each other in their original positions."
+        },
+        {
+          "term": "Lengthwise Cuts (Parallel to N–S Axis)",
+          "explanation": "Splitting a bar magnet lengthwise into two thinner bars keeps N at one end and S at the other on BOTH strips. Placed side-by-side in their original positions, N sits next to N and S sits next to S—so the two strips REPEL each other!"
+        },
+        {
+          "term": "Combining Magnets End-to-End vs. Side-by-Side",
+          "explanation": "End-to-end [N—S][N—S]: inner S and N cancel externally, forming one longer magnet with 2 main outer poles. Side-by-side (N next to N, S next to S): pole strengths add up. Side-by-side (N next to S): external fields largely cancel out."
+        }
+      ],
+      "olympiad_key_point": "Crosswise cut → broken faces ATTRACT (S faces N). Lengthwise cut → side-by-side strips REPEL (N faces N, S faces S)!"
+    },
+    {
+      "id": "fo_c4_05",
+      "title": "Magnetic Induction, Magnetization Polarity & Shielding",
+      "summary": "Magnets influence nearby magnetic materials without contact through induction, and the same physics explains both single-touch magnetization and magnetic shielding.",
+      "detailed_notes": [
+        {
+          "term": "Magnetic Induction",
+          "explanation": "Bringing a magnet's N-pole near an unmagnetized iron nail induces an OPPOSITE pole (S) on the nearer end of the nail and a LIKE pole (N) on the farther end. Because the nearer opposite pole is closer, attraction always wins over repulsion."
+        },
+        {
+          "term": "Single-Touch Polarity Rule",
+          "explanation": "When stroking an iron bar from End A to End B with a magnet's pole P (N or S), the starting end (A) acquires the SAME polarity as P, and the lifting-off end (B) acquires the OPPOSITE polarity."
+        },
+        {
+          "term": "Magnetic Shielding vs. Non-Magnetic Barriers",
+          "explanation": "Static magnetic fields pass unimpeded through vacuum, air, water, wood, glass, plastic, copper, and aluminum. However, a hollow enclosure of SOFT IRON channels magnetic field lines through its walls, protecting sensitive instruments inside from external magnetic fields."
+        }
+      ],
+      "olympiad_key_point": "Induction ALWAYS precedes attraction when a magnet pulls an unmagnetized iron object. Soft iron shields magnetic fields; non-magnetic metals like copper and aluminum do NOT."
+    },
+    {
+      "id": "fo_c4_06",
+      "title": "Classification of Substances & Quantitative Force Balance",
+      "summary": "Beyond simple magnetic vs. non-magnetic grouping, physics classifies materials by magnetic response and analyzes magnets using Newton's force balance.",
+      "detailed_notes": [
+        {
+          "term": "Ferromagnetic Materials",
+          "explanation": "Strongly attracted by magnets (iron, nickel, cobalt, and alloys like steel and Alnico). These are the 'magnetic materials' studied in Grade 6."
+        },
+        {
+          "term": "Non-Magnetic (Paramagnetic & Diamagnetic) Materials",
+          "explanation": "Everyday 'non-magnetic' substances like aluminum, copper, wood, glass, plastic, and water show negligible attraction or extremely tiny repulsion to ordinary bar magnets."
+        },
+        {
+          "term": "Force Balance with Magnets (Spring Scale & Levitation)",
+          "explanation": "When a magnet hovers via repulsion, upward magnetic force equals total downward weight (F_mag = Weight). On a spring scale holding a magnet of weight W, downward magnetic attraction increases the reading (W + F_mag), while upward magnetic repulsion decreases the reading (W − F_mag)."
+        }
+      ],
+      "olympiad_key_point": "In vertical levitation stacks of identical ring magnets, the bottom air gap supports the weight of ALL magnets above it, so the bottom gap is always the smallest and the top gap is the largest."
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g6_ch04_fo_hots_01",
+      "question_number": 1,
+      "topic": "Spring Scale Force Balance with Magnets",
+      "difficulty": "High",
+      "question": "A bar magnet weighing 2.5 N is suspended vertically from a sensitive spring scale with its North pole pointing downward. (a) A second bar magnet is held directly below it (without touching) with its North pole facing up, and the scale reading drops to 1.8 N. Calculate the magnitude and direction of the magnetic force acting on the hanging magnet. (b) If the lower magnet is flipped so its South pole faces up at the exact same distance, predict the new spring scale reading.",
+      "hint": "Use Reading = Weight − Upward Repulsion, and Reading = Weight + Downward Attraction.",
+      "model_answer": "(a) The scale reading dropped from 2.5 N to 1.8 N, so the upward magnetic repulsion force is F_mag = 2.5 N − 1.8 N = 0.7 N (acting upward, opposing gravity). (b) Flipping the lower magnet at the exact same distance reverses the 0.7 N force from upward repulsion to downward attraction. Therefore, the new spring scale reading = 2.5 N + 0.7 N = 3.2 N."
+    },
+    {
+      "id": "g6_ch04_fo_hots_02",
+      "question_number": 2,
+      "topic": "Crosswise vs. Lengthwise Cutting of Magnets",
+      "difficulty": "High",
+      "question": "Two identical bar magnets A and B are cut differently: Magnet A is cut CROSSWISE (perpendicular to its N–S axis) into 4 equal pieces. Magnet B is cut LENGTHWISE (parallel to its N–S axis) into 2 equal thin strips. (a) How many total poles and how many NEWLY created poles exist across the 4 pieces of Magnet A? (b) If the two pieces of Magnet B are held side-by-side in their original positions, will they attract or repel? Explain.",
+      "hint": "For crosswise cuts, count cuts = pieces − 1. For lengthwise cuts, check which poles sit side-by-side.",
+      "model_answer": "(a) Magnet A has 4 pieces, so Total poles = 4 × 2 = 8 poles. Making 4 pieces required 3 crosswise cuts, and each cut exposes 2 new opposite poles, so Newly created poles = 3 × 2 = 6 new poles. (b) The two thin strips of Magnet B will REPEL each other! Cutting lengthwise leaves North poles at the same end of both strips and South poles at the opposite end of both strips, placing N beside N and S beside S."
+    },
+    {
+      "id": "g6_ch04_fo_hots_03",
+      "question_number": 3,
+      "topic": "Identifying a Magnet Without Any Other Magnet (T-Test)",
+      "difficulty": "High",
+      "question": "You are locked in a room with ONLY two identical-looking shiny iron bars, X and Y. One is a permanent bar magnet and the other is plain unmagnetized iron. You have NO thread, NO compass, NO water, and NO iron filings. Describe how you can identify which bar is the magnet in a single test, and explain the physics behind it.",
+      "hint": "Use the T-shape test: touch the end of one bar to the exact MIDDLE of the other bar.",
+      "model_answer": "Form a T-shape by touching one end of Bar X to the exact MIDDLE of Bar Y. Case 1: If Bar X sticks strongly to the middle of Bar Y, then Bar X is the MAGNET and Bar Y is plain iron (because a magnet's pole attracts any part of an unmagnetized iron bar, including its center). Case 2: If there is almost no attraction when Bar X's end touches Bar Y's middle, then Bar Y is the MAGNET (because the middle of a bar magnet is its neutral zone with minimal external attraction) and Bar X is plain iron."
+    },
+    {
+      "id": "g6_ch04_fo_hots_04",
+      "question_number": 4,
+      "topic": "Levitating Ring Magnet Stack Analysis",
+      "difficulty": "High",
+      "question": "Four identical ring magnets (each weighing 0.5 N) are threaded onto a vertical wooden pencil so that all three gaps between them float in mid-air: Ring 1 (bottom), Ring 2, Ring 3, and Ring 4 (top). (a) Calculate the upward magnetic repulsion force acting across Gap 1 (between Ring 1 and Ring 2) versus Gap 3 (between Ring 3 and Ring 4). (b) Which gap will have the smallest physical height (in mm), and why?",
+      "hint": "Count how many rings are resting on top of each magnetic cushion!",
+      "model_answer": "(a) Gap 1 (between Ring 1 and Ring 2) must support Rings 2, 3, and 4 above it → Upward force = 3 × 0.5 N = 1.5 N. Gap 3 (between Ring 3 and Ring 4) supports only Ring 4 above it → Upward force = 1 × 0.5 N = 0.5 N. (b) Gap 1 (the bottom gap) will have the smallest physical height, because magnetic repulsion increases as magnets get closer; the heavier 1.5 N load compresses the bottom gap much tighter than the 0.5 N load compresses the top gap."
+    },
+    {
+      "id": "g6_ch04_fo_hots_05",
+      "question_number": 5,
+      "topic": "Magnetic Field Lines & Non-Intersection Proof",
+      "difficulty": "Medium-High",
+      "question": "Explain why two magnetic field lines around a bar magnet can NEVER intersect each other. Also state the direction in which a small magnetic compass needle's North tip will point if placed (i) directly beyond the North pole along the magnet's axis, and (ii) directly above the exact center of the bar magnet.",
+      "hint": "What does a compass needle show at any point in a magnetic field?",
+      "model_answer": "At any point in a magnetic field, the tangent to the field line gives the unique direction of the net magnetic force on a North pole (the direction a compass needle points). If two field lines intersected, a compass needle placed at the intersection would have to point in two different directions simultaneously, which is physically impossible. (i) Beyond the North pole: the compass's N tip points AWAY from the North pole. (ii) Above the center of the bar magnet: field lines run outside the magnet from N → S, so the compass's N tip points toward the magnet's South pole."
+    },
+    {
+      "id": "g6_ch04_fo_hots_06",
+      "question_number": 6,
+      "topic": "Magnetic Shielding vs. Non-Magnetic Metals",
+      "difficulty": "High",
+      "question": "An engineer wants to protect a delicate mechanical watch from strong external magnets in a laboratory. They consider making the watch's inner protective case from either (a) thick Aluminum or (b) Soft Iron. Which material should they choose, and why?",
+      "hint": "Which material lets static magnetic fields pass straight through, and which redirects field lines around the inside?",
+      "model_answer": "The engineer should choose SOFT IRON. Aluminum is a non-magnetic metal, so static magnetic field lines pass right through an aluminum case and reach the watch mechanism inside. Soft iron is a ferromagnetic material with high magnetic permeability—it channels and redirects external magnetic field lines through its iron walls around the hollow cavity, shielding the watch inside."
+    },
+    {
+      "id": "g6_ch04_fo_hots_07",
+      "question_number": 7,
+      "topic": "Single-Touch Magnetization Polarity Prediction",
+      "difficulty": "Medium-High",
+      "question": "A student strokes a steel knitting needle PQ from End P to End Q 40 times using the NORTH pole of a bar magnet, lifting cleanly after each stroke. (a) Identify the magnetic poles formed at End P and End Q. (b) If the student now floats needle PQ on a cork in a plastic bowl of water, which end (P or Q) will point toward Geographic North? (c) What happens if the student then drops the needle into a hot oven at 800 °C?",
+      "hint": "Starting end gets the same polarity as the stroking pole; lifting-off end gets the opposite.",
+      "model_answer": "(a) End P (starting end) becomes a North pole (N), and End Q (lifting-off end) becomes a South pole (S). (b) End P (the North pole) will point toward Geographic North. (c) At 800 °C (above iron's Curie temperature of ≈ 770 °C), violent thermal vibrations scramble all magnetic domains, completely demagnetizing the needle."
+    },
+    {
+      "id": "g6_ch04_fo_hots_08",
+      "question_number": 8,
+      "topic": "Earth's Magnetism & Navigation Near the Poles",
+      "difficulty": "High",
+      "question": "Explain the apparent paradox: 'Like poles repel and unlike poles attract—so why does the NORTH pole of a compass point toward Earth's Geographic NORTH?' Furthermore, why does a standard horizontal pocket compass become unreliable right at Earth's magnetic North pole?",
+      "hint": "Distinguish geographic pole names from magnetic pole polarity, and consider the angle of field lines at the pole.",
+      "model_answer": "There is no contradiction because Earth's magnetic SOUTH pole is located near Geographic North (and Earth's magnetic North pole is near Geographic South). Thus, the compass needle's North pole is attracted toward Geographic North by Earth's magnetic South pole (unlike poles attract). Right at the magnetic pole, Earth's magnetic field lines enter almost vertically (90° straight down), leaving almost no horizontal force component to align a horizontally pivoted compass needle."
+    },
+    {
+      "id": "g6_ch04_fo_hots_09",
+      "question_number": 9,
+      "topic": "Why Soft Iron Is Used for Keepers & Hard Steel for Compass Needles",
+      "difficulty": "Medium-High",
+      "question": "Both soft iron and hard steel are ferromagnetic materials containing iron. Yet in a science lab, hard steel is used to make permanent bar magnets and compass needles, while soft iron is used for magnetic keepers. Explain this choice using magnetic domains.",
+      "hint": "Compare how easily domains align and how strongly they stay aligned after removing an external magnet.",
+      "model_answer": "In hard steel, magnetic domains are harder to align initially, but once aligned they stay locked in place for years—making hard steel ideal for permanent magnets and compass needles that must retain steady polarity. In soft iron, domains align instantly whenever a magnet is nearby (forming a strong closed magnetic circuit with stored bar magnets), and relax easily without fighting the bar magnets—making soft iron ideal for magnetic keepers."
+    },
+    {
+      "id": "g6_ch04_fo_hots_10",
+      "question_number": 10,
+      "topic": "Designing a Fair Experiment on Magnetic Strength vs. Distance",
+      "difficulty": "Medium-High",
+      "question": "A student wants to investigate how the thickness of a wooden barrier (1 mm, 5 mm, 10 mm, 20 mm) affects the number of steel paperclips a bar magnet can hold through the wood. Identify the independent variable, dependent variable, and three controlled variables, and explain whether wood itself is blocking magnetism or distance is weakening it.",
+      "hint": "Separate the material property of wood from the physical gap distance it creates.",
+      "model_answer": "Independent variable: Thickness of the wooden barrier (distance between magnet and clips). Dependent variable: Maximum number of identical steel paperclips held through the barrier. Controlled variables: (1) Same bar magnet and same pole (e.g., N pole), (2) identical size/mass steel paperclips, (3) same type of dry wood. Physics insight: Wood is non-magnetic and does NOT block magnetic fields; thicker wood simply increases the distance between the magnet and the clips, and magnetic field strength decreases rapidly with distance."
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "Domain Theory",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Inside an unmagnetized iron bar, why does the bar show NO net magnetic attraction even though iron atoms are magnetic?",
+      "options": [
+        "It has no atoms",
+        "Its microscopic magnetic domains point in random directions, cancelling each other's magnetic effects out",
+        "Its domains are made of copper",
+        "Iron becomes magnetic only when melted"
+      ],
+      "answer_index": 1,
+      "answer": "Its microscopic magnetic domains point in random directions, cancelling each other's magnetic effects out",
+      "explanation": "Randomly oriented domains cancel out macroscopically until aligned by an external magnetic field.",
+      "id": "g6_ch04_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Demagnetization Physics",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "The critical temperature above which a ferromagnetic material like iron loses its permanent magnetism completely due to thermal agitation is called the:",
+      "options": [
+        "Curie temperature",
+        "Boiling point",
+        "Dew point",
+        "Freezing point"
+      ],
+      "answer_index": 0,
+      "answer": "Curie temperature",
+      "explanation": "Above the Curie temperature (≈ 770 °C for iron), thermal vibrations completely randomize magnetic domains.",
+      "id": "g6_ch04_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "Magnetic Field Lines",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "What is the direction of magnetic field lines OUTSIDE and INSIDE a bar magnet respectively?",
+      "options": [
+        "Outside: North to South (N → S) | Inside: South to North (S → N)",
+        "Field lines stop at the South pole and do not exist inside",
+        "Outside: South to North (S → N) | Inside: North to South (N → S)",
+        "Both outside and inside: North to South (N → S)"
+      ],
+      "answer_index": 0,
+      "answer": "Outside: North to South (N → S) | Inside: South to North (S → N)",
+      "explanation": "Magnetic field lines always form continuous closed loops: N → S outside, S → N inside.",
+      "id": "g6_ch04_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Magnetic Field Lines",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why can two magnetic field lines NEVER cross each other at any point?",
+      "options": [
+        "Because iron filings cannot touch",
+        "Because magnets have only one pole",
+        "Because a compass needle at an intersection would have to point in two different directions simultaneously, which is impossible",
+        "Because gravity keeps them parallel"
+      ],
+      "answer_index": 2,
+      "answer": "Because a compass needle at an intersection would have to point in two different directions simultaneously, which is impossible",
+      "explanation": "The magnetic field has a single unique direction at every point in space.",
+      "id": "g6_ch04_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Earth's Magnetism",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Earth behaves like a giant bar magnet tilted slightly inside its core. Where is Earth's MAGNETIC SOUTH pole located?",
+      "options": [
+        "Near Earth's Geographic South pole",
+        "Inside the Moon",
+        "At the Equator in Africa",
+        "Near Earth's Geographic North pole"
+      ],
+      "answer_index": 3,
+      "answer": "Near Earth's Geographic North pole",
+      "explanation": "Earth's magnetic South pole lies near Geographic North, which is why it attracts the North pole of every compass needle.",
+      "id": "g6_ch04_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Cutting Magnets",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A bar magnet of length 12 cm is cut CROSSWISE into 4 equal pieces of 3 cm each. How many TOTAL poles and how many NEW poles are present after cutting?",
+      "options": [
+        "8 total poles; 4 new poles",
+        "8 total poles; 6 new poles",
+        "4 total poles; 2 new poles",
+        "6 total poles; 6 new poles"
+      ],
+      "answer_index": 1,
+      "answer": "8 total poles; 6 new poles",
+      "explanation": "4 pieces × 2 poles = 8 total poles. 3 cuts × 2 newly exposed poles per cut = 6 new poles.",
+      "id": "g6_ch04_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Cutting Magnets",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A flat bar magnet [N === S] is sliced LENGTHWISE down its center into two identical thinner bars, Top and Bottom. If you hold them side-by-side in their original orientation, what will they do?",
+      "options": [
+        "Show zero magnetic interaction",
+        "Repel each other, because N faces N at one end and S faces S at the other end",
+        "Lose all magnetism",
+        "Attract each other strongly"
+      ],
+      "answer_index": 1,
+      "answer": "Repel each other, because N faces N at one end and S faces S at the other end",
+      "explanation": "Lengthwise splitting preserves N and S at the same ends of both halves, placing like poles adjacent to each other.",
+      "id": "g6_ch04_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Single-Touch Rule",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "An iron rod AB is magnetized by stroking it 40 times from A to B with the NORTH pole of a bar magnet, lifting cleanly after each stroke. What poles form at A and B?",
+      "options": [
+        "A = South pole; B = North pole",
+        "A = North pole; B = South pole",
+        "Both A and B = North pole",
+        "Both A and B = South pole"
+      ],
+      "answer_index": 1,
+      "answer": "A = North pole; B = South pole",
+      "explanation": "In single-touch stroking, the starting end (A) gets the same polarity as the stroking pole (N), and the final end (B) gets the opposite polarity (S).",
+      "id": "g6_ch04_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Spring Scale Physics",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A bar magnet weighing 3.0 N hangs vertically from a spring scale with its South pole at the bottom. A second bar magnet is held directly below it with its South pole facing up (without touching), exerting a 0.8 N magnetic force. What does the spring scale read?",
+      "options": [
+        "0.8 N",
+        "2.2 N",
+        "3.8 N",
+        "3.0 N"
+      ],
+      "answer_index": 1,
+      "answer": "2.2 N",
+      "explanation": "Like poles (S–S) repel upward! Upward repulsion reduces tension on the scale: 3.0 N − 0.8 N = 2.2 N.",
+      "id": "g6_ch04_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Spring Scale Physics",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "In the setup above (3.0 N hanging magnet, South pole down), if the lower magnet is flipped so its North pole faces up at the exact same distance (exerting 0.8 N), what does the spring scale read?",
+      "options": [
+        "2.2 N",
+        "1.6 N",
+        "3.0 N",
+        "3.8 N"
+      ],
+      "answer_index": 3,
+      "answer": "3.8 N",
+      "explanation": "Unlike poles (S–N) attract downward! Downward pull adds to weight: 3.0 N + 0.8 N = 3.8 N.",
+      "id": "g6_ch04_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Soft iron is preferred over hard steel for making magnetic keepers.\nReason (R): Soft iron is easily magnetized by induction to complete a closed magnetic loop and loses magnetism easily when removed.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "High magnetic permeability and easy demagnetization make soft iron ideal for keepers.",
+      "id": "g6_ch04_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): An unmagnetized iron nail placed near a bar magnet's North pole is attracted toward it.\nReason (R): Magnetic induction induces a temporary South pole on the nearer end of the iron nail and a North pole on its farther end.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Induction precedes attraction: the induced opposite pole (S) is closer to the magnet's N-pole than the repelled far end (N), so net force is attraction.",
+      "id": "g6_ch04_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A thick sheet of copper placed between a bar magnet and a steel paperclip completely blocks the magnetic force.\nReason (R): Copper is a metal and a good conductor of electricity.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (copper is non-magnetic and lets static magnetic fields pass straight through); R is true.",
+      "id": "g6_ch04_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A standard horizontal pocket compass becomes unreliable directly at Earth's magnetic poles.\nReason (R): At Earth's magnetic poles, magnetic field lines point nearly vertically (≈ 90°) into or out of the ground.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Vertical field lines provide no horizontal alignment torque for a horizontal compass needle.",
+      "id": "g6_ch04_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Magnetic field lines are most densely packed near the poles of a bar magnet.\nStatement II: Outside a bar magnet, magnetic field lines travel from the South pole to the North pole.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 2,
+      "answer": "Statement I is true, but Statement II is false",
+      "explanation": "Statement I is true; Statement II is false (outside a magnet, field lines run from North to South).",
+      "id": "g6_ch04_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: A magnet placed in a vacuum chamber on the Moon will still attract an iron paperclip.\nStatement II: Magnetic force is a non-contact force that does not require air or any physical medium to act.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both are true: magnetic fields propagate effortlessly through empty space (vacuum).",
+      "id": "g6_ch04_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "T-Shape Identification",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "You have two identical iron bars, P and Q (one is a magnet, one is unmagnetized iron). When you touch one end of Bar P to the EXACT MIDDLE of Bar Q, there is almost NO pull. When you touch one end of Bar Q to the EXACT MIDDLE of Bar P, they snap together strongly! Which bar is the magnet?",
+      "options": [
+        "Both are magnets",
+        "Bar Q is the magnet; Bar P is unmagnetized iron",
+        "Bar P is the magnet; Bar Q is unmagnetized iron",
+        "Neither is a magnet"
+      ],
+      "answer_index": 1,
+      "answer": "Bar Q is the magnet; Bar P is unmagnetized iron",
+      "explanation": "Bar Q's middle has almost no attraction (meaning Q is the magnet), and Q's pole strongly attracts P's middle (confirming P is plain iron)!",
+      "id": "g6_ch04_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I with Column II:\n(P) Soft iron — (1) Used for permanent compass needles\n(Q) Hard steel — (2) Non-magnetic metal; does not shield static magnetic fields\n(R) Aluminum — (3) Used for magnetic keepers and magnetic shielding\n(S) Curie temperature — (4) Temperature above which permanent magnetism vanishes",
+      "options": [
+        "P-4, Q-1, R-2, S-3",
+        "P-3, Q-1, R-2, S-4",
+        "P-1, Q-3, R-2, S-4",
+        "P-3, Q-2, R-1, S-4"
+      ],
+      "answer_index": 1,
+      "answer": "P-3, Q-1, R-2, S-4",
+      "explanation": "Soft iron (3), Hard steel (1), Aluminum (2), Curie temperature (4).",
+      "id": "g6_ch04_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Configuration) with Column II (Outcome):\n(P) Two bar magnets taped side-by-side (N next to N) — (1) External fields largely cancel out\n(Q) Two bar magnets taped side-by-side (N next to S) — (2) Combined magnetic strength increases\n(R) Two bar magnets snapped end-to-end [N—S][N—S] — (3) Acts like one longer magnet with 2 outer poles\n(S) Two ring magnets floating on a pencil — (4) Upward repulsion balances gravity",
+      "options": [
+        "P-1, Q-2, R-3, S-4",
+        "P-2, Q-1, R-4, S-3",
+        "P-2, Q-1, R-3, S-4",
+        "P-3, Q-4, R-1, S-2"
+      ],
+      "answer_index": 2,
+      "answer": "P-2, Q-1, R-3, S-4",
+      "explanation": "N–N side-by-side adds strength (2); N–S side-by-side cancels (1); end-to-end forms 1 longer magnet (3); floating rings balance gravity (4).",
+      "id": "g6_ch04_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Levitating Rings",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Three identical ring magnets (1 = bottom, 2 = middle, 3 = top) float on a vertical wooden rod with air gap d₁ between 1–2 and air gap d₂ between 2–3. How do d₁ and d₂ compare?",
+      "options": [
+        "d₁ = 0 (rings 1 and 2 must touch)",
+        "d₁ = d₂ (both gaps are identical)",
+        "d₁ > d₂ (bottom gap is larger)",
+        "d₁ < d₂ (bottom gap is smaller because it supports twice as much weight as the top gap)"
+      ],
+      "answer_index": 3,
+      "answer": "d₁ < d₂ (bottom gap is smaller because it supports twice as much weight as the top gap)",
+      "explanation": "Gap d₁ supports 2 rings above it, while d₂ supports only 1 ring; heavier load compresses the bottom magnetic cushion closer (d₁ < d₂).",
+      "id": "g6_ch04_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Magnetic Shielding",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Which enclosure will BEST protect a sensitive mechanical watch from a strong external bar magnet?",
+      "options": [
+        "A closed hollow box made of aluminum",
+        "A closed hollow box made of glass",
+        "A closed hollow box made of soft iron",
+        "A closed hollow box made of thick plastic"
+      ],
+      "answer_index": 2,
+      "answer": "A closed hollow box made of soft iron",
+      "explanation": "Soft iron channels magnetic field lines through its walls, keeping the interior shielded.",
+      "id": "g6_ch04_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Earth's Magnetism",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "The small angle between true Geographic North and the direction pointed to by a magnetic compass (Magnetic North) at a given place on Earth is called:",
+      "options": [
+        "Demagnetization",
+        "Magnetic induction",
+        "Magnetic declination",
+        "Curie angle"
+      ],
+      "answer_index": 2,
+      "answer": "Magnetic declination",
+      "explanation": "Magnetic declination accounts for the slight offset between Earth's geographic and magnetic axes.",
+      "id": "g6_ch04_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Pole Puzzle",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Three bar magnets AB, CD, and EF are arranged in a triangle on a smooth table so that every touching corner ATTRACTS: End B touches End C, End D touches End E, and End F touches End A. If End A is a NORTH pole, what is the polarity of End D?",
+      "options": [
+        "This triangle is impossible",
+        "North pole (N)",
+        "South pole (S)",
+        "Neutral"
+      ],
+      "answer_index": 2,
+      "answer": "South pole (S)",
+      "explanation": "A(N) — B(S) ↔ C(N) — D(S) ↔ E(N) — F(S) ↔ A(N)! Every touching pair is S ↔ N, so End D is a South pole!",
+      "id": "g6_ch04_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "Pole Puzzle",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "In a lab puzzle, four bar magnets are linked in a closed ring so all four joints ATTRACT. What happens to the external magnetic field of this closed loop?",
+      "options": [
+        "It becomes 10 times stronger externally",
+        "All four magnets melt",
+        "It repels all iron",
+        "It becomes very weak externally because the field lines circulate internally through the closed ring of unlike poles"
+      ],
+      "answer_index": 3,
+      "answer": "It becomes very weak externally because the field lines circulate internally through the closed ring of unlike poles",
+      "explanation": "Just like paired bar magnets with keepers, a closed ring of unlike poles traps field lines inside!",
+      "id": "g6_ch04_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "Compass Deflection",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A horizontal bar magnet lies along the East–West line with its North pole pointing East. A small compass is placed directly SOUTH of the magnet's exact midpoint. Ignoring Earth's weaker field, which direction does the compass needle's North tip point?",
+      "options": [
+        "North",
+        "East",
+        "South",
+        "West (parallel to the magnet's external field lines running from N on the East to S on the West)"
+      ],
+      "answer_index": 3,
+      "answer": "West (parallel to the magnet's external field lines running from N on the East to S on the West)",
+      "explanation": "Outside the magnet, field lines arch from the East (N) pole around the sides toward the West (S) pole, pointing West right beside the midpoint!",
+      "id": "g6_ch04_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Material Classification",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "In physics, iron, nickel, and cobalt—which are strongly attracted by magnets—are technically classified as:",
+      "options": [
+        "Thermoplastics",
+        "Ferromagnetic materials",
+        "Non-conductors",
+        "Transparent solids"
+      ],
+      "answer_index": 1,
+      "answer": "Ferromagnetic materials",
+      "explanation": "Ferro refers to iron; iron, nickel, and cobalt are ferromagnetic.",
+      "id": "g6_ch04_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "Experimental Design",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A student tests if temperature affects a magnet's lifting power by dipping a bar magnet into paperclips at 20 °C (holds 14 clips), then warming it gently in 60 °C water (holds 14 clips), then heating it red-hot at 800 °C in a furnace and cooling it (holds 0 clips). What is the best conclusion?",
+      "options": [
+        "Water destroys all magnets",
+        "Magnets stop working above 30 °C",
+        "Mild warming has little effect, but heating above a high critical threshold (Curie temperature) destroys permanent magnetism",
+        "Paperclips melt at 60 °C"
+      ],
+      "answer_index": 2,
+      "answer": "Mild warming has little effect, but heating above a high critical threshold (Curie temperature) destroys permanent magnetism",
+      "explanation": "Permanent magnetism survives mild warmth but collapses completely past the Curie temperature.",
+      "id": "g6_ch04_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "Historical Science",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why did ancient Indian mariners float the magnetized iron fish of the Matsya-yantra in oil rather than resting it directly on a dry wooden plank?",
+      "options": [
+        "Oil generates electricity",
+        "Floating in oil drastically reduced friction so Earth's gentle magnetic field could freely rotate it to align North–South",
+        "Dry iron cannot be magnetized",
+        "Wood blocks Earth's magnetic field"
+      ],
+      "answer_index": 1,
+      "answer": "Floating in oil drastically reduced friction so Earth's gentle magnetic field could freely rotate it to align North–South",
+      "explanation": "Earth's horizontal magnetic torque is very gentle, so low-friction floating (or a sharp needle pivot) is essential.",
+      "id": "g6_ch04_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "Induced Magnetism",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A steel nail hangs vertically from the South pole of a bar magnet. What induced magnetic pole is at the TOP head of the nail (touching the South pole) and at the BOTTOM tip of the nail?",
+      "options": [
+        "Both ends = North (N)",
+        "Top head = South (S); Bottom tip = North (N)",
+        "Top head = North (N); Bottom tip = South (S)",
+        "Both ends = South (S)"
+      ],
+      "answer_index": 2,
+      "answer": "Top head = North (N); Bottom tip = South (S)",
+      "explanation": "The South pole of the magnet induces an opposite North pole at the contacting head and a South pole at the far bottom tip.",
+      "id": "g6_ch04_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Four identical metal bars (1, 2, 3, 4) are tested in pairs:\n• Bar 1 repels Bar 2 at one end.\n• Bar 1 attracts Bar 3 at BOTH ends.\n• Bar 1 shows NO interaction with Bar 4 at either end.\n• Bar 2 is then brought near Bar 3.\nWhat will happen between Bar 2 and Bar 3?",
+      "options": [
+        "Bar 2 will ATTRACT Bar 3 at BOTH ends (because Bar 2 is a magnet and Bar 3 is unmagnetized iron)",
+        "Bar 2 will repel Bar 3 at one end",
+        "There will be no interaction between Bar 2 and Bar 3",
+        "Bar 3 will repel Bar 4"
+      ],
+      "answer_index": 0,
+      "answer": "Bar 2 will ATTRACT Bar 3 at BOTH ends (because Bar 2 is a magnet and Bar 3 is unmagnetized iron)",
+      "explanation": "From the clues: Bar 1 & Bar 2 are magnets (repulsion), Bar 3 is unmagnetized iron (attracted at both ends by Magnet 1), Bar 4 is non-magnetic. Therefore, Magnet 2 will also attract plain iron Bar 3 at both ends!",
+      "id": "g6_ch04_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g6_ch04_fo_cs_01",
+      "title": "Case Study 1: The Levitating Ring Magnet Tower",
+      "scenario": "In a physics demonstration, a teacher slides 4 identical axially magnetized ring magnets (each weighing 0.40 N) onto a smooth vertical wooden dowel so that all three gaps float in mid-air without touching:\n\n• Ring 1 (resting on the wooden base): South face DOWN, North face UP\n• Gap 1 (between Ring 1 and Ring 2): height = 1.2 cm\n• Gap 2 (between Ring 2 and Ring 3): height = 1.8 cm\n• Gap 3 (between Ring 3 and Ring 4): height = 2.9 cm",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What is the upward magnetic repulsion force supporting the stack across Gap 1 (between Ring 1 and Ring 2)?",
+          "options": [
+            "0.40 N",
+            "1.20 N (supporting Rings 2, 3, and 4 above it: 3 × 0.40 N)",
+            "1.60 N",
+            "0.80 N"
+          ],
+          "answer_index": 1,
+          "answer": "1.20 N (supporting Rings 2, 3, and 4 above it: 3 × 0.40 N)",
+          "explanation": "Three rings (Rings 2, 3, and 4) rest on the magnetic cushion of Gap 1: 3 × 0.40 N = 1.20 N.",
+          "id": "g6_ch04_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "If Ring 1 has its North face pointing UP, which pole of Ring 3 is pointing UP?",
+          "options": [
+            "Both faces are North",
+            "Neither face is a pole",
+            "North face UP",
+            "South face UP"
+          ],
+          "answer_index": 2,
+          "answer": "North face UP",
+          "explanation": "Trace the alternating poles for repulsion at every gap: Ring 1 (S-down, N-up) → Ring 2 (N-down, S-up) → Ring 3 (S-down, N-up) → Ring 4 (N-down, S-up). So Ring 3 has North UP!",
+          "id": "g6_ch04_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "What happens to Gap 1 (1.2 cm) if the teacher replaces the wooden dowel with a thick SOLID IRON rod of the same diameter?",
+          "options": [
+            "The rings will stick to the iron rod and collapse instead of floating smoothly, because iron attracts the magnets and distorts their field",
+            "Nothing will change",
+            "The rings will fly off the top",
+            "All gaps will double in height"
+          ],
+          "answer_index": 0,
+          "answer": "The rings will stick to the iron rod and collapse instead of floating smoothly, because iron attracts the magnets and distorts their field",
+          "explanation": "The rod must be non-magnetic (wood/plastic) so it doesn't attract the rings or short-circuit their magnetic repulsion.",
+          "id": "g6_ch04_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch04_fo_cs_02",
+      "title": "Case Study 2: Testing Magnetic Force Through Different Barriers",
+      "scenario": "A student taped a bar magnet to the underside of a stand and placed different 3 mm thick flat sheets directly beneath its North pole. They measured the maximum number of identical steel paperclips that could hang in a chain from the underside of each 3 mm sheet:\n\n• Sheet A (Air gap only, 3 mm): 9 paperclips\n• Sheet B (3 mm Glass sheet): 9 paperclips\n• Sheet C (3 mm Plastic sheet): 9 paperclips\n• Sheet D (3 mm Copper sheet): 9 paperclips\n• Sheet E (3 mm Soft Iron sheet): 1 paperclip",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why did the student use the EXACT same thickness (3 mm) for every sheet tested?",
+          "options": [
+            "To keep the distance between the magnet and the paperclips constant as a controlled variable",
+            "To make copper magnetic",
+            "Because 3 mm is the only thickness that magnets work through",
+            "To increase parallax error"
+          ],
+          "answer_index": 0,
+          "answer": "To keep the distance between the magnet and the paperclips constant as a controlled variable",
+          "explanation": "Keeping thickness constant ensures any drop in paperclips is caused by the material itself, not by extra distance.",
+          "id": "g6_ch04_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What does the result for Sheet D (Copper: 9 paperclips) prove?",
+          "options": [
+            "Copper is a non-magnetic metal that allows static magnetic fields to pass through just as easily as air, glass, or plastic",
+            "Copper blocks magnetism completely",
+            "Copper is a strong magnet",
+            "All metals shield magnetic fields"
+          ],
+          "answer_index": 0,
+          "answer": "Copper is a non-magnetic metal that allows static magnetic fields to pass through just as easily as air, glass, or plastic",
+          "explanation": "Non-magnetic metals like copper and aluminum do not shield static magnetic fields.",
+          "id": "g6_ch04_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "Why did the number of paperclips drop sharply from 9 to 1 with Sheet E (Soft Iron)?",
+          "options": [
+            "Paperclips became non-magnetic near iron",
+            "Soft iron is thicker than 3 mm",
+            "Soft iron repelled the bar magnet",
+            "Soft iron is ferromagnetic and redirected most of the magnetic field lines sideways through the iron sheet instead of letting them reach the paperclips below (magnetic shielding)"
+          ],
+          "answer_index": 3,
+          "answer": "Soft iron is ferromagnetic and redirected most of the magnetic field lines sideways through the iron sheet instead of letting them reach the paperclips below (magnetic shielding)",
+          "explanation": "Ferromagnetic soft iron acts as a magnetic shield by channeling field lines through itself.",
+          "id": "g6_ch04_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch04_fo_cs_03",
+      "title": "Case Study 3: The Four-Bar Mystery in the Physics Lab",
+      "scenario": "Four identical-looking unmarked metal bars (Bar P, Bar Q, Bar R, and Bar S) were tested using a marked bar magnet whose North pole (N) was brought near both ends (End 1 and End 2) of each bar:\n\n• Bar P: End 1 = Strong attraction | End 2 = Strong repulsion\n• Bar Q: End 1 = Strong attraction | End 2 = Strong attraction\n• Bar R: End 1 = No effect | End 2 = No effect\n• Bar S: End 1 = Weak repulsion | End 2 = Weak attraction",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which two bars are DEFINITELY magnets, and which one is stronger?",
+          "options": [
+            "Bar P and Bar Q are magnets; Bar Q is stronger",
+            "Only Bar P is a magnet",
+            "Bar Q and Bar R are magnets",
+            "Bar P and Bar S are magnets; Bar P is stronger than Bar S"
+          ],
+          "answer_index": 3,
+          "answer": "Bar P and Bar S are magnets; Bar P is stronger than Bar S",
+          "explanation": "Both Bar P and Bar S show repulsion (the sure test of magnetism), and Bar P exhibits strong forces while Bar S is weak.",
+          "id": "g6_ch04_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Identify the exact magnetic poles of Bar P and Bar S:",
+          "options": [
+            "Cannot be determined",
+            "Both have North at End 1",
+            "Bar P: End 1 = South, End 2 = North | Bar S: End 1 = North, End 2 = South",
+            "Bar P: End 1 = North, End 2 = South | Bar S: End 1 = South, End 2 = North"
+          ],
+          "answer_index": 2,
+          "answer": "Bar P: End 1 = South, End 2 = North | Bar S: End 1 = North, End 2 = South",
+          "explanation": "Tested with N pole: whichever end REPELS N is a North pole (Bar P End 2 = N; Bar S End 1 = N), and the opposite end is South!",
+          "id": "g6_ch04_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What materials are Bar Q and Bar R most likely made of, and what happened to Bar S?",
+          "options": [
+            "All four are made of copper",
+            "Bar Q = plastic; Bar R = magnet; Bar S = glass",
+            "Bar Q = unmagnetized iron/steel; Bar R = non-magnetic metal (e.g., aluminum/copper); Bar S may be a partially demagnetized magnet (e.g., dropped or heated)",
+            "Bar Q = copper; Bar R = iron; Bar S = wood"
+          ],
+          "answer_index": 2,
+          "answer": "Bar Q = unmagnetized iron/steel; Bar R = non-magnetic metal (e.g., aluminum/copper); Bar S may be a partially demagnetized magnet (e.g., dropped or heated)",
+          "explanation": "Dual attraction = plain iron (Q); no effect = non-magnetic (R); weak repulsion/attraction = weak/partially demagnetized magnet (S).",
+          "id": "g6_ch04_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Assuming Attraction Proves an Unknown Bar Is a Magnet",
+      "how_to_avoid": "Unmagnetized iron is attracted at BOTH ends by a magnet! Always check BOTH ends—only REPULSION proves an object is a magnet."
+    },
+    {
+      "trap": "Thinking All Metals Are Magnetic (or Block Magnetic Fields)",
+      "how_to_avoid": "Only iron, nickel, cobalt, and magnetic steel alloys are ferromagnetic. Copper, aluminum, brass, gold, and silver are non-magnetic and let static magnetic fields pass straight through."
+    },
+    {
+      "trap": "Confusing Crosswise Cuts with Lengthwise Cuts on a Bar Magnet",
+      "how_to_avoid": "Crosswise cut (perpendicular to N–S): cut faces are opposite poles (S faces N) → ATTRACT. Lengthwise cut (parallel to N–S): side-by-side strips have N beside N and S beside S → REPEL!"
+    },
+    {
+      "trap": "Thinking Earth's Magnetic North Pole Is at Geographic North",
+      "how_to_avoid": "Since unlike poles attract, Earth's magnetic SOUTH pole is near Geographic North (attracting the compass's North pole)."
+    },
+    {
+      "trap": "Confusing Field Line Direction Outside vs. Inside a Magnet",
+      "how_to_avoid": "Magnetic field lines are unbroken closed loops: N → S OUTSIDE the magnet, and S → N INSIDE the magnet."
+    }
+  ]
+}
