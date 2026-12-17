@@ -1,0 +1,2786 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 4,
+    "chapter_title": "Exploring Magnets",
+    "section": "worksheets",
+    "file_code": "C-6-4-WS",
+    "total_sets": 10,
+    "questions_per_set": 25,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "worksheets": [
+    {
+      "set_number": 1,
+      "title": "Natural & Artificial Magnets, Shapes & Everyday Uses",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is a naturally occurring magnetic rock called?",
+          "options": [
+            "Lodestone (magnetite)",
+            "Granite",
+            "Limestone",
+            "Marble"
+          ],
+          "answer_index": 0,
+          "answer": "Lodestone (magnetite)",
+          "explanation": "Lodestone (magnetite) is a natural magnet found in nature.",
+          "id": "g6_ch04_ws_s01_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following everyday objects uses a magnet to stay tightly shut?",
+          "options": [
+            "Refrigerator door",
+            "Wooden window",
+            "Cardboard box",
+            "Cotton bag"
+          ],
+          "answer_index": 0,
+          "answer": "Refrigerator door",
+          "explanation": "Refrigerator doors have a magnetic strip inside the rubber seal.",
+          "id": "g6_ch04_ws_s01_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Human-made magnets shaped into bars, rings, or horseshoes are called:",
+          "options": [
+            "Artificial magnets",
+            "Natural rocks",
+            "Plastic blocks",
+            "Wood pieces"
+          ],
+          "answer_index": 0,
+          "answer": "Artificial magnets",
+          "explanation": "Artificial magnets are crafted from iron or steel alloys into specific shapes.",
+          "id": "g6_ch04_ws_s01_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is NOT a common shape of an artificial magnet?",
+          "options": [
+            "Liquid puddle magnet",
+            "Bar magnet",
+            "U-shaped magnet",
+            "Ring magnet"
+          ],
+          "answer_index": 0,
+          "answer": "Liquid puddle magnet",
+          "explanation": "Common artificial magnets are solid bars, U-shaped, horseshoe, ring, or cylindrical.",
+          "id": "g6_ch04_ws_s01_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Where is a magnet commonly found on a student's study desk?",
+          "options": [
+            "In a magnetic pencil-box clasp or pin holder",
+            "Inside a wooden ruler",
+            "Inside a rubber eraser",
+            "Inside a paper notebook"
+          ],
+          "answer_index": 0,
+          "answer": "In a magnetic pencil-box clasp or pin holder",
+          "explanation": "Pencil-box lids and office pin holders frequently use small magnets.",
+          "id": "g6_ch04_ws_s01_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which device uses a strong magnet to lift heavy scrap iron in a junkyard?",
+          "options": [
+            "A magnetic crane",
+            "A wooden broom",
+            "A plastic bucket",
+            "A water pump"
+          ],
+          "answer_index": 0,
+          "answer": "A magnetic crane",
+          "explanation": "Junkyard cranes use powerful magnets to separate and lift scrap iron.",
+          "id": "g6_ch04_ws_s01_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What shape is a horseshoe magnet?",
+          "options": [
+            "Curved like the letter U with ends brought closer together",
+            "Completely flat like a sheet of paper",
+            "Shaped like a hollow triangle",
+            "Shaped like a star"
+          ],
+          "answer_index": 0,
+          "answer": "Curved like the letter U with ends brought closer together",
+          "explanation": "A horseshoe magnet is curved like a horse's shoe so both poles face the same side.",
+          "id": "g6_ch04_ws_s01_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following household devices contains a magnet inside it?",
+          "options": [
+            "Loudspeaker / headphone",
+            "Glass tumbler",
+            "Ceramic plate",
+            "Wooden spoon"
+          ],
+          "answer_index": 0,
+          "answer": "Loudspeaker / headphone",
+          "explanation": "Speakers and headphones rely on magnets to vibrate air and produce sound.",
+          "id": "g6_ch04_ws_s01_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "How did ancient people first learn about magnetism?",
+          "options": [
+            "By discovering natural magnetic rocks (lodestones) that attracted iron",
+            "By inventing mobile phones first",
+            "By melting plastic",
+            "By studying rainbows"
+          ],
+          "answer_index": 0,
+          "answer": "By discovering natural magnetic rocks (lodestones) that attracted iron",
+          "explanation": "Naturally occurring magnetite/lodestone introduced humanity to magnetism.",
+          "id": "g6_ch04_ws_s01_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why are artificial magnets made in different shapes like bars, rings, and cylinders?",
+          "options": [
+            "Different shapes are suited for different practical uses and devices",
+            "Because magnets only work if they are round",
+            "Because natural magnets cannot attract iron",
+            "Just for decoration"
+          ],
+          "answer_index": 0,
+          "answer": "Different shapes are suited for different practical uses and devices",
+          "explanation": "Ring magnets fit speakers, bar magnets suit compasses/labs, and U-magnets lift heavier loads.",
+          "id": "g6_ch04_ws_s01_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A naturally occurring rock with magnetic properties is called ______.",
+          "answer": "lodestone",
+          "explanation": "Also acceptable: magnetite.",
+          "id": "g6_ch04_ws_s01_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Magnets made by humans from iron or steel are called ______ magnets.",
+          "answer": "artificial",
+          "explanation": "Also acceptable: human-made.",
+          "id": "g6_ch04_ws_s01_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A rectangular magnet shaped like a small brick is called a ______ magnet.",
+          "answer": "bar",
+          "explanation": "Bar magnets are standard in school science labs.",
+          "id": "g6_ch04_ws_s01_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A magnet shaped like a donut with a hole in the center is called a ______ magnet.",
+          "answer": "ring",
+          "explanation": "Ring magnets are widely used in speakers and levitation demos.",
+          "id": "g6_ch04_ws_s01_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A refrigerator door stays firmly closed because of a ______ strip inside its seal.",
+          "answer": "magnetic",
+          "explanation": "Also acceptable: magnet.",
+          "id": "g6_ch04_ws_s01_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "All magnets found on Earth are made only in factories.",
+          "answer": false,
+          "explanation": "Lodestone (magnetite) is a natural magnet found in nature.",
+          "id": "g6_ch04_ws_s01_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "A pencil box with a snap-shut lid often contains small hidden magnets.",
+          "answer": true,
+          "explanation": "Magnetic clasps hold the lid shut without mechanical latches.",
+          "id": "g6_ch04_ws_s01_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Horseshoe magnets and U-shaped magnets are examples of artificial magnets.",
+          "answer": true,
+          "explanation": "Both are human-made magnet shapes.",
+          "id": "g6_ch04_ws_s01_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Magnets have no practical use in modern technology.",
+          "answer": false,
+          "explanation": "Magnets are essential in speakers, motors, cranes, compasses, and medical machines.",
+          "id": "g6_ch04_ws_s01_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Lodestone is another name for the natural magnetic mineral magnetite.",
+          "answer": true,
+          "explanation": "Magnetite/lodestone is naturally magnetized iron ore.",
+          "id": "g6_ch04_ws_s01_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Differentiate between natural magnets and artificial magnets with one example of each.",
+          "model_answer": "Natural magnets occur naturally in the Earth (e.g., lodestone/magnetite), whereas artificial magnets are made by humans in useful shapes (e.g., bar magnet or horseshoe magnet).",
+          "explanation": "Clear contrast with examples.",
+          "id": "g6_ch04_ws_s01_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Name four common shapes of artificial magnets.",
+          "model_answer": "Bar magnet, U-shaped magnet, horseshoe magnet, and ring magnet (or cylindrical magnet).",
+          "explanation": "Recalls standard lab magnet shapes.",
+          "id": "g6_ch04_ws_s01_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "List three everyday objects in your home or school that use magnets.",
+          "model_answer": "1. Refrigerator door seal. 2. Magnetic pencil-box clasp. 3. Pin holder / cupboard door latch / speaker.",
+          "explanation": "Connects magnetism to daily life.",
+          "id": "g6_ch04_ws_s01_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are artificial magnets generally preferred over natural lodestones for everyday use?",
+          "model_answer": "Artificial magnets can be made much stronger and shaped into convenient forms (bars, rings, horseshoes) to fit specific tools and machines.",
+          "explanation": "Explains practical advantage of artificial magnets.",
+          "id": "g6_ch04_ws_s01_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does a pin holder on an office desk keep metal paperclips from spilling?",
+          "model_answer": "It has a magnet built into its rim or base that attracts and holds the iron/steel paperclips securely in place.",
+          "explanation": "Explains a classic everyday application.",
+          "id": "g6_ch04_ws_s01_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "title": "Magnetic & Non-Magnetic Materials",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Materials that are attracted toward a magnet are called:",
+          "options": [
+            "Magnetic materials",
+            "Non-magnetic materials",
+            "Transparent materials",
+            "Conductors"
+          ],
+          "answer_index": 0,
+          "answer": "Magnetic materials",
+          "explanation": "Magnetic materials respond to magnetic attraction.",
+          "id": "g6_ch04_ws_s02_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which three metals are the primary magnetic materials?",
+          "options": [
+            "Iron, nickel, and cobalt",
+            "Copper, aluminum, and gold",
+            "Silver, lead, and zinc",
+            "Wood, glass, and plastic"
+          ],
+          "answer_index": 0,
+          "answer": "Iron, nickel, and cobalt",
+          "explanation": "Iron, nickel, and cobalt (and steel alloys) are strongly magnetic.",
+          "id": "g6_ch04_ws_s02_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a NON-MAGNETIC material?",
+          "options": [
+            "Plastic",
+            "Iron",
+            "Nickel",
+            "Cobalt"
+          ],
+          "answer_index": 0,
+          "answer": "Plastic",
+          "explanation": "Plastic is not attracted by magnets.",
+          "id": "g6_ch04_ws_s02_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following metals is NOT attracted by a magnet?",
+          "options": [
+            "Copper",
+            "Iron",
+            "Steel",
+            "Cobalt"
+          ],
+          "answer_index": 0,
+          "answer": "Copper",
+          "explanation": "Not all metals are magnetic—copper, aluminum, gold, and silver are non-magnetic.",
+          "id": "g6_ch04_ws_s02_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "If you bring a bar magnet near a pile containing an iron nail, a wooden toothpick, a plastic button, and a glass marble, which item will stick to the magnet?",
+          "options": [
+            "Iron nail",
+            "Wooden toothpick",
+            "Plastic button",
+            "Glass marble"
+          ],
+          "answer_index": 0,
+          "answer": "Iron nail",
+          "explanation": "Only the iron nail is made of a magnetic material.",
+          "id": "g6_ch04_ws_s02_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why is a stainless-steel safety pin or paperclip usually attracted by a magnet?",
+          "options": [
+            "Because steel is an alloy made mostly of iron",
+            "Because it is shiny",
+            "Because it is light in weight",
+            "Because it is painted"
+          ],
+          "answer_index": 0,
+          "answer": "Because steel is an alloy made mostly of iron",
+          "explanation": "Iron content in ordinary steel makes it magnetic.",
+          "id": "g6_ch04_ws_s02_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which group contains ONLY non-magnetic materials?",
+          "options": [
+            "Wood, rubber, glass, paper",
+            "Iron, wood, plastic, glass",
+            "Nickel, cobalt, rubber, cloth",
+            "Steel, paper, leather, aluminum"
+          ],
+          "answer_index": 0,
+          "answer": "Wood, rubber, glass, paper",
+          "explanation": "None of wood, rubber, glass, or paper is attracted by a magnet.",
+          "id": "g6_ch04_ws_s02_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which group contains ONLY magnetic materials?",
+          "options": [
+            "Iron nail, steel clip, nickel coin, cobalt piece",
+            "Aluminum foil, copper wire, gold ring, iron nail",
+            "Plastic comb, steel spoon, wooden scale, rubber eraser",
+            "Glass bead, brass key, iron screw, chalk"
+          ],
+          "answer_index": 0,
+          "answer": "Iron nail, steel clip, nickel coin, cobalt piece",
+          "explanation": "All four items in the first option contain iron, nickel, or cobalt.",
+          "id": "g6_ch04_ws_s02_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "A carpenter accidentally drops iron nails into a heap of wooden sawdust. What is the fastest way to separate the nails?",
+          "options": [
+            "Move a strong magnet through the sawdust so the iron nails stick to it",
+            "Pick each tiny nail by hand in the dark",
+            "Dissolve the wood in water",
+            "Blow the nails away with a fan"
+          ],
+          "answer_index": 0,
+          "answer": "Move a strong magnet through the sawdust so the iron nails stick to it",
+          "explanation": "Magnetic separation quickly separates magnetic iron from non-magnetic sawdust.",
+          "id": "g6_ch04_ws_s02_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why does an aluminum soda can NOT stick to a refrigerator magnet?",
+          "options": [
+            "Because aluminum is a non-magnetic metal",
+            "Because the magnet is broken",
+            "Because the can is hollow",
+            "Because aluminum is too shiny"
+          ],
+          "answer_index": 0,
+          "answer": "Because aluminum is a non-magnetic metal",
+          "explanation": "Aluminum is a metal, but it is non-magnetic.",
+          "id": "g6_ch04_ws_s02_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Materials that are attracted by a magnet are called ______ materials.",
+          "answer": "magnetic",
+          "explanation": "Examples: iron, nickel, cobalt.",
+          "id": "g6_ch04_ws_s02_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Materials that are NOT attracted by a magnet are called ______ materials.",
+          "answer": "non-magnetic",
+          "explanation": "Examples: wood, plastic, glass, copper.",
+          "id": "g6_ch04_ws_s02_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The three main magnetic metals are iron, ______, and cobalt.",
+          "answer": "nickel",
+          "explanation": "Core trio of magnetic metals.",
+          "id": "g6_ch04_ws_s02_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Copper and aluminum are metals, yet they are ______ materials.",
+          "answer": "non-magnetic",
+          "explanation": "Important misconception-buster.",
+          "id": "g6_ch04_ws_s02_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Steel paperclips stick to magnets because steel contains ______.",
+          "answer": "iron",
+          "explanation": "Steel is an alloy of iron.",
+          "id": "g6_ch04_ws_s02_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "All metals are attracted by a magnet.",
+          "answer": false,
+          "explanation": "Metals like copper, aluminum, gold, and silver are non-magnetic.",
+          "id": "g6_ch04_ws_s02_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Rubber, leather, and cloth are non-magnetic materials.",
+          "answer": true,
+          "explanation": "None of these is attracted by a magnet.",
+          "id": "g6_ch04_ws_s02_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Iron, nickel, and cobalt are magnetic materials.",
+          "answer": true,
+          "explanation": "These three metals are strongly attracted by magnets.",
+          "id": "g6_ch04_ws_s02_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A wooden pencil will stick firmly to a strong bar magnet.",
+          "answer": false,
+          "explanation": "Wood is non-magnetic (unless a metal ferrule on the eraser end contains iron).",
+          "id": "g6_ch04_ws_s02_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A magnet can be used to separate iron filings from sand.",
+          "answer": true,
+          "explanation": "Iron is magnetic while sand is non-magnetic.",
+          "id": "g6_ch04_ws_s02_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define magnetic materials and non-magnetic materials, giving two examples of each.",
+          "model_answer": "Magnetic materials are substances attracted by a magnet (e.g., iron, nickel, cobalt). Non-magnetic materials are substances not attracted by a magnet (e.g., wood, plastic, glass, copper).",
+          "explanation": "Clear definitions with examples.",
+          "id": "g6_ch04_ws_s02_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "A student claims: 'Since iron is a metal and sticks to magnets, every metal must stick to magnets.' Is the student right? Give two examples to support your answer.",
+          "model_answer": "No, the student is wrong. Only certain metals like iron, nickel, and cobalt are magnetic. Metals such as copper, aluminum, gold, and silver are non-magnetic and do not stick to magnets.",
+          "explanation": "Addresses a key Grade 6 misconception.",
+          "id": "g6_ch04_ws_s02_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "A tailor drops a box of steel sewing needles onto a carpeted floor mixed with plastic buttons. How can they quickly recover only the needles?",
+          "model_answer": "By sweeping a bar magnet slowly over the carpet; the magnetic steel needles will stick to the magnet, leaving the non-magnetic plastic buttons behind.",
+          "explanation": "Everyday application of magnetic separation.",
+          "id": "g6_ch04_ws_s02_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Classify the following into magnetic and non-magnetic objects: Iron key, plastic ruler, glass marble, steel spoon, copper wire, rubber band.",
+          "model_answer": "Magnetic: Iron key, steel spoon. Non-magnetic: Plastic ruler, glass marble, copper wire, rubber band.",
+          "explanation": "Direct classification practice.",
+          "id": "g6_ch04_ws_s02_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why might a pencil sharpener stick to a magnet even though its outer body is made of plastic?",
+          "model_answer": "Because the sharp cutting blade inside the plastic body is made of steel (which contains iron), and magnetic force attracts that steel blade.",
+          "explanation": "Classic NCERT Curiosity thinking question.",
+          "id": "g6_ch04_ws_s02_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "title": "Poles of a Magnet & Properties of Magnetic Poles",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "When you roll a bar magnet in iron filings, where do MOST of the iron filings stick?",
+          "options": [
+            "Near the two ends (poles) of the magnet",
+            "Only in the exact middle",
+            "Evenly everywhere with none at the ends",
+            "Nowhere on the magnet"
+          ],
+          "answer_index": 0,
+          "answer": "Near the two ends (poles) of the magnet",
+          "explanation": "Magnetic strength is concentrated near the two ends called poles.",
+          "id": "g6_ch04_ws_s03_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What are the two regions of maximum magnetic attraction near the ends of a magnet called?",
+          "options": [
+            "Magnetic poles",
+            "Magnetic centers",
+            "Magnetic shadows",
+            "Magnetic keepers"
+          ],
+          "answer_index": 0,
+          "answer": "Magnetic poles",
+          "explanation": "Every magnet has a North pole and a South pole.",
+          "id": "g6_ch04_ws_s03_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "How many poles does a bar magnet have?",
+          "options": [
+            "Two (North pole and South pole)",
+            "One",
+            "Three",
+            "Four"
+          ],
+          "answer_index": 0,
+          "answer": "Two (North pole and South pole)",
+          "explanation": "Every magnet has two poles: North (N) and South (S).",
+          "id": "g6_ch04_ws_s03_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Where is the magnetic attraction WEAKEST on a bar magnet?",
+          "options": [
+            "At the middle (center) of the magnet",
+            "At the North pole",
+            "At the South pole",
+            "At both ends"
+          ],
+          "answer_index": 0,
+          "answer": "At the middle (center) of the magnet",
+          "explanation": "Very few iron filings stick to the center of a bar magnet.",
+          "id": "g6_ch04_ws_s03_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What happens if you accidentally break a bar magnet into two equal pieces?",
+          "options": [
+            "Each broken piece becomes a complete smaller magnet with its own North and South poles",
+            "One piece has only a North pole and the other has only a South pole",
+            "Both pieces lose all magnetism instantly",
+            "Only the bigger piece remains a magnet"
+          ],
+          "answer_index": 0,
+          "answer": "Each broken piece becomes a complete smaller magnet with its own North and South poles",
+          "explanation": "Magnetic poles always exist in pairs; isolated single poles cannot exist.",
+          "id": "g6_ch04_ws_s03_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "If you cut a bar magnet into 4 smaller pieces, how many total North poles and South poles will you have across all pieces?",
+          "options": [
+            "4 North poles and 4 South poles",
+            "1 North pole and 1 South pole",
+            "4 North poles and 0 South poles",
+            "2 North poles and 2 South poles"
+          ],
+          "answer_index": 0,
+          "answer": "4 North poles and 4 South poles",
+          "explanation": "Each of the 4 pieces becomes a complete dipole magnet with 1 N and 1 S pole.",
+          "id": "g6_ch04_ws_s03_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Can a magnet exist with ONLY a North pole and NO South pole?",
+          "options": [
+            "No, magnetic poles always exist in pairs",
+            "Yes, if you cut it carefully",
+            "Yes, in ring magnets only",
+            "Yes, if you heat it"
+          ],
+          "answer_index": 0,
+          "answer": "No, magnetic poles always exist in pairs",
+          "explanation": "Magnetic monopoles do not exist in ordinary magnets.",
+          "id": "g6_ch04_ws_s03_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Where are the two poles located on a horseshoe (U-shaped) magnet?",
+          "options": [
+            "At the two open ends of the U-shape",
+            "Only at the curved bend",
+            "Nowhere",
+            "Only on one side"
+          ],
+          "answer_index": 0,
+          "answer": "At the two open ends of the U-shape",
+          "explanation": "Both poles sit near the two open tips of a horseshoe magnet.",
+          "id": "g6_ch04_ws_s03_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why do magnets often have the letters 'N' and 'S' painted on their ends?",
+          "options": [
+            "To identify the North pole and South pole of the magnet",
+            "To show 'New' and 'Small'",
+            "To show 'No' and 'Stop'",
+            "For decoration only"
+          ],
+          "answer_index": 0,
+          "answer": "To identify the North pole and South pole of the magnet",
+          "explanation": "N marks the North-seeking pole and S marks the South-seeking pole.",
+          "id": "g6_ch04_ws_s03_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "You are given a bar magnet with NO labels painted on it. How can you quickly locate where its poles are?",
+          "options": [
+            "Roll it in iron filings—the two ends where the most filings cluster are the poles",
+            "Weigh it on a scale",
+            "Measure its temperature",
+            "Drop it in sand"
+          ],
+          "answer_index": 0,
+          "answer": "Roll it in iron filings—the two ends where the most filings cluster are the poles",
+          "explanation": "Iron filings cluster thickest at the two poles.",
+          "id": "g6_ch04_ws_s03_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The two ends of a magnet where magnetic attraction is strongest are called its ______.",
+          "answer": "poles",
+          "explanation": "North pole and South pole.",
+          "id": "g6_ch04_ws_s03_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Every magnet has two poles: the ______ pole and the South pole.",
+          "answer": "North",
+          "explanation": "Represented by N and S.",
+          "id": "g6_ch04_ws_s03_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Magnetic poles always exist in ______.",
+          "answer": "pairs",
+          "explanation": "You can never isolate a single pole.",
+          "id": "g6_ch04_ws_s03_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Very few iron filings stick to the ______ of a bar magnet.",
+          "answer": "middle",
+          "explanation": "Also acceptable: center.",
+          "id": "g6_ch04_ws_s03_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If a bar magnet is broken into three pieces, each piece has ______ poles.",
+          "answer": "two",
+          "explanation": "Every piece becomes a complete magnet with N and S poles.",
+          "id": "g6_ch04_ws_s03_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Magnetic strength is strongest at the exact center of a bar magnet.",
+          "answer": false,
+          "explanation": "Strength is strongest at the two poles near the ends.",
+          "id": "g6_ch04_ws_s03_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "It is possible to obtain an isolated North pole by breaking a bar magnet in half.",
+          "answer": false,
+          "explanation": "Breaking a magnet creates new opposite poles at the broken ends.",
+          "id": "g6_ch04_ws_s03_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A horseshoe magnet has two poles located at its two ends.",
+          "answer": true,
+          "explanation": "Just like a bar magnet, it has N and S poles at its ends.",
+          "id": "g6_ch04_ws_s03_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Rolling a magnet in iron filings is a simple way to locate its poles.",
+          "answer": true,
+          "explanation": "Filings gather heavily at the poles.",
+          "id": "g6_ch04_ws_s03_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Even a tiny piece of a broken magnet still has both a North pole and a South pole.",
+          "answer": true,
+          "explanation": "Poles always come in pairs.",
+          "id": "g6_ch04_ws_s03_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What are magnetic poles? Where are they located in a bar magnet?",
+          "model_answer": "Magnetic poles are the regions of a magnet where its magnetic attraction is strongest. In a bar magnet, they are located near its two ends (North pole and South pole).",
+          "explanation": "Clear definition and location.",
+          "id": "g6_ch04_ws_s03_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe what you observe when a bar magnet is rolled in a heap of iron filings.",
+          "model_answer": "A large number of iron filings cling thickly around the two ends (poles) of the bar magnet, while very few or almost no filings stick to the middle portion.",
+          "explanation": "Classic NCERT activity observation.",
+          "id": "g6_ch04_ws_s03_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "What happens when a bar magnet is broken into two pieces? Explain with the help of poles.",
+          "model_answer": "Each broken piece becomes a complete, independent magnet having both a North pole and a South pole. Magnetic poles always exist in pairs and cannot be separated.",
+          "explanation": "Core rule of magnetic dipoles.",
+          "id": "g6_ch04_ws_s03_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "If you have an unmarked bar magnet and a bowl of iron filings, can iron filings alone tell you WHICH end is North and WHICH end is South? Explain.",
+          "model_answer": "No. Iron filings only show where the two poles are (maximum attraction at both ends), because both North and South poles attract iron filings equally.",
+          "explanation": "Important conceptual distinction.",
+          "id": "g6_ch04_ws_s03_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "A bar magnet is cut lengthwise or crosswise into 5 pieces. How many complete magnets are formed?",
+          "model_answer": "5 complete smaller magnets are formed, each having its own North pole and South pole.",
+          "explanation": "Reinforces pole-pairing principle.",
+          "id": "g6_ch04_ws_s03_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "title": "Finding Directions & Freely Suspended Magnets",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "When a bar magnet is suspended freely by a thread from its center, in which direction does it always come to rest?",
+          "options": [
+            "Geographic North–South direction",
+            "East–West direction",
+            "Northeast–Southwest direction",
+            "Any random direction"
+          ],
+          "answer_index": 0,
+          "answer": "Geographic North–South direction",
+          "explanation": "A freely suspended magnet always aligns along the geographic North–South line.",
+          "id": "g6_ch04_ws_s04_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "The end of a freely suspended magnet that points toward geographic North is called the:",
+          "options": [
+            "North pole (North-seeking pole)",
+            "South pole",
+            "East pole",
+            "Center pole"
+          ],
+          "answer_index": 0,
+          "answer": "North pole (North-seeking pole)",
+          "explanation": "The North-seeking end is defined as the magnet's North pole.",
+          "id": "g6_ch04_ws_s04_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "The end of a freely suspended magnet that points toward geographic South is called the:",
+          "options": [
+            "South pole (South-seeking pole)",
+            "North pole",
+            "West pole",
+            "Neutral end"
+          ],
+          "answer_index": 0,
+          "answer": "South pole (South-seeking pole)",
+          "explanation": "The South-seeking end is defined as the magnet's South pole.",
+          "id": "g6_ch04_ws_s04_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "If you gently rotate a freely suspended bar magnet so it points East–West and then let go, what happens?",
+          "options": [
+            "It swings back and settles again in the North–South direction",
+            "It stays pointing East–West forever",
+            "It falls off the thread",
+            "It spins continuously without stopping"
+          ],
+          "answer_index": 0,
+          "answer": "It swings back and settles again in the North–South direction",
+          "explanation": "Earth's magnetic field pulls it back into North–South alignment.",
+          "id": "g6_ch04_ws_s04_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "If you face geographic North using a suspended magnet, which direction is to your RIGHT?",
+          "options": [
+            "East",
+            "West",
+            "South",
+            "North"
+          ],
+          "answer_index": 0,
+          "answer": "East",
+          "explanation": "Facing North: East is right, West is left, South is behind you.",
+          "id": "g6_ch04_ws_s04_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "If you face geographic North, which direction is to your LEFT?",
+          "options": [
+            "West",
+            "East",
+            "South",
+            "North"
+          ],
+          "answer_index": 0,
+          "answer": "West",
+          "explanation": "Facing North: West is on your left.",
+          "id": "g6_ch04_ws_s04_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "While suspending a bar magnet to find directions, why should you keep it away from iron tables or other magnets?",
+          "options": [
+            "Nearby iron or magnets attract/deflect the suspended magnet and give a wrong direction",
+            "Iron makes the thread heavier",
+            "Magnets stop working near wood",
+            "It makes the magnet melt"
+          ],
+          "answer_index": 0,
+          "answer": "Nearby iron or magnets attract/deflect the suspended magnet and give a wrong direction",
+          "explanation": "External magnetic objects interfere with Earth's gentle magnetic field.",
+          "id": "g6_ch04_ws_s04_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following objects should be used to suspend the bar magnet for a direction-finding experiment?",
+          "options": [
+            "A non-magnetic cotton thread tied to a wooden stand",
+            "An iron chain tied to a steel stand",
+            "Another strong bar magnet",
+            "A steel wire"
+          ],
+          "answer_index": 0,
+          "answer": "A non-magnetic cotton thread tied to a wooden stand",
+          "explanation": "Non-magnetic supports prevent magnetic interference.",
+          "id": "g6_ch04_ws_s04_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why did ancient travelers and sailors carry a suspended piece of lodestone?",
+          "options": [
+            "To find directions (North and South) even when the sky was cloudy and stars/Sun were hidden",
+            "To cook food on ships",
+            "To weigh cargo",
+            "To measure water temperature"
+          ],
+          "answer_index": 0,
+          "answer": "To find directions (North and South) even when the sky was cloudy and stars/Sun were hidden",
+          "explanation": "Magnets work day and night, even in fog or cloudy weather.",
+          "id": "g6_ch04_ws_s04_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "If the North pole of an unmarked bar magnet is found by suspending it freely, how do you know the other end is South?",
+          "options": [
+            "Because every magnet has two opposite poles, so the end pointing toward geographic South is the South pole",
+            "By guessing randomly",
+            "By weighing it",
+            "By painting it red"
+          ],
+          "answer_index": 0,
+          "answer": "Because every magnet has two opposite poles, so the end pointing toward geographic South is the South pole",
+          "explanation": "The two ends of a freely suspended magnet align with geographic North and South.",
+          "id": "g6_ch04_ws_s04_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A freely suspended bar magnet always comes to rest in the ______ direction.",
+          "answer": "North–South",
+          "explanation": "Also acceptable: North-South.",
+          "id": "g6_ch04_ws_s04_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The end of a freely suspended magnet that points toward geographic North is called the ______-seeking pole.",
+          "answer": "North",
+          "explanation": "This is the North pole (N).",
+          "id": "g6_ch04_ws_s04_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The end of a freely suspended magnet that points toward geographic South is called the ______-seeking pole.",
+          "answer": "South",
+          "explanation": "This is the South pole (S).",
+          "id": "g6_ch04_ws_s04_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If you know where North is, the direction directly opposite to North is ______.",
+          "answer": "South",
+          "explanation": "Cardinal directions.",
+          "id": "g6_ch04_ws_s04_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "When doing a suspended-magnet experiment, we should use a ______ stand (like wood or plastic) so it does not interfere with the magnet.",
+          "answer": "non-magnetic",
+          "explanation": "Avoids magnetic deflection.",
+          "id": "g6_ch04_ws_s04_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A freely suspended magnet always points in the East–West direction.",
+          "answer": false,
+          "explanation": "It always aligns along the North–South direction.",
+          "id": "g6_ch04_ws_s04_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "If you disturb a freely suspended magnet, it will eventually return to the North–South direction.",
+          "answer": true,
+          "explanation": "Earth's magnetic field consistently realigns it.",
+          "id": "g6_ch04_ws_s04_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Keeping a large iron block right next to a suspended magnet will affect which way it points.",
+          "answer": true,
+          "explanation": "Iron attracts the magnet and distorts its alignment.",
+          "id": "g6_ch04_ws_s04_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "The directional property of magnets works even on a cloudy night when stars are not visible.",
+          "answer": true,
+          "explanation": "That is why magnets revolutionized navigation.",
+          "id": "g6_ch04_ws_s04_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "An unmarked bar magnet's North and South poles can be identified by suspending it freely with a thread.",
+          "answer": true,
+          "explanation": "The North-pointing end is N and the South-pointing end is S.",
+          "id": "g6_ch04_ws_s04_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "State the directional property of a magnet.",
+          "model_answer": "When a magnet is suspended freely, it always aligns itself in the geographic North–South direction.",
+          "explanation": "Core principle of navigation.",
+          "id": "g6_ch04_ws_s04_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you identify the North pole and South pole of an unmarked bar magnet without using another magnet?",
+          "model_answer": "Tie a cotton thread around the exact center of the unmarked magnet and suspend it freely from a wooden stand away from iron objects. Once it stops swinging, the end pointing toward geographic North is its North pole, and the end pointing toward geographic South is its South pole.",
+          "explanation": "Step-by-step experimental method.",
+          "id": "g6_ch04_ws_s04_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "If you are lost in a forest and your freely suspended magnet shows you which way is North, how do you find East, West, and South?",
+          "model_answer": "Face toward North: directly behind you is South, to your right is East, and to your left is West.",
+          "explanation": "Practical direction-finding skill.",
+          "id": "g6_ch04_ws_s04_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should a freely suspended magnet experiment NOT be performed on an iron table?",
+          "model_answer": "Because the iron table is a magnetic material that will attract the suspended magnet and prevent it from freely aligning with Earth's North–South direction.",
+          "explanation": "Highlights experimental control.",
+          "id": "g6_ch04_ws_s04_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you verify the direction shown by a freely suspended magnet during the morning?",
+          "model_answer": "Observe where the Sun rises—that direction is approximately East. When facing North, the rising Sun should be on your right side.",
+          "explanation": "Cross-checks magnetic direction with solar observation.",
+          "id": "g6_ch04_ws_s04_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "title": "The Magnetic Compass & Matsya-yantra",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the navigation instrument that uses a freely rotating magnetized needle to find directions?",
+          "options": [
+            "Magnetic compass",
+            "Thermometer",
+            "Microscope",
+            "Telescope"
+          ],
+          "answer_index": 0,
+          "answer": "Magnetic compass",
+          "explanation": "A magnetic compass indicates North–South reliably.",
+          "id": "g6_ch04_ws_s05_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What was the ancient Indian navigation device consisting of a magnetized fish-shaped iron piece floating in oil?",
+          "options": [
+            "Matsya-yantra",
+            "Sundial",
+            "Barometer",
+            "Periscope"
+          ],
+          "answer_index": 0,
+          "answer": "Matsya-yantra",
+          "explanation": "NCERT Curiosity highlights Matsya-yantra used by ancient Indian mariners.",
+          "id": "g6_ch04_ws_s05_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What is the casing (outer box) of a magnetic compass made of?",
+          "options": [
+            "A non-magnetic material like brass, aluminum, or plastic with a glass cover",
+            "Solid iron",
+            "Another strong magnet",
+            "Steel nails"
+          ],
+          "answer_index": 0,
+          "answer": "A non-magnetic material like brass, aluminum, or plastic with a glass cover",
+          "explanation": "A non-magnetic case ensures it does not interfere with the compass needle.",
+          "id": "g6_ch04_ws_s05_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Why is one end of a magnetic compass needle usually painted red or marked with an arrow?",
+          "options": [
+            "To clearly identify the North-pointing pole of the needle",
+            "To make it heavier",
+            "To make it non-magnetic",
+            "For fashion only"
+          ],
+          "answer_index": 0,
+          "answer": "To clearly identify the North-pointing pole of the needle",
+          "explanation": "The painted/arrow tip marks the North pole for quick reading.",
+          "id": "g6_ch04_ws_s05_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "How do you properly use a magnetic compass to find East?",
+          "options": [
+            "Hold it flat, wait for the needle to stop, rotate the dial until 'N' aligns with the North tip of the needle, then read 'E'",
+            "Shake it vigorously",
+            "Place a bar magnet on top of it",
+            "Hold it upside down"
+          ],
+          "answer_index": 0,
+          "answer": "Hold it flat, wait for the needle to stop, rotate the dial until 'N' aligns with the North tip of the needle, then read 'E'",
+          "explanation": "Aligning the dial's 'N' with the needle's North pole aligns all four cardinal directions.",
+          "id": "g6_ch04_ws_s05_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why does a compass needle deflect wildly if you bring a bar magnet close to it?",
+          "options": [
+            "Because the nearby bar magnet's magnetic field is much stronger locally than Earth's magnetic field",
+            "Because the glass breaks",
+            "Because wind enters the box",
+            "Because the needle melts"
+          ],
+          "answer_index": 0,
+          "answer": "Because the nearby bar magnet's magnetic field is much stronger locally than Earth's magnetic field",
+          "explanation": "Local magnetic fields overpower Earth's weaker field.",
+          "id": "g6_ch04_ws_s05_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why is a compass covered with a transparent glass top?",
+          "options": [
+            "To protect the delicate pivoted needle from wind and dust while allowing us to read it clearly",
+            "To block magnetism",
+            "To magnify the Sun",
+            "To keep water inside"
+          ],
+          "answer_index": 0,
+          "answer": "To protect the delicate pivoted needle from wind and dust while allowing us to read it clearly",
+          "explanation": "Glass is transparent and non-magnetic, protecting the needle from air currents.",
+          "id": "g6_ch04_ws_s05_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Where is a magnetic compass MOST useful?",
+          "options": [
+            "For sailors at sea, hikers in forests, and pilots/explorers navigating unfamiliar terrain",
+            "For measuring body fever",
+            "For boiling water",
+            "For weighing vegetables"
+          ],
+          "answer_index": 0,
+          "answer": "For sailors at sea, hikers in forests, and pilots/explorers navigating unfamiliar terrain",
+          "explanation": "Compasses are vital navigation tools.",
+          "id": "g6_ch04_ws_s05_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "In the Matsya-yantra used by ancient Indian sailors, why was the magnetized fish-shaped iron piece floated in a vessel of oil?",
+          "options": [
+            "Floating allowed it to turn freely with very little friction and align along the North–South direction",
+            "To cook the iron",
+            "To make it sink",
+            "Because oil is magnetic"
+          ],
+          "answer_index": 0,
+          "answer": "Floating allowed it to turn freely with very little friction and align along the North–South direction",
+          "explanation": "Low-friction floating enabled smooth alignment with Earth's magnetic field.",
+          "id": "g6_ch04_ws_s05_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Can a magnetic compass needle itself be considered a tiny bar magnet?",
+          "options": [
+            "Yes, it is a small, lightweight magnet pivoted to rotate freely in a horizontal plane",
+            "No, it is made of plastic",
+            "No, it has only one pole",
+            "No, it only works indoors"
+          ],
+          "answer_index": 0,
+          "answer": "Yes, it is a small, lightweight magnet pivoted to rotate freely in a horizontal plane",
+          "explanation": "A compass needle is a miniature magnet with N and S poles.",
+          "id": "g6_ch04_ws_s05_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ compass is an instrument used by travelers and sailors to find directions.",
+          "answer": "magnetic",
+          "explanation": "Standard navigation device.",
+          "id": "g6_ch04_ws_s05_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Ancient Indian sailors used a magnetic navigation device called ______-yantra.",
+          "answer": "Matsya",
+          "explanation": "Matsya means fish in Sanskrit.",
+          "id": "g6_ch04_ws_s05_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The needle inside a magnetic compass is actually a small freely rotating ______.",
+          "answer": "magnet",
+          "explanation": "Aligns along North–South.",
+          "id": "g6_ch04_ws_s05_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The outer box of a magnetic compass must be made of a ______ material so it does not disturb the needle.",
+          "answer": "non-magnetic",
+          "explanation": "Such as brass, aluminum, or plastic.",
+          "id": "g6_ch04_ws_s05_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Before reading directions on a compass, we rotate its dial until the 'N' mark coincides with the ______ pole of the needle.",
+          "answer": "North",
+          "explanation": "Proper compass alignment step.",
+          "id": "g6_ch04_ws_s05_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A magnetic compass works only during the daytime when the Sun is shining.",
+          "answer": false,
+          "explanation": "Compasses work day and night in any weather.",
+          "id": "g6_ch04_ws_s05_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "The glass cover on a magnetic compass blocks the Earth's magnetic field.",
+          "answer": false,
+          "explanation": "Glass is non-magnetic; magnetic fields pass right through it.",
+          "id": "g6_ch04_ws_s05_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Bringing an iron key or bar magnet near a compass can cause an inaccurate reading.",
+          "answer": true,
+          "explanation": "Magnetic objects deflect the compass needle.",
+          "id": "g6_ch04_ws_s05_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "The Matsya-yantra used a magnetized fish-shaped iron piece floating in oil.",
+          "answer": true,
+          "explanation": "Historic Indian navigation instrument mentioned in NCERT Curiosity.",
+          "id": "g6_ch04_ws_s05_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A compass needle can only rotate up and down, not horizontally.",
+          "answer": false,
+          "explanation": "It rotates freely in a horizontal plane to point North–South.",
+          "id": "g6_ch04_ws_s05_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe the structure of a simple magnetic compass.",
+          "model_answer": "It consists of a small, lightweight magnetized needle pivoted freely at its center inside a flat, non-magnetic circular box with a transparent glass cover and a dial marked with directions (N, S, E, W).",
+          "explanation": "Covers all main components.",
+          "id": "g6_ch04_ws_s05_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What was the Matsya-yantra, and how did it help ancient Indian sailors?",
+          "model_answer": "The Matsya-yantra was an ancient Indian navigation device made of a magnetized fish-shaped iron piece floated in a vessel of oil. It rotated freely to align North–South, helping sailors navigate across open seas.",
+          "explanation": "Direct NCERT Curiosity knowledge.",
+          "id": "g6_ch04_ws_s05_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why must the casing of a magnetic compass be made of a non-magnetic material like aluminum or plastic instead of iron?",
+          "model_answer": "If the casing were made of iron, the magnetized needle would be attracted to the casing itself instead of freely pointing along Earth's North–South direction.",
+          "explanation": "Explains material choice scientifically.",
+          "id": "g6_ch04_ws_s05_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain step-by-step how to use a magnetic compass to find the direction of your school gate.",
+          "model_answer": "Place the compass flat on your palm away from metal objects. Wait for the needle to settle along North–South. Gently turn the compass box until the 'N' mark on the dial aligns with the painted North tip of the needle. Now read which direction on the dial faces the school gate.",
+          "explanation": "Practical procedure.",
+          "id": "g6_ch04_ws_s05_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Suppose a sailor accidentally leaves a steel hammer right next to the ship's compass. What problem could this cause?",
+          "model_answer": "The steel hammer will attract and deflect the compass needle away from true North, causing the sailor to steer in the wrong direction.",
+          "explanation": "Real-world navigation safety.",
+          "id": "g6_ch04_ws_s05_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 6,
+      "title": "Attraction and Repulsion Between Magnets",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What happens when the North pole of one magnet is brought close to the South pole of another magnet?",
+          "options": [
+            "They attract (pull toward) each other",
+            "They repel (push away from) each other",
+            "Nothing happens",
+            "Both lose magnetism"
+          ],
+          "answer_index": 0,
+          "answer": "They attract (pull toward) each other",
+          "explanation": "Unlike (opposite) poles attract each other: N ↔ S.",
+          "id": "g6_ch04_ws_s06_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What happens when the North pole of one magnet is brought close to the North pole of another magnet?",
+          "options": [
+            "They repel (push away from) each other",
+            "They attract each other",
+            "Nothing happens",
+            "They stick together permanently"
+          ],
+          "answer_index": 0,
+          "answer": "They repel (push away from) each other",
+          "explanation": "Like (similar) poles repel each other: N ← → N.",
+          "id": "g6_ch04_ws_s06_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What happens when the South pole of one magnet faces the South pole of another magnet?",
+          "options": [
+            "They repel each other",
+            "They attract each other",
+            "One turns into copper",
+            "Nothing happens"
+          ],
+          "answer_index": 0,
+          "answer": "They repel each other",
+          "explanation": "Like poles (S–S) always repel each other.",
+          "id": "g6_ch04_ws_s06_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which statement correctly summarizes the law of magnetic poles?",
+          "options": [
+            "Like poles repel each other; unlike poles attract each other",
+            "Like poles attract; unlike poles repel",
+            "All poles always attract",
+            "All poles always repel"
+          ],
+          "answer_index": 0,
+          "answer": "Like poles repel each other; unlike poles attract each other",
+          "explanation": "Fundamental rule of magnetism.",
+          "id": "g6_ch04_ws_s06_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why is REPULSION considered the sure test of magnetism?",
+          "options": [
+            "Because a magnet can attract both an opposite pole AND unmagnetized iron, whereas repulsion happens ONLY between two magnets",
+            "Because magnets never attract anything",
+            "Because iron repels magnets",
+            "Because repulsion is invisible"
+          ],
+          "answer_index": 0,
+          "answer": "Because a magnet can attract both an opposite pole AND unmagnetized iron, whereas repulsion happens ONLY between two magnets",
+          "explanation": "Only another magnet can repel a magnet—never ordinary iron.",
+          "id": "g6_ch04_ws_s06_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "You bring the North pole of a known magnet near End A of an unknown metal bar, and they ATTRACT. What can you conclude about the unknown bar?",
+          "options": [
+            "It could be EITHER a magnet (with End A as South) OR an ordinary unmagnetized iron bar",
+            "It is 100% definitely a magnet",
+            "It is made of plastic",
+            "End A must be a North pole"
+          ],
+          "answer_index": 0,
+          "answer": "It could be EITHER a magnet (with End A as South) OR an ordinary unmagnetized iron bar",
+          "explanation": "Attraction alone is ambiguous—you must test the other end for repulsion!",
+          "id": "g6_ch04_ws_s06_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "You now bring the North pole of your known magnet near End B (the other end) of that same unknown metal bar, and they REPEL! What is your certain conclusion?",
+          "options": [
+            "The unknown bar is definitely a magnet, with End B as North and End A as South",
+            "The unknown bar is unmagnetized iron",
+            "The unknown bar is copper",
+            "Your magnet is broken"
+          ],
+          "answer_index": 0,
+          "answer": "The unknown bar is definitely a magnet, with End B as North and End A as South",
+          "explanation": "Repulsion confirms it is a magnet and identifies End B as a North pole.",
+          "id": "g6_ch04_ws_s06_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Two toy cars have bar magnets taped on top of them. When Car 1 approaches Car 2, Car 2 rolls away without being touched! Why?",
+          "options": [
+            "Like poles (N–N or S–S) of the two magnets are facing each other, causing repulsion",
+            "Unlike poles are facing each other",
+            "Car 2 is made of wood",
+            "Gravity pushed it sideways"
+          ],
+          "answer_index": 0,
+          "answer": "Like poles (N–N or S–S) of the two magnets are facing each other, causing repulsion",
+          "explanation": "Magnetic repulsion pushes Car 2 away without contact.",
+          "id": "g6_ch04_ws_s06_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "If you stack two ring magnets on a wooden pencil and the top ring floats in mid-air above the bottom ring, how are their poles arranged?",
+          "options": [
+            "Like poles are facing each other, creating upward magnetic repulsion that balances gravity",
+            "Unlike poles are facing each other",
+            "The pencil is made of iron",
+            "The top ring is non-magnetic"
+          ],
+          "answer_index": 0,
+          "answer": "Like poles are facing each other, creating upward magnetic repulsion that balances gravity",
+          "explanation": "Classic magnetic levitation demo using like-pole repulsion.",
+          "id": "g6_ch04_ws_s06_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "You bring the North pole of a magnet near both ends of a shiny steel rod, and BOTH ends are attracted. What is the steel rod?",
+          "options": [
+            "An unmagnetized magnetic material (ordinary steel rod), NOT a magnet",
+            "A strong magnet",
+            "A non-magnetic copper rod",
+            "A magnet with two South poles"
+          ],
+          "answer_index": 0,
+          "answer": "An unmagnetized magnetic material (ordinary steel rod), NOT a magnet",
+          "explanation": "If both ends attract the same pole with zero repulsion, it is unmagnetized iron/steel.",
+          "id": "g6_ch04_ws_s06_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Unlike poles of two magnets ______ each other.",
+          "answer": "attract",
+          "explanation": "N attracts S.",
+          "id": "g6_ch04_ws_s06_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Like poles of two magnets ______ each other.",
+          "answer": "repel",
+          "explanation": "N repels N; S repels S.",
+          "id": "g6_ch04_ws_s06_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "______ is the sure test to confirm whether a metal bar is a magnet.",
+          "answer": "Repulsion",
+          "explanation": "Only two magnets can repel each other.",
+          "id": "g6_ch04_ws_s06_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If two ring magnets float one above the other on a wooden stick, their ______ poles are facing each other.",
+          "answer": "like",
+          "explanation": "Also acceptable: similar.",
+          "id": "g6_ch04_ws_s06_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A magnet attracts an unmagnetized iron bar at ______ of its ends.",
+          "answer": "both",
+          "explanation": "Unmagnetized iron has no fixed poles and is attracted to either N or S.",
+          "id": "g6_ch04_ws_s06_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "North pole attracts North pole.",
+          "answer": false,
+          "explanation": "Like poles (N–N) repel each other.",
+          "id": "g6_ch04_ws_s06_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "South pole attracts North pole.",
+          "answer": true,
+          "explanation": "Unlike poles (S–N) attract each other.",
+          "id": "g6_ch04_ws_s06_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Attraction alone is enough to prove that an unknown metal bar is a magnet.",
+          "answer": false,
+          "explanation": "An unmagnetized iron bar is also attracted; only repulsion proves it is a magnet.",
+          "id": "g6_ch04_ws_s06_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Magnetic force can push or pull objects without touching them.",
+          "answer": true,
+          "explanation": "Magnetism is a non-contact force.",
+          "id": "g6_ch04_ws_s06_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "If End X of a bar repels the South pole of a magnet, then End X must be a South pole.",
+          "answer": true,
+          "explanation": "Only like poles (S–S) repel.",
+          "id": "g6_ch04_ws_s06_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "State the rule of attraction and repulsion between magnetic poles.",
+          "model_answer": "Like poles (North–North and South–South) repel each other, whereas unlike poles (North–South) attract each other.",
+          "explanation": "Core law of magnetic poles.",
+          "id": "g6_ch04_ws_s06_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is repulsion—and NOT attraction—called the sure test of magnetism?",
+          "model_answer": "Because a magnet attracts both the opposite pole of another magnet and an ordinary unmagnetized piece of iron. However, repulsion occurs ONLY when like poles of two magnets face each other.",
+          "explanation": "Key Grade 6 conceptual explanation.",
+          "id": "g6_ch04_ws_s06_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "You are given two identical-looking iron bars: one is a magnet and the other is plain unmagnetized iron. Using a marked bar magnet, how will you tell which is which?",
+          "model_answer": "Bring the North pole of the marked magnet near both ends of each bar. The plain iron bar will be attracted at BOTH ends. The magnetized bar will be attracted at one end (its South pole) and REPELLED at the other end (its North pole).",
+          "explanation": "Classic lab identification problem.",
+          "id": "g6_ch04_ws_s06_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you make a ring magnet 'float' above another ring magnet using a wooden pencil?",
+          "model_answer": "Slide one ring magnet onto a vertical wooden pencil, then slide a second ring magnet on so that its like pole faces the top of the first magnet. The repulsion between like poles pushes the upper ring upward, making it float.",
+          "explanation": "Explains magnetic levitation activity.",
+          "id": "g6_ch04_ws_s06_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "In a magnetic toy-car game, Car A has its North pole at the front. How should you tape a magnet onto the back of Car B so Car A pulls Car B forward?",
+          "model_answer": "Tape the magnet on Car B with its South pole facing the back (toward Car A's North pole), because unlike poles (N–S) attract each other.",
+          "explanation": "Applies attraction rule to a toy design.",
+          "id": "g6_ch04_ws_s06_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "title": "Making a Magnet (Stroking Method) & Homemade Compass",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which material can be turned into a temporary magnet using a bar magnet?",
+          "options": [
+            "An iron sewing needle or iron strip",
+            "A plastic straw",
+            "A wooden toothpick",
+            "A glass rod"
+          ],
+          "answer_index": 0,
+          "answer": "An iron sewing needle or iron strip",
+          "explanation": "Only magnetic materials like iron or steel can be magnetized.",
+          "id": "g6_ch04_ws_s07_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "In the stroking (single-touch) method of making a magnet, how must you move the bar magnet over the iron needle?",
+          "options": [
+            "Repeatedly in ONE direction only, lifting the magnet cleanly at the end of each stroke",
+            "Rubbing rapidly back and forth without lifting",
+            "Touching it once for one second",
+            "Tapping it with the middle of the magnet"
+          ],
+          "answer_index": 0,
+          "answer": "Repeatedly in ONE direction only, lifting the magnet cleanly at the end of each stroke",
+          "explanation": "One-directional stroking aligns magnetic regions inside the iron; rubbing back and forth cancels magnetization.",
+          "id": "g6_ch04_ws_s07_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "About how many times should you stroke an iron needle in one direction with a bar magnet to magnetize it well?",
+          "options": [
+            "30 to 40 times",
+            "Only 1 time",
+            "Zero times",
+            "Only after melting it"
+          ],
+          "answer_index": 0,
+          "answer": "30 to 40 times",
+          "explanation": "NCERT recommends stroking 30–40 times consistently in the same direction.",
+          "id": "g6_ch04_ws_s07_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How can you test whether your stroked iron needle has actually become a magnet?",
+          "options": [
+            "Bring it near tiny iron pins or filings to see if it attracts them, or float it on cork to see if it aligns North–South",
+            "Weigh it",
+            "Drop it in boiling water",
+            "Measure its length"
+          ],
+          "answer_index": 0,
+          "answer": "Bring it near tiny iron pins or filings to see if it attracts them, or float it on cork to see if it aligns North–South",
+          "explanation": "Attracting small iron pins or aligning North–South confirms magnetization.",
+          "id": "g6_ch04_ws_s07_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "How can you build a simple homemade magnetic compass using a magnetized sewing needle?",
+          "options": [
+            "Push the magnetized needle through a small piece of cork or foam and float it gently in a bowl of water",
+            "Glue the needle tightly to an iron plate",
+            "Drop the needle directly to the bottom of a deep bucket",
+            "Wrap the needle in heavy steel"
+          ],
+          "answer_index": 0,
+          "answer": "Push the magnetized needle through a small piece of cork or foam and float it gently in a bowl of water",
+          "explanation": "Floating on cork/foam in water lets the needle rotate freely to align North–South.",
+          "id": "g6_ch04_ws_s07_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "In the homemade floating-needle compass, why must the bowl be made of glass, plastic, or ceramic rather than iron?",
+          "options": [
+            "An iron bowl would attract the magnetized needle and stop it from pointing North–South",
+            "Water leaks through iron",
+            "Plastic is magnetic",
+            "Cork sinks in iron bowls"
+          ],
+          "answer_index": 0,
+          "answer": "An iron bowl would attract the magnetized needle and stop it from pointing North–South",
+          "explanation": "Non-magnetic containers avoid interfering with the needle.",
+          "id": "g6_ch04_ws_s07_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "In the stroking method, which part of the bar magnet should touch the iron strip during stroking?",
+          "options": [
+            "One of its poles (either N or S), kept the same throughout all strokes",
+            "The exact middle of the bar magnet",
+            "Alternate N and S poles on every stroke",
+            "Hold it 1 metre away"
+          ],
+          "answer_index": 0,
+          "answer": "One of its poles (either N or S), kept the same throughout all strokes",
+          "explanation": "Keeping the same pole and same direction ensures consistent alignment.",
+          "id": "g6_ch04_ws_s07_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "If you accidentally rub the bar magnet back and forth on the iron needle instead of lifting it after each stroke, what happens?",
+          "options": [
+            "The needle will NOT magnetize properly because reverse strokes undo the alignment",
+            "It becomes ten times stronger",
+            "The needle turns into copper",
+            "The bar magnet melts"
+          ],
+          "answer_index": 0,
+          "answer": "The needle will NOT magnetize properly because reverse strokes undo the alignment",
+          "explanation": "Back-and-forth rubbing scrambles the alignment.",
+          "id": "g6_ch04_ws_s07_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why does the floating cork in the homemade compass need to stay away from the edges of the water bowl?",
+          "options": [
+            "So it does not stick to the rim and can rotate freely without friction",
+            "Because water is magnetic at the edges",
+            "So it sinks faster",
+            "Because cork dissolves at the edges"
+          ],
+          "answer_index": 0,
+          "answer": "So it does not stick to the rim and can rotate freely without friction",
+          "explanation": "Free rotation is essential for accurate North–South alignment.",
+          "id": "g6_ch04_ws_s07_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Can you magnetize a brass key or aluminum foil using the stroking method?",
+          "options": [
+            "No, because brass and aluminum are non-magnetic materials",
+            "Yes, if you stroke 100 times",
+            "Yes, in cold water",
+            "Yes, with a ring magnet"
+          ],
+          "answer_index": 0,
+          "answer": "No, because brass and aluminum are non-magnetic materials",
+          "explanation": "Only magnetic materials (iron, steel, nickel, cobalt) can be magnetized.",
+          "id": "g6_ch04_ws_s07_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "An iron needle can be turned into a magnet by ______ it repeatedly in one direction with one pole of a bar magnet.",
+          "answer": "stroking",
+          "explanation": "Also acceptable: rubbing.",
+          "id": "g6_ch04_ws_s07_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "During the stroking method, you must always stroke in ______ direction only and lift the magnet at the end of each stroke.",
+          "answer": "one",
+          "explanation": "Also acceptable: the same.",
+          "id": "g6_ch04_ws_s07_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A magnetized needle pushed through a piece of ______ and floated in water acts as a homemade compass.",
+          "answer": "cork",
+          "explanation": "Also acceptable: foam.",
+          "id": "g6_ch04_ws_s07_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "You can test a newly made needle magnet by seeing if it picks up small iron ______.",
+          "answer": "pins",
+          "explanation": "Also acceptable: filings or paperclips.",
+          "id": "g6_ch04_ws_s07_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Only ______ materials like iron and steel can be magnetized.",
+          "answer": "magnetic",
+          "explanation": "Non-magnetic materials cannot be magnetized.",
+          "id": "g6_ch04_ws_s07_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Rubbing a bar magnet back and forth rapidly on an iron nail is the best way to magnetize it.",
+          "answer": false,
+          "explanation": "You must stroke in ONE direction only, lifting at the end of each stroke.",
+          "id": "g6_ch04_ws_s07_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "You should keep using the same pole of the bar magnet throughout all 30–40 strokes.",
+          "answer": true,
+          "explanation": "Switching poles cancels out magnetization.",
+          "id": "g6_ch04_ws_s07_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A plastic straw can be turned into a magnet by stroking it 40 times with a bar magnet.",
+          "answer": false,
+          "explanation": "Plastic is non-magnetic and cannot be magnetized.",
+          "id": "g6_ch04_ws_s07_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A magnetized needle floating on a cork in a plastic bowl of water will align itself along the North–South direction.",
+          "answer": true,
+          "explanation": "It behaves just like a magnetic compass.",
+          "id": "g6_ch04_ws_s07_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "In the stroking method, the bar magnet should touch the iron strip with its middle section rather than its pole.",
+          "answer": false,
+          "explanation": "The pole (where magnetism is strongest) must be used.",
+          "id": "g6_ch04_ws_s07_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe the step-by-step stroking method to turn an iron sewing needle into a magnet.",
+          "model_answer": "Place the iron needle flat on a wooden table. Place one pole (say N) of a bar magnet near one end of the needle, and stroke it smoothly along the length to the other end. Lift the magnet cleanly, bring the same pole back to the starting end, and repeat 30–40 times in the same direction.",
+          "explanation": "Complete NCERT procedure.",
+          "id": "g6_ch04_ws_s07_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it essential to lift the bar magnet at the end of each stroke instead of sliding it back along the iron needle?",
+          "model_answer": "Because sliding the magnet backward reverses the magnetic alignment you just created, preventing the needle from becoming magnetized.",
+          "explanation": "Explains the physics behind the rule.",
+          "id": "g6_ch04_ws_s07_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you make a simple magnetic compass at home using a magnetized needle, cork, and a bowl of water?",
+          "model_answer": "Insert the magnetized needle horizontally through a small piece of cork or foam. Float the cork gently in the center of a non-magnetic (plastic/glass) bowl of water away from iron objects. The needle will rotate and settle along the North–South direction.",
+          "explanation": "Direct NCERT activity.",
+          "id": "g6_ch04_ws_s07_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "After stroking an iron needle 35 times, how can you check which end of your needle is its North pole?",
+          "model_answer": "Float the needle on a cork in water (or suspend it by a fine thread) away from iron objects. The end that settles pointing toward geographic North is its North pole.",
+          "explanation": "Connects magnetization to direction-finding.",
+          "id": "g6_ch04_ws_s07_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why did a student's attempt to make a magnet fail when they stroked a copper wire 40 times in one direction?",
+          "model_answer": "Because copper is a non-magnetic metal and cannot be magnetized by stroking with a magnet.",
+          "explanation": "Applies material classification to lab troubleshooting.",
+          "id": "g6_ch04_ws_s07_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "title": "Magnetic Force Through Materials & Fun Experiments",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Can magnetic force pass through a sheet of cardboard or plastic?",
+          "options": [
+            "Yes, magnetic force easily acts through non-magnetic materials like cardboard, plastic, wood, and glass",
+            "No, cardboard blocks magnetism completely",
+            "Only through iron",
+            "Only in outer space"
+          ],
+          "answer_index": 0,
+          "answer": "Yes, magnetic force easily acts through non-magnetic materials like cardboard, plastic, wood, and glass",
+          "explanation": "Magnetic fields pass freely through non-magnetic barriers.",
+          "id": "g6_ch04_ws_s08_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "A paperclip sits on top of a wooden desk, and you move a bar magnet underneath the desk. What happens?",
+          "options": [
+            "The paperclip slides across the desk, following the magnet underneath",
+            "Nothing happens because wood stops magnets",
+            "The desk becomes a magnet forever",
+            "The paperclip flies up to the ceiling"
+          ],
+          "answer_index": 0,
+          "answer": "The paperclip slides across the desk, following the magnet underneath",
+          "explanation": "Magnetic force acts right through the wooden desktop.",
+          "id": "g6_ch04_ws_s08_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "An iron paperclip falls into a glass beaker full of water. How can you retrieve it WITHOUT getting your fingers wet?",
+          "options": [
+            "Move a strong magnet along the outside glass wall of the beaker to pull the paperclip up and out",
+            "Wait for the clip to float",
+            "Use a wooden stick to attract it",
+            "Add salt to dissolve the clip"
+          ],
+          "answer_index": 0,
+          "answer": "Move a strong magnet along the outside glass wall of the beaker to pull the paperclip up and out",
+          "explanation": "Magnetic force passes through both glass and water!",
+          "id": "g6_ch04_ws_s08_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "If you place a thin sheet of wood, glass, or plastic between a magnet and a compass needle, what happens to the compass needle?",
+          "options": [
+            "It still deflects because magnetic effect passes through non-magnetic materials",
+            "It stops deflecting completely",
+            "It loses its magnetism",
+            "It breaks"
+          ],
+          "answer_index": 0,
+          "answer": "It still deflects because magnetic effect passes through non-magnetic materials",
+          "explanation": "NCERT Curiosity demonstrates that magnetic effect passes through wood, cardboard, glass, plastic, and water.",
+          "id": "g6_ch04_ws_s08_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What happens in the 'paperclip floating in air' trick where a paperclip tied to a thread hovers just below a hidden magnet inside a paper cup?",
+          "options": [
+            "Upward magnetic attraction from the magnet balances the downward pull of gravity on the clip, keeping the thread taut",
+            "The thread is pushing the clip up",
+            "The paper cup is magnetic",
+            "Air is gluing the clip up"
+          ],
+          "answer_index": 0,
+          "answer": "Upward magnetic attraction from the magnet balances the downward pull of gravity on the clip, keeping the thread taut",
+          "explanation": "Non-contact magnetic force acts across the air gap.",
+          "id": "g6_ch04_ws_s08_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "In the floating-paperclip trick above, if you slide a thin plastic ruler into the air gap between the magnet and the clip, what happens?",
+          "options": [
+            "The paperclip stays hovering because magnetic force passes right through the plastic ruler",
+            "The paperclip drops immediately",
+            "The ruler sticks to the magnet",
+            "The magnet turns off"
+          ],
+          "answer_index": 0,
+          "answer": "The paperclip stays hovering because magnetic force passes right through the plastic ruler",
+          "explanation": "Non-magnetic plastic does not shield the magnetic force.",
+          "id": "g6_ch04_ws_s08_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What happens if you instead slide a thick IRON plate into the gap between the magnet and the hovering paperclip?",
+          "options": [
+            "The paperclip drops because the iron plate absorbs/redirects (shields) the magnetic field",
+            "The paperclip flies higher",
+            "Nothing changes at all",
+            "The iron plate floats away"
+          ],
+          "answer_index": 0,
+          "answer": "The paperclip drops because the iron plate absorbs/redirects (shields) the magnetic field",
+          "explanation": "Iron redirects magnetic field lines, acting as a magnetic shield!",
+          "id": "g6_ch04_ws_s08_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "In a maze game drawn on thick cardboard, a student moves a paper car with an iron paperclip taped under it using a magnet below the cardboard. Why does this work?",
+          "options": [
+            "Magnetic force passes through the non-magnetic cardboard and pulls the iron clip along",
+            "Cardboard conducts magnetism like iron",
+            "The paper car is magnetic by itself",
+            "Glue attracts magnets"
+          ],
+          "answer_index": 0,
+          "answer": "Magnetic force passes through the non-magnetic cardboard and pulls the iron clip along",
+          "explanation": "Fun application of magnetism acting through non-magnetic barriers.",
+          "id": "g6_ch04_ws_s08_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Does magnetic force become stronger or weaker as you move a magnet FARTHER away from an iron pin?",
+          "options": [
+            "Weaker—magnetic force decreases rapidly with distance",
+            "Stronger",
+            "Stays exactly the same even 10 metres away",
+            "Turns into repulsion"
+          ],
+          "answer_index": 0,
+          "answer": "Weaker—magnetic force decreases rapidly with distance",
+          "explanation": "Magnetic field strength drops quickly as distance increases.",
+          "id": "g6_ch04_ws_s08_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why can a magnet pull an iron nail even when there is only empty air between them?",
+          "options": [
+            "Because magnetic force is a non-contact force that acts across a distance",
+            "Because air is made of iron",
+            "Because sound pushes the nail",
+            "Because nails jump on their own"
+          ],
+          "answer_index": 0,
+          "answer": "Because magnetic force is a non-contact force that acts across a distance",
+          "explanation": "Magnetism does not require physical contact to exert a force.",
+          "id": "g6_ch04_ws_s08_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Magnetic force can easily pass through ______ materials such as wood, glass, plastic, and water.",
+          "answer": "non-magnetic",
+          "explanation": "Key NCERT Curiosity observation.",
+          "id": "g6_ch04_ws_s08_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Magnetic force is a ______-contact force because it can pull or push objects from a distance.",
+          "answer": "non",
+          "explanation": "Acts across air and non-magnetic barriers.",
+          "id": "g6_ch04_ws_s08_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "As the distance between a magnet and an iron pin increases, the magnetic attraction becomes ______.",
+          "answer": "weaker",
+          "explanation": "Force decreases with distance.",
+          "id": "g6_ch04_ws_s08_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "You can pull an iron nail out of a glass of water using a magnet from the outside because magnetism passes through both glass and ______.",
+          "answer": "water",
+          "explanation": "Classic demonstration activity.",
+          "id": "g6_ch04_ws_s08_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A thick sheet of ______ placed between a magnet and a paperclip can block or weaken the magnetic effect reaching the clip.",
+          "answer": "iron",
+          "explanation": "Magnetic materials redirect magnetic field lines.",
+          "id": "g6_ch04_ws_s08_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A sheet of glass completely blocks magnetic force.",
+          "answer": false,
+          "explanation": "Glass is non-magnetic; magnetic force passes right through it.",
+          "id": "g6_ch04_ws_s08_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Magnetic force can act through water.",
+          "answer": true,
+          "explanation": "You can pull iron pins out of water using a magnet outside the glass.",
+          "id": "g6_ch04_ws_s08_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A compass needle will NOT deflect if a cardboard sheet is held between it and a bar magnet.",
+          "answer": false,
+          "explanation": "Cardboard is non-magnetic, so the needle still deflects.",
+          "id": "g6_ch04_ws_s08_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Magnetic attraction gets stronger when you move the magnet farther away from an iron nail.",
+          "answer": false,
+          "explanation": "It gets weaker as distance increases.",
+          "id": "g6_ch04_ws_s08_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Moving a paperclip across a wooden table using a magnet underneath shows that magnetic force passes through wood.",
+          "answer": true,
+          "explanation": "Wood is non-magnetic and does not block magnetic fields.",
+          "id": "g6_ch04_ws_s08_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe a simple activity to show that magnetic effect can pass through water and glass.",
+          "model_answer": "Drop an iron paperclip into a glass tumbler filled with water. Hold a bar magnet against the outer glass wall near the clip and slowly move the magnet upward. The paperclip rises along the inside wall and comes out without wetting your fingers.",
+          "explanation": "Classic NCERT activity.",
+          "id": "g6_ch04_ws_s08_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "If you hold a sheet of plastic, wood, or cardboard between a bar magnet and a magnetic compass, will the compass needle still deflect? Why?",
+          "model_answer": "Yes, the compass needle will still deflect because plastic, wood, and cardboard are non-magnetic materials through which magnetic force passes easily.",
+          "explanation": "Explains non-magnetic transparency to magnetism.",
+          "id": "g6_ch04_ws_s08_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why a paperclip tied to a short thread can appear to 'hover in mid-air' just below a magnet.",
+          "model_answer": "The magnet pulls the iron paperclip upward with a non-contact magnetic force that balances the downward pull of gravity, while the taut thread stops the clip from touching the magnet.",
+          "explanation": "Explains force balance cleanly.",
+          "id": "g6_ch04_ws_s08_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why did a student's magnet move a paperclip easily through a thin notebook, but failed to move it through a very thick 10 cm wooden block?",
+          "model_answer": "Although wood is non-magnetic and lets magnetism pass through, magnetic force weakens rapidly with distance—10 cm was too far for that magnet's field to pull the clip.",
+          "explanation": "Connects distance to field strength.",
+          "id": "g6_ch04_ws_s08_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you design a fun 'magnetic car race' game using cardboard, paper cars, iron clips, and bar magnets?",
+          "model_answer": "Draw a racetrack on a sheet of cardboard, attach small iron paperclips to the bottom of paper cars placed on top, and steer them from underneath using bar magnets—magnetic force passes through the cardboard to move the cars.",
+          "explanation": "Creative NCERT Curiosity application.",
+          "id": "g6_ch04_ws_s08_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "title": "Proper Care, Storage & Demagnetization of Magnets",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which of the following actions can cause a magnet to LOSE its magnetic properties (demagnetize)?",
+          "options": [
+            "Heating strongly, hammering, or dropping repeatedly from a height",
+            "Keeping it on a wooden table",
+            "Using it to pick up paperclips",
+            "Storing it with soft iron keepers"
+          ],
+          "answer_index": 0,
+          "answer": "Heating strongly, hammering, or dropping repeatedly from a height",
+          "explanation": "Heat and strong mechanical shocks disturb the internal magnetic alignment.",
+          "id": "g6_ch04_ws_s09_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What is the process of a magnet losing its magnetism called?",
+          "options": [
+            "Demagnetization",
+            "Magnetization",
+            "Classification",
+            "Evaporation"
+          ],
+          "answer_index": 0,
+          "answer": "Demagnetization",
+          "explanation": "Demagnetization reduces or destroys a magnet's strength.",
+          "id": "g6_ch04_ws_s09_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "How should TWO bar magnets be stored properly in a box so they do not lose their magnetism?",
+          "options": [
+            "In pairs with UNLIKE poles on the same side, separated by a piece of wood, with soft iron keepers across both ends",
+            "With LIKE poles forced together and no keepers",
+            "Tossed loosely into a drawer with mobile phones",
+            "Heated before putting them in the box"
+          ],
+          "answer_index": 0,
+          "answer": "In pairs with UNLIKE poles on the same side, separated by a piece of wood, with soft iron keepers across both ends",
+          "explanation": "This closed-loop arrangement protects the magnets from self-demagnetization.",
+          "id": "g6_ch04_ws_s09_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "What are the two pieces of soft iron placed across the ends of stored bar magnets called?",
+          "options": [
+            "Magnetic keepers",
+            "Compass needles",
+            "Lodestones",
+            "Spacers"
+          ],
+          "answer_index": 0,
+          "answer": "Magnetic keepers",
+          "explanation": "Soft iron keepers complete the magnetic loop and preserve strength.",
+          "id": "g6_ch04_ws_s09_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "How should a HORSESHOE magnet be stored properly?",
+          "options": [
+            "By placing a single piece of soft iron (keeper) across its two poles",
+            "By cutting it in half",
+            "By hammering its bend",
+            "By placing it on a hot stove"
+          ],
+          "answer_index": 0,
+          "answer": "By placing a single piece of soft iron (keeper) across its two poles",
+          "explanation": "A single soft iron keeper bridges the N and S poles of a horseshoe magnet.",
+          "id": "g6_ch04_ws_s09_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "In proper bar-magnet storage, what material is placed BETWEEN the two parallel bar magnets to keep them separated?",
+          "options": [
+            "A piece of wood (non-magnetic spacer)",
+            "A strip of iron",
+            "Another magnet",
+            "A steel knife"
+          ],
+          "answer_index": 0,
+          "answer": "A piece of wood (non-magnetic spacer)",
+          "explanation": "A wooden spacer prevents the two magnets from snapping together.",
+          "id": "g6_ch04_ws_s09_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following everyday items should magnets be kept AWAY from?",
+          "options": [
+            "Mobile phones, computers, television screens, speakers, and ATM/credit cards",
+            "Wooden chairs",
+            "Glass tumblers",
+            "Cotton clothes"
+          ],
+          "answer_index": 0,
+          "answer": "Mobile phones, computers, television screens, speakers, and ATM/credit cards",
+          "explanation": "Strong magnets can damage electronic displays, speakers, and magnetic strips on cards.",
+          "id": "g6_ch04_ws_s09_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why can heating a bar magnet over a flame ruin its magnetism?",
+          "options": [
+            "High heat makes its tiny internal particles vibrate violently, scrambling their magnetic alignment",
+            "Heat turns iron into plastic",
+            "Heat adds extra poles",
+            "Heat makes the magnet heavier"
+          ],
+          "answer_index": 0,
+          "answer": "High heat makes its tiny internal particles vibrate violently, scrambling their magnetic alignment",
+          "explanation": "Thermal agitation destroys internal magnetic domain alignment.",
+          "id": "g6_ch04_ws_s09_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why can dropping a magnet repeatedly onto a hard floor or hitting it with a hammer weaken it?",
+          "options": [
+            "Mechanical shock jars and scrambles the internal magnetic alignment",
+            "It turns the iron into copper",
+            "It removes the paint only",
+            "Floors absorb magnetism"
+          ],
+          "answer_index": 0,
+          "answer": "Mechanical shock jars and scrambles the internal magnetic alignment",
+          "explanation": "Physical impacts disorganize internal magnetic alignment.",
+          "id": "g6_ch04_ws_s09_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "What happens if bar magnets are stored for months with NO keepers and scattered carelessly?",
+          "options": [
+            "They gradually lose their magnetic strength over time (self-demagnetization)",
+            "They become twice as strong",
+            "They turn into lodestones",
+            "They grow longer"
+          ],
+          "answer_index": 0,
+          "answer": "They gradually lose their magnetic strength over time (self-demagnetization)",
+          "explanation": "Proper storage with keepers preserves magnet strength for years.",
+          "id": "g6_ch04_ws_s09_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The loss of magnetic properties in a magnet is called ______.",
+          "answer": "demagnetization",
+          "explanation": "Caused by heat, shocks, or improper storage.",
+          "id": "g6_ch04_ws_s09_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Magnets lose their properties if they are ______, hammered, or dropped from some height.",
+          "answer": "heated",
+          "explanation": "Three key causes of demagnetization.",
+          "id": "g6_ch04_ws_s09_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Pieces of soft iron placed across the poles of stored magnets are called magnetic ______.",
+          "answer": "keepers",
+          "explanation": "Keepers preserve magnetic strength.",
+          "id": "g6_ch04_ws_s09_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Bar magnets should be stored in pairs with their ______ poles on the same side.",
+          "answer": "unlike",
+          "explanation": "Also acceptable: opposite.",
+          "id": "g6_ch04_ws_s09_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Magnets should be kept away from electronic devices like computers, TVs, and ______ phones.",
+          "answer": "mobile",
+          "explanation": "Protects sensitive electronics and magnetic strips.",
+          "id": "g6_ch04_ws_s09_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Heating a magnet strongly makes its magnetic power much stronger.",
+          "answer": false,
+          "explanation": "Strong heating destroys magnetism (demagnetization).",
+          "id": "g6_ch04_ws_s09_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Hammering or dropping a magnet from a height can weaken its magnetism.",
+          "answer": true,
+          "explanation": "Physical shocks disturb magnetic alignment.",
+          "id": "g6_ch04_ws_s09_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Bar magnets should be stored with LIKE poles next to each other and no wooden spacer.",
+          "answer": false,
+          "explanation": "They must be stored with UNLIKE poles on the same side, a wooden spacer between them, and soft iron keepers at the ends.",
+          "id": "g6_ch04_ws_s09_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A horseshoe magnet only needs one piece of soft iron across its poles for safe storage.",
+          "answer": true,
+          "explanation": "One keeper connects its two adjacent poles.",
+          "id": "g6_ch04_ws_s09_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "It is completely safe to stick strong magnets directly onto ATM cards and mobile phones.",
+          "answer": false,
+          "explanation": "Magnets can erase magnetic strips and interfere with electronics.",
+          "id": "g6_ch04_ws_s09_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "List three ways a magnet can lose its magnetic properties.",
+          "model_answer": "1. Heating it strongly. 2. Hammering it. 3. Dropping it repeatedly from a height (or storing it improperly without keepers).",
+          "explanation": "Core NCERT demagnetization causes.",
+          "id": "g6_ch04_ws_s09_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe the proper way to store a pair of bar magnets.",
+          "model_answer": "Place the two bar magnets parallel to each other with their unlike poles (N next to S) on the same side. Place a piece of wood between them as a spacer, and place two pieces of soft iron (keepers) across their ends.",
+          "explanation": "Exact NCERT storage method.",
+          "id": "g6_ch04_ws_s09_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "How is the storage of a horseshoe magnet different from storing bar magnets?",
+          "model_answer": "Because a horseshoe magnet already has both of its poles side-by-side at one end, it only needs ONE piece of soft iron (keeper) placed across its poles, rather than a pair of magnets with a wooden spacer.",
+          "explanation": "Clear practical comparison.",
+          "id": "g6_ch04_ws_s09_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should we keep magnets away from mobile phones, computers, and ATM cards?",
+          "model_answer": "Because strong magnetic fields can interfere with sensitive electronic components/screens and can erase data stored on magnetic strips of ATM or credit cards.",
+          "explanation": "Real-world safety reasoning.",
+          "id": "g6_ch04_ws_s09_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "A student dropped their lab bar magnet on concrete five times and noticed it barely picks up two pins now. What happened to the magnet?",
+          "model_answer": "The repeated hard impacts jarred and scrambled its internal magnetic alignment, causing partial demagnetization.",
+          "explanation": "Applies demagnetization to a lab scenario.",
+          "id": "g6_ch04_ws_s09_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "title": "Comprehensive Chapter Review & Mixed Application",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Three identical-looking metal bars (X, Y, Z) are tested with the North pole of a known magnet:\n• Bar X: One end attracts, the other end repels.\n• Bar Y: Both ends attract.\n• Bar Z: Neither end attracts or repels.\nIdentify X, Y, and Z correctly:",
+          "options": [
+            "X = Magnet; Y = Unmagnetized iron; Z = Non-magnetic metal (like copper/aluminum)",
+            "X = Copper; Y = Magnet; Z = Iron",
+            "X = Iron; Y = Copper; Z = Magnet",
+            "All three are magnets"
+          ],
+          "answer_index": 0,
+          "answer": "X = Magnet; Y = Unmagnetized iron; Z = Non-magnetic metal (like copper/aluminum)",
+          "explanation": "Repulsion proves magnet (X); attraction at both ends = iron (Y); no interaction = non-magnetic (Z).",
+          "id": "g6_ch04_ws_s10_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "A bar magnet is broken into 3 equal pieces. Which statement is TRUE?",
+          "options": [
+            "Each piece has 1 North pole and 1 South pole, making 6 poles in total",
+            "Only the two outer pieces have poles",
+            "The middle piece becomes non-magnetic",
+            "Each piece has only 1 pole"
+          ],
+          "answer_index": 0,
+          "answer": "Each piece has 1 North pole and 1 South pole, making 6 poles in total",
+          "explanation": "Every broken piece becomes a complete dipole magnet: 3 × 2 = 6 poles.",
+          "id": "g6_ch04_ws_s10_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "In a science lab, a compass needle points toward the door instead of geographic North. What is the MOST likely reason?",
+          "options": [
+            "There is a hidden bar magnet or large iron object near the door deflecting the needle",
+            "Geographic North moved to the door",
+            "The glass cover became magnetic",
+            "Gravity reversed"
+          ],
+          "answer_index": 0,
+          "answer": "There is a hidden bar magnet or large iron object near the door deflecting the needle",
+          "explanation": "Local magnetic objects easily override Earth's field near a compass.",
+          "id": "g6_ch04_ws_s10_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which pair of materials will BOTH allow magnetic force to pass through them effortlessly?",
+          "options": [
+            "Glass and water",
+            "Iron and steel",
+            "Nickel and cobalt",
+            "Iron and cobalt"
+          ],
+          "answer_index": 0,
+          "answer": "Glass and water",
+          "explanation": "Glass and water are non-magnetic; magnetic fields pass freely through them.",
+          "id": "g6_ch04_ws_s10_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "A student strokes a steel needle 35 times in ONE direction with the North pole of a bar magnet, starting at the eye and ending at the tip. What happens?",
+          "options": [
+            "The steel needle becomes a magnet and can pick up tiny iron filings or act as a compass needle",
+            "Nothing happens because steel is non-magnetic",
+            "The bar magnet loses all magnetism",
+            "The needle turns into copper"
+          ],
+          "answer_index": 0,
+          "answer": "The steel needle becomes a magnet and can pick up tiny iron filings or act as a compass needle",
+          "explanation": "Single-touch one-directional stroking magnetizes iron/steel.",
+          "id": "g6_ch04_ws_s10_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an INCORRECT match?",
+          "options": [
+            "Copper wire — Magnetic material",
+            "Lodestone — Natural magnet",
+            "Repulsion — Sure test of magnetism",
+            "Soft iron keeper — Used for safe magnet storage"
+          ],
+          "answer_index": 0,
+          "answer": "Copper wire — Magnetic material",
+          "explanation": "Copper is a non-magnetic metal, not a magnetic material.",
+          "id": "g6_ch04_ws_s10_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "If you float two magnetized needles on separate corks in a bowl of water and bring their North-pointing tips close together, what will happen?",
+          "options": [
+            "The two corks will push apart (repel) because like poles (N–N) repel each other",
+            "They will snap together",
+            "They will sink",
+            "Nothing will happen"
+          ],
+          "answer_index": 0,
+          "answer": "The two corks will push apart (repel) because like poles (N–N) repel each other",
+          "explanation": "Like poles (N–N) repel each other.",
+          "id": "g6_ch04_ws_s10_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why does a freely suspended horseshoe magnet still align with Earth's magnetic field just like a bar magnet?",
+          "options": [
+            "Because it still has a North pole and a South pole that respond to Earth's magnetism",
+            "Because it is curved",
+            "Because it is made of wood",
+            "Because it has three poles"
+          ],
+          "answer_index": 0,
+          "answer": "Because it still has a North pole and a South pole that respond to Earth's magnetism",
+          "explanation": "All magnets—regardless of shape—have N and S poles.",
+          "id": "g6_ch04_ws_s10_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which combination of habits will keep a school science lab's bar magnets strong for many years?",
+          "options": [
+            "Store in pairs (unlike poles same side) with wood spacers and soft iron keepers; never heat, hammer, or drop them",
+            "Heat them weekly and drop them on concrete",
+            "Stack like poles together with no keepers",
+            "Keep them taped to computer monitors"
+          ],
+          "answer_index": 0,
+          "answer": "Store in pairs (unlike poles same side) with wood spacers and soft iron keepers; never heat, hammer, or drop them",
+          "explanation": "Proper storage and avoiding heat/shock prevent demagnetization.",
+          "id": "g6_ch04_ws_s10_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why is the Matsya-yantra considered an important milestone in the history of science?",
+          "options": [
+            "It shows that ancient Indian mariners understood and applied the directional property of magnetized iron for ocean navigation",
+            "It was used to measure temperature",
+            "It was a steam engine",
+            "It was made of plastic"
+          ],
+          "answer_index": 0,
+          "answer": "It shows that ancient Indian mariners understood and applied the directional property of magnetized iron for ocean navigation",
+          "explanation": "Connects ancient Indian scientific heritage to Chapter 4.",
+          "id": "g6_ch04_ws_s10_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If Bar A repels the North pole of a magnet at one end, Bar A is definitely a ______.",
+          "answer": "magnet",
+          "explanation": "Repulsion is the sure test.",
+          "id": "g6_ch04_ws_s10_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A bar magnet broken into 4 pieces produces ______ North poles and 4 South poles.",
+          "answer": "4",
+          "explanation": "Every piece becomes a complete magnet.",
+          "id": "g6_ch04_ws_s10_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Copper, aluminum, wood, and glass are ______ materials.",
+          "answer": "non-magnetic",
+          "explanation": "Not attracted by magnets.",
+          "id": "g6_ch04_ws_s10_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A freely suspended magnet always points along the ______ direction.",
+          "answer": "North–South",
+          "explanation": "Also acceptable: North-South.",
+          "id": "g6_ch04_ws_s10_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Soft iron ______ are placed across the poles of stored magnets to prevent demagnetization.",
+          "answer": "keepers",
+          "explanation": "Preserves magnetic strength.",
+          "id": "g6_ch04_ws_s10_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "If a metal bar is attracted at both ends by the South pole of a magnet, the bar must be a magnet.",
+          "answer": false,
+          "explanation": "It is unmagnetized iron/steel—a magnet would repel at one end!",
+          "id": "g6_ch04_ws_s10_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Breaking a bar magnet in half destroys its magnetism completely.",
+          "answer": false,
+          "explanation": "It creates two smaller complete magnets.",
+          "id": "g6_ch04_ws_s10_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Magnetic force can act through non-magnetic barriers like water, wood, and plastic.",
+          "answer": true,
+          "explanation": "Magnetism is a non-contact force passing through non-magnetic media.",
+          "id": "g6_ch04_ws_s10_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Heating a magnet strongly can cause it to lose its magnetic properties.",
+          "answer": true,
+          "explanation": "Heat causes demagnetization.",
+          "id": "g6_ch04_ws_s10_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Iron, nickel, and cobalt are all magnetic materials.",
+          "answer": true,
+          "explanation": "The three primary magnetic metals.",
+          "id": "g6_ch04_ws_s10_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "You have three identical bars: a magnet, an iron bar, and a brass bar. Explain how to identify all three using ONLY one marked bar magnet.",
+          "model_answer": "Test both ends of each bar with the North pole of the marked magnet: (1) The bar that shows no attraction at either end is brass (non-magnetic). (2) The bar attracted at BOTH ends is plain iron. (3) The bar attracted at one end and REPELLED at the other end is the magnet.",
+          "explanation": "Classic comprehensive lab puzzle.",
+          "id": "g6_ch04_ws_s10_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "A student makes a floating compass with a magnetized needle on a cork, but notices it always points toward their metal pencil box on the desk instead of North. Explain why and how to fix it.",
+          "model_answer": "The metal/magnetic clasp in the pencil box attracts the needle more strongly than Earth's magnetic field. Moving the bowl far away from the pencil box and any iron/magnets fixes the reading.",
+          "explanation": "Troubleshooting real compass error.",
+          "id": "g6_ch04_ws_s10_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why can't you separate the North pole from the South pole of a magnet by sawing it in half?",
+          "model_answer": "Because magnetism comes from tiny aligned magnetic regions throughout the entire material—cutting it anywhere simply exposes new opposite poles at the cut surfaces, forming two smaller complete magnets.",
+          "explanation": "Deep conceptual understanding of dipoles.",
+          "id": "g6_ch04_ws_s10_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Compare how a magnet behaves with (a) a sheet of glass, (b) a copper coin, and (c) a steel paperclip.",
+          "model_answer": "(a) Glass: non-magnetic; not attracted, and magnetic force passes right through it. (b) Copper coin: non-magnetic metal; not attracted. (c) Steel paperclip: magnetic (contains iron); strongly attracted.",
+          "explanation": "Integrates material properties cleanly.",
+          "id": "g6_ch04_ws_s10_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "List four golden rules for handling and storing magnets safely in a science lab.",
+          "model_answer": "1. Never heat, hammer, or drop magnets from a height. 2. Store bar magnets in pairs with unlike poles on the same side, separated by wood, with soft iron keepers at both ends. 3. Place one soft iron keeper across the poles of a horseshoe magnet. 4. Keep magnets away from phones, computers, TVs, and ATM cards.",
+          "explanation": "Complete practical care checklist.",
+          "id": "g6_ch04_ws_s10_q25",
+          "question_number": 25
+        }
+      ]
+    }
+  ]
+}

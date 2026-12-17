@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 4,
+    "chapter_title": "Exploring Magnets",
+    "section": "chapter_summary",
+    "file_code": "C-6-4-CS",
+    "version": "1.0"
+  },
+  "overview": "This chapter explores the fascinating properties of magnets, from their everyday uses in refrigerator doors, pencil boxes, and compasses to their fundamental physical behavior. Students learn to classify magnetic and non-magnetic materials, locate magnetic poles, understand how freely suspended magnets find directions, observe attraction and repulsion, make a simple magnet, and care for magnets properly so they do not lose their magnetism.",
+  "subtopics": [
+    {
+      "id": "sub_4_1",
+      "title": "Introduction to Magnets: Natural & Artificial Magnets",
+      "content": "A magnet is an object that attracts certain metals like iron, nickel, and cobalt. Magnets are found everywhere in daily life—in refrigerator doors, pencil-box clasps, pin holders, speakers, and crane lifters. Naturally occurring magnetic rocks are called lodestones (magnetite). Today, most magnets we use are artificial (human-made) magnets crafted from iron or steel alloys into useful shapes such as bar magnets, U-shaped magnets, horseshoe magnets, ring magnets, and cylindrical magnets.",
+      "key_takeaways": [
+        "Natural magnets occur in nature as lodestone (magnetite); artificial magnets are human-made.",
+        "Artificial magnets come in different shapes—bar, U-shaped, horseshoe, ring, and cylindrical—suited to different uses.",
+        "Magnets play a key role in everyday objects like fridge doors, pin holders, and navigation compasses."
+      ]
+    },
+    {
+      "id": "sub_4_2",
+      "title": "Magnetic and Non-Magnetic Materials",
+      "content": "Materials can be classified into two groups based on how they respond to a magnet. Magnetic materials are substances that are attracted toward a magnet—primarily iron, nickel, and cobalt (and steel, which is an alloy of iron). Non-magnetic materials are substances that are NOT attracted toward a magnet, such as wood, plastic, glass, rubber, paper, cloth, leather, copper, and aluminum.",
+      "key_takeaways": [
+        "Magnetic materials (iron, nickel, cobalt, steel) are attracted by magnets.",
+        "Non-magnetic materials (wood, plastic, glass, rubber, paper, copper, aluminum) are not attracted by magnets.",
+        "Not all metals are magnetic—metals like copper, aluminum, gold, and silver are non-magnetic."
+      ]
+    },
+    {
+      "id": "sub_4_3",
+      "title": "Poles of a Magnet",
+      "content": "When a bar magnet is rolled in iron filings, most of the filings cling thickly near its two ends, while very few stick to the middle. These two regions of maximum magnetic strength near the ends are called the poles of the magnet: the North pole (N) and the South pole (S). Magnetic poles always exist in pairs—if you break a bar magnet into two or more pieces, every single broken piece becomes a complete smaller magnet with its own North and South poles. A single isolated magnetic pole (monopole) cannot exist.",
+      "key_takeaways": [
+        "A magnet has two poles—North (N) and South (S)—where magnetic attraction is strongest.",
+        "The middle region of a bar magnet has very weak attraction compared to its poles.",
+        "Magnetic poles always exist in pairs; breaking a magnet creates smaller complete magnets, never a single pole."
+      ]
+    },
+    {
+      "id": "sub_4_4",
+      "title": "Finding Directions & The Magnetic Compass",
+      "content": "When a bar magnet is suspended freely by a thread from its center (away from other magnets and iron), it always comes to rest pointing along the geographic North–South direction. The end pointing toward geographic North is the North-seeking pole (North pole), and the end pointing toward geographic South is the South-seeking pole (South pole). This directional property was used by ancient sailors and travelers—including ancient Indian mariners who used the Matsya-yantra (a magnetized fish-shaped iron piece floating in oil). A modern magnetic compass consists of a small magnetized needle pivoted freely inside a non-magnetic box with a glass cover and a dial marked with directions (N, S, E, W).",
+      "key_takeaways": [
+        "A freely suspended magnet always aligns itself in the geographic North–South direction.",
+        "A magnetic compass uses a freely rotating magnetized needle to find directions.",
+        "Ancient Indian sailors used the Matsya-yantra for sea navigation long before modern compasses."
+      ]
+    },
+    {
+      "id": "sub_4_5",
+      "title": "Attraction and Repulsion Between Magnets",
+      "content": "When two magnets are brought close to each other, they either pull together (attract) or push apart (repel). Unlike (opposite) poles attract each other (North attracts South: N ↔ S), whereas like (similar) poles repel each other (North repels North: N ← → N; South repels South: S ← → S). Because a magnet can attract both an opposite magnetic pole AND an ordinary unmagnetized iron bar, attraction alone cannot prove an object is a magnet. Repulsion occurs ONLY between two magnets with like poles facing each other—making repulsion the sure test of magnetism.",
+      "key_takeaways": [
+        "Unlike poles attract each other (N–S); like poles repel each other (N–N and S–S).",
+        "A magnet attracts unmagnetized iron as well as an opposite pole, so attraction is not a sure test.",
+        "Repulsion is the sure test to confirm whether an object is a magnet."
+      ]
+    },
+    {
+      "id": "sub_4_6",
+      "title": "Making a Magnet & Magnetic Effect Through Materials",
+      "content": "An ordinary iron strip or sewing needle can be turned into a temporary magnet using the stroking (single-touch) method: place the iron needle flat on a table and stroke it repeatedly (30–40 times) in ONE direction only with one pole of a bar magnet, lifting the magnet cleanly at the end of each stroke before returning to the start. Furthermore, magnetic force can act through non-magnetic materials—a magnet can move an iron paperclip or deflect a compass needle even through a sheet of wood, plastic, cardboard, glass, or water.",
+      "key_takeaways": [
+        "Stroking an iron needle repeatedly in one direction with one pole of a magnet magnetizes it.",
+        "Magnetic force acts at a distance and passes easily through non-magnetic barriers like wood, glass, plastic, and water.",
+        "A magnetized needle floated on a cork in water works as a simple homemade magnetic compass."
+      ]
+    },
+    {
+      "id": "sub_4_7",
+      "title": "Proper Care and Storage of Magnets",
+      "content": "Magnets can lose their magnetic properties (become demagnetized) if they are heated strongly, hammered, or dropped repeatedly from a height. To keep magnets strong during storage, bar magnets should be stored in pairs with their unlike poles on the same side, separated by a piece of wood, with two pieces of soft iron (called keepers) placed across their ends. Horseshoe magnets need a single soft iron keeper placed across their poles. Additionally, magnets should be kept away from mobile phones, television screens, speakers, computers, and ATM/credit cards.",
+      "key_takeaways": [
+        "Heating, hammering, or dropping magnets from a height causes them to lose magnetism.",
+        "Store bar magnets in pairs with unlike poles on the same side, a wooden spacer between them, and soft iron keepers across their ends.",
+        "Keep magnets away from electronic devices like mobile phones, computers, and magnetic-strip cards."
+      ]
+    }
+  ],
+  "chapter_glossary": [
+    {
+      "term": "Magnet",
+      "definition": "An object that attracts magnetic materials such as iron, nickel, and cobalt."
+    },
+    {
+      "term": "Lodestone (Magnetite)",
+      "definition": "A naturally occurring rock that possesses magnetic properties."
+    },
+    {
+      "term": "Magnetic Materials",
+      "definition": "Materials that are attracted by a magnet, such as iron, nickel, cobalt, and steel."
+    },
+    {
+      "term": "Non-Magnetic Materials",
+      "definition": "Materials that are not attracted by a magnet, such as wood, plastic, glass, rubber, copper, and aluminum."
+    },
+    {
+      "term": "Magnetic Poles",
+      "definition": "The two regions near the ends of a magnet—North (N) and South (S)—where magnetic force is strongest."
+    },
+    {
+      "term": "Magnetic Compass",
+      "definition": "A navigation instrument with a freely pivoted magnetized needle that always aligns along the North–South direction."
+    },
+    {
+      "term": "Matsya-yantra",
+      "definition": "An ancient Indian navigation device consisting of a magnetized fish-shaped iron piece floating in a vessel of oil."
+    },
+    {
+      "term": "Repulsion",
+      "definition": "The pushing-apart force between like magnetic poles (N–N or S–S); it is the sure test of magnetism."
+    },
+    {
+      "term": "Magnetic Keepers",
+      "definition": "Pieces of soft iron placed across the poles of stored magnets to prevent them from losing their magnetism."
+    },
+    {
+      "term": "Demagnetization",
+      "definition": "The loss of magnetic properties in a magnet caused by heating, hammering, dropping, or improper storage."
+    }
+  ]
+}
