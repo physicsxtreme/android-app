@@ -1,0 +1,2786 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 3,
+    "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+    "section": "worksheets",
+    "file_code": "C-6-3-WS",
+    "total_sets": 10,
+    "questions_per_set": 25,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "worksheets": [
+    {
+      "set_number": 1,
+      "title": "Regional Food Diversity & Changing Culinary Practices",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Why do traditional dishes vary so much across different states of India?",
+          "options": [
+            "Because different regions have different climates, soils, and locally grown crops",
+            "Because all states grow only one crop",
+            "Because cooking is only allowed in certain states",
+            "Because people dislike variety"
+          ],
+          "answer_index": 0,
+          "answer": "Because different regions have different climates, soils, and locally grown crops",
+          "explanation": "Local climate and soil determine which crops grow best, shaping traditional regional diets.",
+          "id": "g6_ch03_ws_s01_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Makki di roti, sarson da saag, and lassi are traditional dishes of which Indian state?",
+          "options": [
+            "Punjab",
+            "Kerala",
+            "Manipur",
+            "Tamil Nadu"
+          ],
+          "answer_index": 0,
+          "answer": "Punjab",
+          "explanation": "Punjab is well known for maize (makki), mustard greens (sarson), and dairy products like lassi.",
+          "id": "g6_ch03_ws_s01_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Idli, dosa, ragi mudde, and sambhar are traditional dishes commonly associated with:",
+          "options": [
+            "Karnataka",
+            "Punjab",
+            "Ladakh",
+            "Manipur"
+          ],
+          "answer_index": 0,
+          "answer": "Karnataka",
+          "explanation": "Karnataka's traditional cuisine features rice, pulses, and ragi (finger millet).",
+          "id": "g6_ch03_ws_s01_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Eromba and kangsoi are traditional dishes from which northeastern Indian state?",
+          "options": [
+            "Manipur",
+            "Gujarat",
+            "Rajasthan",
+            "Punjab"
+          ],
+          "answer_index": 0,
+          "answer": "Manipur",
+          "explanation": "Manipur's traditional meals feature rice along with dishes like eromba and kangsoi.",
+          "id": "g6_ch03_ws_s01_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which traditional kitchen tool was widely used for grinding spices by hand before electric mixer-grinders became common?",
+          "options": [
+            "Sil-batta (stone grinder)",
+            "Microwave oven",
+            "Induction cooktop",
+            "Toaster"
+          ],
+          "answer_index": 0,
+          "answer": "Sil-batta (stone grinder)",
+          "explanation": "The sil-batta is a traditional flat stone and roller used for grinding chutneys and spices.",
+          "id": "g6_ch03_ws_s01_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "How have cooking stoves changed in many Indian homes over the past few decades?",
+          "options": [
+            "From traditional wood-fired chulhas to modern gas stoves and induction cooktops",
+            "From gas stoves back to only campfires",
+            "Cooking stoves have never changed",
+            "People stopped cooking food altogether"
+          ],
+          "answer_index": 0,
+          "answer": "From traditional wood-fired chulhas to modern gas stoves and induction cooktops",
+          "explanation": "Technological advances and cleaner fuels shifted kitchens from chulhas to gas and electric stoves.",
+          "id": "g6_ch03_ws_s01_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which factor has made it easier today to eat fruits and grains grown in distant regions?",
+          "options": [
+            "Better transportation and food storage facilities",
+            "Stopping all farming",
+            "Using only stone grinders",
+            "Growing fewer crops"
+          ],
+          "answer_index": 0,
+          "answer": "Better transportation and food storage facilities",
+          "explanation": "Modern transport and cold storage move food quickly across states and countries.",
+          "id": "g6_ch03_ws_s01_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "What is a staple grain commonly grown and eaten in Punjab alongside wheat?",
+          "options": [
+            "Maize (makki)",
+            "Seaweed",
+            "Cactus fruit",
+            "Bamboo shoots only"
+          ],
+          "answer_index": 0,
+          "answer": "Maize (makki)",
+          "explanation": "Wheat and maize are major crops of Punjab.",
+          "id": "g6_ch03_ws_s01_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following best describes 'culinary practices'?",
+          "options": [
+            "The tools, fuels, and methods people use to prepare and cook food",
+            "The way people play outdoor sports",
+            "The study of planets",
+            "The way magnets attract iron"
+          ],
+          "answer_index": 0,
+          "answer": "The tools, fuels, and methods people use to prepare and cook food",
+          "explanation": "Culinary practices refer to how food is prepared, ground, and cooked.",
+          "id": "g6_ch03_ws_s01_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why do people in coastal regions often include fish and coconut in their traditional diet?",
+          "options": [
+            "Because fish and coconut are abundantly available in coastal climates",
+            "Because coastal areas have snow",
+            "Because grains cannot be eaten near the sea",
+            "Because rivers are dry"
+          ],
+          "answer_index": 0,
+          "answer": "Because fish and coconut are abundantly available in coastal climates",
+          "explanation": "Local availability directly shapes traditional eating habits.",
+          "id": "g6_ch03_ws_s01_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Traditional food habits of a region depend heavily on its climate, soil, and locally grown ______.",
+          "answer": "crops",
+          "explanation": "Local agriculture forms the base of regional cuisine.",
+          "id": "g6_ch03_ws_s01_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Makki di roti and sarson da saag are traditional dishes of ______.",
+          "answer": "Punjab",
+          "explanation": "Highlighted in NCERT Curiosity Chapter 3.",
+          "id": "g6_ch03_ws_s01_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Ragi mudde, idli, and dosa are traditional foods commonly eaten in ______.",
+          "answer": "Karnataka",
+          "explanation": "Highlighted in NCERT Curiosity Chapter 3.",
+          "id": "g6_ch03_ws_s01_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A traditional stone tool used for grinding spices manually is called a ______.",
+          "answer": "sil-batta",
+          "explanation": "Also acceptable: grinding stone.",
+          "id": "g6_ch03_ws_s01_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Modern kitchens often use gas stoves instead of traditional wood-fired ______.",
+          "answer": "chulhas",
+          "explanation": "Shows how culinary practices evolved over time.",
+          "id": "g6_ch03_ws_s01_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "People across every state in India eat the exact same traditional breakfast every day.",
+          "answer": false,
+          "explanation": "India has immense regional diversity in traditional meals.",
+          "id": "g6_ch03_ws_s01_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Soil type and climate influence which crops can be grown in a particular region.",
+          "answer": true,
+          "explanation": "Different crops require different temperatures, rainfall, and soils.",
+          "id": "g6_ch03_ws_s01_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Cooking practices and kitchen tools have stayed completely unchanged for the last 100 years.",
+          "answer": false,
+          "explanation": "Tools evolved from chulhas and sil-battas to gas stoves and electric grinders.",
+          "id": "g6_ch03_ws_s01_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Eromba and kangsoi are traditional dishes of Manipur.",
+          "answer": true,
+          "explanation": "Direct NCERT Curiosity Chapter 3 example.",
+          "id": "g6_ch03_ws_s01_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Eating locally grown traditional foods connects us to our region's agriculture and culture.",
+          "answer": true,
+          "explanation": "Traditional cuisines evolved around local seasonal crops.",
+          "id": "g6_ch03_ws_s01_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Give two reasons why traditional food habits differ from one Indian state to another.",
+          "model_answer": "1. Different regions have different climates and soil types, so different crops grow locally. 2. Cultural traditions and local availability of ingredients shape regional recipes.",
+          "explanation": "Links geography and culture to diet.",
+          "id": "g6_ch03_ws_s01_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Name one traditional dish each from Punjab, Karnataka, and Manipur.",
+          "model_answer": "Punjab: Makki di roti and sarson da saag; Karnataka: Ragi mudde / Idli-dosa; Manipur: Eromba / Kangsoi.",
+          "explanation": "Recalls key textbook examples.",
+          "id": "g6_ch03_ws_s01_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Mention two ways in which cooking practices have changed from your grandparents' time to today.",
+          "model_answer": "1. Wood-fired chulhas have largely been replaced by LPG gas stoves or induction cooktops. 2. Manual stone grinders (sil-batta) have largely been replaced by electric mixer-grinders.",
+          "explanation": "Contrasts traditional and modern tools.",
+          "id": "g6_ch03_ws_s01_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why did people in earlier times mostly eat only seasonal and local foods?",
+          "model_answer": "Because long-distance refrigerated transport and modern storage were limited, so people relied on fresh crops harvested locally in each season.",
+          "explanation": "Connects technology to food availability.",
+          "id": "g6_ch03_ws_s01_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does improved transportation affect what we see in our local food markets today?",
+          "model_answer": "It allows fruits, vegetables, and grains grown in faraway states or countries to be sold in local markets throughout the year.",
+          "explanation": "Explains modern food variety.",
+          "id": "g6_ch03_ws_s01_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "title": "Energy-Giving Foods: Carbohydrates & Fats",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What are the essential chemical substances present in food that our body needs to grow, work, and stay healthy?",
+          "options": [
+            "Nutrients",
+            "Plastics",
+            "Pebbles",
+            "Fibres only"
+          ],
+          "answer_index": 0,
+          "answer": "Nutrients",
+          "explanation": "Nutrients are the useful components of food like carbohydrates, fats, proteins, vitamins, and minerals.",
+          "id": "g6_ch03_ws_s02_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which two nutrient groups are called 'energy-giving foods'?",
+          "options": [
+            "Carbohydrates and fats",
+            "Vitamins and minerals",
+            "Water and roughage",
+            "Salt and water"
+          ],
+          "answer_index": 0,
+          "answer": "Carbohydrates and fats",
+          "explanation": "Both carbohydrates and fats supply energy for daily activities.",
+          "id": "g6_ch03_ws_s02_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which carbohydrate provides instant energy to tired athletes or runners?",
+          "options": [
+            "Glucose",
+            "Iron",
+            "Calcium",
+            "Roughage"
+          ],
+          "answer_index": 0,
+          "answer": "Glucose",
+          "explanation": "Glucose is a simple sugar that is absorbed quickly for immediate energy.",
+          "id": "g6_ch03_ws_s02_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following foods is a rich source of CARBOHYDRATES (starch)?",
+          "options": [
+            "Potato and rice",
+            "Ghee and butter",
+            "Spinach and amla",
+            "Iodised salt"
+          ],
+          "answer_index": 0,
+          "answer": "Potato and rice",
+          "explanation": "Grains like rice/wheat and tubers like potatoes are rich in starch.",
+          "id": "g6_ch03_ws_s02_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following foods is a rich source of FATS?",
+          "options": [
+            "Ghee, butter, and groundnuts",
+            "Cucumber and watermelon",
+            "Plain water",
+            "Common salt"
+          ],
+          "answer_index": 0,
+          "answer": "Ghee, butter, and groundnuts",
+          "explanation": "Oils, ghee, butter, nuts, and seeds are rich in fats.",
+          "id": "g6_ch03_ws_s02_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Besides giving energy, what is another important role of fats in our body?",
+          "options": [
+            "They act as a stored energy reserve and help keep the body warm",
+            "They make bones out of iron",
+            "They replace drinking water",
+            "They cure night blindness directly"
+          ],
+          "answer_index": 0,
+          "answer": "They act as a stored energy reserve and help keep the body warm",
+          "explanation": "Fats provide concentrated stored energy and thermal insulation.",
+          "id": "g6_ch03_ws_s02_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why are traditional laddoos made with ghee, nuts, and jaggery often eaten during winter in India?",
+          "options": [
+            "Because fats and sugars provide extra energy and warmth in cold weather",
+            "Because they freeze the body",
+            "Because they contain no calories",
+            "Because they are made of only water"
+          ],
+          "answer_index": 0,
+          "answer": "Because fats and sugars provide extra energy and warmth in cold weather",
+          "explanation": "Fats and carbohydrates in winter laddoos keep the body energetic and warm.",
+          "id": "g6_ch03_ws_s02_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why do polar bears accumulate a thick layer of fat under their skin before winter?",
+          "options": [
+            "It stores energy for months of hibernation and insulates them against freezing cold",
+            "To help them fly",
+            "To make them look taller",
+            "Because they eat only sugar"
+          ],
+          "answer_index": 0,
+          "answer": "It stores energy for months of hibernation and insulates them against freezing cold",
+          "explanation": "NCERT Curiosity uses polar bears to illustrate fat as stored energy and insulation.",
+          "id": "g6_ch03_ws_s02_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following fruits is a good source of natural carbohydrates?",
+          "options": [
+            "Banana and mango",
+            "Butter",
+            "Mustard oil",
+            "Paneer"
+          ],
+          "answer_index": 0,
+          "answer": "Banana and mango",
+          "explanation": "Sweet fruits like bananas and mangoes contain natural sugars and starch.",
+          "id": "g6_ch03_ws_s02_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which plant-based food is rich in healthy fats?",
+          "options": [
+            "Almonds, walnuts, and sesame seeds",
+            "White rice",
+            "Spinach",
+            "Lemon juice"
+          ],
+          "answer_index": 0,
+          "answer": "Almonds, walnuts, and sesame seeds",
+          "explanation": "Nuts and oilseeds are rich plant sources of fats.",
+          "id": "g6_ch03_ws_s02_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Carbohydrates and ______ are together known as energy-giving foods.",
+          "answer": "fats",
+          "explanation": "Both fuel the body's activities.",
+          "id": "g6_ch03_ws_s02_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "______ is a simple carbohydrate that gives instant energy.",
+          "answer": "Glucose",
+          "explanation": "Used by athletes and during exhaustion.",
+          "id": "g6_ch03_ws_s02_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Rice, wheat, maize, and potatoes are rich sources of ______.",
+          "answer": "carbohydrates",
+          "explanation": "Also acceptable: starch.",
+          "id": "g6_ch03_ws_s02_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Ghee, butter, and vegetable oils are rich sources of ______.",
+          "answer": "fats",
+          "explanation": "Concentrated energy-giving nutrients.",
+          "id": "g6_ch03_ws_s02_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Fats act as a source of ______ energy in the body and help keep us warm.",
+          "answer": "stored",
+          "explanation": "Excess energy is stored in fatty tissues.",
+          "id": "g6_ch03_ws_s02_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Carbohydrates are the primary source of energy for our daily activities.",
+          "answer": true,
+          "explanation": "Most of our daily fuel comes from carbohydrates.",
+          "id": "g6_ch03_ws_s02_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Fats come only from animal sources and never from plants.",
+          "answer": false,
+          "explanation": "Plant sources like nuts, groundnuts, coconut, and vegetable oils are rich in fats.",
+          "id": "g6_ch03_ws_s02_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Potato and sweet potato are rich in starch, which is a type of carbohydrate.",
+          "answer": true,
+          "explanation": "Starch is a complex carbohydrate.",
+          "id": "g6_ch03_ws_s02_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Eating excessive amounts of fried fatty foods every day is good for health.",
+          "answer": false,
+          "explanation": "Too much fat can lead to obesity and heart problems.",
+          "id": "g6_ch03_ws_s02_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Glucose is a type of carbohydrate.",
+          "answer": true,
+          "explanation": "Glucose is a simple sugar carbohydrate.",
+          "id": "g6_ch03_ws_s02_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are carbohydrates and fats called 'energy-giving foods'?",
+          "model_answer": "Because both provide the energy our body needs to perform physical activities like walking, playing, and working, as well as internal body functions.",
+          "explanation": "Core functional definition.",
+          "id": "g6_ch03_ws_s02_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Name three plant sources of carbohydrates and three sources of fats.",
+          "model_answer": "Carbohydrates: rice, wheat, potato (or banana, maize). Fats: ghee, groundnuts, mustard oil (or butter, almonds).",
+          "explanation": "Covers everyday dietary sources.",
+          "id": "g6_ch03_ws_s02_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are athletes often given glucose water during or after a long race?",
+          "model_answer": "Because glucose is a simple carbohydrate that is quickly absorbed by the body to give instant energy.",
+          "explanation": "Connects glucose to real-life sports.",
+          "id": "g6_ch03_ws_s02_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How does stored fat help polar bears survive harsh winters?",
+          "model_answer": "Stored fat under their skin acts as an energy reserve during winter when food is scarce, and also insulates their body against extreme cold.",
+          "explanation": "Direct NCERT Curiosity connection.",
+          "id": "g6_ch03_ws_s02_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it important to eat fats in moderate amounts rather than avoiding them completely or eating too much?",
+          "model_answer": "Moderate fats are needed for stored energy, warmth, and absorbing certain vitamins, but eating too much fat leads to excess weight gain (obesity).",
+          "explanation": "Balances nutritional understanding.",
+          "id": "g6_ch03_ws_s02_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "title": "Body-Building Foods: Proteins",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which nutrient group is called 'body-building food'?",
+          "options": [
+            "Proteins",
+            "Carbohydrates",
+            "Fats",
+            "Roughage"
+          ],
+          "answer_index": 0,
+          "answer": "Proteins",
+          "explanation": "Proteins build muscles and support body growth and repair.",
+          "id": "g6_ch03_ws_s03_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What is the primary function of proteins in our body?",
+          "options": [
+            "Growth of the body and repair of worn-out or damaged tissues",
+            "Only giving instant sugar rush",
+            "Adding indigestible bulk only",
+            "Coloring the skin"
+          ],
+          "answer_index": 0,
+          "answer": "Growth of the body and repair of worn-out or damaged tissues",
+          "explanation": "Proteins are essential building blocks for cells, muscles, and tissues.",
+          "id": "g6_ch03_ws_s03_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a rich PLANT source of protein?",
+          "options": [
+            "Soya beans and pulses (dal)",
+            "Ghee and butter",
+            "Table sugar",
+            "Cucumber"
+          ],
+          "answer_index": 0,
+          "answer": "Soya beans and pulses (dal)",
+          "explanation": "Pulses, beans, peas, and soya beans are rich plant proteins.",
+          "id": "g6_ch03_ws_s03_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a rich ANIMAL source of protein?",
+          "options": [
+            "Eggs, fish, and paneer",
+            "Wheat flour",
+            "Potato chips",
+            "Mustard oil"
+          ],
+          "answer_index": 0,
+          "answer": "Eggs, fish, and paneer",
+          "explanation": "Milk, paneer, eggs, fish, and lean meat are rich animal proteins.",
+          "id": "g6_ch03_ws_s03_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why do growing children need a higher proportion of protein in their diet?",
+          "options": [
+            "Because their bodies are actively growing new cells, muscles, and tissues",
+            "Because they do not need carbohydrates",
+            "Because protein tastes sweet",
+            "Because children never drink water"
+          ],
+          "answer_index": 0,
+          "answer": "Because their bodies are actively growing new cells, muscles, and tissues",
+          "explanation": "Active growth requires steady protein intake.",
+          "id": "g6_ch03_ws_s03_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why do sportspersons and athletes include plenty of protein in their meals?",
+          "options": [
+            "To build strong muscles and repair muscle tissues after intense exercise",
+            "To make their shoes lighter",
+            "To avoid drinking water",
+            "To replace vitamins completely"
+          ],
+          "answer_index": 0,
+          "answer": "To build strong muscles and repair muscle tissues after intense exercise",
+          "explanation": "Muscles are made largely of protein and need repair after workouts.",
+          "id": "g6_ch03_ws_s03_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which traditional Indian food pair combines a grain (carbohydrates) with lentils (proteins) for a nutritious meal?",
+          "options": [
+            "Dal and rice (or idli and sambhar)",
+            "Sugar and butter",
+            "Chips and soda",
+            "Salt and oil"
+          ],
+          "answer_index": 0,
+          "answer": "Dal and rice (or idli and sambhar)",
+          "explanation": "Dal-chawal and idli-sambhar provide both energy and body-building proteins.",
+          "id": "g6_ch03_ws_s03_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of these plant foods has one of the highest protein contents?",
+          "options": [
+            "Soya beans",
+            "Watermelon",
+            "White sugar",
+            "Cucumber"
+          ],
+          "answer_index": 0,
+          "answer": "Soya beans",
+          "explanation": "Soya beans are exceptionally rich in plant protein.",
+          "id": "g6_ch03_ws_s03_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which dairy product is a great source of protein for vegetarians?",
+          "options": [
+            "Paneer and milk",
+            "Table salt",
+            "Mustard oil",
+            "Lemon juice"
+          ],
+          "answer_index": 0,
+          "answer": "Paneer and milk",
+          "explanation": "Milk, curd, and paneer supply high-quality protein.",
+          "id": "g6_ch03_ws_s03_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "If someone recovers from a cut or injury, which nutrient plays the biggest role in repairing the damaged tissue?",
+          "options": [
+            "Proteins",
+            "Starch",
+            "Salt",
+            "Fibre"
+          ],
+          "answer_index": 0,
+          "answer": "Proteins",
+          "explanation": "Proteins repair and rebuild damaged cells and tissues.",
+          "id": "g6_ch03_ws_s03_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Proteins are commonly known as ______-building foods.",
+          "answer": "body",
+          "explanation": "Proteins build and repair body tissues.",
+          "id": "g6_ch03_ws_s03_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Pulses, peas, beans, and ______ are rich plant sources of protein.",
+          "answer": "soya beans",
+          "explanation": "Also acceptable: nuts or gram.",
+          "id": "g6_ch03_ws_s03_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Milk, paneer, eggs, and fish are rich ______ sources of protein.",
+          "answer": "animal",
+          "explanation": "Animal-derived protein foods.",
+          "id": "g6_ch03_ws_s03_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Growing children and ______ need plenty of protein for growth and muscle repair.",
+          "answer": "athletes",
+          "explanation": "Also acceptable: sportspersons.",
+          "id": "g6_ch03_ws_s03_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Besides growth, proteins help in the ______ of worn-out or damaged tissues.",
+          "answer": "repair",
+          "explanation": "Key function of proteins.",
+          "id": "g6_ch03_ws_s03_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Proteins are found only in meat and eggs, and never in plants.",
+          "answer": false,
+          "explanation": "Pulses, beans, peas, soya beans, and nuts are excellent plant sources of protein.",
+          "id": "g6_ch03_ws_s03_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Growing children need proteins to build strong muscles and grow taller.",
+          "answer": true,
+          "explanation": "Growth requires ample protein.",
+          "id": "g6_ch03_ws_s03_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Table sugar is a rich source of protein.",
+          "answer": false,
+          "explanation": "Sugar is a carbohydrate, not a protein.",
+          "id": "g6_ch03_ws_s03_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Paneer and curd are good sources of protein.",
+          "answer": true,
+          "explanation": "Dairy products are rich in protein.",
+          "id": "g6_ch03_ws_s03_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Dal (lentils) is an important source of protein in Indian meals.",
+          "answer": true,
+          "explanation": "Pulses/dal are staple plant proteins.",
+          "id": "g6_ch03_ws_s03_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are proteins called 'body-building foods'?",
+          "model_answer": "Because proteins are required for the growth of new cells, building muscles, and repairing worn-out or damaged tissues in our body.",
+          "explanation": "Defines the role of proteins clearly.",
+          "id": "g6_ch03_ws_s03_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Name three plant sources and three animal sources of protein.",
+          "model_answer": "Plant sources: pulses (dal), soya beans, peas (or chickpeas, nuts). Animal sources: milk, paneer, eggs (or fish, lean meat).",
+          "explanation": "Standard dietary classification.",
+          "id": "g6_ch03_ws_s03_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does a 12-year-old student need more protein relative to body weight than a sedentary elderly adult?",
+          "model_answer": "Because a 12-year-old is in an active phase of rapid physical growth and tissue development, which requires extra protein.",
+          "explanation": "Applies nutrition to age groups.",
+          "id": "g6_ch03_ws_s03_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How can a strictly vegetarian student ensure they get enough protein every day?",
+          "model_answer": "By eating a daily variety of pulses (dal), chickpeas, kidney beans, soya beans, nuts, milk, curd, and paneer.",
+          "explanation": "Practical vegetarian nutrition.",
+          "id": "g6_ch03_ws_s03_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Give one example of a traditional Indian meal that includes both carbohydrates and proteins.",
+          "model_answer": "Dal-chawal (rice provides carbohydrates, dal provides proteins) or Idli-sambhar / Roti-paneer.",
+          "explanation": "Connects nutrients to daily meals.",
+          "id": "g6_ch03_ws_s03_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "title": "Protective Nutrients: Vitamins & Minerals",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Why are vitamins and minerals called 'protective nutrients'?",
+          "options": [
+            "Because they protect our body from diseases and keep organs functioning properly",
+            "Because they provide the most fat",
+            "Because they act as cooking fuel",
+            "Because they replace water"
+          ],
+          "answer_index": 0,
+          "answer": "Because they protect our body from diseases and keep organs functioning properly",
+          "explanation": "Vitamins and minerals strengthen immunity and prevent deficiency diseases.",
+          "id": "g6_ch03_ws_s04_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which vitamin keeps our eyes and skin healthy?",
+          "options": [
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin B1",
+            "Vitamin C"
+          ],
+          "answer_index": 0,
+          "answer": "Vitamin A",
+          "explanation": "Vitamin A is essential for good vision and healthy skin.",
+          "id": "g6_ch03_ws_s04_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Carrots, papaya, mango, and milk are rich sources of which vitamin?",
+          "options": [
+            "Vitamin A",
+            "Vitamin C",
+            "Vitamin D",
+            "Iron"
+          ],
+          "answer_index": 0,
+          "answer": "Vitamin A",
+          "explanation": "Orange/yellow fruits and vegetables like carrots and papaya are rich in Vitamin A.",
+          "id": "g6_ch03_ws_s04_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which vitamin helps our body fight infections and keeps gums healthy?",
+          "options": [
+            "Vitamin C",
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin B1"
+          ],
+          "answer_index": 0,
+          "answer": "Vitamin C",
+          "explanation": "Vitamin C boosts immunity and promotes healthy gums and wound healing.",
+          "id": "g6_ch03_ws_s04_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Amla, oranges, lemons, and guava are rich sources of:",
+          "options": [
+            "Vitamin C",
+            "Vitamin D",
+            "Calcium",
+            "Iodine"
+          ],
+          "answer_index": 0,
+          "answer": "Vitamin C",
+          "explanation": "Citrus fruits and amla are packed with Vitamin C.",
+          "id": "g6_ch03_ws_s04_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which vitamin helps our body absorb calcium for strong bones and teeth?",
+          "options": [
+            "Vitamin D",
+            "Vitamin A",
+            "Vitamin B1",
+            "Vitamin C"
+          ],
+          "answer_index": 0,
+          "answer": "Vitamin D",
+          "explanation": "Vitamin D enables proper calcium absorption for bone health.",
+          "id": "g6_ch03_ws_s04_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Besides foods like milk, eggs, and fish, what natural source helps our skin make Vitamin D?",
+          "options": [
+            "Sunlight",
+            "Moonlight",
+            "Wind",
+            "Rainwater"
+          ],
+          "answer_index": 0,
+          "answer": "Sunlight",
+          "explanation": "Exposure to morning sunlight helps human skin synthesize Vitamin D.",
+          "id": "g6_ch03_ws_s04_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which mineral is essential for building strong bones and teeth?",
+          "options": [
+            "Calcium",
+            "Iodine",
+            "Iron",
+            "Sodium"
+          ],
+          "answer_index": 0,
+          "answer": "Calcium",
+          "explanation": "Calcium strengthens bones and teeth; found in milk, curd, and paneer.",
+          "id": "g6_ch03_ws_s04_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which mineral is essential for making blood (haemoglobin) and carrying oxygen in the body?",
+          "options": [
+            "Iron",
+            "Calcium",
+            "Iodine",
+            "Vitamin A"
+          ],
+          "answer_index": 0,
+          "answer": "Iron",
+          "explanation": "Iron is a key component of blood; found in spinach, beetroot, apple, and jaggery.",
+          "id": "g6_ch03_ws_s04_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which mineral is added to common salt (iodised salt) to ensure proper body growth and thyroid health?",
+          "options": [
+            "Iodine",
+            "Iron",
+            "Calcium",
+            "Vitamin C"
+          ],
+          "answer_index": 0,
+          "answer": "Iodine",
+          "explanation": "Iodised salt prevents iodine deficiency disorders like goitre.",
+          "id": "g6_ch03_ws_s04_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Vitamins and minerals are called ______ nutrients because they guard our body against diseases.",
+          "answer": "protective",
+          "explanation": "They protect against illnesses and deficiencies.",
+          "id": "g6_ch03_ws_s04_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Carrots and papaya are rich sources of Vitamin ______.",
+          "answer": "A",
+          "explanation": "Essential for healthy eyes and skin.",
+          "id": "g6_ch03_ws_s04_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Amla, lemon, and orange are rich sources of Vitamin ______.",
+          "answer": "C",
+          "explanation": "Essential for immunity and healthy gums.",
+          "id": "g6_ch03_ws_s04_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Vitamin ______ helps our body absorb calcium for healthy bones and teeth.",
+          "answer": "D",
+          "explanation": "Produced with the help of sunlight.",
+          "id": "g6_ch03_ws_s04_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Spinach, beetroot, and jaggery are rich sources of the mineral ______.",
+          "answer": "iron",
+          "explanation": "Essential for healthy blood.",
+          "id": "g6_ch03_ws_s04_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "We need vitamins and minerals in huge quantities like kilograms every day.",
+          "answer": false,
+          "explanation": "Vitamins and minerals are needed in very small quantities, yet they are vital.",
+          "id": "g6_ch03_ws_s04_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Vitamin B1 helps keep our heart and nervous system functioning properly.",
+          "answer": true,
+          "explanation": "Found in whole grains, legumes, and nuts.",
+          "id": "g6_ch03_ws_s04_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Sunlight helps our body prepare Vitamin D.",
+          "answer": true,
+          "explanation": "Moderate morning sunlight triggers Vitamin D production in the skin.",
+          "id": "g6_ch03_ws_s04_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Milk and curd are good sources of calcium.",
+          "answer": true,
+          "explanation": "Dairy foods are rich in calcium.",
+          "id": "g6_ch03_ws_s04_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Iodine is found in iodised salt and seafood.",
+          "answer": true,
+          "explanation": "Both are reliable sources of dietary iodine.",
+          "id": "g6_ch03_ws_s04_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are vitamins and minerals needed even though they do not give us energy directly?",
+          "model_answer": "They protect the body from diseases, support immunity, and keep our eyes, bones, teeth, blood, and organs functioning properly.",
+          "explanation": "Explains the non-caloric vital role.",
+          "id": "g6_ch03_ws_s04_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Name two rich food sources each for Vitamin A, Vitamin C, and Vitamin D.",
+          "model_answer": "Vitamin A: carrot, papaya (or milk). Vitamin C: amla, orange/lemon (or guava). Vitamin D: milk, eggs/fish (plus sunlight).",
+          "explanation": "Core NCERT vitamin sources.",
+          "id": "g6_ch03_ws_s04_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "State the main function of Calcium, Iron, and Iodine in the human body.",
+          "model_answer": "Calcium: builds strong bones and teeth. Iron: helps form healthy blood (haemoglobin). Iodine: supports normal body growth and thyroid gland function.",
+          "explanation": "Core NCERT mineral functions.",
+          "id": "g6_ch03_ws_s04_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is Vitamin C easily lost when vegetables are overcooked?",
+          "model_answer": "Because Vitamin C is sensitive to high heat and gets destroyed easily during prolonged boiling or overcooking, so eating fresh raw fruits/salads helps preserve it.",
+          "explanation": "Practical nutrition insight.",
+          "id": "g6_ch03_ws_s04_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why did the government promote the use of iodised salt across India?",
+          "model_answer": "Because many regions—especially hilly areas far from the sea—had low natural iodine in soil and water, so adding iodine to everyday salt prevents goitre and growth disorders.",
+          "explanation": "Connects iodised salt to public health.",
+          "id": "g6_ch03_ws_s04_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "title": "Dietary Fibres (Roughage) & Water",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is another common name for dietary fibres present in plant foods?",
+          "options": [
+            "Roughage",
+            "Starch",
+            "Glucose",
+            "Protein"
+          ],
+          "answer_index": 0,
+          "answer": "Roughage",
+          "explanation": "Dietary fibres are commonly called roughage.",
+          "id": "g6_ch03_ws_s05_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is the MAIN function of dietary fibres (roughage) in our body?",
+          "options": [
+            "Helping the body smoothly eliminate undigested food waste",
+            "Giving instant sugar energy",
+            "Building muscles",
+            "Making blood red"
+          ],
+          "answer_index": 0,
+          "answer": "Helping the body smoothly eliminate undigested food waste",
+          "explanation": "Roughage adds bulk to food and prevents constipation.",
+          "id": "g6_ch03_ws_s05_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "From which type of food do we obtain dietary fibres?",
+          "options": [
+            "Plant foods like whole grains, fruits, vegetables, and pulses",
+            "Only butter and ghee",
+            "Only eggs and fish",
+            "Only table sugar"
+          ],
+          "answer_index": 0,
+          "answer": "Plant foods like whole grains, fruits, vegetables, and pulses",
+          "explanation": "Roughage comes strictly from plant-based foods.",
+          "id": "g6_ch03_ws_s05_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Does roughage provide energy or nutrients directly to our body?",
+          "options": [
+            "No, it is not digested for energy, yet it is essential for healthy digestion",
+            "Yes, it gives more energy than fat",
+            "Yes, it replaces proteins",
+            "Yes, it is a type of vitamin"
+          ],
+          "answer_index": 0,
+          "answer": "No, it is not digested for energy, yet it is essential for healthy digestion",
+          "explanation": "Even without providing calories, roughage is indispensable for gut health.",
+          "id": "g6_ch03_ws_s05_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why is eating a whole apple (with its washed peel) healthier than drinking only strained apple juice?",
+          "options": [
+            "The whole fruit retains valuable dietary fibres that are removed when juice is strained",
+            "Apple juice has no water",
+            "The peel is made of fat",
+            "Whole apples have no sugar"
+          ],
+          "answer_index": 0,
+          "answer": "The whole fruit retains valuable dietary fibres that are removed when juice is strained",
+          "explanation": "Straining removes roughage, leaving mostly sugar and water.",
+          "id": "g6_ch03_ws_s05_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a vital function of WATER in our body?",
+          "options": [
+            "Helping absorb nutrients from food and removing wastes as urine and sweat",
+            "Making bones out of calcium",
+            "Giving starch energy",
+            "Replacing proteins"
+          ],
+          "answer_index": 0,
+          "answer": "Helping absorb nutrients from food and removing wastes as urine and sweat",
+          "explanation": "Water is essential for digestion, nutrient transport, cooling, and waste removal.",
+          "id": "g6_ch03_ws_s05_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "How do we get water into our body besides drinking plain water?",
+          "options": [
+            "From fruits, vegetables, milk, soups, and cooked foods",
+            "Only by swimming",
+            "From dry salt",
+            "From breathing dust"
+          ],
+          "answer_index": 0,
+          "answer": "From fruits, vegetables, milk, soups, and cooked foods",
+          "explanation": "Many fresh fruits (like watermelon, cucumber) and cooked foods contain plenty of water.",
+          "id": "g6_ch03_ws_s05_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why do we feel extra thirsty and sweat more on a hot summer day?",
+          "options": [
+            "Sweating cools the body down, so we must drink more water to replace the lost fluid",
+            "Water freezes inside us in summer",
+            "Sweating gives us vitamins",
+            "We stop digesting food in summer"
+          ],
+          "answer_index": 0,
+          "answer": "Sweating cools the body down, so we must drink more water to replace the lost fluid",
+          "explanation": "Water regulates body temperature through perspiration.",
+          "id": "g6_ch03_ws_s05_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following foods is POOR in dietary fibre?",
+          "options": [
+            "Refined white flour (maida) biscuits and sugary soda",
+            "Whole wheat roti",
+            "Fresh guava and carrot",
+            "Sprouted pulses"
+          ],
+          "answer_index": 0,
+          "answer": "Refined white flour (maida) biscuits and sugary soda",
+          "explanation": "Refining grains removes the fibre-rich outer bran layer.",
+          "id": "g6_ch03_ws_s05_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "What problem can happen if a person eats almost no fruits, vegetables, or whole grains (low roughage)?",
+          "options": [
+            "Constipation and difficulty passing undigested waste",
+            "Instant muscle growth",
+            "Better eyesight",
+            "Stronger teeth"
+          ],
+          "answer_index": 0,
+          "answer": "Constipation and difficulty passing undigested waste",
+          "explanation": "Lack of roughage slows down bowel movement.",
+          "id": "g6_ch03_ws_s05_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Dietary fibres are also known as ______.",
+          "answer": "roughage",
+          "explanation": "Core term in CBSE curriculum.",
+          "id": "g6_ch03_ws_s05_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Roughage is obtained mainly from ______ products such as whole grains, fruits, and vegetables.",
+          "answer": "plant",
+          "explanation": "Animal foods do not contain dietary fibre.",
+          "id": "g6_ch03_ws_s05_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Roughage adds ______ to our food and helps get rid of undigested waste.",
+          "answer": "bulk",
+          "explanation": "Facilitates smooth movement through the intestine.",
+          "id": "g6_ch03_ws_s05_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Water helps our body ______ nutrients from digested food.",
+          "answer": "absorb",
+          "explanation": "Water is the medium for nutrient absorption and transport.",
+          "id": "g6_ch03_ws_s05_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Water helps remove wastes from the body in the form of urine and ______.",
+          "answer": "sweat",
+          "explanation": "Excretion and temperature regulation.",
+          "id": "g6_ch03_ws_s05_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Animal foods like milk, eggs, and fish are rich sources of dietary fibre.",
+          "answer": false,
+          "explanation": "Dietary fibre comes only from plant foods.",
+          "id": "g6_ch03_ws_s05_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Even though roughage does not provide nutrients directly, it is an essential component of a balanced diet.",
+          "answer": true,
+          "explanation": "It keeps the digestive tract healthy.",
+          "id": "g6_ch03_ws_s05_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Water is NOT needed if you eat plenty of carbohydrates and proteins.",
+          "answer": false,
+          "explanation": "Without water, the body cannot absorb nutrients or remove wastes.",
+          "id": "g6_ch03_ws_s05_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Cucumber, watermelon, and tomatoes contain a high percentage of water.",
+          "answer": true,
+          "explanation": "Fresh fruits and vegetables contribute significantly to daily hydration.",
+          "id": "g6_ch03_ws_s05_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Whole wheat flour (atta) has more dietary fibre than refined flour (maida).",
+          "answer": true,
+          "explanation": "Refining removes the fibrous bran.",
+          "id": "g6_ch03_ws_s05_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is roughage, and why is it essential even though it does not give us energy?",
+          "model_answer": "Roughage (dietary fibre) is the indigestible part of plant foods. It is essential because it adds bulk to food and helps our digestive system smoothly eliminate undigested waste, preventing constipation.",
+          "explanation": "Explains the paradox of non-nutritive essentiality.",
+          "id": "g6_ch03_ws_s05_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "List four good dietary sources of roughage.",
+          "model_answer": "Whole grains (wheat, oats, millets), pulses, fresh fruits (apple, guava), and vegetables (carrot, spinach, cabbage).",
+          "explanation": "Practical food examples.",
+          "id": "g6_ch03_ws_s05_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "State two important functions of water in our body.",
+          "model_answer": "1. Water helps absorb and transport nutrients from food. 2. Water helps remove wastes from the body as urine and sweat, and regulates body temperature.",
+          "explanation": "Core physiological roles.",
+          "id": "g6_ch03_ws_s05_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it better to eat whole fruits rather than packaged fruit juices?",
+          "model_answer": "Whole fruits provide essential dietary fibres and natural vitamins, whereas packaged juices remove fibre and often contain excess added sugar.",
+          "explanation": "Connects roughage to mindful eating.",
+          "id": "g6_ch03_ws_s05_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Besides drinking water from a glass, name two ways our body gets water daily.",
+          "model_answer": "From water-rich fruits and vegetables (like watermelon, cucumber, oranges) and from liquids/cooked dishes like milk, dal, and soups.",
+          "explanation": "Shows multiple hydration sources.",
+          "id": "g6_ch03_ws_s05_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 6,
+      "title": "Food Tests: Detecting Starch, Fats & Proteins",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which chemical solution is used to test for the presence of STARCH in a food item?",
+          "options": [
+            "Dilute iodine solution",
+            "Copper sulphate solution",
+            "Vinegar",
+            "Salt water"
+          ],
+          "answer_index": 0,
+          "answer": "Dilute iodine solution",
+          "explanation": "Iodine reacts with starch to produce a blue-black color.",
+          "id": "g6_ch03_ws_s06_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What color change confirms the presence of STARCH when dilute iodine solution is added to a cut potato?",
+          "options": [
+            "Blue-black",
+            "Violet",
+            "Bright red",
+            "Colorless"
+          ],
+          "answer_index": 0,
+          "answer": "Blue-black",
+          "explanation": "Blue-black is the classic positive starch test result.",
+          "id": "g6_ch03_ws_s06_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following food items will turn BLUE-BLACK with dilute iodine solution?",
+          "options": [
+            "Cooked rice and bread",
+            "Butter",
+            "Egg white",
+            "Plain water"
+          ],
+          "answer_index": 0,
+          "answer": "Cooked rice and bread",
+          "explanation": "Rice and bread are rich in starch.",
+          "id": "g6_ch03_ws_s06_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How do you test a food sample like crushed peanuts for the presence of FATS?",
+          "options": [
+            "Wrap and crush it in white paper, dry it, and look for a translucent oily patch against light",
+            "Add iodine solution",
+            "Add copper sulphate",
+            "Freeze it"
+          ],
+          "answer_index": 0,
+          "answer": "Wrap and crush it in white paper, dry it, and look for a translucent oily patch against light",
+          "explanation": "Fats leave a permanent translucent greasy patch on paper.",
+          "id": "g6_ch03_ws_s06_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why should you let the paper dry for a little while during the fat test?",
+          "options": [
+            "To make sure the patch is due to oil/fat and not just temporary water moisture",
+            "To turn water into fat",
+            "To change the paper color to blue-black",
+            "Because oil evaporates faster than water"
+          ],
+          "answer_index": 0,
+          "answer": "To make sure the patch is due to oil/fat and not just temporary water moisture",
+          "explanation": "Water evaporates on drying, whereas an oily fat patch stays translucent.",
+          "id": "g6_ch03_ws_s06_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which TWO chemical solutions are used to test for the presence of PROTEINS in food?",
+          "options": [
+            "Copper sulphate solution and caustic soda solution",
+            "Iodine solution and vinegar",
+            "Salt water and lemon juice",
+            "Sugar solution and iodine"
+          ],
+          "answer_index": 0,
+          "answer": "Copper sulphate solution and caustic soda solution",
+          "explanation": "Copper sulphate + caustic soda (Biuret test) detect proteins.",
+          "id": "g6_ch03_ws_s06_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What color confirms the presence of PROTEINS after adding copper sulphate and caustic soda solutions?",
+          "options": [
+            "Violet (purple)",
+            "Blue-black",
+            "Green",
+            "Yellow"
+          ],
+          "answer_index": 0,
+          "answer": "Violet (purple)",
+          "explanation": "A violet color indicates the presence of proteins.",
+          "id": "g6_ch03_ws_s06_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "In the protein test, how many drops of copper sulphate and caustic soda are typically added in the NCERT activity?",
+          "options": [
+            "2 drops of copper sulphate and 10 drops of caustic soda",
+            "10 drops of iodine and 2 drops of water",
+            "50 drops of vinegar",
+            "1 drop of oil"
+          ],
+          "answer_index": 0,
+          "answer": "2 drops of copper sulphate and 10 drops of caustic soda",
+          "explanation": "Standard NCERT procedure: 2 drops CuSO4 + 10 drops caustic soda.",
+          "id": "g6_ch03_ws_s06_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which food item would give a POSITIVE result for BOTH the fat test (oily patch) AND the protein test (violet color)?",
+          "options": [
+            "Peanuts (groundnuts) or soya beans",
+            "Plain white sugar",
+            "Boiled potato",
+            "Cucumber slice"
+          ],
+          "answer_index": 0,
+          "answer": "Peanuts (groundnuts) or soya beans",
+          "explanation": "Peanuts contain both fats and proteins!",
+          "id": "g6_ch03_ws_s06_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "A student adds dilute iodine to a slice of cucumber and sees NO blue-black color (it stays brownish-yellow). What does this mean?",
+          "options": [
+            "Cucumber does not contain starch",
+            "The iodine is broken",
+            "Cucumber is rich in fat",
+            "Cucumber has no water"
+          ],
+          "answer_index": 0,
+          "answer": "Cucumber does not contain starch",
+          "explanation": "No color change means starch is absent.",
+          "id": "g6_ch03_ws_s06_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Adding dilute ______ solution to a starch-rich food turns it blue-black.",
+          "answer": "iodine",
+          "explanation": "Standard starch reagent.",
+          "id": "g6_ch03_ws_s06_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ oily patch on white paper confirms the presence of fats in a food sample.",
+          "answer": "translucent",
+          "explanation": "Allows light to pass through faintly.",
+          "id": "g6_ch03_ws_s06_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To test for proteins, we add copper sulphate solution and ______ soda solution.",
+          "answer": "caustic",
+          "explanation": "Caustic soda = sodium hydroxide.",
+          "id": "g6_ch03_ws_s06_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ color in the test tube confirms the presence of proteins in the food sample.",
+          "answer": "violet",
+          "explanation": "Positive Biuret test color.",
+          "id": "g6_ch03_ws_s06_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If a crushed food leaves a wet mark on paper that disappears completely after drying, the mark was caused by ______ and not fat.",
+          "answer": "water",
+          "explanation": "Water evaporates; fat remains.",
+          "id": "g6_ch03_ws_s06_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Boiled rice turns violet when dilute iodine solution is added.",
+          "answer": false,
+          "explanation": "Rice contains starch, so iodine turns it blue-black, not violet.",
+          "id": "g6_ch03_ws_s06_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Crushed butter or peanuts leave a translucent oily patch on white paper.",
+          "answer": true,
+          "explanation": "Both are rich in fats.",
+          "id": "g6_ch03_ws_s06_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Before testing a solid food like dal for protein, it should be powdered and mixed with a little water to form a paste.",
+          "answer": true,
+          "explanation": "Aqueous suspension allows the reagents to react evenly.",
+          "id": "g6_ch03_ws_s06_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "A single food item can contain more than one nutrient (for example, peanuts contain both fats and proteins).",
+          "answer": true,
+          "explanation": "Most natural foods are mixtures of multiple nutrients.",
+          "id": "g6_ch03_ws_s06_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "You should taste chemicals like copper sulphate or caustic soda after completing a food test.",
+          "answer": false,
+          "explanation": "Lab chemicals are toxic/corrosive and must NEVER be tasted.",
+          "id": "g6_ch03_ws_s06_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe the step-by-step test to check if a food item contains starch.",
+          "model_answer": "Take a small piece of the food item (like a cut potato or cooked rice), add 2–3 drops of dilute iodine solution onto it, and observe. If it turns blue-black, starch is present.",
+          "explanation": "Clear NCERT lab procedure.",
+          "id": "g6_ch03_ws_s06_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe how to test peanuts for the presence of fat, including one important precaution.",
+          "model_answer": "Wrap a few peanuts in a piece of white paper and crush them carefully without tearing the paper. Unfold the paper, let it dry briefly (to ensure any wet spot isn't just water), and hold it up to light. A translucent oily patch confirms fat.",
+          "explanation": "Includes the drying precaution.",
+          "id": "g6_ch03_ws_s06_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe the test for detecting proteins in a sample of powdered dal.",
+          "model_answer": "Put a small amount of powdered dal in a clean test tube, add about 10 drops of water and shake to make a suspension. Add 2 drops of copper sulphate solution and 10 drops of caustic soda solution, shake well, and let it stand. A violet color confirms protein.",
+          "explanation": "Accurate NCERT reagent steps.",
+          "id": "g6_ch03_ws_s06_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Suppose you test boiled egg white with iodine and with copper sulphate + caustic soda. What results will you observe?",
+          "model_answer": "With iodine: no blue-black color (starch absent). With copper sulphate + caustic soda: violet color appears (protein present).",
+          "explanation": "Applies multiple tests to one food.",
+          "id": "g6_ch03_ws_s06_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is a cut potato a great food item to demonstrate the starch test, while butter is used for the fat test?",
+          "model_answer": "Because potato is rich in starch (giving a strong blue-black color with iodine), whereas butter is rich in fat (leaving a clear translucent oily patch on paper).",
+          "explanation": "Connects food composition to test choice.",
+          "id": "g6_ch03_ws_s06_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "title": "Balanced Diet & Deficiency Diseases",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is a 'balanced diet'?",
+          "options": [
+            "A diet containing all essential nutrients, roughage, and water in the right proportions",
+            "Eating only fruits all day",
+            "Eating only expensive foods",
+            "Eating as much fried food as possible"
+          ],
+          "answer_index": 0,
+          "answer": "A diet containing all essential nutrients, roughage, and water in the right proportions",
+          "explanation": "Balance means the right mix and quantities of all required food components.",
+          "id": "g6_ch03_ws_s07_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Does every person need the exact same balanced diet?",
+          "options": [
+            "No—it depends on age, gender, and level of physical activity",
+            "Yes, a baby and a farmer need identical portions",
+            "Only weight matters",
+            "No one needs a balanced diet"
+          ],
+          "answer_index": 0,
+          "answer": "No—it depends on age, gender, and level of physical activity",
+          "explanation": "A physically active labourer or growing child has different needs from a sedentary adult.",
+          "id": "g6_ch03_ws_s07_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Diseases caused by the lack of one or more specific nutrients over a long period of time are called:",
+          "options": [
+            "Deficiency diseases",
+            "Infectious diseases",
+            "Seasonal allergies",
+            "Accidents"
+          ],
+          "answer_index": 0,
+          "answer": "Deficiency diseases",
+          "explanation": "Deficiency diseases result from prolonged nutritional shortages.",
+          "id": "g6_ch03_ws_s07_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Lack of Vitamin A in the diet can lead to:",
+          "options": [
+            "Loss of vision (night blindness)",
+            "Goitre",
+            "Rickets",
+            "Scurvy"
+          ],
+          "answer_index": 0,
+          "answer": "Loss of vision (night blindness)",
+          "explanation": "Vitamin A deficiency impairs vision, especially in dim light.",
+          "id": "g6_ch03_ws_s07_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which deficiency disease is caused by a lack of Vitamin B1?",
+          "options": [
+            "Beriberi",
+            "Scurvy",
+            "Anaemia",
+            "Goitre"
+          ],
+          "answer_index": 0,
+          "answer": "Beriberi",
+          "explanation": "Vitamin B1 deficiency causes Beriberi (weak muscles and very little energy).",
+          "id": "g6_ch03_ws_s07_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Bleeding gums and wounds taking a long time to heal are classic symptoms of:",
+          "options": [
+            "Scurvy (Vitamin C deficiency)",
+            "Rickets (Vitamin D deficiency)",
+            "Goitre (Iodine deficiency)",
+            "Night blindness (Vitamin A deficiency)"
+          ],
+          "answer_index": 0,
+          "answer": "Scurvy (Vitamin C deficiency)",
+          "explanation": "Scurvy is caused by lack of Vitamin C.",
+          "id": "g6_ch03_ws_s07_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Soft and bent bones in children are symptoms of which deficiency disease?",
+          "options": [
+            "Rickets (Vitamin D deficiency)",
+            "Beriberi (Vitamin B1 deficiency)",
+            "Anaemia (Iron deficiency)",
+            "Scurvy (Vitamin C deficiency)"
+          ],
+          "answer_index": 0,
+          "answer": "Rickets (Vitamin D deficiency)",
+          "explanation": "Vitamin D deficiency prevents proper calcium use, causing Rickets.",
+          "id": "g6_ch03_ws_s07_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "A swollen gland in the neck and mental disability in children can be caused by a deficiency of:",
+          "options": [
+            "Iodine (Goitre)",
+            "Iron (Anaemia)",
+            "Vitamin C (Scurvy)",
+            "Vitamin A"
+          ],
+          "answer_index": 0,
+          "answer": "Iodine (Goitre)",
+          "explanation": "Iodine deficiency enlarges the thyroid gland in the neck, causing Goitre.",
+          "id": "g6_ch03_ws_s07_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Weakness, fatigue, and pale appearance are common symptoms of Anaemia, which is caused by a lack of:",
+          "options": [
+            "Iron",
+            "Calcium",
+            "Iodine",
+            "Vitamin D"
+          ],
+          "answer_index": 0,
+          "answer": "Iron",
+          "explanation": "Iron deficiency lowers haemoglobin in blood, causing Anaemia.",
+          "id": "g6_ch03_ws_s07_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Lack of Calcium in the diet mainly causes:",
+          "options": [
+            "Weak bones and tooth decay",
+            "Night blindness",
+            "Bleeding gums",
+            "Swollen neck"
+          ],
+          "answer_index": 0,
+          "answer": "Weak bones and tooth decay",
+          "explanation": "Calcium is essential for bone density and tooth strength.",
+          "id": "g6_ch03_ws_s07_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A diet that provides all essential nutrients, roughage, and water in the right amounts is called a ______ diet.",
+          "answer": "balanced",
+          "explanation": "Key definition.",
+          "id": "g6_ch03_ws_s07_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Deficiency of Vitamin C causes a disease called ______.",
+          "answer": "scurvy",
+          "explanation": "Symptoms include bleeding gums.",
+          "id": "g6_ch03_ws_s07_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Deficiency of Vitamin D causes ______ in children, making bones soft and bent.",
+          "answer": "rickets",
+          "explanation": "Linked to Vitamin D and sunlight.",
+          "id": "g6_ch03_ws_s07_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Deficiency of the mineral iodine causes ______.",
+          "answer": "goitre",
+          "explanation": "Characterized by a swollen neck gland.",
+          "id": "g6_ch03_ws_s07_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Deficiency of the mineral iron causes ______.",
+          "answer": "anaemia",
+          "explanation": "Causes weakness and fatigue.",
+          "id": "g6_ch03_ws_s07_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Deficiency diseases can be prevented by eating a balanced diet.",
+          "answer": true,
+          "explanation": "Adequate nutrition directly prevents deficiency disorders.",
+          "id": "g6_ch03_ws_s07_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Deficiency diseases spread from one person to another by coughing or touching.",
+          "answer": false,
+          "explanation": "They are non-communicable—caused by lack of nutrients, not germs.",
+          "id": "g6_ch03_ws_s07_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A growing teenager and a hardworking labourer need more energy-rich food than a person sitting at a desk all day.",
+          "answer": true,
+          "explanation": "Physical activity and growth increase calorie and nutrient needs.",
+          "id": "g6_ch03_ws_s07_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Washing cut vegetables repeatedly in lots of water can wash away some water-soluble vitamins.",
+          "answer": true,
+          "explanation": "Vegetables should be washed whole before peeling and cutting.",
+          "id": "g6_ch03_ws_s07_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Scurvy is caused by a deficiency of Iron.",
+          "answer": false,
+          "explanation": "Scurvy is caused by Vitamin C deficiency; Iron deficiency causes Anaemia.",
+          "id": "g6_ch03_ws_s07_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is a balanced diet? Name two factors that influence a person's balanced diet.",
+          "model_answer": "A balanced diet contains all essential nutrients (carbohydrates, fats, proteins, vitamins, minerals), roughage, and water in the right quantities. It depends on a person's age and level of physical activity (and gender/health).",
+          "explanation": "Complete definition + factors.",
+          "id": "g6_ch03_ws_s07_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "How did sailors on long sea voyages in the past suffer from scurvy, and how was it cured?",
+          "model_answer": "Sailors had no fresh fruits or vegetables for months, leading to Vitamin C deficiency (scurvy—bleeding gums). Carrying and eating citrus fruits like lemons and oranges cured and prevented it.",
+          "explanation": "Classic NCERT Curiosity story.",
+          "id": "g6_ch03_ws_s07_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Match each deficiency disease to its missing nutrient: (a) Night blindness, (b) Beriberi, (c) Rickets, (d) Goitre.",
+          "model_answer": "(a) Night blindness — Vitamin A; (b) Beriberi — Vitamin B1; (c) Rickets — Vitamin D; (d) Goitre — Iodine.",
+          "explanation": "Tests core deficiency table.",
+          "id": "g6_ch03_ws_s07_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "A student feels tired all the time and looks pale. Which deficiency disease might they have, and which three foods should they eat more of?",
+          "model_answer": "They may have Anaemia (caused by Iron deficiency). They should eat iron-rich foods such as spinach, beetroot, apples, jaggery, and millets.",
+          "explanation": "Applies symptoms to diet.",
+          "id": "g6_ch03_ws_s07_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should we wash fruits and vegetables BEFORE peeling or cutting them?",
+          "model_answer": "Because washing them after cutting can wash away important water-soluble vitamins and minerals.",
+          "explanation": "Good cooking/mindful eating habit.",
+          "id": "g6_ch03_ws_s07_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "title": "Junk Food, Nutrition Labels & Millets (Nutri-Cereals)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which of the following best describes 'junk food'?",
+          "options": [
+            "Food high in calories (sugar, unhealthy fats, salt) but very low in proteins, vitamins, minerals, and fibre",
+            "Fresh seasonal fruits and salads",
+            "Home-cooked dal, roti, and vegetables",
+            "Traditional millets like ragi and bajra"
+          ],
+          "answer_index": 0,
+          "answer": "Food high in calories (sugar, unhealthy fats, salt) but very low in proteins, vitamins, minerals, and fibre",
+          "explanation": "Junk foods are calorie-dense yet nutrient-poor.",
+          "id": "g6_ch03_ws_s08_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an example of junk food?",
+          "options": [
+            "Potato chips and sugary carbonated soft drinks",
+            "Roasted chickpeas (chana)",
+            "Ragi mudde with sambhar",
+            "Fresh guava"
+          ],
+          "answer_index": 0,
+          "answer": "Potato chips and sugary carbonated soft drinks",
+          "explanation": "Chips and sugary sodas are high in fat/salt/sugar with minimal nutrition.",
+          "id": "g6_ch03_ws_s08_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What health problem is strongly linked to eating junk food regularly?",
+          "options": [
+            "Obesity and increased risk of lifestyle diseases",
+            "Stronger eyesight",
+            "Cure for anaemia",
+            "Higher dietary fibre"
+          ],
+          "answer_index": 0,
+          "answer": "Obesity and increased risk of lifestyle diseases",
+          "explanation": "Excess calories from sugar and fat cause obesity.",
+          "id": "g6_ch03_ws_s08_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Why is reading the 'Nutrition Information' label on packaged foods a smart habit?",
+          "options": [
+            "It tells you the exact amounts of energy, sugar, fat, protein, and sodium per serving so you can compare foods",
+            "It tells you the weather",
+            "It makes the packet weigh less",
+            "It is only for shopkeepers"
+          ],
+          "answer_index": 0,
+          "answer": "It tells you the exact amounts of energy, sugar, fat, protein, and sodium per serving so you can compare foods",
+          "explanation": "Nutrition labels empower consumers to make mindful choices.",
+          "id": "g6_ch03_ws_s08_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "When comparing a packet of potato wafers with a packet of roasted chana (chickpeas), which is healthier and why?",
+          "options": [
+            "Roasted chana, because it is rich in protein and dietary fibre with much less unhealthy fat",
+            "Potato wafers, because they have more oil and salt",
+            "Both are identical",
+            "Neither has any nutrients"
+          ],
+          "answer_index": 0,
+          "answer": "Roasted chana, because it is rich in protein and dietary fibre with much less unhealthy fat",
+          "explanation": "Direct comparison activity from NCERT Curiosity Chapter 3.",
+          "id": "g6_ch03_ws_s08_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which group of grains are known as 'Millets'?",
+          "options": [
+            "Jowar, bajra, ragi, and sanwa",
+            "Potato chips and noodles",
+            "Butter and ghee",
+            "Sugar and salt"
+          ],
+          "answer_index": 0,
+          "answer": "Jowar, bajra, ragi, and sanwa",
+          "explanation": "Jowar, bajra, ragi, and sanwa are traditional Indian millets.",
+          "id": "g6_ch03_ws_s08_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why are millets proudly called 'nutri-cereals'?",
+          "options": [
+            "Because they are rich in vitamins, minerals (like iron and calcium), and dietary fibres",
+            "Because they contain only sugar",
+            "Because they are deep-fried",
+            "Because they grow only underwater"
+          ],
+          "answer_index": 0,
+          "answer": "Because they are rich in vitamins, minerals (like iron and calcium), and dietary fibres",
+          "explanation": "Millets pack far more micronutrients and fibre than refined grains.",
+          "id": "g6_ch03_ws_s08_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Besides high nutrition, what makes millets eco-friendly crops for farmers?",
+          "options": [
+            "They are hardy crops that grow easily in varied climates with relatively little water",
+            "They require flooded fields all year",
+            "They need no sunlight",
+            "They grow on plastic"
+          ],
+          "answer_index": 0,
+          "answer": "They are hardy crops that grow easily in varied climates with relatively little water",
+          "explanation": "Millets are climate-resilient and water-efficient.",
+          "id": "g6_ch03_ws_s08_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which millet is especially famous in Karnataka (as ragi mudde) and is very rich in calcium?",
+          "options": [
+            "Ragi (finger millet)",
+            "White sugar",
+            "Refined maida",
+            "Potato starch"
+          ],
+          "answer_index": 0,
+          "answer": "Ragi (finger millet)",
+          "explanation": "Ragi is a calcium-rich nutri-cereal.",
+          "id": "g6_ch03_ws_s08_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which snack swap is the BEST example of mindful eating?",
+          "options": [
+            "Swapping fried potato chips for roasted chana, peanuts, or fresh fruit",
+            "Swapping water for sugary cola",
+            "Swapping dal-roti for candy",
+            "Skipping breakfast completely"
+          ],
+          "answer_index": 0,
+          "answer": "Swapping fried potato chips for roasted chana, peanuts, or fresh fruit",
+          "explanation": "Choosing whole, nutrient-dense snacks supports healthy growth.",
+          "id": "g6_ch03_ws_s08_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Foods that are high in sugar, salt, and unhealthy fats but low in nutrients are called ______ foods.",
+          "answer": "junk",
+          "explanation": "Also acceptable: ultra-processed.",
+          "id": "g6_ch03_ws_s08_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Jowar, bajra, ragi, and sanwa are examples of ______.",
+          "answer": "millets",
+          "explanation": "Traditional Indian grains.",
+          "id": "g6_ch03_ws_s08_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Millets are popularly known as ______-cereals because of their high vitamin, mineral, and fibre content.",
+          "answer": "nutri",
+          "explanation": "Highlights their nutritional value.",
+          "id": "g6_ch03_ws_s08_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Eating too much junk food regularly can lead to excess weight gain called ______.",
+          "answer": "obesity",
+          "explanation": "A major health risk of junk food.",
+          "id": "g6_ch03_ws_s08_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Checking the ______ label on packaged food helps us know its protein, fat, sugar, and fibre content.",
+          "answer": "nutrition",
+          "explanation": "Promotes informed food choices.",
+          "id": "g6_ch03_ws_s08_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Potato chips are a good daily replacement for a balanced lunch.",
+          "answer": false,
+          "explanation": "Chips lack proteins, vitamins, minerals, and fibre.",
+          "id": "g6_ch03_ws_s08_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Millets like jowar and bajra are rich in dietary fibre and minerals.",
+          "answer": true,
+          "explanation": "They are true nutri-cereals.",
+          "id": "g6_ch03_ws_s08_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Ragi is a millet that grows well only in freezing Antarctica.",
+          "answer": false,
+          "explanation": "Millets are hardy tropical/subtropical crops grown widely across India.",
+          "id": "g6_ch03_ws_s08_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Sugary soft drinks provide plenty of vitamins and proteins.",
+          "answer": false,
+          "explanation": "Soft drinks are mostly sugar and water with almost zero nutrients.",
+          "id": "g6_ch03_ws_s08_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Reading food labels helps us spot hidden excess sugar and salt in packaged snacks.",
+          "answer": true,
+          "explanation": "Key skill for mindful eating.",
+          "id": "g6_ch03_ws_s08_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are potato wafers and sugary soft drinks classified as junk food?",
+          "model_answer": "Because they contain very high amounts of calories from unhealthy fats, salt, or sugar, while providing almost no proteins, vitamins, minerals, or dietary fibres.",
+          "explanation": "Clear nutritional reasoning.",
+          "id": "g6_ch03_ws_s08_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Name four millets grown in India and explain why they are called 'nutri-cereals.'",
+          "model_answer": "Jowar, bajra, ragi, and sanwa. They are called nutri-cereals because they are rich in essential vitamins, minerals (such as iron and calcium), and dietary fibres.",
+          "explanation": "Directly covers the NCERT millets section.",
+          "id": "g6_ch03_ws_s08_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Give two reasons why growing and eating millets is good for both people and the environment.",
+          "model_answer": "1. For people: They provide rich nutrition (iron, calcium, fibre) for a balanced diet. 2. For the environment: They are hardy crops that grow in diverse climates using much less water.",
+          "explanation": "Connects health and sustainability.",
+          "id": "g6_ch03_ws_s08_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "You look at two snack labels: Snack A has 12 g protein, 6 g fibre, 2 g fat; Snack B has 2 g protein, 1 g fibre, 18 g fat. Which snack would you choose and why?",
+          "model_answer": "Snack A, because it provides much more body-building protein and digestion-friendly fibre with far less unhealthy fat.",
+          "explanation": "Applies label-reading skills.",
+          "id": "g6_ch03_ws_s08_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Suggest two healthy traditional Indian snacks that can replace packaged junk food.",
+          "model_answer": "Roasted chana (chickpeas) with jaggery, sprouted moong salad, roasted makhana, or seasonal fruits (any two).",
+          "explanation": "Practical healthy alternatives.",
+          "id": "g6_ch03_ws_s08_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "title": "Food Miles, Farm-to-Plate Journey & Mindful Eating",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What are 'food miles'?",
+          "options": [
+            "The total distance a food item travels from the farm where it is produced to the consumer's plate",
+            "The number of calories in a meal",
+            "The length of a dining table",
+            "The time taken to eat lunch"
+          ],
+          "answer_index": 0,
+          "answer": "The total distance a food item travels from the farm where it is produced to the consumer's plate",
+          "explanation": "Food miles measure transport distance from producer to consumer.",
+          "id": "g6_ch03_ws_s09_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is the correct typical journey of wheat from farm to plate (chapati)?",
+          "options": [
+            "Farmer harvests wheat -> Transported to mandi/mill -> Ground into flour -> Sold at shop -> Cooked into chapati at home",
+            "Shopkeeper grows wheat -> Farmer buys chapati -> Mill harvests flour",
+            "Mill grows wheat -> Cooked on farm -> Sold as seeds",
+            "Chapati grows directly on trees"
+          ],
+          "answer_index": 0,
+          "answer": "Farmer harvests wheat -> Transported to mandi/mill -> Ground into flour -> Sold at shop -> Cooked into chapati at home",
+          "explanation": "Shows the many hands and steps involved in bringing food to our plate.",
+          "id": "g6_ch03_ws_s09_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "How does buying locally grown, seasonal fruits and vegetables affect 'food miles'?",
+          "options": [
+            "It reduces food miles significantly",
+            "It increases food miles",
+            "It doubles transport pollution",
+            "It has no effect on distance"
+          ],
+          "answer_index": 0,
+          "answer": "It reduces food miles significantly",
+          "explanation": "Local produce travels far shorter distances than imported produce.",
+          "id": "g6_ch03_ws_s09_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a major benefit of reducing food miles?",
+          "options": [
+            "Lower transportation cost, less fuel pollution, fresher food, and support for local farmers",
+            "Food becomes stale faster",
+            "Farmers earn less",
+            "More plastic packaging is required"
+          ],
+          "answer_index": 0,
+          "answer": "Lower transportation cost, less fuel pollution, fresher food, and support for local farmers",
+          "explanation": "Short supply chains benefit health, economy, and the environment.",
+          "id": "g6_ch03_ws_s09_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why does imported fruit that traveled 5,000 km often require more preservatives or cold storage than local seasonal fruit?",
+          "options": [
+            "To keep it from spoiling during long-distance transport",
+            "Because local fruit cannot be eaten",
+            "Because imported fruit has no water",
+            "To add more food miles"
+          ],
+          "answer_index": 0,
+          "answer": "To keep it from spoiling during long-distance transport",
+          "explanation": "Longer journeys demand extra energy, refrigeration, and packaging.",
+          "id": "g6_ch03_ws_s09_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What is the MOST important habit to prevent food wastage at home or in the school canteen?",
+          "options": [
+            "Take only as much food on your plate as you can comfortably finish",
+            "Pile your plate high and throw away leftovers",
+            "Buy ten extra packets every day",
+            "Never share food"
+          ],
+          "answer_index": 0,
+          "answer": "Take only as much food on your plate as you can comfortably finish",
+          "explanation": "Mindful portioning directly prevents plate waste.",
+          "id": "g6_ch03_ws_s09_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why is wasting cooked food also a waste of water, energy, and human effort?",
+          "options": [
+            "Because growing, irrigating, harvesting, transporting, and cooking that food used huge amounts of natural resources and farmers' hard work",
+            "Because cooked food is made of metal",
+            "Because farmers don't use water",
+            "It only wastes a plate"
+          ],
+          "answer_index": 0,
+          "answer": "Because growing, irrigating, harvesting, transporting, and cooking that food used huge amounts of natural resources and farmers' hard work",
+          "explanation": "Every wasted grain wastes the entire farm-to-plate chain behind it.",
+          "id": "g6_ch03_ws_s09_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is the BEST example of 'mindful eating'?",
+          "options": [
+            "Eating a balanced, mostly local and seasonal meal slowly, avoiding junk food, and not wasting food",
+            "Eating chips rapidly while staring at a phone",
+            "Throwing away half your lunch daily",
+            "Buying only imported packaged snacks"
+          ],
+          "answer_index": 0,
+          "answer": "Eating a balanced, mostly local and seasonal meal slowly, avoiding junk food, and not wasting food",
+          "explanation": "Mindful eating combines nutrition, awareness, sustainability, and gratitude.",
+          "id": "g6_ch03_ws_s09_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Compare eating locally grown mangoes in summer vs. imported apples shipped from another continent. Which has LOWER food miles?",
+          "options": [
+            "Locally grown summer mangoes",
+            "Imported apples from another continent",
+            "Both have identical food miles",
+            "Neither has food miles"
+          ],
+          "answer_index": 0,
+          "answer": "Locally grown summer mangoes",
+          "explanation": "Local seasonal produce travels a tiny fraction of the distance.",
+          "id": "g6_ch03_ws_s09_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "How can reducing food miles help fight air pollution?",
+          "options": [
+            "Less long-distance truck, ship, and air transport burns less fossil fuel and emits fewer exhaust gases",
+            "Trees stop growing",
+            "Farms stop using soil",
+            "Stoves stop heating"
+          ],
+          "answer_index": 0,
+          "answer": "Less long-distance truck, ship, and air transport burns less fossil fuel and emits fewer exhaust gases",
+          "explanation": "Fewer transport kilometres mean lower fuel emissions.",
+          "id": "g6_ch03_ws_s09_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The total distance a food item travels from producer to consumer is called ______ miles.",
+          "answer": "food",
+          "explanation": "Key sustainability concept in NCERT Curiosity Chapter 3.",
+          "id": "g6_ch03_ws_s09_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Eating ______ and seasonal produce helps reduce food miles.",
+          "answer": "local",
+          "explanation": "Also acceptable: locally grown.",
+          "id": "g6_ch03_ws_s09_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Reducing food miles helps lower transportation ______ and fuel pollution.",
+          "answer": "cost",
+          "explanation": "Also acceptable: expenses.",
+          "id": "g6_ch03_ws_s09_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Taking only as much food as we can eat helps prevent food ______.",
+          "answer": "wastage",
+          "explanation": "Also acceptable: waste.",
+          "id": "g6_ch03_ws_s09_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Buying locally grown grains and vegetables directly supports local ______.",
+          "answer": "farmers",
+          "explanation": "Strengthens the local agricultural community.",
+          "id": "g6_ch03_ws_s09_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Imported foods shipped from across the world have very low food miles.",
+          "answer": false,
+          "explanation": "Long-distance shipping creates very high food miles.",
+          "id": "g6_ch03_ws_s09_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Reducing food miles keeps food fresher and reduces environmental pollution.",
+          "answer": true,
+          "explanation": "Less travel time means fresher produce and less fuel burned.",
+          "id": "g6_ch03_ws_s09_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Wasting food on our plate only wastes money and nothing else.",
+          "answer": false,
+          "explanation": "It wastes water, soil nutrients, fuel, electricity, and farmers' hard work.",
+          "id": "g6_ch03_ws_s09_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Mindful eating includes respecting the people who grow, transport, and cook our food.",
+          "answer": true,
+          "explanation": "Gratitude and zero waste are core parts of mindful eating.",
+          "id": "g6_ch03_ws_s09_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Seasonal local fruits are usually fresher and more affordable than out-of-season imported fruits.",
+          "answer": true,
+          "explanation": "Lower transport and storage costs keep local seasonal food fresh and affordable.",
+          "id": "g6_ch03_ws_s09_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define 'food miles' and state two benefits of reducing them.",
+          "model_answer": "Food miles is the total distance food travels from its point of production (farm) to the consumer's plate. Benefits: (1) Reduces fuel consumption and air pollution. (2) Keeps food fresher, cheaper, and supports local farmers.",
+          "explanation": "Clear definition and two concrete benefits.",
+          "id": "g6_ch03_ws_s09_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Trace the main steps in the journey of wheat from a farm to a chapati on your dinner plate.",
+          "model_answer": "1. Farmers sow, irrigate, and harvest wheat. 2. Harvested grain is transported to markets/mills. 3. Mills grind wheat into flour (atta) and pack it. 4. Shops sell the flour. 5. At home, flour is kneaded and cooked into chapatis.",
+          "explanation": "Shows the farm-to-plate chain.",
+          "id": "g6_ch03_ws_s09_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should we never waste food on our plate?",
+          "model_answer": "Because producing every meal requires months of farmers' hard work, precious water, fertile soil, and transport/cooking energy; wasting food disrespects that effort and wastes natural resources.",
+          "explanation": "Connects personal habits to resource conservation.",
+          "id": "g6_ch03_ws_s09_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Give two practical ways your family can reduce food miles when grocery shopping.",
+          "model_answer": "1. Buy seasonal fruits and vegetables grown in nearby districts rather than imported ones. 2. Choose local traditional grains and millets like ragi, jowar, or bajra.",
+          "explanation": "Actionable family steps.",
+          "id": "g6_ch03_ws_s09_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "What does 'Mindful Eating: A Path to a Healthy Body' mean to you?",
+          "model_answer": "It means choosing a balanced diet rich in local, seasonal, nutritious foods (including millets), avoiding junk food, and taking only what we can eat so we stay healthy while caring for farmers and the planet.",
+          "explanation": "Synthesizes the chapter's core message.",
+          "id": "g6_ch03_ws_s09_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "title": "Comprehensive Chapter Review & Mixed Application",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which combination correctly matches Nutrient — Food Source — Deficiency Disease?",
+          "options": [
+            "Vitamin C — Amla — Scurvy",
+            "Iron — Butter — Rickets",
+            "Vitamin A — Salt — Goitre",
+            "Vitamin D — Sugar — Beriberi"
+          ],
+          "answer_index": 0,
+          "answer": "Vitamin C — Amla — Scurvy",
+          "explanation": "Amla is rich in Vitamin C, whose deficiency causes Scurvy.",
+          "id": "g6_ch03_ws_s10_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "A student tests a mystery snack: it turns blue-black with iodine, leaves a greasy translucent patch on paper, and shows NO violet color with copper sulphate + caustic soda. Which nutrients are present?",
+          "options": [
+            "Starch and fats (but no protein)",
+            "Only protein",
+            "Only starch",
+            "Proteins and vitamins only"
+          ],
+          "answer_index": 0,
+          "answer": "Starch and fats (but no protein)",
+          "explanation": "Blue-black = starch; oily patch = fat; no violet = no protein (typical of potato chips!).",
+          "id": "g6_ch03_ws_s10_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Based on the food test results above (high starch + high fat + no protein), what is the mystery snack most likely to be?",
+          "options": [
+            "Fried potato chips",
+            "Boiled egg white",
+            "Plain cucumber",
+            "Roasted soya beans"
+          ],
+          "answer_index": 0,
+          "answer": "Fried potato chips",
+          "explanation": "Potato chips are starch-rich potatoes fried in oil, with virtually no protein.",
+          "id": "g6_ch03_ws_s10_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which meal is the BEST example of a balanced Indian lunch?",
+          "options": [
+            "Whole wheat roti, dal, spinach sabzi, curd, and a fresh carrot-cucumber salad with water",
+            "Only two packets of salted wafers and cola",
+            "Only white rice with butter",
+            "Only sweet jam on white bread"
+          ],
+          "answer_index": 0,
+          "answer": "Whole wheat roti, dal, spinach sabzi, curd, and a fresh carrot-cucumber salad with water",
+          "explanation": "Roti (carbs+fibre), dal/curd (protein+calcium), spinach (iron+vitamins), salad (roughage+vitamins), water.",
+          "id": "g6_ch03_ws_s10_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "A child living in a hilly region has a swollen neck, while another child who rarely goes outdoors in sunlight has bent legs. Which two deficiencies are they suffering from respectively?",
+          "options": [
+            "Iodine deficiency (Goitre) and Vitamin D deficiency (Rickets)",
+            "Iron deficiency and Vitamin A deficiency",
+            "Vitamin C deficiency and Protein deficiency",
+            "Carbohydrate deficiency and Fat deficiency"
+          ],
+          "answer_index": 0,
+          "answer": "Iodine deficiency (Goitre) and Vitamin D deficiency (Rickets)",
+          "explanation": "Swollen neck = Goitre (Iodine); bent bones + lack of sun = Rickets (Vitamin D).",
+          "id": "g6_ch03_ws_s10_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why are millets like ragi and bajra better daily grain choices than refined white flour (maida)?",
+          "options": [
+            "Millets retain rich dietary fibre, iron, calcium, and vitamins, whereas refining strips away fibre and micronutrients",
+            "Maida has more calcium than ragi",
+            "Millets are junk food",
+            "Maida grows with zero water"
+          ],
+          "answer_index": 0,
+          "answer": "Millets retain rich dietary fibre, iron, calcium, and vitamins, whereas refining strips away fibre and micronutrients",
+          "explanation": "Whole nutri-cereals vastly outperform refined flour nutritionally.",
+          "id": "g6_ch03_ws_s10_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an INCORRECT match?",
+          "options": [
+            "Iodine test — Tests for proteins",
+            "Paper patch test — Tests for fats",
+            "Copper sulphate + caustic soda — Tests for proteins",
+            "Iodine solution — Tests for starch"
+          ],
+          "answer_index": 0,
+          "answer": "Iodine test — Tests for proteins",
+          "explanation": "Iodine tests for starch (blue-black), NOT proteins.",
+          "id": "g6_ch03_ws_s10_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "A student eats plenty of rice, ghee, dal, milk, and fruits, yet still suffers from constipation. Which component might they be lacking or not getting enough of?",
+          "options": [
+            "Water (and/or whole-grain roughage)",
+            "More sugar",
+            "More salt",
+            "More fried oil"
+          ],
+          "answer_index": 0,
+          "answer": "Water (and/or whole-grain roughage)",
+          "explanation": "Both roughage and adequate water are required for smooth bowel movements.",
+          "id": "g6_ch03_ws_s10_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why does choosing local ragi mudde with vegetable sambhar score well on BOTH 'balanced diet' AND 'low food miles'?",
+          "options": [
+            "It supplies carbs, proteins, calcium, vitamins, and fibre using locally grown regional crops",
+            "It is imported from another continent",
+            "It is deep-fried junk food",
+            "It has zero nutrients"
+          ],
+          "answer_index": 0,
+          "answer": "It supplies carbs, proteins, calcium, vitamins, and fibre using locally grown regional crops",
+          "explanation": "Connects balanced nutrition with sustainable local eating.",
+          "id": "g6_ch03_ws_s10_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which statement about vitamins is TRUE?",
+          "options": [
+            "They are needed in small amounts, protect against diseases, and some (like Vitamin C) can be lost by overcooking",
+            "They are the main source of stored fat",
+            "Only one vitamin exists",
+            "Vitamins are made of plastic"
+          ],
+          "answer_index": 0,
+          "answer": "They are needed in small amounts, protect against diseases, and some (like Vitamin C) can be lost by overcooking",
+          "explanation": "Summarizes key facts about vitamins.",
+          "id": "g6_ch03_ws_s10_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Starch turns ______ with iodine, while proteins turn ______ with copper sulphate and caustic soda.",
+          "answer": "blue-black, violet",
+          "explanation": "Recalls both chemical color indicators.",
+          "id": "g6_ch03_ws_s10_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Lack of Vitamin A causes ______ blindness, while lack of Iron causes ______.",
+          "answer": "night, anaemia",
+          "explanation": "Links key deficiencies.",
+          "id": "g6_ch03_ws_s10_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Millets like jowar, bajra, and ragi are called ______ because of their rich nutrient profile.",
+          "answer": "nutri-cereals",
+          "explanation": "Standard NCERT term.",
+          "id": "g6_ch03_ws_s10_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Dietary fibres (roughage) come from ______ foods and help remove undigested waste.",
+          "answer": "plant",
+          "explanation": "Source and role of roughage.",
+          "id": "g6_ch03_ws_s10_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Choosing local, seasonal foods reduces ______ miles and supports local farmers.",
+          "answer": "food",
+          "explanation": "Links mindful eating to sustainability.",
+          "id": "g6_ch03_ws_s10_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A food item can contain both proteins and fats at the same time.",
+          "answer": true,
+          "explanation": "Peanuts, milk, eggs, and soya beans contain both.",
+          "id": "g6_ch03_ws_s10_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Rickets is caused by a deficiency of Vitamin A.",
+          "answer": false,
+          "explanation": "Rickets is caused by Vitamin D deficiency; Vitamin A deficiency causes night blindness.",
+          "id": "g6_ch03_ws_s10_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Overcooking vegetables can destroy heat-sensitive vitamins like Vitamin C.",
+          "answer": true,
+          "explanation": "Gentle cooking and eating raw salads preserve Vitamin C.",
+          "id": "g6_ch03_ws_s10_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Junk food is usually high in dietary fibre and vitamins.",
+          "answer": false,
+          "explanation": "Junk food is very low in fibre, proteins, vitamins, and minerals.",
+          "id": "g6_ch03_ws_s10_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Reducing food wastage saves both money and natural resources like water and fuel.",
+          "answer": true,
+          "explanation": "Zero waste is a pillar of mindful eating.",
+          "id": "g6_ch03_ws_s10_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "You are given three unlabeled bowls: powdered sugar, powdered dal, and crushed peanuts. How would you identify which bowl contains dal and which contains peanuts using food tests?",
+          "model_answer": "Test samples with white paper: crushed peanuts will leave a translucent oily patch (fat). Test samples with copper sulphate + caustic soda: both dal and peanuts turn violet (protein), but dal will NOT leave an oily patch, while sugar gives negative results for both fat and protein.",
+          "explanation": "Applies lab tests logically.",
+          "id": "g6_ch03_ws_s10_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Plan a balanced dinner plate for a Grade 6 student using local ingredients, and identify the main nutrient from each item.",
+          "model_answer": "Example: 2 jowar/wheat rotis (carbohydrates & fibre), 1 bowl moong dal (proteins), palak-paneer (iron, calcium, protein, vitamins), cucumber-carrot salad (roughage & Vitamin A), and a glass of water.",
+          "explanation": "Creative balanced-diet application.",
+          "id": "g6_ch03_ws_s10_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why a person who eats plenty of food every day can STILL suffer from a deficiency disease.",
+          "model_answer": "Because quantity is not the same as balance—if a person eats only calorie-rich rice or junk food lacking specific vitamins or minerals (like Iron or Vitamin C), they can still develop anaemia or scurvy.",
+          "explanation": "Distinguishes calories from balanced nutrition.",
+          "id": "g6_ch03_ws_s10_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Connect 'regional food diversity' with 'food miles.'",
+          "model_answer": "Traditional regional foods use crops that grow naturally in the local climate and soil, which automatically keeps food miles low, keeps food fresh, and reduces transport pollution.",
+          "explanation": "Bridges the start and end of Chapter 3.",
+          "id": "g6_ch03_ws_s10_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "List three golden rules of 'Mindful Eating' you will follow every day.",
+          "model_answer": "1. Eat a balanced diet with whole grains/millets, pulses, fruits, and vegetables instead of junk food. 2. Prefer local, seasonal foods to reduce food miles. 3. Serve only what I can finish so no food is wasted.",
+          "explanation": "Actionable chapter synthesis.",
+          "id": "g6_ch03_ws_s10_q25",
+          "question_number": 25
+        }
+      ]
+    }
+  ]
+}
