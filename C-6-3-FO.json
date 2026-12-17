@@ -1,0 +1,957 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 3,
+    "chapter_title": "Mindful Eating: A Path to a Healthy Body",
+    "section": "foundation_olympiad",
+    "file_code": "C-6-3-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c3_01",
+      "title": "Macronutrient Biochemistry & Calorific Values",
+      "summary": "Carbohydrates, fats, and proteins are macronutrients needed in gram quantities, and each supplies a distinct amount of energy per gram.",
+      "detailed_notes": [
+        {
+          "term": "Simple vs. Complex Carbohydrates",
+          "explanation": "Simple carbohydrates (like glucose and sucrose) are small sugar molecules absorbed rapidly for instant energy. Complex carbohydrates (like starch in rice, wheat, and potatoes) are long chains of glucose units that digest gradually for sustained energy."
+        },
+        {
+          "term": "Standard Energy (Calorific) Values",
+          "explanation": "1 g of Carbohydrates ≈ 4 kcal; 1 g of Proteins ≈ 4 kcal; 1 g of Fats ≈ 9 kcal. Gram for gram, fats yield more than twice the energy of carbohydrates or proteins."
+        },
+        {
+          "term": "Building Blocks of Proteins",
+          "explanation": "Proteins are long chains made of smaller units called amino acids. Our body breaks down dietary proteins into amino acids and reassembles them to build muscles, enzymes, antibodies, and repair tissues."
+        },
+        {
+          "term": "Dietary Fibre (Cellulose)",
+          "explanation": "Roughage consists mainly of plant cellulose—a complex carbohydrate that human digestive enzymes cannot break down, so it yields 0 kcal of direct energy while keeping the digestive tract healthy."
+        }
+      ],
+      "olympiad_key_point": "Fats provide ≈ 9 kcal/g (more than double the ≈ 4 kcal/g from carbs or proteins), which is why small amounts of fried oil add huge calories quickly."
+    },
+    {
+      "id": "fo_c3_02",
+      "title": "Fat-Soluble vs. Water-Soluble Vitamins & Nutrient Synergy",
+      "summary": "Vitamins fall into two solubility classes that determine how they are stored in the body, how cooking affects them, and which nutrients work together.",
+      "detailed_notes": [
+        {
+          "term": "Fat-Soluble Vitamins (A, D, E, K)",
+          "explanation": "Dissolve in fats and can be stored in the liver and fatty tissues. Vitamin E protects cell membranes, and Vitamin K is essential for normal blood clotting. Eating a tiny amount of healthy fat helps the body absorb them."
+        },
+        {
+          "term": "Water-Soluble Vitamins (B-Complex & C)",
+          "explanation": "Dissolve in water and are NOT stored in large amounts—excess is flushed out in urine, so they must be eaten daily. They are easily lost when cut vegetables are soaked or boiled in excess water, and Vitamin C is destroyed by high heat."
+        },
+        {
+          "term": "Nutrient Synergy (Teamwork)",
+          "explanation": "Certain nutrients depend on partners: Vitamin D is required to absorb Calcium for strong bones; Vitamin C significantly boosts the absorption of plant-based Iron (e.g., squeezing lemon on spinach or dal)."
+        }
+      ],
+      "olympiad_key_point": "Easy memory trick: Fat-soluble vitamins = A, D, E, K (stored in body). Water-soluble = B-complex and C (lost in washing/boiling water; need daily intake)."
+    },
+    {
+      "id": "fo_c3_03",
+      "title": "The Chemistry Behind Food Tests",
+      "summary": "Understanding why iodine turns blue-black, why protein tests turn violet, and why fat paper turns translucent helps solve Olympiad lab puzzles.",
+      "detailed_notes": [
+        {
+          "term": "Iodine Test for Starch",
+          "explanation": "Starch contains coiled chains (amylose). Iodine molecules slip inside these coils to form a dark blue-black complex. Simple sugars like glucose or table sugar do NOT turn blue-black with iodine!"
+        },
+        {
+          "term": "Biuret Test for Proteins (CuSO₄ + NaOH)",
+          "explanation": "Adding 2 drops of copper sulphate (CuSO₄) and 10 drops of caustic soda (NaOH) creates an alkaline solution where copper ions (Cu²⁺) bind to peptide bonds in proteins, shifting the color from blue to violet."
+        },
+        {
+          "term": "Paper Translucency Test for Fats",
+          "explanation": "Paper looks opaque because tiny air gaps between cellulose fibres scatter light. Liquid fat fills those gaps and reduces light scattering, making the spot translucent. Drying the paper rules out water (which evaporates completely, unlike oil)."
+        }
+      ],
+      "olympiad_key_point": "Classic NSO Trap: Glucose and table sugar are carbohydrates, yet they give a NEGATIVE iodine test! Dilute iodine detects STARCH specifically, not simple sugars."
+    },
+    {
+      "id": "fo_c3_04",
+      "title": "Protein-Energy Malnutrition (PEM) & Extended Deficiency Matrix",
+      "summary": "Beyond vitamin and mineral deficiencies, Foundation exams test severe protein and calorie shortages in young children along with 'hidden hunger.'",
+      "detailed_notes": [
+        {
+          "term": "Kwashiorkor (Severe Protein Deficiency)",
+          "explanation": "Occurs when a child gets enough calories (e.g., from starchy porridge) but severely lacks protein. Key signs: swollen belly (fluid retention/oedema), stunted growth, discoloured hair, and skin patches."
+        },
+        {
+          "term": "Marasmus (Severe Protein + Calorie Deficiency)",
+          "explanation": "Occurs when a child lacks BOTH proteins and energy-giving carbohydrates/fats. Key signs: extreme thinness, visible ribs, wrinkled skin, and severe weakness."
+        },
+        {
+          "term": "Hidden Hunger",
+          "explanation": "A form of malnutrition where a person eats enough calories (often from polished grains or junk food) to feel full, yet suffers from chronic micronutrient deficiencies (Iron, Vitamin A, Vitamin D, Iodine)."
+        },
+        {
+          "term": "Extended Vitamin Deficiencies",
+          "explanation": "Vitamin A → Night blindness; Vitamin B1 → Beriberi; Vitamin C → Scurvy; Vitamin D → Rickets; Vitamin K → Delayed/excessive bleeding (poor blood clotting)."
+        }
+      ],
+      "olympiad_key_point": "Kwashiorkor = Protein shortage (swollen belly); Marasmus = Protein + Carbohydrate/Calorie shortage (extreme thinness, ribs visible)."
+    },
+    {
+      "id": "fo_c3_05",
+      "title": "Nutrition Labels, Per-Serving Traps & Glycaemic Release",
+      "summary": "Reading packaged food labels accurately requires checking serving sizes, ingredient order, and distinguishing whole grains from refined flours.",
+      "detailed_notes": [
+        {
+          "term": "Ingredient List Ordering",
+          "explanation": "By food safety law, ingredients are listed in descending order by weight. If sugar, refined wheat flour (maida), or palm oil appears first, it makes up the bulk of the snack."
+        },
+        {
+          "term": "Per-Serving vs. Per-Packet Math",
+          "explanation": "A snack label may show '150 kcal per serving (30 g)', while the whole packet weighs 90 g (3 servings). Eating the whole packet actually delivers 3 × 150 = 450 kcal!"
+        },
+        {
+          "term": "Whole Millets vs. Refined Flour",
+          "explanation": "Whole grains and millets (ragi, jowar, bajra) retain their fibrous bran and germ, releasing glucose steadily into the blood. Refined maida and sugary sodas cause rapid blood-sugar spikes followed by fatigue."
+        }
+      ],
+      "olympiad_key_point": "Always multiply 'per serving' values by the number of servings in the packet to find the true calories, fat, sugar, and sodium consumed."
+    },
+    {
+      "id": "fo_c3_06",
+      "title": "Food Miles, Water Footprint & Sustainable Nutrition",
+      "summary": "Mindful eating connects human nutrition with environmental physics—measuring transport distance (food miles) and agricultural water use.",
+      "detailed_notes": [
+        {
+          "term": "Food Miles & Carbon Emissions",
+          "explanation": "Food miles track the total kilometres food travels from farm to plate. Air-freighted or long-distance refrigerated foods consume far more fossil fuel and emit much more CO₂ per kilogram than local seasonal produce."
+        },
+        {
+          "term": "Water Footprint of Millets vs. Paddy Rice",
+          "explanation": "Millets (jowar, bajra, ragi) are drought-hardy crops requiring roughly 60%–70% less water than flooded paddy rice or sugarcane, while providing higher calcium, iron, and dietary fibre."
+        },
+        {
+          "term": "Embedded Resources in Food Waste",
+          "explanation": "Wasting cooked food wastes not just the edible grain, but also the irrigation water, soil nutrients, harvesting energy, transport fuel, and cooking gas invested along the entire supply chain."
+        }
+      ],
+      "olympiad_key_point": "Local seasonal millets + pulses deliver a double win: superior nutrient density (protein, iron, calcium, fibre) with minimal food miles and water footprint."
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g6_ch03_fo_hots_01",
+      "question_number": 1,
+      "topic": "Calorific Value Calculation",
+      "difficulty": "High",
+      "question": "A nutrition label for 1 serving (50 g) of a roasted peanut snack lists: Carbohydrates = 10 g, Proteins = 13 g, Fats = 24 g, Dietary Fibre = 3 g. Using standard energy values (Carbohydrates = 4 kcal/g, Proteins = 4 kcal/g, Fats = 9 kcal/g, Fibre = 0 kcal/g), calculate the total energy (in kcal) provided by this serving, and determine which single nutrient contributes the highest share of calories.",
+      "hint": "Multiply each macronutrient's grams by its kcal/g value, then add them up.",
+      "model_answer": "Energy from Carbohydrates = 10 g × 4 kcal/g = 40 kcal. Energy from Proteins = 13 g × 4 kcal/g = 52 kcal. Energy from Fats = 24 g × 9 kcal/g = 216 kcal. Energy from Fibre = 3 g × 0 kcal/g = 0 kcal. Total Energy = 40 + 52 + 216 + 0 = 308 kcal. Fats contribute the highest share (216 out of 308 kcal, which is about 70% of the total energy) because fats yield 9 kcal/g—more than twice as much as carbs or proteins."
+    },
+    {
+      "id": "g6_ch03_fo_hots_02",
+      "question_number": 2,
+      "topic": "Vitamin Solubility & Smart Cooking",
+      "difficulty": "High",
+      "question": "A cook prepares two dishes: (a) chops spinach into tiny pieces, washes them twice in a big bowl of water, and boils them uncovered for 25 minutes before draining the water; (b) cooks grated carrots lightly with a teaspoon of ghee. Explain scientifically what happens to the key vitamins in Dish (a) versus Dish (b).",
+      "hint": "Compare water-soluble, heat-sensitive Vitamin C/B in spinach with fat-soluble Vitamin A in carrots.",
+      "model_answer": "In Dish (a), washing already-chopped spinach leaches out water-soluble vitamins (Vitamin C and B-complex), prolonged uncovered boiling destroys heat-sensitive Vitamin C, and draining the cooking water throws away dissolved minerals and B-vitamins. In Dish (b), carrots are rich in fat-soluble Vitamin A (beta-carotene). Light cooking with a small amount of ghee (fat) does not destroy Vitamin A and actually helps the human intestine absorb this fat-soluble vitamin much more effectively."
+    },
+    {
+      "id": "g6_ch03_fo_hots_03",
+      "question_number": 3,
+      "topic": "Nutrient Synergy (Vitamins + Minerals)",
+      "difficulty": "High",
+      "question": "Two siblings have different nutritional complaints: Sibling 1 drinks 2 glasses of calcium-rich milk daily yet still has weak bones because they stay indoors all day. Sibling 2 eats spinach daily yet still has mild Anaemia. Explain which partner vitamin each sibling is likely missing and why.",
+      "hint": "Think about the Vitamin D + Calcium pair and the Vitamin C + Iron pair.",
+      "model_answer": "Sibling 1 is likely lacking Vitamin D (normally produced in skin via morning sunlight). Without Vitamin D, the intestine cannot properly absorb and deposit dietary calcium into bones, leading to weak bones or Rickets. Sibling 2 would benefit from adding Vitamin C (such as squeezing fresh lemon juice or eating amla/orange with meals), because Vitamin C converts plant-based iron into a form that our digestive tract absorbs far more efficiently, helping prevent Anaemia."
+    },
+    {
+      "id": "g6_ch03_fo_hots_04",
+      "question_number": 4,
+      "topic": "Chemistry of Food Tests & Negative Controls",
+      "difficulty": "High",
+      "question": "A student tests four clear/white samples: (1) Glucose solution, (2) Starch paste, (3) Egg white, and (4) Coconut oil using dilute iodine solution. Only Sample 2 turns blue-black. The student concludes: 'Glucose does not contain carbohydrates!' Point out the flaw in the student's conclusion and explain why iodine reacted ONLY with Sample 2.",
+      "hint": "Does iodine detect ALL carbohydrates, or only one specific complex carbohydrate?",
+      "model_answer": "The student's conclusion is wrong because glucose IS a carbohydrate (a simple sugar). Dilute iodine solution specifically detects STARCH—a complex carbohydrate whose coiled chains trap iodine molecules to form a blue-black color. Simple sugars like glucose and table sugar do not have these coiled chains, so they give a negative iodine test even though they are carbohydrates."
+    },
+    {
+      "id": "g6_ch03_fo_hots_05",
+      "question_number": 5,
+      "topic": "Kwashiorkor vs. Marasmus",
+      "difficulty": "Medium-High",
+      "question": "In a drought-affected region, Child A survives mainly on watery rice gruel (mostly starch, almost no dal or milk) and develops a swollen belly and patchy skin. Child B gets almost no food at all (neither rice nor dal) and becomes extremely thin with visible ribs. Identify the deficiency condition in each child and explain the nutritional difference between them.",
+      "hint": "Distinguish protein-only deficiency from combined protein + calorie deficiency.",
+      "model_answer": "Child A suffers from Kwashiorkor, caused by a severe deficiency of PROTEINS even when some carbohydrate calories are present (leading to fluid retention/swollen belly, stunted growth, and skin/hair changes). Child B suffers from Marasmus, caused by a severe deficiency of BOTH proteins AND energy-giving carbohydrates/fats (leading to extreme muscle/fat wasting, visible ribs, and severe weakness). Both require balanced protein- and energy-rich rehabilitation diets."
+    },
+    {
+      "id": "g6_ch03_fo_hots_06",
+      "question_number": 6,
+      "topic": "Nutrition Label Detective (Per-Serving Trap)",
+      "difficulty": "High",
+      "question": "A 120 g packet of flavoured biscuits prints on the front: 'Only 140 kcal and 6 g sugar per serving!' On the back, in tiny letters, it says: 'Serving size = 30 g; Servings per pack = 4.' If a student eats the entire packet in one evening, calculate the actual calories and sugar consumed, and explain why checking serving size matters.",
+      "hint": "Multiply the per-serving values by 4 servings.",
+      "model_answer": "Number of servings eaten = 120 g ÷ 30 g = 4 servings. Actual calories consumed = 4 × 140 kcal = 560 kcal. Actual sugar consumed = 4 × 6 g = 24 g (about 6 teaspoons of sugar!). Checking serving size is crucial because front-of-pack numbers often show a tiny serving to make high-calorie, high-sugar junk food look healthier than it really is."
+    },
+    {
+      "id": "g6_ch03_fo_hots_07",
+      "question_number": 7,
+      "topic": "Whole Millets vs. Refined Flour",
+      "difficulty": "Medium-High",
+      "question": "Two students eat equal-calorie breakfasts: Student X eats ragi dosa with vegetable sambhar; Student Y eats white-bread jam toast and a sugary drink. By 11:00 AM, Student Y feels hungry and sluggish while Student X stays focused and energetic. Explain this difference using the concepts of simple sugars, complex carbohydrates, fibre, and protein.",
+      "hint": "Compare fast-digesting refined carbs/sugars with slow-digesting fibre- and protein-rich whole grains.",
+      "model_answer": "Student Y's breakfast consists mainly of refined flour (maida) and simple sugars with almost no fibre or protein. It digests very rapidly, causing a quick spike in blood glucose followed by a sudden drop (energy crash) and early hunger. Student X's breakfast contains complex carbohydrates, rich dietary fibre, calcium, and iron from whole ragi, plus protein from sambhar lentils. Fibre and protein slow digestion, releasing steady glucose into the blood for sustained focus and energy."
+    },
+    {
+      "id": "g6_ch03_fo_hots_08",
+      "question_number": 8,
+      "topic": "Food Miles & Environmental Math",
+      "difficulty": "Medium-High",
+      "question": "A supermarket sells two boxes of apples (1 kg each): Box A comes from a local hill orchard 180 km away by truck; Box B is imported by ship and truck from 7,200 km away. (a) How many times higher are Box B's food miles than Box A's? (b) Give two reasons besides lower fuel pollution why Box A is a more mindful choice.",
+      "hint": "Divide 7,200 by 180 for part (a).",
+      "model_answer": "(a) 7,200 km ÷ 180 km = 40 times higher food miles for Box B. (b) Besides burning far less fuel and causing less air pollution, Box A is (1) fresher and retains more heat/time-sensitive vitamins because it spent less time in cold storage, and (2) more affordable while directly supporting regional farmers."
+    },
+    {
+      "id": "g6_ch03_fo_hots_09",
+      "question_number": 9,
+      "topic": "Designing a Fair Lab Test for Fats",
+      "difficulty": "Medium-High",
+      "question": "A student wants to compare which of three seeds—almonds, roasted chickpeas (chana), or sesame seeds—contains the highest amount of fat using the white paper patch test. Design a fair experiment specifying the independent variable, dependent variable, and at least three controlled variables.",
+      "hint": "Keep seed mass, crushing force/time, paper type, and drying time identical.",
+      "model_answer": "Independent variable: Type of seed (almond, roasted chana, sesame). Dependent variable: Size/area and translucency of the permanent oily patch on dried white paper (measured on grid/graph paper). Controlled variables: (1) Exact same mass of each seed (e.g., 5 g), (2) identical type of unglazed white paper, (3) identical crushing method and duration, and (4) identical drying time (15 minutes) to ensure any water evaporates. Expected result: Sesame and almonds leave large oily patches (high fat), while roasted chana leaves almost none (low fat, high protein)."
+    },
+    {
+      "id": "g6_ch03_fo_hots_10",
+      "question_number": 10,
+      "topic": "Evaluating Diet Myths Critically",
+      "difficulty": "High",
+      "question": "A social media post claims: 'Carbohydrates and fats are bad—growing teenagers should cut them out completely and eat only protein shakes!' Using scientific facts from Chapter 3, explain THREE serious problems with this extreme advice.",
+      "hint": "Think about primary energy needs, fat-soluble vitamins, roughage, and balanced growth.",
+      "model_answer": "Three serious flaws: (1) Energy shortage: Carbohydrates are the body's primary clean fuel for brain function, studying, and sports; without them, the body wastes body-building protein just to get energy. (2) Fat-soluble vitamin deficiency: Cutting out all fats prevents the body from absorbing Vitamins A, D, E, and K, risking poor vision and weak bones. (3) Lack of roughage and micronutrients: Relying only on protein shakes deprives a growing teenager of plant dietary fibres (causing constipation), Vitamin C, iron, and natural protective nutrients found in whole grains, millets, fruits, and vegetables."
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "Calorific Values",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Approximately how much energy is released by 10 g of fat compared to 10 g of carbohydrate?",
+      "options": [
+        "Fat ≈ 90 kcal; Carbohydrate ≈ 40 kcal",
+        "Fat ≈ 40 kcal; Carbohydrate ≈ 90 kcal",
+        "Both release ≈ 40 kcal",
+        "Fat ≈ 0 kcal; Carbohydrate ≈ 100 kcal"
+      ],
+      "answer_index": 0,
+      "answer": "Fat ≈ 90 kcal; Carbohydrate ≈ 40 kcal",
+      "explanation": "Fats provide ≈ 9 kcal/g (10 × 9 = 90 kcal), while carbohydrates provide ≈ 4 kcal/g (10 × 4 = 40 kcal).",
+      "id": "g6_ch03_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Vitamin Solubility",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which group contains ONLY FAT-SOLUBLE vitamins?",
+      "options": [
+        "Vitamins A, D, E, K",
+        "Vitamins B1, B2, C",
+        "Vitamins A, B1, C",
+        "Vitamins C, D, K"
+      ],
+      "answer_index": 0,
+      "answer": "Vitamins A, D, E, K",
+      "explanation": "Vitamins A, D, E, and K are fat-soluble; B-complex and C are water-soluble.",
+      "id": "g6_ch03_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "Vitamin Solubility",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why must water-soluble vitamins like Vitamin C and B-complex be consumed regularly every day, whereas Vitamin A can be stored in the body for longer?",
+      "options": [
+        "Excess water-soluble vitamins are not stored and are excreted in urine, while fat-soluble Vitamin A is stored in the liver and body fat",
+        "Vitamin C is heavier than iron",
+        "Vitamin A dissolves only in plain water",
+        "Water-soluble vitamins turn into starch"
+      ],
+      "answer_index": 0,
+      "answer": "Excess water-soluble vitamins are not stored and are excreted in urine, while fat-soluble Vitamin A is stored in the liver and body fat",
+      "explanation": "Solubility governs whether a vitamin is stored in body tissues or flushed out in urine.",
+      "id": "g6_ch03_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Food Test Chemistry",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A student adds dilute iodine solution to four test tubes containing: (1) Glucose water, (2) Sucrose (table sugar) water, (3) Boiled rice water, (4) Milk. Which tube turns BLUE-BLACK?",
+      "options": [
+        "Tube 3 (Boiled rice water) only",
+        "Tubes 1, 2, and 3",
+        "Tube 1 and Tube 4",
+        "All four tubes"
+      ],
+      "answer_index": 0,
+      "answer": "Tube 3 (Boiled rice water) only",
+      "explanation": "Dilute iodine reacts specifically with STARCH (in boiled rice water), NOT with simple sugars like glucose or sucrose.",
+      "id": "g6_ch03_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Food Test Chemistry",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "In the Biuret protein test, why do we add caustic soda (NaOH) along with copper sulphate (CuSO₄) solution?",
+      "options": [
+        "Caustic soda creates the alkaline condition needed for copper ions to react with proteins and form a violet color",
+        "Caustic soda tests for starch",
+        "Caustic soda turns fat into water",
+        "Copper sulphate alone turns blue-black"
+      ],
+      "answer_index": 0,
+      "answer": "Caustic soda creates the alkaline condition needed for copper ions to react with proteins and form a violet color",
+      "explanation": "The violet copper-protein complex forms only in an alkaline medium provided by NaOH.",
+      "id": "g6_ch03_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Malnutrition (PEM)",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "A young child whose diet has enough starchy calories but severely lacks protein develops a swollen belly, stunted growth, and discoloured hair. Which condition is this?",
+      "options": [
+        "Kwashiorkor",
+        "Scurvy",
+        "Goitre",
+        "Night blindness"
+      ],
+      "answer_index": 0,
+      "answer": "Kwashiorkor",
+      "explanation": "Kwashiorkor is severe protein deficiency in children.",
+      "id": "g6_ch03_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Malnutrition (PEM)",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Severe deficiency of BOTH proteins AND energy-giving carbohydrates/fats in infants leads to extreme thinness, visible ribs, and wrinkled skin. This condition is called:",
+      "options": [
+        "Marasmus",
+        "Rickets",
+        "Beriberi",
+        "Goitre"
+      ],
+      "answer_index": 0,
+      "answer": "Marasmus",
+      "explanation": "Marasmus results from combined protein and total calorie deficiency.",
+      "id": "g6_ch03_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Extended Vitamins",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A patient experiences unusually prolonged bleeding even from a small cut because their blood takes too long to clot. Deficiency of which fat-soluble vitamin is linked to poor blood clotting?",
+      "options": [
+        "Vitamin K",
+        "Vitamin A",
+        "Vitamin B1",
+        "Vitamin D"
+      ],
+      "answer_index": 0,
+      "answer": "Vitamin K",
+      "explanation": "Vitamin K is essential for synthesizing blood-clotting factors.",
+      "id": "g6_ch03_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Nutrient Synergy",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Why do doctors often recommend squeezing fresh lemon juice onto spinach (palak) or eating an orange after an iron-rich meal?",
+      "options": [
+        "Vitamin C in citrus fruits significantly improves the absorption of plant-based iron in the digestive tract",
+        "Lemon juice turns spinach into starch",
+        "Vitamin C removes iron from blood",
+        "Lemon juice adds calcium only"
+      ],
+      "answer_index": 0,
+      "answer": "Vitamin C in citrus fruits significantly improves the absorption of plant-based iron in the digestive tract",
+      "explanation": "Vitamin C converts plant iron into a more easily absorbed form, fighting Anaemia.",
+      "id": "g6_ch03_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Adding a small amount of healthy oil or ghee when cooking carrots helps the body get more benefit from their Vitamin A.\nReason (R): Vitamin A is a fat-soluble vitamin that requires dietary fat for optimal absorption.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Fat-soluble vitamins (A, D, E, K) are absorbed much better alongside small amounts of dietary fat.",
+      "id": "g6_ch03_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Glucose solution turns dark blue-black when 2 drops of dilute iodine solution are added.\nReason (R): Glucose is a carbohydrate.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (iodine detects starch, not simple sugar glucose); R is true.",
+      "id": "g6_ch03_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Boiling finely chopped vegetables in excess water and throwing away the water causes heavy loss of Vitamin C and Vitamin B1.\nReason (R): Vitamin C and Vitamin B1 are water-soluble, and Vitamin C is also destroyed by high heat.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Water-soluble vitamins leach into discarded boiling water, and heat destroys Vitamin C.",
+      "id": "g6_ch03_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Human beings can obtain 4 kcal of energy from every gram of dietary fibre (cellulose) they eat.\nReason (R): Cellulose is a complex plant carbohydrate.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (human digestive enzymes cannot digest cellulose, so roughage provides 0 kcal); R is true.",
+      "id": "g6_ch03_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Kwashiorkor is caused primarily by protein deficiency, while Marasmus is caused by deficiency of both proteins and carbohydrates.\nStatement II: Both Kwashiorkor and Marasmus are contagious diseases spread by mosquitoes.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 2,
+      "answer": "Statement I is true, but Statement II is false",
+      "explanation": "Statement I is true; Statement II is false because PEM disorders are nutritional deficiency diseases, not infectious.",
+      "id": "g6_ch03_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: On a packaged food label, ingredients are listed in order from highest weight to lowest weight.\nStatement II: If a 100 g snack packet has a serving size of 25 g, you must multiply the per-serving calories by 4 to find the calories in the whole packet.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both label-reading rules are completely accurate.",
+      "id": "g6_ch03_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Nutrition Math",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A snack bar contains 15 g of carbohydrates, 5 g of protein, and 10 g of fat. Using standard Atwater values (Carbs = 4 kcal/g, Protein = 4 kcal/g, Fat = 9 kcal/g), what is its total energy content?",
+      "options": [
+        "170 kcal",
+        "120 kcal",
+        "210 kcal",
+        "30 kcal"
+      ],
+      "answer_index": 0,
+      "answer": "170 kcal",
+      "explanation": "Carbs: 15 × 4 = 60 kcal; Protein: 5 × 4 = 20 kcal; Fat: 10 × 9 = 90 kcal. Total = 60 + 20 + 90 = 170 kcal.",
+      "id": "g6_ch03_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Nutrient) with Column II (Specific Role / Test / Fact):\n(P) Starch — (1) Turns violet with CuSO₄ + NaOH\n(Q) Protein — (2) Yields ≈ 9 kcal/g and leaves translucent paper patch\n(R) Fat — (3) Turns blue-black with dilute iodine\n(S) Cellulose (Roughage) — (4) Indigestible plant fibre aiding bowel movement",
+      "options": [
+        "P-3, Q-1, R-2, S-4",
+        "P-1, Q-3, R-2, S-4",
+        "P-3, Q-2, R-1, S-4",
+        "P-4, Q-1, R-2, S-3"
+      ],
+      "answer_index": 0,
+      "answer": "P-3, Q-1, R-2, S-4",
+      "explanation": "Starch (3), Protein (1), Fat (2), Cellulose/Roughage (4).",
+      "id": "g6_ch03_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Deficiency Disorder) with Column II (Key Symptom):\n(P) Scurvy — (1) Soft, bent leg bones\n(Q) Rickets — (2) Swollen thyroid gland in neck\n(R) Goitre — (3) Bleeding gums, slow wound healing\n(S) Beriberi — (4) Weak muscles and very little energy",
+      "options": [
+        "P-3, Q-1, R-2, S-4",
+        "P-1, Q-3, R-2, S-4",
+        "P-3, Q-2, R-1, S-4",
+        "P-4, Q-1, R-2, S-3"
+      ],
+      "answer_index": 0,
+      "answer": "P-3, Q-1, R-2, S-4",
+      "explanation": "Scurvy (3), Rickets (1), Goitre (2), Beriberi (4).",
+      "id": "g6_ch03_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Biochemistry",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Proteins are complex macromolecules made by linking together long chains of smaller building-block units called:",
+      "options": [
+        "Amino acids",
+        "Starch granules",
+        "Iodine drops",
+        "Mineral salts"
+      ],
+      "answer_index": 0,
+      "answer": "Amino acids",
+      "explanation": "Amino acids are the structural building blocks of proteins.",
+      "id": "g6_ch03_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Lab Troubleshooting",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "While testing four foods with white paper, a student forgets to let the papers dry and immediately records 'Positive for Fat' for: (1) Butter, (2) Crushed peanut, (3) Watermelon slice, (4) Cucumber slice. Which TWO results are FALSE POSITIVES?",
+      "options": [
+        "Watermelon slice and cucumber slice",
+        "Butter and crushed peanut",
+        "Butter and watermelon slice",
+        "Only crushed peanut"
+      ],
+      "answer_index": 0,
+      "answer": "Watermelon slice and cucumber slice",
+      "explanation": "Watermelon and cucumber contain high water, which makes paper temporarily translucent until dried—producing false positives for fat.",
+      "id": "g6_ch03_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Dichotomous Identification",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Use this key to identify Nutrient X:\n1a. Supplies direct energy (kcal) → Go to 2\n1b. Does NOT supply direct energy → Go to 3\n2a. Yields ≈ 9 kcal/g → Nutrient A\n2b. Yields ≈ 4 kcal/g and builds tissues → Nutrient B\n3a. Organic protective compound needed in tiny amounts; destroyed by overcooking → Nutrient C\n3b. Inorganic element needed to form haemoglobin → Nutrient D\n\nDeficiency of Nutrient X causes bleeding gums (Scurvy). Which letter is X?",
+      "options": [
+        "Nutrient C (Vitamin C)",
+        "Nutrient D (Iron)",
+        "Nutrient B (Protein)",
+        "Nutrient A (Fat)"
+      ],
+      "answer_index": 0,
+      "answer": "Nutrient C (Vitamin C)",
+      "explanation": "No direct kcal (1b → 3); organic protective compound destroyed by heat (3a → Nutrient C, Vitamin C).",
+      "id": "g6_ch03_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Millets & Sustainability",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why is ragi (finger millet) especially recommended for growing children and elderly people?",
+      "options": [
+        "It is exceptionally rich in calcium (for bones), iron, and dietary fibre while being a low-water eco-friendly crop",
+        "It contains only simple sugar",
+        "It has zero minerals",
+        "It is an animal protein"
+      ],
+      "answer_index": 0,
+      "answer": "It is exceptionally rich in calcium (for bones), iron, and dietary fibre while being a low-water eco-friendly crop",
+      "explanation": "Ragi has one of the highest natural calcium levels among all cereal grains.",
+      "id": "g6_ch03_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Millets & Sustainability",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Compared to water-intensive paddy rice, millets like jowar and bajra are called 'climate-resilient nutri-cereals' because they:",
+      "options": [
+        "Grow well in dry, varied climates with far less water while supplying higher fibre, iron, and calcium",
+        "Require flooded fields 12 months a year",
+        "Can only grow in Antarctica",
+        "Have zero carbohydrates"
+      ],
+      "answer_index": 0,
+      "answer": "Grow well in dry, varied climates with far less water while supplying higher fibre, iron, and calcium",
+      "explanation": "Millets combine drought resilience with superior micronutrient density.",
+      "id": "g6_ch03_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "Hidden Hunger",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A student eats 2,200 kcal daily—mostly from white bread, fried potato chips, and sugary sodas—and feels full, yet blood tests reveal Iron and Vitamin D deficiency. What is this condition called?",
+      "options": [
+        "Hidden hunger (micronutrient malnutrition)",
+        "Healthy balanced diet",
+        "Acclimatization",
+        "Protein surplus"
+      ],
+      "answer_index": 0,
+      "answer": "Hidden hunger (micronutrient malnutrition)",
+      "explanation": "Hidden hunger occurs when calorie intake is adequate or excessive, but essential vitamins and minerals are missing.",
+      "id": "g6_ch03_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "Food Miles",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Which factor is the PRIMARY reason air-freighted out-of-season berries have a much larger environmental impact than local seasonal guavas?",
+      "options": [
+        "Extremely high food miles and heavy aviation fuel + refrigeration energy used during long-distance transport",
+        "Guavas weigh more than airplanes",
+        "Berries grow without sunlight",
+        "Local markets use more jet fuel"
+      ],
+      "answer_index": 0,
+      "answer": "Extremely high food miles and heavy aviation fuel + refrigeration energy used during long-distance transport",
+      "explanation": "Air transport and long cold chains drastically increase fuel use and carbon emissions.",
+      "id": "g6_ch03_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Digestion Link",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "If you chew a piece of unsweetened wheat chapati thoroughly for 1 minute, it begins to taste slightly sweet. What chemical change is happening in your mouth?",
+      "options": [
+        "An enzyme in saliva begins breaking complex starch into simpler sweet-tasting sugars",
+        "Saliva turns starch into butter",
+        "Teeth add table sugar from air",
+        "Protein turns into salt"
+      ],
+      "answer_index": 0,
+      "answer": "An enzyme in saliva begins breaking complex starch into simpler sweet-tasting sugars",
+      "explanation": "Salivary amylase begins digesting starch into maltose (a simpler sugar).",
+      "id": "g6_ch03_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "Public Health",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why is food fortification (such as adding iodine to table salt, or iron/folic acid to flour) used by public health agencies?",
+      "options": [
+        "It is a low-cost, effective way to prevent widespread deficiency diseases across entire populations",
+        "It makes food taste bitter",
+        "It increases food miles",
+        "It replaces drinking water"
+      ],
+      "answer_index": 0,
+      "answer": "It is a low-cost, effective way to prevent widespread deficiency diseases across entire populations",
+      "explanation": "Fortifying everyday staples like salt successfully reduced goitre across India.",
+      "id": "g6_ch03_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "Nutrition Comparison",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Four students each ate 100 g of a different food:\n• Student 1: Boiled potato (high starch, very low fat/protein)\n• Student 2: Roasted soya beans (high protein, moderate fat, good fibre)\n• Student 3: Pure butter (very high fat, zero carbs/fibre)\n• Student 4: Fresh amla (very high Vitamin C, good fibre, very low calories)\nWhich student consumed the HIGHEST total calories (kcal) from their 100 g portion?",
+      "options": [
+        "Student 3 (Pure butter)",
+        "Student 4 (Fresh amla)",
+        "Student 1 (Boiled potato)",
+        "Student 2 (Roasted soya beans)"
+      ],
+      "answer_index": 0,
+      "answer": "Student 3 (Pure butter)",
+      "explanation": "Because fat yields ≈ 9 kcal/g, 100 g of nearly pure fat (butter) delivers ≈ 720–800 kcal—far higher than the other three.",
+      "id": "g6_ch03_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "Cooking Science",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why does sprouting whole moong or chana beans before eating them improve their nutritional value?",
+      "options": [
+        "Germination increases vitamins (such as Vitamin C and B-vitamins) and makes plant proteins and minerals easier to digest",
+        "Sprouting turns beans into pure fat",
+        "Sprouting removes all dietary fibre",
+        "Sprouting destroys all protein"
+      ],
+      "answer_index": 0,
+      "answer": "Germination increases vitamins (such as Vitamin C and B-vitamins) and makes plant proteins and minerals easier to digest",
+      "explanation": "Sprouting activates enzymes that boost vitamin levels and bioavailability.",
+      "id": "g6_ch03_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A child shows ALL three of these signs: (1) poor vision at dusk, (2) bleeding gums, and (3) pale complexion with constant fatigue. Which SINGLE meal combination addresses ALL THREE deficiencies directly?",
+      "options": [
+        "Spinach-carrot soup with fresh squeezed lemon juice and a bowl of sprouted moong + jaggery",
+        "White rice with butter and table salt",
+        "Salted potato wafers with sugary cola",
+        "Plain milk with white sugar only"
+      ],
+      "answer_index": 0,
+      "answer": "Spinach-carrot soup with fresh squeezed lemon juice and a bowl of sprouted moong + jaggery",
+      "explanation": "Carrots → Vitamin A (dusk vision); Lemon → Vitamin C (bleeding gums + boosts iron uptake); Spinach/jaggery/moong → Iron (fatigue/anaemia)!",
+      "id": "g6_ch03_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g6_ch03_fo_cs_01",
+      "title": "Case Study 1: The School Canteen Nutrition Label Audit",
+      "scenario": "Grade 6 eco-club students audited three popular canteen snacks by checking their back-of-pack Nutrition Labels (values shown per 50 g serving):\n\n• Snack A (Fried Potato Wafers, 100 g packet = 2 servings): Per 50 g → Carbs = 26 g, Protein = 3 g, Fat = 18 g, Fibre = 1 g, Sodium = 340 mg\n• Snack B (Roasted Chana, 50 g packet = 1 serving): Per 50 g → Carbs = 30 g, Protein = 10 g, Fat = 2 g, Fibre = 6 g, Sodium = 60 mg\n• Snack C (Ragi-Peanut Laddoo, 50 g serving): Per 50 g → Carbs = 24 g, Protein = 7 g, Fat = 10 g, Fibre = 5 g, Calcium = 140 mg",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Using Carbs = 4 kcal/g, Protein = 4 kcal/g, and Fat = 9 kcal/g, how many TOTAL calories (kcal) does a student consume if they eat the ENTIRE 100 g packet (2 servings) of Snack A?",
+          "options": [
+            "556 kcal",
+            "278 kcal",
+            "180 kcal",
+            "400 kcal"
+          ],
+          "answer_index": 0,
+          "answer": "556 kcal",
+          "explanation": "Per 50 g serving: (26 × 4) + (3 × 4) + (18 × 9) = 104 + 12 + 162 = 278 kcal. Entire 100 g packet (2 servings) = 2 × 278 = 556 kcal!",
+          "id": "g6_ch03_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which snack provides the MOST protein and dietary fibre per 50 g serving with the LOWEST fat and sodium?",
+          "options": [
+            "Snack B (Roasted Chana)",
+            "Snack A (Fried Potato Wafers)",
+            "Snack C (Ragi-Peanut Laddoo)",
+            "All three are equal"
+          ],
+          "answer_index": 0,
+          "answer": "Snack B (Roasted Chana)",
+          "explanation": "Snack B has 10 g protein, 6 g fibre, only 2 g fat, and only 60 mg sodium.",
+          "id": "g6_ch03_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why is Snack C (Ragi-Peanut Laddoo) a much smarter winter energy snack than Snack A, even though Snack C also contains 10 g of fat?",
+          "options": [
+            "Snack C supplies healthy fats from peanuts plus bone-building calcium (140 mg), protein (7 g), and fibre (5 g) from ragi, rather than empty fried calories and excess sodium",
+            "Snack C has zero calories",
+            "Snack A has more calcium",
+            "Ragi is a refined junk food"
+          ],
+          "answer_index": 0,
+          "answer": "Snack C supplies healthy fats from peanuts plus bone-building calcium (140 mg), protein (7 g), and fibre (5 g) from ragi, rather than empty fried calories and excess sodium",
+          "explanation": "Quality of fats and micronutrient density separate healthy traditional snacks from junk food.",
+          "id": "g6_ch03_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch03_fo_cs_02",
+      "title": "Case Study 2: Mystery Tiffin Lab Investigation",
+      "scenario": "Four unlabeled food pastes (Sample 1, Sample 2, Sample 3, Sample 4) from a student's tiffin were tested in the school lab. The results were recorded in the table below:\n\n• Sample 1: Iodine = Blue-black | Paper (after drying) = No oily patch | CuSO₄ + NaOH = No change\n• Sample 2: Iodine = No change | Paper (after drying) = Translucent oily patch | CuSO₄ + NaOH = Violet\n• Sample 3: Iodine = No change | Paper (wet at first, dry after 15 min = No patch) | CuSO₄ + NaOH = No change\n• Sample 4: Iodine = Blue-black | Paper (after drying) = No oily patch | CuSO₄ + NaOH = Violet",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which sample contains BOTH starch AND protein (for example, cooked dal-rice khichdi or chickpea paste)?",
+          "options": [
+            "Sample 4",
+            "Sample 1",
+            "Sample 2",
+            "Sample 3"
+          ],
+          "answer_index": 0,
+          "answer": "Sample 4",
+          "explanation": "Sample 4 tested positive for starch (blue-black) AND positive for protein (violet).",
+          "id": "g6_ch03_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which food item BEST matches Sample 2 (positive for fat and protein, negative for starch)?",
+          "options": [
+            "Paneer or crushed peanuts",
+            "Plain boiled potato",
+            "Cucumber juice",
+            "White sugar water"
+          ],
+          "answer_index": 0,
+          "answer": "Paneer or crushed peanuts",
+          "explanation": "Paneer and peanuts are rich in both fats and proteins, with no starch.",
+          "id": "g6_ch03_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "Why did Sample 3 leave a wet mark on paper at first that vanished completely after 15 minutes of drying, and what could Sample 3 be?",
+          "options": [
+            "The mark was water that evaporated—Sample 3 could be cucumber or watermelon juice (rich in water/vitamins, lacking starch, fat, and protein)",
+            "The fat evaporated into thin air",
+            "Sample 3 is pure butter",
+            "Sample 3 is boiled egg white"
+          ],
+          "answer_index": 0,
+          "answer": "The mark was water that evaporated—Sample 3 could be cucumber or watermelon juice (rich in water/vitamins, lacking starch, fat, and protein)",
+          "explanation": "Evaporation of the wet spot confirms water rather than fat.",
+          "id": "g6_ch03_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch03_fo_cs_03",
+      "title": "Case Study 3: Comparing Grains — Nutrition, Water & Food Miles",
+      "scenario": "A student compared three grains available in a Bengaluru grocery store for a family project:\n\n• Grain 1 (Local Ragi — grown 40 km away): Calcium = 344 mg/100 g | Iron = 3.9 mg/100 g | Fibre = 11.5 g/100 g | Water needed ≈ 400 L per kg | Food miles = 40 km\n• Grain 2 (Polished White Rice — grown 500 km away): Calcium = 10 mg/100 g | Iron = 0.7 mg/100 g | Fibre = 0.4 g/100 g | Water needed ≈ 2,500 L per kg | Food miles = 500 km\n• Grain 3 (Imported Quinoa — shipped 14,000 km away): Calcium = 47 mg/100 g | Iron = 4.6 mg/100 g | Fibre = 7.0 g/100 g | Food miles = 14,000 km",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Roughly how many times MORE calcium does Local Ragi provide per 100 g compared to Polished White Rice?",
+          "options": [
+            "About 34 times more (344 ÷ 10 = 34.4)",
+            "About 2 times more",
+            "About 100 times more",
+            "They have the same calcium"
+          ],
+          "answer_index": 0,
+          "answer": "About 34 times more (344 ÷ 10 = 34.4)",
+          "explanation": "344 mg ÷ 10 mg = 34.4 times more calcium!",
+          "id": "g6_ch03_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "How many times higher are the food miles of Imported Quinoa (14,000 km) compared to Local Ragi (40 km)?",
+          "options": [
+            "350 times higher (14,000 ÷ 40 = 350)",
+            "35 times higher",
+            "3,500 times higher",
+            "14 times higher"
+          ],
+          "answer_index": 0,
+          "answer": "350 times higher (14,000 ÷ 40 = 350)",
+          "explanation": "14,000 ÷ 40 = 350 times higher transport distance!",
+          "id": "g6_ch03_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "Based on the entire table, why is Local Ragi the strongest example of 'Mindful Eating' for a family in Bengaluru?",
+          "options": [
+            "It combines the highest calcium and dietary fibre, high iron, over 6 times less irrigation water than rice, and 350 times lower food miles than imported quinoa",
+            "Because it is imported from farthest away",
+            "Because it has the least dietary fibre",
+            "Because it uses the most irrigation water"
+          ],
+          "answer_index": 0,
+          "answer": "It combines the highest calcium and dietary fibre, high iron, over 6 times less irrigation water than rice, and 350 times lower food miles than imported quinoa",
+          "explanation": "Local ragi wins across nutrition, water sustainability, and minimal food miles.",
+          "id": "g6_ch03_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Assuming Dilute Iodine Tests for ALL Carbohydrates (including Glucose/Sugar)",
+      "how_to_avoid": "Iodine turns blue-black ONLY with STARCH. Simple sugars like glucose and sucrose give a negative iodine test!"
+    },
+    {
+      "trap": "Swapping Starch Test and Protein Test Colors",
+      "how_to_avoid": "Use a quick cue: Iodine + Starch → Blue-Black; Copper Sulphate (CuSO₄) + Caustic Soda (NaOH) + Protein → Violet."
+    },
+    {
+      "trap": "Forgetting to Let the Paper Dry in the Fat Test",
+      "how_to_avoid": "Water makes paper temporarily translucent too! Always let the paper dry—only a permanent translucent oily patch proves fat."
+    },
+    {
+      "trap": "Confusing Vitamin Deficiencies with Mineral Deficiencies (e.g., Goitre vs. Scurvy vs. Anaemia)",
+      "how_to_avoid": "Group them cleanly: Minerals → Calcium (weak bones/teeth), Iodine (Goitre), Iron (Anaemia). Vitamins → A (Night blindness), B1 (Beriberi), C (Scurvy), D (Rickets), K (clotting)."
+    },
+    {
+      "trap": "Falling for 'Per-Serving' Numbers on Nutrition Labels",
+      "how_to_avoid": "Always check 'Servings per pack' and multiply per-serving calories, sugar, fat, and sodium by the number of servings actually eaten."
+    }
+  ]
+}
