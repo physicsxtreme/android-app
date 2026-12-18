@@ -1,0 +1,113 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 7,
+    "chapter_title": "Temperature and its Measurement",
+    "section": "chapter_summary",
+    "file_code": "C-6-7-CS",
+    "version": "1.0"
+  },
+  "overview": "This chapter explains what temperature is, why our sense of touch cannot reliably tell us how hot or cold an object is, and how thermometers measure temperature accurately. Students learn about the Celsius, Fahrenheit, and Kelvin scales, compare clinical and laboratory thermometers along with their proper precautions, explore daily air temperature in weather reports, and learn the correct SI rules for writing temperature units.",
+  "subtopics": [
+    {
+      "id": "sub_7_1",
+      "title": "Hot or Cold? Why Our Sense of Touch Is Unreliable",
+      "content": "In daily life, we often judge whether something is hot or cold by touching it—like ice, tap water, or warm milk. However, our sense of touch is relative and easily fooled. In the classic three-bowl activity (Bowl A: warm water, Bowl B: tap water, Bowl C: ice-cold water), if you dip your right hand in warm water and your left hand in ice-cold water for a minute, and then dip BOTH hands into the same middle bowl of tap water, the tap water feels cool to your right hand and warm to your left hand! Therefore, we need a reliable scientific measure—temperature—and an instrument called a thermometer.",
+      "key_takeaways": [
+        "Our sense of touch is relative and cannot be trusted to measure exact hotness or coldness.",
+        "Temperature is a reliable measure of the degree of hotness or coldness of a body.",
+        "A hotter body has a higher temperature than a colder body; thermometers measure temperature accurately."
+      ]
+    },
+    {
+      "id": "sub_7_2",
+      "title": "Temperature Scales: Celsius, Fahrenheit & Kelvin",
+      "content": "Temperature is measured on three main scales. The Celsius scale (unit: degree Celsius, °C) is the most widely used in everyday life and science labs—pure water freezes at 0 °C and boils at 100 °C. The Fahrenheit scale (unit: degree Fahrenheit, °F) is still commonly used in some countries and on older fever thermometers (normal body temperature is 98.6 °F). The Kelvin scale (unit: kelvin, K) is used in scientific work, and kelvin (K) is the official SI unit of temperature. Temperature on the Kelvin scale is related to Celsius by: Temperature in K = Temperature in °C + 273.15.",
+      "key_takeaways": [
+        "Three temperature scales: Celsius (°C), Fahrenheit (°F), and Kelvin (K).",
+        "The SI unit of temperature is the kelvin (symbol: K)—notice there is NO degree (°) sign with K.",
+        "Conversion to Kelvin: K = °C + 273.15 (so 0 °C = 273.15 K)."
+      ]
+    },
+    {
+      "id": "sub_7_3",
+      "title": "Clinical Thermometers: Measuring Human Body Temperature",
+      "content": "A clinical thermometer is designed specifically to measure human body temperature. Today, digital clinical thermometers (powered by batteries, with easy-to-read digital displays) are preferred over older mercury thermometers because mercury is a toxic substance that is hard to dispose of safely if the glass breaks. Non-contact infrared thermometers are also used to measure temperature from a distance without touching the skin. The normal temperature of a healthy human body is taken to be 37.0 °C (98.6 °F), though it can vary slightly from person to person (roughly 36.5 °C to 37.5 °C) depending on age, time of day, and activity level. Before and after using a digital clinical thermometer, wash its tip with soap and water, keep the digital display dry, and place the tip firmly under the tongue (or armpit for young children) until it beeps.",
+      "key_takeaways": [
+        "Normal healthy human body temperature is 37.0 °C (98.6 °F).",
+        "Digital clinical thermometers are safer and easier to read than toxic mercury thermometers.",
+        "Infrared thermometers measure body temperature without physical contact.",
+        "Always wash the thermometer tip before and after use, and never wash the digital display."
+      ]
+    },
+    {
+      "id": "sub_7_4",
+      "title": "Laboratory Thermometers & Correct Reading Precautions",
+      "content": "A clinical thermometer cannot measure the temperature of boiling water or ice because its range is narrow (typically 35 °C to 42 °C). For science experiments, we use a laboratory thermometer—a long, narrow, uniform glass tube with a bulb containing either mercury or colored alcohol (often red). A common laboratory thermometer has a range from −10 °C to 110 °C. To read it accurately: (1) Find the value of the smallest division (least count) first. (2) Hold the thermometer vertically so the bulb is completely surrounded by the substance without touching the bottom or sides of the beaker. (3) Read the temperature WHILE the bulb is still immersed in the substance (because the liquid column drops immediately once taken out). (4) Keep your eye directly at the level of the liquid meniscus to avoid parallax error.",
+      "key_takeaways": [
+        "A standard laboratory thermometer has a range from −10 °C to 110 °C.",
+        "Never use a laboratory thermometer to measure human body temperature, and never use a clinical thermometer for boiling water.",
+        "Read a laboratory thermometer vertically while its bulb is still immersed, without touching the beaker's bottom or walls, with your eye at the liquid level."
+      ]
+    },
+    {
+      "id": "sub_7_5",
+      "title": "Air Temperature, Weather Reports & Anna Mani",
+      "content": "Daily weather reports in newspapers, TV, and mobile apps always mention the maximum and minimum air temperatures of a place. Air temperature changes throughout the day and across seasons depending on sunlight, wind, and weather conditions. Special room thermometers and maximum–minimum thermometers are used to record air temperature. The chapter also celebrates Anna Mani (1918–2001), known as the 'Weather Woman of India,' who was a pioneering Indian physicist and meteorologist. She designed and built accurate weather instruments in India, reducing dependence on foreign equipment, and contributed deeply to renewable energy research.",
+      "key_takeaways": [
+        "Weather reports track daily maximum and minimum air temperatures.",
+        "Air temperature fluctuates between day and night and across seasons.",
+        "Anna Mani ('Weather Woman of India') revolutionized Indian weather instrumentation and meteorology."
+      ]
+    },
+    {
+      "id": "sub_7_6",
+      "title": "Correct Rules for Writing Temperature Units & Symbols",
+      "content": "Following international SI conventions keeps scientific communication clear and error-free. When writing temperature names in full, 'Celsius' and 'Fahrenheit' start with capital letters (named after scientists), while 'degree' and 'kelvin' start with lowercase letters (e.g., degree Celsius, kelvin). Their symbols are °C, °F, and K—all capital letters, with NO degree sign (°) before K. Always leave a space between the number and the unit symbol (e.g., 37 °C, 310 K), never add a plural 's' to symbols, and do not put a full stop after a symbol unless it ends a sentence.",
+      "key_takeaways": [
+        "Correct symbols: °C, °F, and K (never °K).",
+        "Leave a space between the number and symbol (e.g., 25 °C, 300 K).",
+        "When written in full, 'kelvin' is lowercase, while 'Celsius' and 'Fahrenheit' are capitalized."
+      ]
+    }
+  ],
+  "chapter_glossary": [
+    {
+      "term": "Temperature",
+      "definition": "A reliable physical measure of the degree of hotness or coldness of an object."
+    },
+    {
+      "term": "Thermometer",
+      "definition": "An instrument used to measure temperature accurately."
+    },
+    {
+      "term": "Celsius Scale (°C)",
+      "definition": "A widely used temperature scale where pure water freezes at 0 °C and boils at 100 °C."
+    },
+    {
+      "term": "Fahrenheit Scale (°F)",
+      "definition": "A temperature scale where normal human body temperature is 98.6 °F (water freezes at 32 °F and boils at 212 °F)."
+    },
+    {
+      "term": "Kelvin Scale (K)",
+      "definition": "The scientific temperature scale whose unit, kelvin (K), is the official SI unit of temperature (K = °C + 273.15)."
+    },
+    {
+      "term": "Clinical Thermometer",
+      "definition": "A thermometer specifically designed to measure human body temperature (normal body temperature ≈ 37.0 °C)."
+    },
+    {
+      "term": "Laboratory Thermometer",
+      "definition": "A thermometer with a wide range (commonly −10 °C to 110 °C) used to measure temperatures of objects and liquids in science experiments."
+    },
+    {
+      "term": "Infrared Thermometer",
+      "definition": "A non-contact thermometer that measures temperature from a distance by detecting thermal radiation."
+    },
+    {
+      "term": "Air Temperature",
+      "definition": "The measure of how hot or cold the surrounding atmospheric air is, tracked daily as maximum and minimum temperatures in weather reports."
+    }
+  ]
+}
