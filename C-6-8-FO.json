@@ -1,0 +1,949 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 8,
+    "chapter_title": "A Journey through States of Water",
+    "section": "foundation_olympiad",
+    "file_code": "C-6-8-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c8_01",
+      "title": "Kinetic Particle Model of Solids, Liquids & Gases",
+      "summary": "All observable differences between ice, liquid water, and water vapour come from how tightly their water molecules (H₂O) are packed and how freely they move.",
+      "detailed_notes": [
+        {
+          "term": "Solids (Ice)",
+          "explanation": "Particles are packed tightly in fixed positions held by strong intermolecular forces. They vibrate in place without sliding past each other—giving solids a fixed shape, fixed volume, and virtually zero compressibility."
+        },
+        {
+          "term": "Liquids (Water)",
+          "explanation": "Particles stay close together (fixed volume, nearly incompressible), but intermolecular forces are weaker than in solids, allowing particles to slide smoothly past one another—giving liquids fluidity and variable shape."
+        },
+        {
+          "term": "Gases (Water Vapour)",
+          "explanation": "Particles are very far apart with huge empty spaces and negligible intermolecular forces. They zoom rapidly in all directions—giving gases no fixed shape, no fixed volume, rapid diffusion, and high compressibility."
+        }
+      ],
+      "olympiad_key_point": "Changing state from solid → liquid → gas does NOT change the size or identity of H₂O molecules; it only increases their kinetic energy and the spacing between them!"
+    },
+    {
+      "id": "fo_c8_02",
+      "title": "Latent Heat, Heating Curves & Constant-Temperature Plateaus",
+      "summary": "When pure ice melts at 0 °C or pure water boils at 100 °C, heat is continuously absorbed yet the thermometer stays completely flat—a key Olympiad concept called latent heat.",
+      "detailed_notes": [
+        {
+          "term": "Latent Heat ('Hidden Heat')",
+          "explanation": "Energy absorbed or released during a change of state at constant temperature. It goes entirely into breaking (or forming) intermolecular bonds rather than changing temperature."
+        },
+        {
+          "term": "Heating Curve Plateaus",
+          "explanation": "Heating pure ice from −10 °C to 110 °C produces TWO flat plateaus: at 0 °C (solid ice + liquid water coexisting during melting) and at 100 °C (liquid water + steam coexisting during boiling)."
+        },
+        {
+          "term": "Why 100 °C Steam Burns Worse Than 100 °C Boiling Water",
+          "explanation": "Steam at 100 °C carries all the extra latent heat of vaporization absorbed during boiling. When 100 °C steam condenses onto cooler skin, it releases that huge extra latent heat BEFORE even cooling down from 100 °C!"
+        }
+      ],
+      "olympiad_key_point": "Classic NSO Question: Steam at 100 °C causes far more severe burns than boiling water at 100 °C because steam releases extra latent heat of vaporization upon condensing on skin."
+    },
+    {
+      "id": "fo_c8_03",
+      "title": "Evaporation vs. Boiling & Particle-Level Evaporative Cooling",
+      "summary": "Understanding why evaporation cools a liquid at room temperature—and how it differs from boiling—unlocks high-level thermal physics questions.",
+      "detailed_notes": [
+        {
+          "term": "Surface vs. Bulk Phenomenon",
+          "explanation": "Evaporation occurs ONLY at the exposed top surface at ANY temperature below boiling, quietly and without bubbles. Boiling occurs throughout the ENTIRE bulk volume at a fixed boiling point (100 °C at sea level) with rapid bubbling."
+        },
+        {
+          "term": "Why Evaporation Causes Cooling",
+          "explanation": "Even at room temperature, molecules move at a range of speeds. Only the fastest, highest-energy molecules at the surface escape as vapour—leaving slower, lower-energy molecules behind, which lowers the average temperature of the remaining liquid and its surroundings."
+        },
+        {
+          "term": "Volatility & Cooling Strength",
+          "explanation": "Volatile liquids with weaker intermolecular forces (like alcohol in hand sanitizer or acetone) evaporate much faster than water at room temperature, absorbing heat rapidly and feeling much colder on skin."
+        }
+      ],
+      "olympiad_key_point": "Evaporation = surface phenomenon, all temperatures, causes cooling. Boiling = bulk phenomenon, fixed temperature (100 °C at 1 atm), forms bubbles throughout."
+    },
+    {
+      "id": "fo_c8_04",
+      "title": "Sublimation, Deposition, Dew Point & Relative Humidity",
+      "summary": "Beyond melting and evaporation, some solids skip the liquid state entirely, and understanding dew point explains dew, frost, and why evaporative coolers fail in monsoon.",
+      "detailed_notes": [
+        {
+          "term": "Sublimation & Deposition",
+          "explanation": "Sublimation is the direct transition from SOLID → GAS without becoming liquid (e.g., camphor, naphthalene balls, dry ice / solid CO₂, and slow drying of frozen wet clothes in dry sub-zero air). Deposition is the reverse (GAS → SOLID), such as frost forming on sub-zero winter grass."
+        },
+        {
+          "term": "Relative Humidity (RH) & Saturation",
+          "explanation": "Relative humidity is the percentage of water vapour currently in the air compared to the maximum amount it can hold at that temperature. At 100% RH (saturated air), net evaporation drops to zero—which is why desert coolers and earthen matkas barely cool on 90% humid monsoon days."
+        },
+        {
+          "term": "Dew Point",
+          "explanation": "The temperature to which air must be cooled for its water vapour to become saturated and start condensing into liquid dew drops (or solid frost if below 0 °C)."
+        }
+      ],
+      "olympiad_key_point": "Dew forms when a cold surface is BELOW the dew point and ABOVE 0 °C (condensation → liquid). Frost forms when the surface is BELOW 0 °C (deposition → solid ice crystals)."
+    },
+    {
+      "id": "fo_c8_05",
+      "title": "Anomalous Expansion of Water & Aquatic Survival",
+      "summary": "Water breaks the usual rule of thermal contraction near freezing—expanding as it turns to ice—a remarkable property that preserves aquatic life in freezing winters.",
+      "detailed_notes": [
+        {
+          "term": "Maximum Density at 4 °C",
+          "explanation": "Most liquids shrink steadily as they cool. Water contracts down to 4 °C (where it reaches its maximum density of 1.00 g/cm³), and then EXPANDS as it cools from 4 °C to 0 °C!"
+        },
+        {
+          "term": "Why Ice Floats (≈ 9% Expansion)",
+          "explanation": "When water freezes at 0 °C, H₂O molecules lock into an open hexagonal crystal lattice with empty spaces, increasing volume by about 9%. Thus ice's density drops to ≈ 0.92 g/cm³, making ice float on liquid water."
+        },
+        {
+          "term": "Why Lakes Freeze Top-Down",
+          "explanation": "In winter, denser 4 °C water sinks to the lake bottom while colder 0 °C water stays at the top and freezes into a floating ice sheet. This ice layer insulates the 4 °C liquid water underneath, allowing fish and aquatic plants to survive all winter!"
+        }
+      ],
+      "olympiad_key_point": "Water has maximum density at 4 °C, and expands when freezing at 0 °C—which is why ice floats and completely filled sealed glass bottles crack in a freezer!"
+    },
+    {
+      "id": "fo_c8_06",
+      "title": "Atmospheric Physics: Cloud Nucleation, Orographic Rain & Water Budget",
+      "summary": "The water cycle operates as a giant solar-powered distillation engine driven by adiabatic cooling, condensation nuclei, and global conservation of water.",
+      "detailed_notes": [
+        {
+          "term": "Adiabatic Expansion Cooling",
+          "explanation": "As warm moist air rises, atmospheric pressure decreases, so the air expands and cools automatically without needing to touch an ice block—just like releasing a squeezed plastic bottle in the cloud-in-a-bottle demo!"
+        },
+        {
+          "term": "Cloud Condensation Nuclei (CCN)",
+          "explanation": "Microscopic airborne particles (dust, sea salt, pollen, smoke) provide surfaces for cooling water vapour to condense into visible cloud droplets (≈ 0.02 mm). Raindrops form when millions of these droplets merge to ≈ 2 mm and become too heavy for updrafts."
+        },
+        {
+          "term": "Earth's Global Water Budget",
+          "explanation": "≈ 97.5% of Earth's water is salty ocean water; only ≈ 2.5% is freshwater—and most of that freshwater is locked in polar ice caps and glaciers, leaving LESS than 1% easily accessible in rivers, lakes, and groundwater!"
+        }
+      ],
+      "olympiad_key_point": "Salty oceans → Solar evaporation (leaves salt behind) → Adiabatic cooling + Dust nuclei (clouds) → Precipitation (fresh rain/snow). Less than 1% of Earth's water is accessible freshwater!"
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g6_ch08_fo_hots_01",
+      "question_number": 1,
+      "topic": "Heating Curve Analysis & Latent Heat Plateaus",
+      "difficulty": "High",
+      "question": "A student heats a beaker of pure crushed ice starting at −8 °C over a steady flame and records its temperature every minute:\n• 0–2 min: rises from −8 °C to 0 °C\n• 2–6 min: stays constant at 0 °C\n• 6–14 min: rises from 0 °C to 100 °C\n• 14–20 min: stays constant at 100 °C\n(a) Explain why the temperature did NOT rise during 2–6 min and 14–20 min even though the flame was ON. (b) State which physical state(s) of water exist at minute 4, minute 10, and minute 17.",
+      "hint": "Recall latent heat during melting (0 °C) and boiling (100 °C).",
+      "model_answer": "(a) During 2–6 min (melting) and 14–20 min (boiling), all heat energy supplied by the flame is absorbed as LATENT HEAT to overcome intermolecular forces and change the physical state of water rather than raising its temperature. (b) Minute 4 (on 0 °C plateau): Solid ice + Liquid water coexist. Minute 10 (between 0 °C and 100 °C): Liquid water only. Minute 17 (on 100 °C plateau): Liquid water + Gaseous water vapour (steam) coexist."
+    },
+    {
+      "id": "g6_ch08_fo_hots_02",
+      "question_number": 2,
+      "topic": "Why 100 °C Steam Burns Worse Than 100 °C Boiling Water",
+      "difficulty": "High",
+      "question": "Both boiling water and steam can exist at the exact same temperature of 100 °C. Yet kitchen safety manuals warn that accidental contact with 100 °C steam causes much more severe skin burns than 100 °C boiling water of the same mass. Explain this scientifically.",
+      "hint": "Think about what happens the instant 100 °C steam touches cooler 37 °C skin.",
+      "model_answer": "Steam at 100 °C contains all the heat energy of 100 °C liquid water PLUS a huge extra amount of stored energy called the latent heat of vaporization (absorbed when water boiled into steam). When 100 °C steam touches cooler 37 °C skin, it first condenses into 100 °C liquid water, dumping that massive extra latent heat directly onto the skin—and then releases still more heat as the 100 °C water cools to 37 °C."
+    },
+    {
+      "id": "g6_ch08_fo_hots_03",
+      "question_number": 3,
+      "topic": "Decisive Experimental Proof of External Condensation",
+      "difficulty": "Medium-High",
+      "question": "A classmate argues that the water droplets appearing on the outside of an ice-cold glass tumbler are actually seeping out through microscopic pores in the glass. Design TWO independent classroom tests—one using food coloring and one using a digital weighing scale—that conclusively prove the droplets come from water vapour in the surrounding air.",
+      "hint": "Think about droplet color when the inside water is dyed, and mass change of a sealed tumbler.",
+      "model_answer": "Test 1 (Food Coloring): Fill a dry glass tumbler with ice cubes and bright blue or red food-colored water. Within minutes, droplets form on the outside—wipe them onto white tissue paper and observe they are completely COLORLESS, proving they could not have leaked from the dyed water inside. Test 2 (Mass Balance): Seal the dry tumbler containing ice with a tight airtight lid and weigh it (e.g., 300.0 g). Wait 15 minutes until droplets coat the outside and weigh it again—the mass increases (e.g., 301.8 g), proving extra water mass arrived from the surrounding air."
+    },
+    {
+      "id": "g6_ch08_fo_hots_04",
+      "question_number": 4,
+      "topic": "Particle-Level Mechanism of Evaporative Cooling & Volatility",
+      "difficulty": "High",
+      "question": "A student keeps a bottle of water and a bottle of rubbing alcohol side-by-side on a desk for 2 hours so BOTH are at the exact same room temperature (28 °C). Yet when they put one drop of each on their left and right palms, the alcohol feels noticeably colder and disappears in 8 seconds while the water takes 3 minutes. Explain why two liquids at the SAME 28 °C temperature produce such different cooling sensations.",
+      "hint": "Connect intermolecular forces, evaporation speed, and the rate of heat absorption from skin.",
+      "model_answer": "Rubbing alcohol has weaker intermolecular attractions than water, so it is much more volatile and evaporates far faster at 28 °C. Because evaporation absorbs heat energy from the surface it touches (high-energy molecules escaping as vapour), alcohol's rapid evaporation draws heat out of the palm at a much faster rate per second than water does—producing a much stronger cooling sensation even though both started at 28 °C."
+    },
+    {
+      "id": "g6_ch08_fo_hots_05",
+      "question_number": 5,
+      "topic": "Quantitative Surface-Area & Evaporation Rate Problem",
+      "difficulty": "Medium-High",
+      "question": "A student pours 120 mL of water into a wide rectangular tray (surface area = 200 cm²) and 120 mL into a smaller square dish (surface area = 50 cm²), keeping both side-by-side in the same warm breezy room. After 3 hours, 36 mL has evaporated from the wide tray. (a) Calculate the evaporation rate of the wide tray in mL/hour. (b) Assuming evaporation rate is directly proportional to exposed surface area, estimate how much water evaporated from the smaller 50 cm² dish in those same 3 hours.",
+      "hint": "Compare the area ratio (200 cm² vs. 50 cm²).",
+      "model_answer": "(a) Evaporation rate of wide tray = 36 mL ÷ 3 hours = 12 mL/hour. (b) The smaller dish has 50 ÷ 200 = 1/4 of the surface area of the wide tray. Therefore, its evaporation rate is 1/4 × 12 mL/h = 3 mL/hour. In 3 hours, it loses approximately 3 mL/h × 3 h = 9 mL of water (leaving 111 mL)."
+    },
+    {
+      "id": "g6_ch08_fo_hots_06",
+      "question_number": 6,
+      "topic": "Anomalous Expansion of Water & Frozen Lakes",
+      "difficulty": "High",
+      "question": "In northern regions where winter air drops to −20 °C, deep lakes freeze over with a thick sheet of solid ice on top, yet fish and aquatic plants stay alive in the liquid water below. Explain how water's unusual density behavior between 4 °C and 0 °C makes this survival possible, and explain why a completely full, tightly capped glass bottle of water cracks when left in a freezer.",
+      "hint": "Use water's maximum density at 4 °C and ~9% expansion on freezing at 0 °C.",
+      "model_answer": "Water reaches its maximum density (1.00 g/cm³) at 4 °C and EXPANDS as it cools further from 4 °C to 0 °C, freezing into less-dense ice (≈ 0.92 g/cm³). Thus, heavy 4 °C liquid water sinks to the lake bottom while colder 0 °C water stays on top and freezes into a floating ice sheet. This ice crust insulates the 4 °C liquid water beneath from the −20 °C air, keeping aquatic life alive. Inside a completely full sealed glass bottle, water expands by ≈ 9% when freezing; with no room to expand, the solid ice exerts huge outward pressure and cracks the glass."
+    },
+    {
+      "id": "g6_ch08_fo_hots_07",
+      "question_number": 7,
+      "topic": "Optimizing a Pot-in-Pot Cooler in Different Climates",
+      "difficulty": "Medium-High",
+      "question": "An NGO distributes electricity-free pot-in-pot coolers (Zeer pots) to rural vegetable farmers. Explain: (a) Why the cooler works dramatically better in arid Rajasthan (40 °C, 15% humidity) than in coastal Kerala during monsoon (30 °C, 90% humidity). (b) Why farmers are advised to place the cooler in a SHADY, BREEZY spot rather than in direct sunlight or a closed cupboard.",
+      "hint": "Balance fast evaporation (wind + low humidity) against unwanted heat gain (direct sunlight).",
+      "model_answer": "(a) In arid Rajasthan (15% humidity), dry air absorbs water vapour rapidly from the damp sand through the outer clay pot, drawing out huge amounts of heat and dropping the inner pot temperature by 15–18 °C. In 90% humid monsoon air, evaporation slows to a crawl, giving only 1–2 °C of cooling. (b) A breezy spot continuously sweeps away humid air around the pot to maximize evaporation, while shade prevents direct solar radiation from heating the pot back up (and a closed cupboard traps humidity, stopping evaporation)."
+    },
+    {
+      "id": "g6_ch08_fo_hots_08",
+      "question_number": 8,
+      "topic": "Closed-System Equilibrium (Bell Jar & Terrarium)",
+      "difficulty": "High",
+      "question": "Compare two setups left on a sunny balcony for 7 days: Setup A is an open saucer with 50 mL of water; Setup B is an identical saucer with 50 mL of water sealed inside an airtight transparent glass bell jar. After 7 days, Setup A is completely dry, while Setup B still has almost all its water plus droplets on the inner glass wall. Explain the difference using saturation and dynamic equilibrium.",
+      "hint": "What happens to the humidity of the trapped air inside the sealed bell jar?",
+      "model_answer": "In Setup A (open air), wind and diffusion constantly carry water vapour away, so evaporation continues until all 50 mL disappears. In Setup B (sealed bell jar), evaporating water quickly raises the humidity of the trapped air to 100% (saturation). Once saturated, water vapour condenses back onto the cooler glass walls and drips down at the exact same rate that water evaporates—establishing a closed mini water cycle (dynamic equilibrium) with no net water loss."
+    },
+    {
+      "id": "g6_ch08_fo_hots_09",
+      "question_number": 9,
+      "topic": "Atmospheric Physics: Cloud-in-a-Bottle & Orographic Rain",
+      "difficulty": "High",
+      "question": "Explain how the classroom 'cloud in a bottle' demonstration (squeezing and releasing a sealed plastic bottle containing warm water and a puff of smoke) models BOTH (a) why rising air cools in Earth's atmosphere, and (b) why atmospheric dust particles are essential for real clouds to form.",
+      "hint": "Connect releasing the squeezed bottle to air expanding at lower pressure high in the sky.",
+      "model_answer": "(a) When you release the squeezed bottle, the compressed air inside expands rapidly, causing its temperature to drop suddenly (adiabatic expansion cooling). Similarly, in Earth's atmosphere, warm moist air rising to higher altitudes encounters lower air pressure, expands, and cools down. (b) The puff of smoke supplies microscopic airborne particles (condensation nuclei) just like atmospheric dust, pollen, and sea salt—giving cooling water vapour surfaces to condense around into visible cloud droplets."
+    },
+    {
+      "id": "g6_ch08_fo_hots_10",
+      "question_number": 10,
+      "topic": "Water Conservation Math: The Dripping Tap",
+      "difficulty": "Medium-High",
+      "question": "A faulty school washroom tap drips steadily at 1 drop every second. If 20 drops equal 1 mL of water: (a) Calculate how many millilitres of water are wasted in 1 hour (3600 seconds). (b) Calculate how many LITRES of clean freshwater are wasted by this single dripping tap in 1 full week (7 days = 168 hours). (c) Why does this waste matter even though the water cycle recycles water?",
+      "hint": "Find drops per hour → mL per hour → multiply by 168 hours → divide by 1000 for litres.",
+      "model_answer": "(a) Drops per hour = 3600 drops. Volume per hour = 3600 ÷ 20 = 180 mL/hour. (b) In 1 week (168 hours): 180 mL/h × 168 h = 30,240 mL = 30.24 L wasted by just one dripping tap! (Over a year, that is > 1,570 L!) (c) Even though the global water cycle recycles water, less than 1% of Earth's water is easily accessible freshwater, and municipal drinking water requires costly purification, pumping, and energy."
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "Latent Heat",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Why does 1 g of steam at 100 °C cause a much more severe skin burn than 1 g of boiling liquid water at the exact same temperature of 100 °C?",
+      "options": [
+        "Steam at 100 °C releases extra latent heat of vaporization when it condenses into 100 °C water on the skin",
+        "Steam is actually at 200 °C",
+        "Steam is a solid",
+        "Boiling water has zero heat energy"
+      ],
+      "answer_index": 0,
+      "answer": "Steam at 100 °C releases extra latent heat of vaporization when it condenses into 100 °C water on the skin",
+      "explanation": "Condensing steam dumps its latent heat of vaporization onto the skin before cooling from 100 °C.",
+      "id": "g6_ch08_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Heating Curve",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "When pure crushed ice at −10 °C is heated steadily until it becomes steam at 110 °C, at which TWO temperatures does the Temperature-vs.-Time graph remain completely flat (horizontal)?",
+      "options": [
+        "−10 °C and 110 °C",
+        "0 °C and 50 °C",
+        "0 °C (melting) and 100 °C (boiling)",
+        "37 °C and 100 °C"
+      ],
+      "answer_index": 2,
+      "answer": "0 °C (melting) and 100 °C (boiling)",
+      "explanation": "Pure substances stay at constant temperature during phase transitions (0 °C melting, 100 °C boiling).",
+      "id": "g6_ch08_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "Evaporation vs Boiling",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Which statement correctly distinguishes EVAPORATION from BOILING?",
+      "options": [
+        "Evaporation is a slow surface phenomenon occurring at all temperatures; boiling is a rapid bulk phenomenon occurring at a fixed boiling point",
+        "Evaporation happens only at 100 °C; boiling happens at all temperatures",
+        "Evaporation forms bubbles throughout the liquid",
+        "Boiling causes cooling; evaporation causes heating"
+      ],
+      "answer_index": 0,
+      "answer": "Evaporation is a slow surface phenomenon occurring at all temperatures; boiling is a rapid bulk phenomenon occurring at a fixed boiling point",
+      "explanation": "Surface vs. bulk and all-temperature vs. fixed-temperature are the two defining distinctions.",
+      "id": "g6_ch08_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Sublimation",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "The direct conversion of a solid into its gaseous state without passing through the liquid state (such as camphor, naphthalene balls, or dry ice) is called:",
+      "options": [
+        "Sublimation",
+        "Freezing",
+        "Evaporation",
+        "Condensation"
+      ],
+      "answer_index": 0,
+      "answer": "Sublimation",
+      "explanation": "Sublimation skips the liquid state completely (solid → gas).",
+      "id": "g6_ch08_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Deposition & Frost",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "On a freezing −4 °C winter morning, water vapour in the air turns directly into white solid ice crystals (frost) on grass blades without becoming liquid first. What is this gas → solid transition called?",
+      "options": [
+        "Evaporation",
+        "Deposition (or desublimation)",
+        "Boiling",
+        "Melting"
+      ],
+      "answer_index": 1,
+      "answer": "Deposition (or desublimation)",
+      "explanation": "Deposition is the direct reverse of sublimation (gas → solid).",
+      "id": "g6_ch08_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Anomalous Expansion",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "At what temperature does pure liquid water have its MAXIMUM density (1.00 g/cm³)?",
+      "options": [
+        "100 °C",
+        "0 °C",
+        "−4 °C",
+        "4 °C"
+      ],
+      "answer_index": 3,
+      "answer": "4 °C",
+      "explanation": "Water contracts down to 4 °C and then expands from 4 °C to 0 °C (anomalous expansion of water).",
+      "id": "g6_ch08_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Anomalous Expansion",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why does a completely full, tightly sealed glass bottle of water crack when left overnight in a −18 °C freezer?",
+      "options": [
+        "Water expands by about 9% when freezing into solid ice, exerting immense outward force on the rigid glass",
+        "Water turns into gas in the freezer",
+        "Glass shrinks to half its size at 0 °C",
+        "Ice is denser than liquid water"
+      ],
+      "answer_index": 0,
+      "answer": "Water expands by about 9% when freezing into solid ice, exerting immense outward force on the rigid glass",
+      "explanation": "Ice's open hexagonal crystal lattice occupies more volume than liquid water.",
+      "id": "g6_ch08_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Anomalous Expansion",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "In a deep frozen lake during a −25 °C winter, the floating surface ice is at 0 °C (on its underside). What is the approximate temperature of the liquid water at the VERY BOTTOM of the deep lake where fish survive?",
+      "options": [
+        "0 °C",
+        "−25 °C",
+        "4 °C (because water is densest at 4 °C and sinks to the bottom!)",
+        "20 °C"
+      ],
+      "answer_index": 2,
+      "answer": "4 °C (because water is densest at 4 °C and sinks to the bottom!)",
+      "explanation": "Densest 4 °C water sinks to the lake floor while colder 0–3 °C water rises and freezes on top.",
+      "id": "g6_ch08_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Particle Cooling",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "At the molecular level, why does evaporation of water from an open dish lower the temperature of the remaining water?",
+      "options": [
+        "Air molecules freeze the water",
+        "Slowest molecules escape first",
+        "The fastest, highest-kinetic-energy molecules escape from the surface first, reducing the average kinetic energy (temperature) of the molecules left behind",
+        "Water molecules shrink when evaporating"
+      ],
+      "answer_index": 2,
+      "answer": "The fastest, highest-kinetic-energy molecules escape from the surface first, reducing the average kinetic energy (temperature) of the molecules left behind",
+      "explanation": "Selective escape of high-energy surface molecules lowers average kinetic energy of the liquid.",
+      "id": "g6_ch08_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A desert air cooler cools a room very effectively on a hot, dry day (15% humidity) but poorly on a humid monsoon day (90% humidity).\nReason (R): High humidity slows down the rate of evaporation from the cooler's wet pads, reducing evaporative cooling.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Evaporative cooling strength scales directly with evaporation rate, which drops sharply at high humidity.",
+      "id": "g6_ch08_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Painting the outer surface of an earthen matka with waterproof oil paint stops it from cooling drinking water.\nReason (R): Waterproof paint seals the microscopic clay pores, preventing water seepage and evaporation from the outer wall.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "No pore seepage → no outer evaporation → no evaporative cooling!",
+      "id": "g6_ch08_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Pure water vapour coming right out of a boiling kettle spout is bright white.\nReason (R): Pure water vapour is an invisible gas; the white mist seen a centimetre away is made of tiny condensed liquid water droplets.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (pure water vapour is completely invisible); R is true and explains the visible mist!",
+      "id": "g6_ch08_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): When 100 g of solid ice melts completely inside a sealed glass jar, the mass of the liquid water formed is still 100 g.\nReason (R): Melting is a physical change of state that rearranges molecules without creating or destroying matter.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Conservation of mass holds strictly across all physical state changes.",
+      "id": "g6_ch08_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Adding tiny smoke or dust particles inside a squeezed warm-water bottle makes a clearer cloud when released because they act as condensation nuclei.\nStatement II: Rising air in Earth's atmosphere cools down because it expands as atmospheric pressure decreases with height.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both statements explain the exact physics of cloud formation.",
+      "id": "g6_ch08_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Approximately 97.5% of Earth's water is salty ocean water, leaving less than 1% easily accessible freshwater.\nStatement II: When salty seawater evaporates under the Sun, the salt evaporates along with the water to form salty rain.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 2,
+      "answer": "Statement I is true, but Statement II is false",
+      "explanation": "Statement I is true; Statement II is FALSE (salt stays behind in the ocean, so rain is freshwater!).",
+      "id": "g6_ch08_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (State Transition) with Column II (Term):\n(P) Solid → Liquid — (1) Sublimation\n(Q) Liquid → Gas (surface, all temps) — (2) Deposition\n(R) Solid → Gas (directly) — (3) Melting\n(S) Gas → Solid (directly, e.g. frost) — (4) Evaporation",
+      "options": [
+        "P-1, Q-4, R-3, S-2",
+        "P-4, Q-3, R-1, S-2",
+        "P-3, Q-4, R-2, S-1",
+        "P-3, Q-4, R-1, S-2"
+      ],
+      "answer_index": 3,
+      "answer": "P-3, Q-4, R-1, S-2",
+      "explanation": "Melting (3), Evaporation (4), Sublimation (1), Deposition (2).",
+      "id": "g6_ch08_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Phenomenon) with Column II (Primary Physics Principle):\n(P) Water cooling in an earthen matka — (1) Anomalous expansion of water\n(Q) Ice floating on winter lakes — (2) Condensation on a cold surface\n(R) Droplets outside an iced glass — (3) Evaporative cooling through pores\n(S) Clouds forming over tall mountains — (4) Adiabatic cooling of rising moist air",
+      "options": [
+        "P-3, Q-2, R-1, S-4",
+        "P-3, Q-1, R-2, S-4",
+        "P-4, Q-1, R-2, S-3",
+        "P-1, Q-3, R-2, S-4"
+      ],
+      "answer_index": 1,
+      "answer": "P-3, Q-1, R-2, S-4",
+      "explanation": "Matka (3), Ice floating (1), Iced glass droplets (2), Mountain clouds (4).",
+      "id": "g6_ch08_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Closed System Equilibrium",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "An open dish with 50 mL of water is sealed inside an airtight glass bell jar at 30 °C. After 3 days, the water level stops dropping (at 48 mL) even though the Sun is still shining. Why?",
+      "options": [
+        "Evaporation stops permanently after 2 mL",
+        "Water turned into oil",
+        "The trapped air inside reached 100% relative humidity (saturation), so the rate of condensation equals the rate of evaporation",
+        "Glass blocks heat energy completely"
+      ],
+      "answer_index": 2,
+      "answer": "The trapped air inside reached 100% relative humidity (saturation), so the rate of condensation equals the rate of evaporation",
+      "explanation": "Dynamic equilibrium occurs when evaporation rate = condensation rate in saturated trapped air.",
+      "id": "g6_ch08_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Dew Point",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "The temperature to which moist air must be cooled so that its water vapour becomes saturated and begins condensing into liquid water droplets is called the:",
+      "options": [
+        "Boiling point",
+        "Curie point",
+        "Melting point",
+        "Dew point"
+      ],
+      "answer_index": 3,
+      "answer": "Dew point",
+      "explanation": "Cooling air below its dew point triggers condensation (dew, fog, or clouds).",
+      "id": "g6_ch08_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Volatility",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Equal drops of water, hand sanitizer (alcohol), and mustard oil are placed on a glass plate at 30 °C. In what order do they evaporate completely (fastest to slowest)?",
+      "options": [
+        "Mustard oil → Water → Hand sanitizer",
+        "All three evaporate at the exact same speed",
+        "Water → Mustard oil → Hand sanitizer",
+        "Hand sanitizer (fastest) → Water → Mustard oil (virtually none)"
+      ],
+      "answer_index": 3,
+      "answer": "Hand sanitizer (fastest) → Water → Mustard oil (virtually none)",
+      "explanation": "Alcohol is highly volatile, water evaporates moderately, and heavy oil barely evaporates at room temperature.",
+      "id": "g6_ch08_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Distillation",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "How does a simple solar still purify muddy, salty seawater into clean drinking water using ONLY sunlight and a tilted clear glass cover?",
+      "options": [
+        "Glass filters salt physically",
+        "Sunlight evaporates pure water vapour (leaving mud and salt behind), and the vapour condenses on the cooler tilted glass cover and drips into a clean trough",
+        "Mud evaporates first",
+        "Sunlight turns salt into sugar"
+      ],
+      "answer_index": 1,
+      "answer": "Sunlight evaporates pure water vapour (leaving mud and salt behind), and the vapour condenses on the cooler tilted glass cover and drips into a clean trough",
+      "explanation": "Solar distillation mimics Earth's natural evaporation-condensation water cycle!",
+      "id": "g6_ch08_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Water Conservation Math",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A leaking tap drips 2 drops per second (where 20 drops = 1 mL). How many LITRES of water does this tap waste in 10 hours (36,000 seconds)?",
+      "options": [
+        "36 L",
+        "7.2 L",
+        "3.6 L",
+        "0.36 L"
+      ],
+      "answer_index": 2,
+      "answer": "3.6 L",
+      "explanation": "2 drops/s × 36,000 s = 72,000 drops. Volume = 72,000 ÷ 20 = 3600 mL = 3.6 L!",
+      "id": "g6_ch08_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Quantitative Evaporation",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A wet towel weighs 420 g at 10:00 AM. By 11:30 AM (1.5 hours later), it weighs 360 g. If the completely dry towel weighs 240 g and evaporation continues at the same steady rate, at what time will it be completely dry?",
+      "options": [
+        "3:00 PM",
+        "1:30 PM",
+        "2:00 PM",
+        "2:30 PM"
+      ],
+      "answer_index": 3,
+      "answer": "2:30 PM",
+      "explanation": "Lost 420 − 360 = 60 g in 1.5 h → rate = 40 g/h. Remaining water at 11:30 AM = 360 − 240 = 120 g. Time needed = 120 ÷ 40 = 3 hours → 11:30 AM + 3 h = 2:30 PM!",
+      "id": "g6_ch08_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "Plant Transpiration",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "What is the biological process by which green plants release water vapour into the atmosphere through tiny pores (stomata) on their leaves?",
+      "options": [
+        "Condensation",
+        "Freezing",
+        "Transpiration",
+        "Sublimation"
+      ],
+      "answer_index": 2,
+      "answer": "Transpiration",
+      "explanation": "Transpiration is a major biological contributor to atmospheric water vapour in the water cycle.",
+      "id": "g6_ch08_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "Particle Model",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which state of matter has the STRONGEST intermolecular forces of attraction and the LEAST kinetic energy of particles (for the same substance)?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "All three are equal"
+      ],
+      "answer_index": 0,
+      "answer": "Solid",
+      "explanation": "Solids have the strongest intermolecular attractions holding particles in fixed positions.",
+      "id": "g6_ch08_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Atmospheric Physics",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why do jet airplanes flying at 10 km altitude (−50 °C) often leave long white contrails behind their engines?",
+      "options": [
+        "Engines melt nearby clouds",
+        "Water vapour in hot engine exhaust rapidly condenses and freezes into tiny ice-crystal clouds in the freezing upper air",
+        "Airplanes drop salt",
+        "Jet fuel is white paint"
+      ],
+      "answer_index": 1,
+      "answer": "Water vapour in hot engine exhaust rapidly condenses and freezes into tiny ice-crystal clouds in the freezing upper air",
+      "explanation": "Contrails are human-made high-altitude condensation/freezing trails.",
+      "id": "g6_ch08_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "Solute Effect",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "In a fair side-by-side test, Beaker 1 holds 100 mL of pure water and Beaker 2 holds 100 mL of concentrated salty water. Which beaker evaporates slightly FASTER?",
+      "options": [
+        "Beaker 2 (salty water) evaporates twice as fast",
+        "Salty water cannot evaporate at all",
+        "Beaker 1 (pure water), because dissolved salt ions at the surface slightly hinder water molecules from escaping",
+        "Both evaporate identically to 0.001 mL"
+      ],
+      "answer_index": 2,
+      "answer": "Beaker 1 (pure water), because dissolved salt ions at the surface slightly hinder water molecules from escaping",
+      "explanation": "Dissolved non-volatile solutes lower vapour pressure and slightly slow evaporation.",
+      "id": "g6_ch08_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "Everyday Physics",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why does a metal water bottle filled with ice water sweat heavily on the outside, while a vacuum-insulated steel flask with the exact same ice water stays completely dry on the outside?",
+      "options": [
+        "Air cannot touch insulated flasks",
+        "Vacuum flasks repel water vapour magnetically",
+        "The vacuum layer keeps the outer wall of the insulated flask at room temperature, so surrounding air vapour does not cool enough to condense on it",
+        "Metal bottles have holes"
+      ],
+      "answer_index": 2,
+      "answer": "The vacuum layer keeps the outer wall of the insulated flask at room temperature, so surrounding air vapour does not cool enough to condense on it",
+      "explanation": "Outer wall must drop below the air's dew point for external condensation to happen.",
+      "id": "g6_ch08_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "Global Water Budget",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Roughly what percentage of Earth's total water is easily accessible liquid FRESHWATER (in rivers, lakes, and shallow groundwater)?",
+      "options": [
+        "About 50%",
+        "About 25%",
+        "Less than 1%",
+        "About 97%"
+      ],
+      "answer_index": 2,
+      "answer": "Less than 1%",
+      "explanation": "97.5% is salty ocean water and most of the remaining 2.5% freshwater is locked in ice caps/glaciers!",
+      "id": "g6_ch08_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A student puts 50 g of crushed ice (0 °C) and red food dye into a dry, tightly sealed 200 g glass jar in a humid 30 °C room. Thirty minutes later, all ice has melted and colorless water droplets coat the outside of the jar. The un-wiped jar now weighs 253 g. What is the mass of (i) the melted red water INSIDE the jar, and (ii) the condensed water OUTSIDE the jar?",
+      "options": [
+        "(i) 47 g inside; (ii) 3 g outside",
+        "(i) 53 g inside; (ii) 0 g outside",
+        "(i) 50 g inside; (ii) 53 g outside",
+        "(i) 50 g inside; (ii) 3 g outside"
+      ],
+      "answer_index": 3,
+      "answer": "(i) 50 g inside; (ii) 3 g outside",
+      "explanation": "Original sealed jar + ice = 200 + 50 = 250 g (melting conserves 50 g inside). Extra mass = 253 − 250 = 3 g condensed from outside air!",
+      "id": "g6_ch08_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g6_ch08_fo_cs_01",
+      "title": "Case Study 1: The Four-Tray Evaporation Rate Investigation",
+      "scenario": "A Grade 6 science club placed 100 mL of pure water into four containers and measured the volume of water remaining after 4 hours under carefully recorded conditions:\n\n• Setup A: Wide tray (Area = 160 cm²), 36 °C, Fan ON, Humidity = 30% → Water left = 40 mL\n• Setup B: Wide tray (Area = 160 cm²), 36 °C, Fan OFF, Humidity = 30% → Water left = 64 mL\n• Setup C: Narrow cup (Area = 40 cm²), 36 °C, Fan OFF, Humidity = 30% → Water left = 91 mL\n• Setup D: Wide tray (Area = 160 cm²), 36 °C, Fan OFF, Humidity = 85% → Water left = 88 mL",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which TWO setups should you compare to test ONLY the effect of HUMIDITY on evaporation, and how much less water evaporated in high humidity?",
+          "options": [
+            "Compare Setup A and Setup C",
+            "Compare Setup B (36 mL evaporated) and Setup D (12 mL evaporated)—24 mL less evaporated at 85% humidity!",
+            "Compare Setup A and Setup D",
+            "Compare Setup C and Setup D"
+          ],
+          "answer_index": 1,
+          "answer": "Compare Setup B (36 mL evaporated) and Setup D (12 mL evaporated)—24 mL less evaporated at 85% humidity!",
+          "explanation": "Setup B and D have identical area (160 cm²), temperature (36 °C), and Fan OFF—varying ONLY humidity (30% vs 85%). B lost 36 mL, D lost 12 mL (difference = 24 mL).",
+          "id": "g6_ch08_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Compare Setup B (160 cm²) and Setup C (40 cm²). How many times MORE water evaporated from the tray whose surface area was 4 times larger?",
+          "options": [
+            "They lost the same amount",
+            "10 times more",
+            "4 times more (Setup B lost 36 mL; Setup C lost 9 mL → 36 ÷ 9 = 4)",
+            "2 times more"
+          ],
+          "answer_index": 2,
+          "answer": "4 times more (Setup B lost 36 mL; Setup C lost 9 mL → 36 ÷ 9 = 4)",
+          "explanation": "B lost 100 − 64 = 36 mL; C lost 100 − 91 = 9 mL; 36 ÷ 9 = 4 times more!",
+          "id": "g6_ch08_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What was the average evaporation rate (in mL/hour) of the fastest setup (Setup A)?",
+          "options": [
+            "10 mL/hour",
+            "15 mL/hour (60 mL ÷ 4 hours)",
+            "40 mL/hour",
+            "9 mL/hour"
+          ],
+          "answer_index": 1,
+          "answer": "15 mL/hour (60 mL ÷ 4 hours)",
+          "explanation": "Setup A lost 100 − 40 = 60 mL in 4 hours → 60 ÷ 4 = 15 mL/hour!",
+          "id": "g6_ch08_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch08_fo_cs_02",
+      "title": "Case Study 2: The Heating Curve of Pure Ice to Steam",
+      "scenario": "A physics teacher heats 200 g of pure crushed ice starting at −10 °C in an open beaker using a steady burner, recording the temperature every 2 minutes:\n\n• 0 min: −10 °C (solid ice)\n• 2 min: 0 °C (ice starts melting)\n• 6 min: 0 °C (last bit of ice melts)\n• 14 min: 100 °C (water starts boiling vigorously)\n• 20 min: 100 °C (half the water has boiled away into steam)",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "For how many minutes did the temperature stay flat at 0 °C during melting, and why did it not rise during that interval?",
+          "options": [
+            "2 minutes; ice stopped absorbing heat",
+            "6 minutes; the burner was turned off",
+            "14 minutes; water boiled at 0 °C",
+            "4 minutes (from 2 min to 6 min); supplied heat was absorbed as latent heat to melt solid ice into liquid water"
+          ],
+          "answer_index": 3,
+          "answer": "4 minutes (from 2 min to 6 min); supplied heat was absorbed as latent heat to melt solid ice into liquid water",
+          "explanation": "From minute 2 to minute 6 (4 minutes), all heat went into latent heat of fusion (melting).",
+          "id": "g6_ch08_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "At minute 10 (halfway between 6 min and 14 min), what is the approximate temperature and physical state of the water?",
+          "options": [
+            "About 50 °C; completely in the LIQUID state",
+            "−5 °C; solid ice",
+            "100 °C; liquid + gas",
+            "0 °C; solid + liquid"
+          ],
+          "answer_index": 0,
+          "answer": "About 50 °C; completely in the LIQUID state",
+          "explanation": "Between 6 min (0 °C) and 14 min (100 °C), all ice has melted and water warms steadily as a liquid (midpoint ≈ 50 °C).",
+          "id": "g6_ch08_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "At minute 18 (on the 100 °C plateau), a student holds a cool dry steel plate 5 cm above the beaker and sees drops of water forming on the plate. Why can the rising 100 °C steam burn a hand much worse than 100 °C liquid water?",
+          "options": [
+            "Because 100 °C steam carries extra latent heat of vaporization, which it releases instantly upon condensing on cooler skin",
+            "Because steam is at 150 °C",
+            "Because steel heats the steam",
+            "Because liquid water has no heat"
+          ],
+          "answer_index": 0,
+          "answer": "Because 100 °C steam carries extra latent heat of vaporization, which it releases instantly upon condensing on cooler skin",
+          "explanation": "Condensing steam dumps its stored latent heat of vaporization onto the skin.",
+          "id": "g6_ch08_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch08_fo_cs_03",
+      "title": "Case Study 3: Testing Earthen Matkas vs. Steel Vessels in Summer & Monsoon",
+      "scenario": "A student tested three 1-litre water containers filled with 32 °C tap water and placed in a breezy shady verandah:\n• Container 1: Uncoated porous earthen matka\n• Container 2: Identical earthen matka coated outside with waterproof oil paint\n• Container 3: Stainless-steel jug\n\nTest 1 — Dry Summer Day (Air = 38 °C, Humidity = 20%): After 3 hours → Container 1 = 23 °C | Container 2 = 34 °C | Container 3 = 35 °C\nTest 2 — Humid Monsoon Day (Air = 32 °C, Humidity = 90%): After 3 hours → Container 1 = 30.5 °C | Container 2 = 32 °C | Container 3 = 32 °C",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "In Test 1 (dry summer), why did Container 1 cool down by 9 °C (from 32 °C to 23 °C) while Container 2 (painted matka) actually WARMED UP to 34 °C?",
+          "options": [
+            "Oil paint generates its own heat",
+            "Container 1 had hidden ice",
+            "Clay only cools when painted",
+            "Waterproof oil paint sealed the clay pores of Container 2, blocking seepage and evaporative cooling so it warmed toward the 38 °C air just like the steel jug"
+          ],
+          "answer_index": 3,
+          "answer": "Waterproof oil paint sealed the clay pores of Container 2, blocking seepage and evaporative cooling so it warmed toward the 38 °C air just like the steel jug",
+          "explanation": "Sealing the pores eliminates evaporative cooling completely!",
+          "id": "g6_ch08_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why did the uncoated matka (Container 1) cool water by 9 °C in Test 1 (20% humidity), but by only 1.5 °C in Test 2 (90% humidity)?",
+          "options": [
+            "In 90% humid monsoon air, the air is already nearly saturated with water vapour, slowing evaporation from the matka's pores and sharply reducing cooling",
+            "The matka broke in Test 2",
+            "Monsoon water cannot evaporate at all",
+            "32 °C is too cold for evaporation"
+          ],
+          "answer_index": 0,
+          "answer": "In 90% humid monsoon air, the air is already nearly saturated with water vapour, slowing evaporation from the matka's pores and sharply reducing cooling",
+          "explanation": "High humidity drastically lowers evaporation rate and evaporative cooling.",
+          "id": "g6_ch08_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "On the dry summer day (Test 1), what happened to the total VOLUME of water inside Container 1 compared to Container 3 after 3 hours?",
+          "options": [
+            "Container 1 had slightly LESS water left (a small amount seeped out and evaporated to produce the 9 °C cooling), while Container 3 kept its full volume",
+            "Container 3 lost more water",
+            "Both lost half their water",
+            "Container 1 gained extra water"
+          ],
+          "answer_index": 0,
+          "answer": "Container 1 had slightly LESS water left (a small amount seeped out and evaporated to produce the 9 °C cooling), while Container 3 kept its full volume",
+          "explanation": "Evaporative cooling always trades a tiny fraction of evaporated water mass for cooling the remaining liquid!",
+          "id": "g6_ch08_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Thinking Visible White 'Steam' or Clouds Are Pure Water Vapour (Gas)",
+      "how_to_avoid": "Pure water vapour is 100% INVISIBLE! Visible clouds, fog, and the white mist above a boiling kettle are millions of tiny condensed LIQUID water droplets (or ice crystals)."
+    },
+    {
+      "trap": "Assuming Temperature Keeps Rising While Pure Ice Melts or Pure Water Boils",
+      "how_to_avoid": "During a pure phase change, temperature stays FLAT (0 °C during melting; 100 °C during boiling at sea level) because supplied heat goes into latent heat."
+    },
+    {
+      "trap": "Confusing Evaporation with Boiling",
+      "how_to_avoid": "Evaporation = slow, surface-only, ALL temperatures, causes cooling. Boiling = rapid, entire bulk with bubbles, fixed boiling point (100 °C at sea level)."
+    },
+    {
+      "trap": "Thinking High Humidity Speeds Up Evaporation (or Helps Desert Coolers)",
+      "how_to_avoid": "High humidity means air is already packed with water vapour—it SLOWS DOWN evaporation, slows drying of clothes, and makes matkas and desert coolers much less effective!"
+    },
+    {
+      "trap": "Thinking Water Contracts All the Way Down to 0 °C Like Other Liquids",
+      "how_to_avoid": "Remember Water's Anomaly: water is DENSEST at 4 °C, then EXPANDS from 4 °C to 0 °C (and ≈ 9% on freezing), so ice floats on top of 4 °C bottom water in winter lakes!"
+    }
+  ]
+}

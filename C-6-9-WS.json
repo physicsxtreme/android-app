@@ -1,0 +1,2786 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 9,
+    "chapter_title": "Methods of Separation in Everyday Life",
+    "section": "worksheets",
+    "file_code": "C-6-9-WS",
+    "total_sets": 10,
+    "questions_per_set": 25,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "worksheets": [
+    {
+      "set_number": 1,
+      "title": "Why Do We Separate Substances? & Basics of Mixtures",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is a physical combination of two or more substances mixed together called?",
+          "options": [
+            "Element",
+            "Magnet",
+            "Mixture",
+            "Shadow"
+          ],
+          "answer_index": 2,
+          "answer": "Mixture",
+          "explanation": "A mixture contains two or more substances physically mixed together.",
+          "id": "g6_ch09_ws_s01_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a main reason we separate substances from a mixture?",
+          "options": [
+            "To increase impurities",
+            "To make food tasteless",
+            "To remove unwanted or harmful impurities, or to obtain useful components separately",
+            "To destroy all substances"
+          ],
+          "answer_index": 2,
+          "answer": "To remove unwanted or harmful impurities, or to obtain useful components separately",
+          "explanation": "Separation either removes unwanted impurities or recovers useful components.",
+          "id": "g6_ch09_ws_s01_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "When we pick small stones out of rice before cooking, why are we separating them?",
+          "options": [
+            "To obtain stones as food",
+            "To remove harmful, non-edible impurities",
+            "To dissolve the rice",
+            "To make rice heavier"
+          ],
+          "answer_index": 1,
+          "answer": "To remove harmful, non-edible impurities",
+          "explanation": "Stones are harmful impurities that can damage teeth and must be removed.",
+          "id": "g6_ch09_ws_s01_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "When we churn curd to get butter and buttermilk, why are we separating the mixture?",
+          "options": [
+            "To dissolve buttermilk",
+            "To throw away butter",
+            "To remove stones",
+            "To obtain two different useful components separately"
+          ],
+          "answer_index": 3,
+          "answer": "To obtain two different useful components separately",
+          "explanation": "Both butter and buttermilk are useful food components.",
+          "id": "g6_ch09_ws_s01_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "When we strain brewed tea through a strainer, what is the purpose of separation?",
+          "options": [
+            "To remove non-useful used tea leaves from the liquid tea",
+            "To freeze the tea",
+            "To remove sugar",
+            "To add more tea leaves"
+          ],
+          "answer_index": 0,
+          "answer": "To remove non-useful used tea leaves from the liquid tea",
+          "explanation": "Used tea leaves are unwanted solid residue in a cup of tea.",
+          "id": "g6_ch09_ws_s01_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Every separation method works by taking advantage of a difference in:",
+          "options": [
+            "Only the price of the components",
+            "Only the age of the mixture",
+            "A physical property of the components (such as size, weight, color, solubility, or magnetism)",
+            "Random guessing"
+          ],
+          "answer_index": 2,
+          "answer": "A physical property of the components (such as size, weight, color, solubility, or magnetism)",
+          "explanation": "Physical property differences determine which separation technique works.",
+          "id": "g6_ch09_ws_s01_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an example of a mixture in everyday life?",
+          "options": [
+            "Pure oxygen gas",
+            "A pure gold bar",
+            "Pure distilled water",
+            "Muddy pond water"
+          ],
+          "answer_index": 3,
+          "answer": "Muddy pond water",
+          "explanation": "Muddy water is a mixture of water and insoluble mud/sand particles.",
+          "id": "g6_ch09_ws_s01_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an everyday kitchen separation process?",
+          "options": [
+            "Reading a book",
+            "Eating a banana",
+            "Turning on a light bulb",
+            "Sifting flour through a sieve to remove coarse bran"
+          ],
+          "answer_index": 3,
+          "answer": "Sifting flour through a sieve to remove coarse bran",
+          "explanation": "Sifting flour separates fine flour from coarser bran particles.",
+          "id": "g6_ch09_ws_s01_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "When salt is harvested from seawater by solar evaporation, what is the purpose?",
+          "options": [
+            "To make sand",
+            "To obtain a useful component (common salt) from seawater",
+            "To destroy seawater",
+            "To collect fish"
+          ],
+          "answer_index": 1,
+          "answer": "To obtain a useful component (common salt) from seawater",
+          "explanation": "Evaporating seawater recovers useful common salt.",
+          "id": "g6_ch09_ws_s01_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why can't one single separation method separate EVERY kind of mixture?",
+          "options": [
+            "Because different mixtures have components differing in different physical properties (size vs. solubility vs. magnetism)",
+            "Because sieves work on gases too",
+            "Because there is only one method in science",
+            "Because mixtures never separate"
+          ],
+          "answer_index": 0,
+          "answer": "Because different mixtures have components differing in different physical properties (size vs. solubility vs. magnetism)",
+          "explanation": "We match the separation method to the specific property difference.",
+          "id": "g6_ch09_ws_s01_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A physical combination of two or more substances mixed together is called a ______.",
+          "answer": "mixture",
+          "explanation": "Examples: muddy water, salt water, rice with stones.",
+          "id": "g6_ch09_ws_s01_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "We separate small stones from rice to remove ______ impurities.",
+          "answer": "harmful",
+          "explanation": "Also acceptable: unwanted or non-useful.",
+          "id": "g6_ch09_ws_s01_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Churning curd separates two ______ components: butter and buttermilk.",
+          "answer": "useful",
+          "explanation": "Both components are consumed.",
+          "id": "g6_ch09_ws_s01_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The choice of separation method depends on a difference in the ______ properties of the components.",
+          "answer": "physical",
+          "explanation": "Such as size, weight, solubility, or magnetism.",
+          "id": "g6_ch09_ws_s01_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Straining tea removes unwanted tea ______ from the liquid tea.",
+          "answer": "leaves",
+          "explanation": "Common kitchen filtration.",
+          "id": "g6_ch09_ws_s01_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "We always throw away one of the separated components of every mixture.",
+          "answer": false,
+          "explanation": "Sometimes both separated components are useful, like butter and buttermilk.",
+          "id": "g6_ch09_ws_s01_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Seawater is a mixture of water and dissolved salts.",
+          "answer": true,
+          "explanation": "Common salt is obtained from seawater.",
+          "id": "g6_ch09_ws_s01_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Picking stones from pulses is done to remove useful components.",
+          "answer": false,
+          "explanation": "Stones are unwanted, harmful impurities.",
+          "id": "g6_ch09_ws_s01_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Every separation method relies on a difference in some physical property of the substances.",
+          "answer": true,
+          "explanation": "Core principle of Chapter 9.",
+          "id": "g6_ch09_ws_s01_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Tea with tea leaves is an example of a solid–liquid mixture.",
+          "answer": true,
+          "explanation": "Solid tea leaves mixed in liquid tea.",
+          "id": "g6_ch09_ws_s01_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "State the two main reasons why we separate components of a mixture, with one example for each.",
+          "model_answer": "1. To remove unwanted or harmful impurities (e.g., picking stones from rice, straining tea leaves). 2. To obtain two or more useful components separately (e.g., churning curd for butter and buttermilk, evaporating seawater for salt).",
+          "explanation": "Core NCERT Curiosity objective.",
+          "id": "g6_ch09_ws_s01_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What is a mixture? Give three examples of mixtures you see in daily life.",
+          "model_answer": "A mixture is a physical combination of two or more substances. Examples: muddy water, seawater (salt + water), air, rice mixed with husk/stones, brewed tea.",
+          "explanation": "Clear definition + examples.",
+          "id": "g6_ch09_ws_s01_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why do we need different methods to separate different mixtures?",
+          "model_answer": "Because the components of different mixtures differ in different physical properties—such as particle size, weight, color, solubility in water, or magnetism—so each mixture requires a method matched to its property difference.",
+          "explanation": "Explains method selection.",
+          "id": "g6_ch09_ws_s01_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "In the separation of butter from curd, are both components useful or is one thrown away? Name both components.",
+          "model_answer": "Both components are useful: solid butter and liquid buttermilk.",
+          "explanation": "Highlights dual-useful separation.",
+          "id": "g6_ch09_ws_s01_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Name three everyday situations at home where you see separation of substances happening.",
+          "model_answer": "1. Straining tea leaves from tea. 2. Picking stones/husk from rice or dal. 3. Sieving wheat flour before making chapatis (or churning curd).",
+          "explanation": "Connects science to home life.",
+          "id": "g6_ch09_ws_s01_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "title": "Handpicking & Threshing",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which method is used to separate small stones or insects from rice or pulses when impurities are present in small quantities?",
+          "options": [
+            "Evaporation",
+            "Churning",
+            "Handpicking",
+            "Magnetic separation"
+          ],
+          "answer_index": 2,
+          "answer": "Handpicking",
+          "explanation": "Handpicking is ideal for small quantities of visibly distinct solid impurities.",
+          "id": "g6_ch09_ws_s02_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "For handpicking to be practical and convenient, the unwanted impurities must be:",
+          "options": [
+            "Present in huge truckloads",
+            "Dissolved completely in water",
+            "Present in small quantities and clearly different in size, shape, or color",
+            "Microscopic and invisible"
+          ],
+          "answer_index": 2,
+          "answer": "Present in small quantities and clearly different in size, shape, or color",
+          "explanation": "Visibility and small quantity make handpicking feasible.",
+          "id": "g6_ch09_ws_s02_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which method is used by farmers to separate edible grains from harvested dry plant stalks?",
+          "options": [
+            "Filtration",
+            "Decantation",
+            "Threshing",
+            "Evaporation"
+          ],
+          "answer_index": 2,
+          "answer": "Threshing",
+          "explanation": "Threshing loosens and separates grains from dry stalks.",
+          "id": "g6_ch09_ws_s02_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How did farmers traditionally perform threshing before motorized machines?",
+          "options": [
+            "By using a bar magnet",
+            "By dissolving stalks in water",
+            "By beating bundles of dry harvested stalks on a hard rock or wooden surface (or using bullocks)",
+            "By freezing the stalks"
+          ],
+          "answer_index": 2,
+          "answer": "By beating bundles of dry harvested stalks on a hard rock or wooden surface (or using bullocks)",
+          "explanation": "Mechanical beating frees the grains from the dry stalks.",
+          "id": "g6_ch09_ws_s02_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What modern farm machine is used today on large farms to perform threshing quickly?",
+          "options": [
+            "Thresher (threshing machine)",
+            "Thermometer",
+            "Compass",
+            "Microscope"
+          ],
+          "answer_index": 0,
+          "answer": "Thresher (threshing machine)",
+          "explanation": "Motorized threshers save huge amounts of time and manual labour.",
+          "id": "g6_ch09_ws_s02_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Picking out whole cloves, bay leaves, or cardamom pods from a plate of pulao is an example of:",
+          "options": [
+            "Handpicking",
+            "Winnowing",
+            "Sedimentation",
+            "Sieving"
+          ],
+          "answer_index": 0,
+          "answer": "Handpicking",
+          "explanation": "Visibly different solid items in small quantity are removed by hand.",
+          "id": "g6_ch09_ws_s02_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why can't a farmer use handpicking to separate wheat grains from 500 kg of dry wheat stalks?",
+          "options": [
+            "Because wheat grains are liquid",
+            "Because there are millions of grains attached tightly to stalks—handpicking would take forever, whereas threshing separates them quickly",
+            "Because stalks are invisible",
+            "Because wheat is magnetic"
+          ],
+          "answer_index": 1,
+          "answer": "Because there are millions of grains attached tightly to stalks—handpicking would take forever, whereas threshing separates them quickly",
+          "explanation": "Scale and attachment make threshing necessary.",
+          "id": "g6_ch09_ws_s02_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which physical properties make handpicking easy when sorting rotten apples from fresh apples in a basket?",
+          "options": [
+            "Difference in magnetism",
+            "Difference in color, appearance, and softness/shape",
+            "Difference in solubility",
+            "Difference in boiling point"
+          ],
+          "answer_index": 1,
+          "answer": "Difference in color, appearance, and softness/shape",
+          "explanation": "Visual differences allow easy hand sorting.",
+          "id": "g6_ch09_ws_s02_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Both handpicking and threshing are used to separate which type of mixture?",
+          "options": [
+            "Gas–gas mixtures",
+            "Solid–solid mixtures",
+            "Liquid–liquid mixtures",
+            "Soluble solid–liquid mixtures"
+          ],
+          "answer_index": 1,
+          "answer": "Solid–solid mixtures",
+          "explanation": "Both separate solid components from other solids.",
+          "id": "g6_ch09_ws_s02_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "After threshing separates grains from stalks, what light dry covering is often still mixed with the grains?",
+          "options": [
+            "Muddy water",
+            "Husk (chaff)",
+            "Iron nails",
+            "Salt"
+          ],
+          "answer_index": 1,
+          "answer": "Husk (chaff)",
+          "explanation": "Husk is later removed by winnowing.",
+          "id": "g6_ch09_ws_s02_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Separating small quantities of visibly different solid impurities by hand is called ______.",
+          "answer": "handpicking",
+          "explanation": "Used for stones in rice or dal.",
+          "id": "g6_ch09_ws_s02_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The process used by farmers to separate grains from dry plant stalks is called ______.",
+          "answer": "threshing",
+          "explanation": "Done by beating stalks or using threshers.",
+          "id": "g6_ch09_ws_s02_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Handpicking is convenient only when impurities are present in ______ quantities.",
+          "answer": "small",
+          "explanation": "Not practical for huge amounts.",
+          "id": "g6_ch09_ws_s02_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Large farms use motorized ______ machines to separate grains from stalks quickly.",
+          "answer": "threshing",
+          "explanation": "Also acceptable: thresher.",
+          "id": "g6_ch09_ws_s02_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Picking small pebbles out of a plate of dal relies on differences in size, shape, and ______.",
+          "answer": "color",
+          "explanation": "Visual differences enable handpicking.",
+          "id": "g6_ch09_ws_s02_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Handpicking is the best method to separate dissolved salt from seawater.",
+          "answer": false,
+          "explanation": "Dissolved salt is invisible; evaporation is needed.",
+          "id": "g6_ch09_ws_s02_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Threshing separates grains from harvested dry stalks.",
+          "answer": true,
+          "explanation": "Core agricultural separation step.",
+          "id": "g6_ch09_ws_s02_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Handpicking works well when the impurities look completely identical to the useful substance.",
+          "answer": false,
+          "explanation": "Impurities must be visibly distinguishable in size, shape, or color.",
+          "id": "g6_ch09_ws_s02_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Threshing can be done by beating stalks on a hard surface or by using threshing machines.",
+          "answer": true,
+          "explanation": "Both traditional and modern methods.",
+          "id": "g6_ch09_ws_s02_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Sorting green chillies out of a bowl of poha by hand is an example of handpicking.",
+          "answer": true,
+          "explanation": "Everyday food example of handpicking.",
+          "id": "g6_ch09_ws_s02_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Under what two conditions is handpicking a suitable method of separation?",
+          "model_answer": "1. The unwanted impurities are present in small quantities. 2. The impurities are clearly different in size, shape, or color from the useful substance so they can be easily spotted and picked.",
+          "explanation": "Exact NCERT Curiosity criteria.",
+          "id": "g6_ch09_ws_s02_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What is threshing? Name two ways farmers carry out threshing.",
+          "model_answer": "Threshing is the process of separating edible grains from dry harvested stalks. Farmers do it by (1) beating bundles of stalks on a hard surface/stone, or (2) using motorized threshing machines (threshers).",
+          "explanation": "Clear definition + methods.",
+          "id": "g6_ch09_ws_s02_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is handpicking NOT suitable for separating fine sand mixed with wheat flour?",
+          "model_answer": "Because fine sand and flour particles are very tiny and mixed in large quantities, making it impossible to pick out every sand grain by hand.",
+          "explanation": "Explains limitation of handpicking.",
+          "id": "g6_ch09_ws_s02_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Give two everyday examples of handpicking used in your home.",
+          "model_answer": "1. Picking small stones or husk out of rice/dal before washing. 2. Picking whole spices (like cardamom or bay leaf) or green chillies out of cooked pulao/poha.",
+          "explanation": "Relatable home examples.",
+          "id": "g6_ch09_ws_s02_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How do threshing machines help modern farmers compared to manual beating?",
+          "model_answer": "Threshing machines separate huge quantities of grain from stalks much faster, with less physical fatigue and lower labour cost.",
+          "explanation": "Connects technology to agriculture.",
+          "id": "g6_ch09_ws_s02_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "title": "Winnowing & Sieving",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which method uses wind or blowing air to separate heavier solid components from lighter ones?",
+          "options": [
+            "Winnowing",
+            "Filtration",
+            "Evaporation",
+            "Sieving"
+          ],
+          "answer_index": 0,
+          "answer": "Winnowing",
+          "explanation": "Winnowing separates heavier grains from lighter husk using wind.",
+          "id": "g6_ch09_ws_s03_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What traditional bamboo tray is commonly used by Indian farmers for winnowing?",
+          "options": [
+            "Sil-batta",
+            "Matka",
+            "Soop",
+            "Chulha"
+          ],
+          "answer_index": 2,
+          "answer": "Soop",
+          "explanation": "A bamboo soop (winnowing basket) is used to drop grain–husk mixtures into the wind.",
+          "id": "g6_ch09_ws_s03_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "During winnowing, what happens to the heavier grains and the lighter husk?",
+          "options": [
+            "Both blow away together",
+            "Lighter husk falls straight down and grains blow away",
+            "Both dissolve in air",
+            "Heavier grains fall straight down near the farmer, while wind blows the lighter husk farther away into a separate heap"
+          ],
+          "answer_index": 3,
+          "answer": "Heavier grains fall straight down near the farmer, while wind blows the lighter husk farther away into a separate heap",
+          "explanation": "Difference in weight lets wind separate them into two heaps.",
+          "id": "g6_ch09_ws_s03_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which method separates solid particles of DIFFERENT SIZES using a mesh with uniform holes?",
+          "options": [
+            "Churning",
+            "Threshing",
+            "Winnowing",
+            "Sieving"
+          ],
+          "answer_index": 3,
+          "answer": "Sieving",
+          "explanation": "Fine particles pass through the sieve's pores while larger particles stay on top.",
+          "id": "g6_ch09_ws_s03_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why do people sift wheat flour through a fine kitchen sieve before kneading dough?",
+          "options": [
+            "To dissolve the flour",
+            "To freeze the bran",
+            "To separate fine flour (passes through) from coarser bran/chokar or lumps (stays on the sieve)",
+            "To make flour heavier"
+          ],
+          "answer_index": 2,
+          "answer": "To separate fine flour (passes through) from coarser bran/chokar or lumps (stays on the sieve)",
+          "explanation": "Sieving separates particles based on size difference.",
+          "id": "g6_ch09_ws_s03_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "At a building construction site, why do workers shovel sand onto a large slanted metal mesh (sieve)?",
+          "options": [
+            "To magnetize the sand",
+            "To let fine sand pass through while larger pebbles and stones roll off separately",
+            "To evaporate water",
+            "To wash the stones"
+          ],
+          "answer_index": 1,
+          "answer": "To let fine sand pass through while larger pebbles and stones roll off separately",
+          "explanation": "Construction sieves separate fine sand from coarse pebbles.",
+          "id": "g6_ch09_ws_s03_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Can you use WINNOWING to separate a mixture of two equally heavy solids (like sand and small pebbles)?",
+          "options": [
+            "Yes, always",
+            "No, because winnowing requires a clear difference in weight so wind can blow the lighter component away",
+            "Yes, wind blows pebbles away",
+            "Only indoors"
+          ],
+          "answer_index": 1,
+          "answer": "No, because winnowing requires a clear difference in weight so wind can blow the lighter component away",
+          "explanation": "Winnowing works only when one solid is significantly lighter than the other.",
+          "id": "g6_ch09_ws_s03_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Can you use SIEVING to separate a mixture of rice grains and sugar crystals of the EXACT SAME size?",
+          "options": [
+            "Yes, sieves separate by color",
+            "Yes, sieves separate by taste",
+            "Yes, if you shake hard",
+            "No, because sieving only works when the components have DIFFERENT particle sizes"
+          ],
+          "answer_index": 3,
+          "answer": "No, because sieving only works when the components have DIFFERENT particle sizes",
+          "explanation": "If both components have the same size, both either pass through or stay on top.",
+          "id": "g6_ch09_ws_s03_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "On a completely calm day with ZERO natural wind, how can a farmer still perform winnowing?",
+          "options": [
+            "It is completely impossible",
+            "By heating the husk",
+            "By using an electric fan or a winnowing machine to create blowing air",
+            "By dipping the grain in water"
+          ],
+          "answer_index": 2,
+          "answer": "By using an electric fan or a winnowing machine to create blowing air",
+          "explanation": "Artificial airflow from a fan works just like natural wind.",
+          "id": "g6_ch09_ws_s03_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which physical property difference is used in (a) Winnowing and (b) Sieving?",
+          "options": [
+            "(a) Temperature; (b) Volume",
+            "(a) Color; (b) Magnetism",
+            "(a) Weight (heavier vs. lighter); (b) Particle size (smaller vs. larger)",
+            "(a) Solubility; (b) Lustre"
+          ],
+          "answer_index": 2,
+          "answer": "(a) Weight (heavier vs. lighter); (b) Particle size (smaller vs. larger)",
+          "explanation": "Winnowing → weight difference; Sieving → size difference.",
+          "id": "g6_ch09_ws_s03_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Separating heavier and lighter solid components using wind or blowing air is called ______.",
+          "answer": "winnowing",
+          "explanation": "Separates grain from husk.",
+          "id": "g6_ch09_ws_s03_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The bamboo tray traditionally used for winnowing in India is called a ______.",
+          "answer": "soop",
+          "explanation": "Highlighted in NCERT Curiosity Chapter 9.",
+          "id": "g6_ch09_ws_s03_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Separating solid components of different sizes using a mesh is called ______.",
+          "answer": "sieving",
+          "explanation": "Used for flour/bran and sand/pebbles.",
+          "id": "g6_ch09_ws_s03_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In winnowing, the ______ husk is blown farther away by the wind.",
+          "answer": "lighter",
+          "explanation": "Heavier grains fall straight down.",
+          "id": "g6_ch09_ws_s03_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "At construction sites, ______ is used to separate pebbles and stones from fine sand.",
+          "answer": "sieving",
+          "explanation": "Uses a large slanted wire mesh.",
+          "id": "g6_ch09_ws_s03_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Winnowing is used to separate heavier grains from lighter husk using wind.",
+          "answer": true,
+          "explanation": "Core definition of winnowing.",
+          "id": "g6_ch09_ws_s03_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Sieving can separate two solids even if both have the exact same particle size.",
+          "answer": false,
+          "explanation": "Sieving requires a clear difference in particle size.",
+          "id": "g6_ch09_ws_s03_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "During winnowing, the heavier grains are blown farther away by the wind than the lighter husk.",
+          "answer": false,
+          "explanation": "Heavier grains fall straight down; lighter husk blows farther away.",
+          "id": "g6_ch09_ws_s03_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Sifting wheat flour to remove coarse bran (chokar) is an example of sieving.",
+          "answer": true,
+          "explanation": "Classic kitchen sieving.",
+          "id": "g6_ch09_ws_s03_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A sieve has pores/holes of a specific size that allow smaller particles to pass through while trapping larger ones.",
+          "answer": true,
+          "explanation": "How a sieve works.",
+          "id": "g6_ch09_ws_s03_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain how winnowing separates husk from wheat grains.",
+          "model_answer": "The farmer stands at a height and gently drops the grain–husk mixture from a bamboo soop into blowing wind. The heavier wheat grains fall straight down to form a heap near the farmer, while the lighter husk is blown farther away to form a separate heap.",
+          "explanation": "Clear NCERT Curiosity description.",
+          "id": "g6_ch09_ws_s03_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "When is sieving used? Give one kitchen example and one construction-site example.",
+          "model_answer": "Sieving is used to separate solid mixtures whose components have different particle sizes. Kitchen: sifting fine wheat flour from coarse bran (chokar). Construction site: sifting fine sand from larger pebbles and stones.",
+          "explanation": "Covers both key applications.",
+          "id": "g6_ch09_ws_s03_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it sometimes healthier NOT to remove all the bran (chokar) by over-sieving whole wheat flour?",
+          "model_answer": "Because wheat bran is rich in dietary fibre (roughage) and vitamins, which are important for healthy digestion (connecting Chapter 3 and Chapter 9!).",
+          "explanation": "Cross-chapter nutritional insight!",
+          "id": "g6_ch09_ws_s03_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "What is the main difference between the physical property used in winnowing and the one used in sieving?",
+          "model_answer": "Winnowing uses a difference in WEIGHT (heavier vs. lighter solids) with blowing air, whereas sieving uses a difference in PARTICLE SIZE (smaller vs. larger solids) with a mesh.",
+          "explanation": "Crisp property contrast.",
+          "id": "g6_ch09_ws_s03_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is winnowing ineffective inside a completely closed room with no fan or breeze?",
+          "model_answer": "Because winnowing requires moving air (wind) to blow the lighter component away from the heavier component.",
+          "explanation": "Explains role of airflow.",
+          "id": "g6_ch09_ws_s03_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "title": "Evaporation & Salt Harvesting from Seawater",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which method is used to obtain solid common salt dissolved in water?",
+          "options": [
+            "Evaporation",
+            "Winnowing",
+            "Handpicking",
+            "Sieving"
+          ],
+          "answer_index": 0,
+          "answer": "Evaporation",
+          "explanation": "Evaporating the water leaves the solid dissolved salt behind.",
+          "id": "g6_ch09_ws_s04_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Why can't you separate dissolved salt from saltwater using a kitchen strainer or filter paper?",
+          "options": [
+            "Because filter paper dissolves salt",
+            "Because salt is magnetic",
+            "Because salt floats on top",
+            "Because dissolved salt particles are so tiny that they pass right through the pores of any filter along with water"
+          ],
+          "answer_index": 3,
+          "answer": "Because dissolved salt particles are so tiny that they pass right through the pores of any filter along with water",
+          "explanation": "Filtration only traps INSOLUBLE solids, not dissolved (soluble) solids.",
+          "id": "g6_ch09_ws_s04_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "How is common salt harvested on a large scale from seawater along India's coasts (such as Gujarat and Tamil Nadu)?",
+          "options": [
+            "Seawater is trapped in shallow, wide flat pits (salt pans) under the hot Sun so water evaporates, leaving solid salt behind",
+            "By picking salt crystals by hand from waves",
+            "By freezing the ocean",
+            "By winnowing seawater"
+          ],
+          "answer_index": 0,
+          "answer": "Seawater is trapped in shallow, wide flat pits (salt pans) under the hot Sun so water evaporates, leaving solid salt behind",
+          "explanation": "Solar evaporation in shallow salt pans produces sea salt.",
+          "id": "g6_ch09_ws_s04_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "In a school lab, if you heat a porcelain dish containing salt solution over a burner until all water vanishes, what remains in the dish?",
+          "options": [
+            "Liquid oil",
+            "Solid ice",
+            "Nothing at all",
+            "White solid salt"
+          ],
+          "answer_index": 3,
+          "answer": "White solid salt",
+          "explanation": "Water evaporates as vapour while non-volatile salt stays behind.",
+          "id": "g6_ch09_ws_s04_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why are coastal salt pans built VERY WIDE and SHALLOW instead of deep and narrow?",
+          "options": [
+            "Shallow pans freeze faster",
+            "Deep pits cannot hold salt",
+            "To hide the salt",
+            "A large exposed surface area speeds up solar evaporation of seawater dramatically"
+          ],
+          "answer_index": 3,
+          "answer": "A large exposed surface area speeds up solar evaporation of seawater dramatically",
+          "explanation": "Connects Chapter 8 (surface area → faster evaporation) with Chapter 9!",
+          "id": "g6_ch09_ws_s04_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which type of mixture is separated by evaporation?",
+          "options": [
+            "Iron nails in sawdust",
+            "A soluble solid dissolved in a liquid (e.g., salt in water)",
+            "Two insoluble solids (e.g., sand and stones)",
+            "Two immiscible liquids (e.g., oil and water)"
+          ],
+          "answer_index": 1,
+          "answer": "A soluble solid dissolved in a liquid (e.g., salt in water)",
+          "explanation": "Evaporation recovers a soluble solid from a liquid solvent.",
+          "id": "g6_ch09_ws_s04_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "When saltwater is evaporated in an open dish, what happens to the liquid water?",
+          "options": [
+            "It turns into solid salt",
+            "It converts into water vapour and escapes into the air",
+            "It turns into sand",
+            "It stays at the bottom"
+          ],
+          "answer_index": 1,
+          "answer": "It converts into water vapour and escapes into the air",
+          "explanation": "In open evaporation, the liquid escapes as vapour while the solid is recovered.",
+          "id": "g6_ch09_ws_s04_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Is the raw salt left behind in coastal salt pans immediately ready for eating, or is it further purified?",
+          "options": [
+            "It is melted into glass",
+            "It is a mixture of salts and impurities, so it is further purified before reaching our kitchens",
+            "It is thrown away",
+            "It is 100% pure right off the mud floor"
+          ],
+          "answer_index": 1,
+          "answer": "It is a mixture of salts and impurities, so it is further purified before reaching our kitchens",
+          "explanation": "Crude sea salt is refined and iodised before domestic use.",
+          "id": "g6_ch09_ws_s04_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which famous historical event in India's freedom struggle was connected to making salt from seawater by solar evaporation?",
+          "options": [
+            "Mahatma Gandhi's Dandi March (Salt Satyagraha) in Gujarat",
+            "The Green Revolution",
+            "The Moon landing",
+            "The discovery of lodestone"
+          ],
+          "answer_index": 0,
+          "answer": "Mahatma Gandhi's Dandi March (Salt Satyagraha) in Gujarat",
+          "explanation": "Connects Indian heritage to solar evaporation of seawater!",
+          "id": "g6_ch09_ws_s04_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following mixtures can be separated by EVAPORATION?",
+          "options": [
+            "Sand mixed with pebbles",
+            "Sugar dissolved in water",
+            "Rice mixed with husk",
+            "Iron filings mixed with chalk"
+          ],
+          "answer_index": 1,
+          "answer": "Sugar dissolved in water",
+          "explanation": "Sugar is a soluble solid in water and can be recovered by evaporation.",
+          "id": "g6_ch09_ws_s04_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The method used to separate a soluble solid like salt from water is ______.",
+          "answer": "evaporation",
+          "explanation": "Liquid turns to vapour; solid remains.",
+          "id": "g6_ch09_ws_s04_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Common salt is obtained from seawater by trapping it in shallow ______ pans under the Sun.",
+          "answer": "salt",
+          "explanation": "Also acceptable: pits.",
+          "id": "g6_ch09_ws_s04_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Dissolved salt CANNOT be separated from water by ______ because it passes right through the pores.",
+          "answer": "filtration",
+          "explanation": "Also acceptable: sieving.",
+          "id": "g6_ch09_ws_s04_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "When saltwater is heated in a dish, water escapes as ______ and solid salt is left behind.",
+          "answer": "vapour",
+          "explanation": "Also acceptable: steam.",
+          "id": "g6_ch09_ws_s04_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Wide, shallow salt pans have a large ______ area, which speeds up evaporation.",
+          "answer": "surface",
+          "explanation": "Links Chapter 8 and Chapter 9.",
+          "id": "g6_ch09_ws_s04_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Filtration can easily separate dissolved common salt from clear saltwater.",
+          "answer": false,
+          "explanation": "Dissolved salt passes through filter paper; evaporation is required.",
+          "id": "g6_ch09_ws_s04_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Common salt is harvested from seawater by solar evaporation in shallow coastal pits.",
+          "answer": true,
+          "explanation": "Standard salt-pan method.",
+          "id": "g6_ch09_ws_s04_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "When saltwater evaporates, the salt evaporates into the air along with the water.",
+          "answer": false,
+          "explanation": "Only pure water evaporates; solid salt stays behind.",
+          "id": "g6_ch09_ws_s04_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Evaporation is useful for separating an insoluble solid like stones from sand.",
+          "answer": false,
+          "explanation": "Evaporation separates a soluble solid from a liquid.",
+          "id": "g6_ch09_ws_s04_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Heating a salt solution speeds up evaporation compared to leaving it in a cool room.",
+          "answer": true,
+          "explanation": "Higher temperature accelerates evaporation.",
+          "id": "g6_ch09_ws_s04_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain how common salt is obtained from seawater on a large scale.",
+          "model_answer": "Seawater is collected in wide, shallow flat pits (salt pans) near the coast and left under the hot Sun. Over several days, the water evaporates completely into water vapour, leaving behind solid salt crystals, which are then collected and purified.",
+          "explanation": "Complete NCERT Curiosity process.",
+          "id": "g6_ch09_ws_s04_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why can't we separate salt from saltwater using sieving or filtration?",
+          "model_answer": "Because salt is completely soluble in water—its tiny dissolved particles pass straight through the pores of any sieve or filter paper along with the water.",
+          "explanation": "Explains why evaporation is necessary.",
+          "id": "g6_ch09_ws_s04_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are coastal salt pans made wide and shallow rather than narrow and deep?",
+          "model_answer": "Because a wide, shallow pan exposes a much larger surface area to sunlight and wind, making the seawater evaporate much faster.",
+          "explanation": "Connects evaporation factors to real-world design.",
+          "id": "g6_ch09_ws_s04_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "If you want to recover BOTH solid salt AND pure liquid water from saltwater, what second process must you combine with evaporation?",
+          "model_answer": "Condensation—cooling the escaping water vapour on a cold surface turns it back into pure liquid water while solid salt stays in the heating vessel.",
+          "explanation": "Previews distillation.",
+          "id": "g6_ch09_ws_s04_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe a simple classroom experiment to prove that clear salty water actually contains solid salt.",
+          "model_answer": "Pour a small amount of salty water into a porcelain dish or metal spoon and heat it gently until all the water evaporates. A white powdery residue of solid salt is left behind in the dish.",
+          "explanation": "Simple lab verification.",
+          "id": "g6_ch09_ws_s04_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "title": "Sedimentation & Decantation",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "When muddy water is left undisturbed in a glass for 15 minutes, the heavier mud and sand particles sink to the bottom. What is this process called?",
+          "options": [
+            "Winnowing",
+            "Evaporation",
+            "Sedimentation",
+            "Churning"
+          ],
+          "answer_index": 2,
+          "answer": "Sedimentation",
+          "explanation": "Settling of heavier insoluble solids at the bottom is sedimentation.",
+          "id": "g6_ch09_ws_s05_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What are the heavier insoluble solid particles that settle at the bottom during sedimentation called?",
+          "options": [
+            "Solute",
+            "Sediment",
+            "Filtrate",
+            "Vapour"
+          ],
+          "answer_index": 1,
+          "answer": "Sediment",
+          "explanation": "The settled solid layer at the bottom is called sediment.",
+          "id": "g6_ch09_ws_s05_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "After sedimentation, gently pouring the clear upper liquid into another glass WITHOUT disturbing the settled sediment is called:",
+          "options": [
+            "Threshing",
+            "Magnetic separation",
+            "Sieving",
+            "Decantation"
+          ],
+          "answer_index": 3,
+          "answer": "Decantation",
+          "explanation": "Decantation pours off the clear supernatant liquid.",
+          "id": "g6_ch09_ws_s05_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Before cooking rice or dal, we wash it with water, let the heavy rice settle at the bottom, and pour away the dusty water on top. Which TWO processes are used here?",
+          "options": [
+            "Evaporation and condensation",
+            "Sedimentation and decantation",
+            "Churning and magnetism",
+            "Winnowing and threshing"
+          ],
+          "answer_index": 1,
+          "answer": "Sedimentation and decantation",
+          "explanation": "Classic everyday kitchen example of sedimentation + decantation!",
+          "id": "g6_ch09_ws_s05_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Besides separating an insoluble solid from a liquid, what OTHER type of mixture can DECANTATION separate?",
+          "options": [
+            "Two gases",
+            "Two immiscible liquids that form separate layers (such as mustard oil floating on water)",
+            "Two miscible liquids (like vinegar and water)",
+            "Dissolved salt in water"
+          ],
+          "answer_index": 1,
+          "answer": "Two immiscible liquids that form separate layers (such as mustard oil floating on water)",
+          "explanation": "Since oil floats as a distinct top layer on water, it can be decanted off!",
+          "id": "g6_ch09_ws_s05_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why must you leave a beaker of sandy water completely UNDISTURBED during sedimentation?",
+          "options": [
+            "So the water freezes",
+            "So the sand floats",
+            "So the sand dissolves",
+            "So gravity can pull the heavier sand particles smoothly down to the bottom without stirring them back up"
+          ],
+          "answer_index": 3,
+          "answer": "So gravity can pull the heavier sand particles smoothly down to the bottom without stirring them back up",
+          "explanation": "Stirring keeps insoluble particles suspended.",
+          "id": "g6_ch09_ws_s05_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why does decantation alone often leave muddy water STILL slightly cloudy?",
+          "options": [
+            "Because water is opaque",
+            "Because very fine clay/mud particles stay suspended in the water and do not settle quickly, so they pour over with the liquid",
+            "Because mud is soluble",
+            "Because decantation adds mud"
+          ],
+          "answer_index": 1,
+          "answer": "Because very fine clay/mud particles stay suspended in the water and do not settle quickly, so they pour over with the liquid",
+          "explanation": "Fine suspended particles require filtration after decantation.",
+          "id": "g6_ch09_ws_s05_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Can sedimentation and decantation separate SAWDUST (which floats on top of water) from water?",
+          "options": [
+            "Yes, by winnowing",
+            "Yes, sawdust sinks like rocks",
+            "Yes, sawdust dissolves",
+            "No—sawdust floats instead of settling to the bottom as sediment; filtration or skimming is better"
+          ],
+          "answer_index": 3,
+          "answer": "No—sawdust floats instead of settling to the bottom as sediment; filtration or skimming is better",
+          "explanation": "Sedimentation works only when the insoluble solid is HEAVIER than the liquid and sinks.",
+          "id": "g6_ch09_ws_s05_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "In a glass containing mustard oil floating on top of water, which liquid pours out FIRST when you gently tilt the glass to decant?",
+          "options": [
+            "Water (the bottom layer)",
+            "Both mixed together",
+            "Neither pours out",
+            "Mustard oil (the top layer)"
+          ],
+          "answer_index": 3,
+          "answer": "Mustard oil (the top layer)",
+          "explanation": "Decantation always pours off the upper layer first.",
+          "id": "g6_ch09_ws_s05_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which property difference allows sedimentation to separate sand from water?",
+          "options": [
+            "Sand is INSOLUBLE in water and HEAVIER (denser) than water",
+            "Sand is magnetic",
+            "Sand is lighter than air",
+            "Sand is soluble in water"
+          ],
+          "answer_index": 0,
+          "answer": "Sand is INSOLUBLE in water and HEAVIER (denser) than water",
+          "explanation": "Insolubility + higher density than water drive sedimentation.",
+          "id": "g6_ch09_ws_s05_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The process in which heavier insoluble solid particles settle at the bottom of a liquid is called ______.",
+          "answer": "sedimentation",
+          "explanation": "Requires leaving the mixture undisturbed.",
+          "id": "g6_ch09_ws_s05_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The solid layer that settles at the bottom during sedimentation is called the ______.",
+          "answer": "sediment",
+          "explanation": "Example: settled sand or mud.",
+          "id": "g6_ch09_ws_s05_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Gently pouring out the clear upper liquid without disturbing the settled sediment is called ______.",
+          "answer": "decantation",
+          "explanation": "Follows sedimentation.",
+          "id": "g6_ch09_ws_s05_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Washing rice or pulses with water and pouring off the dirty water uses sedimentation and ______.",
+          "answer": "decantation",
+          "explanation": "Everyday kitchen separation.",
+          "id": "g6_ch09_ws_s05_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Decantation can also separate two immiscible liquids like mustard ______ and water.",
+          "answer": "oil",
+          "explanation": "Oil floats as a separate upper layer.",
+          "id": "g6_ch09_ws_s05_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Sedimentation works for separating dissolved sugar from water.",
+          "answer": false,
+          "explanation": "Sugar is soluble and does not settle; sedimentation only works for heavier insoluble solids.",
+          "id": "g6_ch09_ws_s05_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "During decantation, we should shake the beaker vigorously before pouring.",
+          "answer": false,
+          "explanation": "Shaking disturbs the sediment; we must pour gently without disturbing it.",
+          "id": "g6_ch09_ws_s05_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Mustard oil and water can be separated by decantation because they form two distinct layers.",
+          "answer": true,
+          "explanation": "Immiscible liquids separate into layers.",
+          "id": "g6_ch09_ws_s05_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Washing dal and pouring off the cloudy water is an example of sedimentation and decantation.",
+          "answer": true,
+          "explanation": "Direct NCERT Curiosity example.",
+          "id": "g6_ch09_ws_s05_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Very fine clay particles in muddy water always become 100% crystal clear using decantation alone.",
+          "answer": false,
+          "explanation": "Fine suspended particles often need filtration to make the water clear.",
+          "id": "g6_ch09_ws_s05_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define sedimentation and decantation with one everyday example.",
+          "model_answer": "Sedimentation is the settling of heavier insoluble solid particles at the bottom of a liquid when left undisturbed. Decantation is gently pouring off the clear upper liquid without disturbing the sediment. Example: washing rice/dal with water and pouring off the dusty water.",
+          "explanation": "Clear definitions + example.",
+          "id": "g6_ch09_ws_s05_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you separate a mixture of mustard oil and water using decantation?",
+          "model_answer": "Leave the mixture undisturbed in a beaker until the lighter mustard oil forms a separate layer floating on top of the water. Gently tilt the beaker and pour the top oil layer into another container.",
+          "explanation": "Explains liquid–liquid decantation.",
+          "id": "g6_ch09_ws_s05_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is decantation NOT enough to make very muddy river water completely clear?",
+          "model_answer": "Because very tiny, light clay particles remain suspended in the water instead of settling quickly, so they pass over with the poured liquid—filtration is needed to trap them.",
+          "explanation": "Connects decantation to filtration.",
+          "id": "g6_ch09_ws_s05_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why can't sedimentation separate common salt from saltwater?",
+          "model_answer": "Because common salt is completely soluble in water and does not settle at the bottom as a solid sediment.",
+          "explanation": "Reinforces insolubility requirement.",
+          "id": "g6_ch09_ws_s05_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "While decanting water from sandy water, why should you tilt the beaker slowly and steadily?",
+          "model_answer": "To avoid stirring up the settled sand at the bottom so that only the clear upper water pours into the second container.",
+          "explanation": "Good lab technique.",
+          "id": "g6_ch09_ws_s05_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 6,
+      "title": "Filtration, Residue & Filtrate",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the process of separating fine insoluble solid particles from a liquid by passing the mixture through a porous medium (like filter paper or cloth) called?",
+          "options": [
+            "Evaporation",
+            "Filtration",
+            "Winnowing",
+            "Threshing"
+          ],
+          "answer_index": 1,
+          "answer": "Filtration",
+          "explanation": "Filtration traps insoluble solids while letting clear liquid pass through.",
+          "id": "g6_ch09_ws_s06_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "In filtration, what is the insoluble solid left behind on the filter paper or strainer called?",
+          "options": [
+            "Vapour",
+            "Residue",
+            "Filtrate",
+            "Sediment"
+          ],
+          "answer_index": 1,
+          "answer": "Residue",
+          "explanation": "Residue stays trapped on the filter.",
+          "id": "g6_ch09_ws_s06_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "In filtration, what is the clear liquid that passes through the filter paper and collects in the beaker below called?",
+          "options": [
+            "Residue",
+            "Husk",
+            "Sediment",
+            "Filtrate"
+          ],
+          "answer_index": 3,
+          "answer": "Filtrate",
+          "explanation": "Filtrate is the clean liquid collected after filtering.",
+          "id": "g6_ch09_ws_s06_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "When you strain brewed tea through a tea strainer, which is the RESIDUE and which is the FILTRATE?",
+          "options": [
+            "Residue = liquid tea; Filtrate = tea leaves",
+            "Both are residue",
+            "Both are filtrate",
+            "Residue = tea leaves; Filtrate = liquid tea"
+          ],
+          "answer_index": 3,
+          "answer": "Residue = tea leaves; Filtrate = liquid tea",
+          "explanation": "Tea leaves stay on the strainer (residue); liquid tea passes into the cup (filtrate).",
+          "id": "g6_ch09_ws_s06_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why is FILTER PAPER much better than a tea strainer or cotton cloth for filtering very fine muddy water?",
+          "options": [
+            "Filter paper has microscopically tiny pores that trap even very fine mud/clay particles that would slip through a strainer or cloth",
+            "Filter paper has bigger holes than a strainer",
+            "Filter paper dissolves mud",
+            "Filter paper is made of metal"
+          ],
+          "answer_index": 0,
+          "answer": "Filter paper has microscopically tiny pores that trap even very fine mud/clay particles that would slip through a strainer or cloth",
+          "explanation": "Smaller pore size traps finer insoluble particles.",
+          "id": "g6_ch09_ws_s06_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "How is a circular sheet of filter paper folded before placing it inside a glass funnel?",
+          "options": [
+            "Cut into tiny confetti",
+            "Folded in half, then folded in half again (into quarters), and opened into a cone shape",
+            "Crumpled into a tight ball",
+            "Laid completely flat on the table"
+          ],
+          "answer_index": 1,
+          "answer": "Folded in half, then folded in half again (into quarters), and opened into a cone shape",
+          "explanation": "Folding into a cone fits snugly inside the funnel.",
+          "id": "g6_ch09_ws_s06_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "When preparing paneer (cottage cheese) at home by curdling milk with lemon juice, how is solid paneer separated from the liquid whey?",
+          "options": [
+            "By winnowing",
+            "By filtration through a clean muslin cloth (or fine strainer)",
+            "By threshing",
+            "By magnetic separation"
+          ],
+          "answer_index": 1,
+          "answer": "By filtration through a clean muslin cloth (or fine strainer)",
+          "explanation": "Muslin cloth acts as a filter trapping solid paneer (residue) while whey (filtrate) drains out.",
+          "id": "g6_ch09_ws_s06_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following mixtures can be cleanly separated by FILTRATION?",
+          "options": [
+            "Chalk powder in water (or sand in water)",
+            "Sugar in water",
+            "Common salt in water",
+            "Vinegar in water"
+          ],
+          "answer_index": 0,
+          "answer": "Chalk powder in water (or sand in water)",
+          "explanation": "Chalk powder and sand are insoluble solids; salt, sugar, and vinegar pass right through filter paper.",
+          "id": "g6_ch09_ws_s06_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why is it smart to do SEDIMENTATION and DECANTATION before filtering very muddy water through filter paper?",
+          "options": [
+            "Because filtration doesn't work on water",
+            "To make the filter paper wet with oil",
+            "Removing the heavy mud first prevents the fine pores of the filter paper from clogging up quickly",
+            "To dissolve the mud"
+          ],
+          "answer_index": 2,
+          "answer": "Removing the heavy mud first prevents the fine pores of the filter paper from clogging up quickly",
+          "explanation": "Pre-settling keeps filtration fast and prevents clogging.",
+          "id": "g6_ch09_ws_s06_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is NOT used as a filter in everyday life or science labs?",
+          "options": [
+            "Muslin cloth",
+            "Filter paper",
+            "Tea strainer",
+            "A solid glass plate with no holes"
+          ],
+          "answer_index": 3,
+          "answer": "A solid glass plate with no holes",
+          "explanation": "A filter MUST have pores/holes to let liquid pass through.",
+          "id": "g6_ch09_ws_s06_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Separating fine insoluble solids from a liquid using a porous medium like filter paper is called ______.",
+          "answer": "filtration",
+          "explanation": "Gives cleaner separation than decantation.",
+          "id": "g6_ch09_ws_s06_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In filtration, the solid trapped on the filter paper is called the ______.",
+          "answer": "residue",
+          "explanation": "Example: mud or tea leaves.",
+          "id": "g6_ch09_ws_s06_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In filtration, the clear liquid that passes through the filter paper is called the ______.",
+          "answer": "filtrate",
+          "explanation": "Example: clear water or liquid tea.",
+          "id": "g6_ch09_ws_s06_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Filter paper has very tiny ______ that allow liquid to pass through while trapping fine solid particles.",
+          "answer": "pores",
+          "explanation": "Also acceptable: holes.",
+          "id": "g6_ch09_ws_s06_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Separating solid paneer from liquid whey using a muslin cloth is an everyday example of ______.",
+          "answer": "filtration",
+          "explanation": "Common kitchen filtration.",
+          "id": "g6_ch09_ws_s06_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "In filtration, the clear liquid collected in the beaker below the funnel is called the residue.",
+          "answer": false,
+          "explanation": "The clear liquid is the FILTRATE; the trapped solid is the residue.",
+          "id": "g6_ch09_ws_s06_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Filter paper can separate dissolved sugar from sugar water.",
+          "answer": false,
+          "explanation": "Dissolved sugar passes right through filter paper.",
+          "id": "g6_ch09_ws_s06_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Straining tea leaves from tea is an example of filtration.",
+          "answer": true,
+          "explanation": "The tea strainer acts as a filter.",
+          "id": "g6_ch09_ws_s06_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Filter paper has much smaller pores than a kitchen tea strainer.",
+          "answer": true,
+          "explanation": "That is why filter paper traps fine mud/chalk particles.",
+          "id": "g6_ch09_ws_s06_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A circular filter paper is folded into a cone before placing it inside a funnel.",
+          "answer": true,
+          "explanation": "Standard lab filtration setup.",
+          "id": "g6_ch09_ws_s06_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define filtration, residue, and filtrate.",
+          "model_answer": "Filtration is the process of separating fine insoluble solid particles from a liquid by passing the mixture through a porous filter. The solid trapped on the filter is called the residue, and the clear liquid passing through is called the filtrate.",
+          "explanation": "Three essential lab definitions.",
+          "id": "g6_ch09_ws_s06_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does a kitchen tea strainer fail to clean muddy water, whereas filter paper succeeds?",
+          "model_answer": "A tea strainer has relatively large holes that let fine mud particles slip through, whereas filter paper has microscopically tiny pores that trap fine mud particles while letting clear water pass.",
+          "explanation": "Compares pore sizes.",
+          "id": "g6_ch09_ws_s06_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "How do you prepare paneer at home, and which separation method is used?",
+          "model_answer": "A few drops of lemon juice are added to boiling milk to curdle it into solid paneer and liquid whey. The mixture is then poured through a clean muslin cloth (filtration)—solid paneer stays on the cloth as residue and liquid whey drains out as filtrate.",
+          "explanation": "Classic NCERT Curiosity example.",
+          "id": "g6_ch09_ws_s06_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is filtration better than decantation for separating chalk powder from water?",
+          "model_answer": "Fine chalk powder stays suspended in water and pours over during decantation, whereas filter paper traps all the fine insoluble chalk particles cleanly, yielding clear filtrate.",
+          "explanation": "Contrasts decantation and filtration.",
+          "id": "g6_ch09_ws_s06_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Name three different filtering materials used in homes or labs, ordered from largest pores to smallest pores.",
+          "model_answer": "1. Kitchen tea strainer (largest pores). 2. Muslin/cotton cloth (medium pores). 3. Laboratory filter paper (smallest microscopic pores).",
+          "explanation": "Builds practical pore-size intuition.",
+          "id": "g6_ch09_ws_s06_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "title": "Churning & Magnetic Separation",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which method is used to separate butter from curd (or cream)?",
+          "options": [
+            "Magnetic separation",
+            "Sieving",
+            "Churning",
+            "Winnowing"
+          ],
+          "answer_index": 2,
+          "answer": "Churning",
+          "explanation": "Rapid spinning/churning separates lighter butter from buttermilk.",
+          "id": "g6_ch09_ws_s07_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What traditional wooden tool is used in Indian homes to churn curd into butter and buttermilk?",
+          "options": [
+            "Funnel",
+            "Soop",
+            "Sieve",
+            "Mathani (wooden churner)"
+          ],
+          "answer_index": 3,
+          "answer": "Mathani (wooden churner)",
+          "explanation": "A wooden mathani (or modern electric blender) churns curd.",
+          "id": "g6_ch09_ws_s07_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "During churning of curd, where does the butter collect, and why?",
+          "options": [
+            "Butter dissolves completely",
+            "Butter evaporates into air",
+            "Butter sinks to the bottom",
+            "Butter floats on TOP of the buttermilk because butter (fat) is lighter than buttermilk"
+          ],
+          "answer_index": 3,
+          "answer": "Butter floats on TOP of the buttermilk because butter (fat) is lighter than buttermilk",
+          "explanation": "Lighter fat globules clump together and float on top.",
+          "id": "g6_ch09_ws_s07_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which method is used to separate iron nails or iron filings mixed with sawdust or sand?",
+          "options": [
+            "Magnetic separation",
+            "Winnowing",
+            "Churning",
+            "Evaporation"
+          ],
+          "answer_index": 0,
+          "answer": "Magnetic separation",
+          "explanation": "A magnet attracts magnetic iron while leaving non-magnetic sawdust/sand behind.",
+          "id": "g6_ch09_ws_s07_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "In a scrapyard, how do workers quickly separate tonnes of scrap iron and steel from heaps of mixed non-magnetic garbage?",
+          "options": [
+            "By dissolving the garbage in water",
+            "By handpicking every piece",
+            "Using giant cranes fitted with powerful magnets (magnetic separation)",
+            "By winnowing"
+          ],
+          "answer_index": 2,
+          "answer": "Using giant cranes fitted with powerful magnets (magnetic separation)",
+          "explanation": "Magnetic cranes make industrial metal recycling fast and efficient.",
+          "id": "g6_ch09_ws_s07_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following mixtures can be separated by MAGNETIC SEPARATION?",
+          "options": [
+            "Copper shavings and sand",
+            "Salt and sugar",
+            "Wood chips and plastic beads",
+            "Iron filings and sulphur powder (or sand)"
+          ],
+          "answer_index": 3,
+          "answer": "Iron filings and sulphur powder (or sand)",
+          "explanation": "Only iron is magnetic; copper, sand, salt, sugar, wood, and plastic are all non-magnetic.",
+          "id": "g6_ch09_ws_s07_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why can't magnetic separation separate aluminum cans from plastic bottles at a recycling plant?",
+          "options": [
+            "Because aluminum is too shiny",
+            "Because cans are hollow",
+            "Because magnets attract plastic",
+            "Because BOTH aluminum and plastic are non-magnetic"
+          ],
+          "answer_index": 3,
+          "answer": "Because BOTH aluminum and plastic are non-magnetic",
+          "explanation": "Magnetic separation requires one magnetic component and one non-magnetic component.",
+          "id": "g6_ch09_ws_s07_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "In churning curd, are BOTH separated components (butter and buttermilk) useful?",
+          "options": [
+            "No, buttermilk is toxic",
+            "Neither is useful",
+            "No, butter is thrown away",
+            "Yes, both butter and buttermilk are nutritious and useful foods"
+          ],
+          "answer_index": 3,
+          "answer": "Yes, both butter and buttermilk are nutritious and useful foods",
+          "explanation": "Churning recovers two valuable food products.",
+          "id": "g6_ch09_ws_s07_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "A tailor accidentally drops steel sewing needles into a box of plastic buttons. What is the fastest separation method?",
+          "options": [
+            "Sedimentation",
+            "Magnetic separation (move a bar magnet over the box to pick up only the steel needles)",
+            "Evaporation",
+            "Churning"
+          ],
+          "answer_index": 1,
+          "answer": "Magnetic separation (move a bar magnet over the box to pick up only the steel needles)",
+          "explanation": "Steel contains iron and sticks instantly to a magnet.",
+          "id": "g6_ch09_ws_s07_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which physical property difference is used in MAGNETIC SEPARATION?",
+          "options": [
+            "One component is magnetic (iron, nickel, cobalt, steel) and the other is non-magnetic",
+            "Difference in boiling point",
+            "Difference in color",
+            "Difference in solubility"
+          ],
+          "answer_index": 0,
+          "answer": "One component is magnetic (iron, nickel, cobalt, steel) and the other is non-magnetic",
+          "explanation": "Magnetism vs. non-magnetism drives magnetic separation.",
+          "id": "g6_ch09_ws_s07_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Separating butter from curd by spinning it rapidly is called ______.",
+          "answer": "churning",
+          "explanation": "Traditional Indian dairy method.",
+          "id": "g6_ch09_ws_s07_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "During churning, the lighter ______ floats on top while buttermilk stays below.",
+          "answer": "butter",
+          "explanation": "Fat is lighter than buttermilk.",
+          "id": "g6_ch09_ws_s07_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Separating magnetic materials from non-magnetic materials using a magnet is called ______ separation.",
+          "answer": "magnetic",
+          "explanation": "Used in workshops and scrapyards.",
+          "id": "g6_ch09_ws_s07_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A traditional wooden churner used in Indian kitchens is called a ______.",
+          "answer": "mathani",
+          "explanation": "Spins curd to separate butter.",
+          "id": "g6_ch09_ws_s07_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Scrapyards use giant cranes fitted with powerful ______ to separate iron scrap for recycling.",
+          "answer": "magnets",
+          "explanation": "Industrial magnetic separation.",
+          "id": "g6_ch09_ws_s07_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Churning is used to separate iron nails from sawdust.",
+          "answer": false,
+          "explanation": "Churning separates butter from curd; magnetic separation separates iron nails from sawdust.",
+          "id": "g6_ch09_ws_s07_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "During churning of curd, butter floats on top because it is lighter than buttermilk.",
+          "answer": true,
+          "explanation": "Lighter fat clumps rise to the surface.",
+          "id": "g6_ch09_ws_s07_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Magnetic separation can separate copper wire pieces from wooden sawdust.",
+          "answer": false,
+          "explanation": "Both copper and wood are non-magnetic.",
+          "id": "g6_ch09_ws_s07_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Magnetic cranes in scrapyards help recycle iron and steel from waste heaps.",
+          "answer": true,
+          "explanation": "Important industrial application in NCERT Curiosity.",
+          "id": "g6_ch09_ws_s07_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "In churning curd, both butter and buttermilk are useful components.",
+          "answer": true,
+          "explanation": "Both are nutritious dairy products.",
+          "id": "g6_ch09_ws_s07_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain how butter is separated from curd by churning.",
+          "model_answer": "Curd is spun or agitated rapidly using a wooden mathani or electric blender. As it churns, the lighter fat particles clump together to form butter, which floats on top, leaving liquid buttermilk below.",
+          "explanation": "Clear mechanism of churning.",
+          "id": "g6_ch09_ws_s07_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What is magnetic separation? Give one workshop example and one industrial example.",
+          "model_answer": "Magnetic separation uses a magnet to pull magnetic substances (iron/steel) away from non-magnetic substances. Workshop: carpenter picking iron nails out of sawdust with a magnet. Industry: scrapyard cranes with powerful magnets lifting iron scrap from waste for recycling.",
+          "explanation": "Covers both scales.",
+          "id": "g6_ch09_ws_s07_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why can magnetic separation separate steel pins from sand, but NOT brass pins from sand?",
+          "model_answer": "Because steel contains magnetic iron (so a magnet pulls it out), whereas brass is a non-magnetic alloy—just like sand—so a magnet attracts neither.",
+          "explanation": "Connects Chapter 4 & Chapter 9.",
+          "id": "g6_ch09_ws_s07_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Which property of butter allows it to be easily scooped off after churning curd?",
+          "model_answer": "Butter is insoluble in buttermilk and is lighter (less dense) than buttermilk, so it floats cleanly on the top surface.",
+          "explanation": "Explains floating separation.",
+          "id": "g6_ch09_ws_s07_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "A carpenter's floor has sawdust, iron screws, and wood shavings mixed together. How can they recover the iron screws in 10 seconds?",
+          "model_answer": "Sweep a strong bar magnet across the floor; all the magnetic iron screws will stick to the magnet, leaving non-magnetic sawdust and wood shavings behind.",
+          "explanation": "Quick practical application.",
+          "id": "g6_ch09_ws_s07_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "title": "Choosing the Right Method by Physical Property",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which method is BEST for separating a mixture of wheat grains and dry husk?",
+          "options": [
+            "Winnowing",
+            "Magnetic separation",
+            "Filtration",
+            "Evaporation"
+          ],
+          "answer_index": 0,
+          "answer": "Winnowing",
+          "explanation": "Heavier wheat grains vs. lighter husk → winnowing.",
+          "id": "g6_ch09_ws_s08_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which method is BEST for separating fine sand from large pebbles at a construction site?",
+          "options": [
+            "Churning",
+            "Evaporation",
+            "Winnowing",
+            "Sieving"
+          ],
+          "answer_index": 3,
+          "answer": "Sieving",
+          "explanation": "Different particle sizes → sieving.",
+          "id": "g6_ch09_ws_s08_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which method is BEST for separating common salt dissolved in water?",
+          "options": [
+            "Handpicking",
+            "Filtration",
+            "Evaporation",
+            "Sieving"
+          ],
+          "answer_index": 2,
+          "answer": "Evaporation",
+          "explanation": "Soluble solid in liquid → evaporation.",
+          "id": "g6_ch09_ws_s08_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which method is BEST for separating tea leaves from brewed liquid tea?",
+          "options": [
+            "Winnowing",
+            "Evaporation",
+            "Filtration",
+            "Threshing"
+          ],
+          "answer_index": 2,
+          "answer": "Filtration",
+          "explanation": "Insoluble solid in liquid → filtration (straining).",
+          "id": "g6_ch09_ws_s08_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which method is BEST for separating small black pebbles from white rice in a kitchen bowl?",
+          "options": [
+            "Churning",
+            "Handpicking",
+            "Evaporation",
+            "Magnetic separation"
+          ],
+          "answer_index": 1,
+          "answer": "Handpicking",
+          "explanation": "Small quantity of visibly distinct solid impurities → handpicking.",
+          "id": "g6_ch09_ws_s08_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which method is BEST for separating mustard oil floating on top of water?",
+          "options": [
+            "Sieving",
+            "Winnowing",
+            "Handpicking",
+            "Decantation"
+          ],
+          "answer_index": 3,
+          "answer": "Decantation",
+          "explanation": "Two immiscible liquids forming layers → decantation.",
+          "id": "g6_ch09_ws_s08_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which method is BEST for separating iron filings mixed with chalk powder?",
+          "options": [
+            "Churning",
+            "Winnowing",
+            "Magnetic separation",
+            "Evaporation"
+          ],
+          "answer_index": 2,
+          "answer": "Magnetic separation",
+          "explanation": "Magnetic iron vs. non-magnetic chalk → magnetic separation.",
+          "id": "g6_ch09_ws_s08_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which method is BEST for separating butter from curd?",
+          "options": [
+            "Sieving",
+            "Filtration",
+            "Churning",
+            "Threshing"
+          ],
+          "answer_index": 2,
+          "answer": "Churning",
+          "explanation": "Suspended lighter fat in curd → churning.",
+          "id": "g6_ch09_ws_s08_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which method is BEST for separating wheat grains from harvested dry wheat stalks?",
+          "options": [
+            "Evaporation",
+            "Filtration",
+            "Decantation",
+            "Threshing"
+          ],
+          "answer_index": 3,
+          "answer": "Threshing",
+          "explanation": "Grains attached to stalks → threshing.",
+          "id": "g6_ch09_ws_s08_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which method is BEST for separating very fine chalk powder suspended in water to get crystal-clear water?",
+          "options": [
+            "Handpicking",
+            "Filtration (using filter paper)",
+            "Threshing",
+            "Winnowing"
+          ],
+          "answer_index": 1,
+          "answer": "Filtration (using filter paper)",
+          "explanation": "Fine insoluble solid in liquid → filtration with filter paper.",
+          "id": "g6_ch09_ws_s08_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To separate solids of different sizes (like flour and bran), we use ______.",
+          "answer": "sieving",
+          "explanation": "Size difference.",
+          "id": "g6_ch09_ws_s08_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To separate heavier grains from lighter husk using wind, we use ______.",
+          "answer": "winnowing",
+          "explanation": "Weight difference.",
+          "id": "g6_ch09_ws_s08_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To separate a soluble solid from a liquid (like salt from seawater), we use ______.",
+          "answer": "evaporation",
+          "explanation": "Boiling/evaporating off the liquid.",
+          "id": "g6_ch09_ws_s08_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To separate magnetic iron from non-magnetic sand, we use ______ separation.",
+          "answer": "magnetic",
+          "explanation": "Magnetism difference.",
+          "id": "g6_ch09_ws_s08_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To separate fine insoluble mud from water to get clear filtrate, we use ______.",
+          "answer": "filtration",
+          "explanation": "Pore-size trapping.",
+          "id": "g6_ch09_ws_s08_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Winnowing is the best method to separate dissolved sugar from lemonade.",
+          "answer": false,
+          "explanation": "Evaporation is needed for dissolved solids.",
+          "id": "g6_ch09_ws_s08_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Sieving is used when the components of a solid mixture have different sizes.",
+          "answer": true,
+          "explanation": "Core rule of sieving.",
+          "id": "g6_ch09_ws_s08_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Decantation can separate two immiscible liquids like coconut oil and water.",
+          "answer": true,
+          "explanation": "Oil floats as a separate layer.",
+          "id": "g6_ch09_ws_s08_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Magnetic separation is used to separate rice from husk.",
+          "answer": false,
+          "explanation": "Neither rice nor husk is magnetic; winnowing is used.",
+          "id": "g6_ch09_ws_s08_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Filtration separates insoluble solids from liquids.",
+          "answer": true,
+          "explanation": "Core rule of filtration.",
+          "id": "g6_ch09_ws_s08_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Match each mixture to the single best separation method: (a) Sand + pebbles, (b) Salt + water, (c) Iron nails + sawdust, (d) Butter + curd.",
+          "model_answer": "(a) Sieving, (b) Evaporation, (c) Magnetic separation, (d) Churning.",
+          "explanation": "Direct method-matching skill.",
+          "id": "g6_ch09_ws_s08_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is handpicking used for stones in a bowl of rice, whereas sieving is used for pebbles in a truckload of construction sand?",
+          "model_answer": "In a bowl of rice, stones are few and easy to pick by hand; in a truckload of sand, there are huge quantities of pebbles, so sieving through a large mesh is much faster and practical.",
+          "explanation": "Compares scale and practicality.",
+          "id": "g6_ch09_ws_s08_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "What physical property difference makes (a) filtration and (b) evaporation work?",
+          "model_answer": "(a) Filtration: one component is an INSOLUBLE solid larger than the filter pores, while the other is a liquid. (b) Evaporation: the liquid turns into vapour easily while the SOLUBLE solid stays behind.",
+          "explanation": "Clarifies underlying physics.",
+          "id": "g6_ch09_ws_s08_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "A student tries to separate a mixture of vinegar and water using decantation. Will it work? Why or why not?",
+          "model_answer": "No, because vinegar and water are MISCIBLE—they mix completely into one uniform layer rather than forming two separate layers.",
+          "explanation": "Tests immiscibility requirement.",
+          "id": "g6_ch09_ws_s08_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it important to inspect a mixture's properties BEFORE choosing a separation method?",
+          "model_answer": "Because each method only works for a specific property difference (size, weight, magnetism, solubility); picking the wrong method wastes time and fails to separate the mixture.",
+          "explanation": "Reinforces scientific reasoning.",
+          "id": "g6_ch09_ws_s08_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "title": "Multi-Step Separation of Complex Mixtures",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "You have a mixture of SAND and COMMON SALT. What is the correct sequence of methods to separate both?",
+          "options": [
+            "Magnetic separation → Churning",
+            "Winnowing → Handpicking",
+            "Add water (salt dissolves) → Filtration (traps sand as residue) → Evaporation of filtrate (recovers solid salt)",
+            "Sieving → Threshing"
+          ],
+          "answer_index": 2,
+          "answer": "Add water (salt dissolves) → Filtration (traps sand as residue) → Evaporation of filtrate (recovers solid salt)",
+          "explanation": "Solubility difference lets you filter out insoluble sand and evaporate water to recover salt!",
+          "id": "g6_ch09_ws_s09_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "You have a 3-component mixture of IRON FILINGS, SAND, and COMMON SALT. Which step should you perform FIRST?",
+          "options": [
+            "Add water first",
+            "Churn the mixture",
+            "Magnetic separation (pull out iron filings cleanly while the mixture is still dry!)",
+            "Evaporate the mixture first"
+          ],
+          "answer_index": 2,
+          "answer": "Magnetic separation (pull out iron filings cleanly while the mixture is still dry!)",
+          "explanation": "Removing iron filings FIRST while dry is fastest and cleanest.",
+          "id": "g6_ch09_ws_s09_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "After removing iron filings from the (iron + sand + salt) mixture above, what are the next TWO steps to separate sand and salt?",
+          "options": [
+            "Winnow the sand, then sieve the salt",
+            "Decant the dry sand",
+            "Add water & filter (collects sand as residue), then evaporate the salty filtrate (recovers solid salt)",
+            "Freeze the mixture, then handpick salt"
+          ],
+          "answer_index": 2,
+          "answer": "Add water & filter (collects sand as residue), then evaporate the salty filtrate (recovers solid salt)",
+          "explanation": "Dissolving → Filtration → Evaporation completes the 3-component separation.",
+          "id": "g6_ch09_ws_s09_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How can you separate a mixture of MUSTARD OIL, WATER, and SAND?",
+          "options": [
+            "Let sand settle (sedimentation), decant the top oil layer first, then decant/filter the water away from the settled sand",
+            "Use winnowing",
+            "Evaporate everything together",
+            "Use a bar magnet"
+          ],
+          "answer_index": 0,
+          "answer": "Let sand settle (sedimentation), decant the top oil layer first, then decant/filter the water away from the settled sand",
+          "explanation": "Oil floats on top, water is in the middle, sand sinks at the bottom!",
+          "id": "g6_ch09_ws_s09_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "If you want to recover BOTH solid salt AND pure drinking water from salty water, which TWO processes must be used together?",
+          "options": [
+            "Sieving and winnowing",
+            "Churning and decantation",
+            "Handpicking and threshing",
+            "Evaporation (leaves solid salt behind) AND Condensation (turns rising water vapour back into pure liquid water)"
+          ],
+          "answer_index": 3,
+          "answer": "Evaporation (leaves solid salt behind) AND Condensation (turns rising water vapour back into pure liquid water)",
+          "explanation": "Evaporation + Condensation (distillation) recovers both components.",
+          "id": "g6_ch09_ws_s09_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "A farmer has freshly harvested wheat plants (stalks + grains + husk). What is the correct TWO-STEP order to get clean wheat grains?",
+          "options": [
+            "Step 1: Filtration → Step 2: Evaporation",
+            "Step 1: Winnowing → Step 2: Threshing",
+            "Step 1: Churning → Step 2: Sieving",
+            "Step 1: Threshing (separates grains+husk from stalks) → Step 2: Winnowing (blows lighter husk away from heavier grains)"
+          ],
+          "answer_index": 3,
+          "answer": "Step 1: Threshing (separates grains+husk from stalks) → Step 2: Winnowing (blows lighter husk away from heavier grains)",
+          "explanation": "Threshing frees the grain+husk from stalks first; winnowing then cleans the husk away.",
+          "id": "g6_ch09_ws_s09_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "A student has a mixture of CHALK POWDER, SUGAR, and IRON PINS. What is the correct 3-step order to separate all three?",
+          "options": [
+            "1. Churn → 2. Decant → 3. Thresh",
+            "1. Evaporate → 2. Sieve → 3. Winnow",
+            "1. Magnetic separation (iron pins) → 2. Add water & filter (chalk powder as residue) → 3. Evaporate filtrate (sugar)",
+            "1. Handpick sugar → 2. Filter pins"
+          ],
+          "answer_index": 2,
+          "answer": "1. Magnetic separation (iron pins) → 2. Add water & filter (chalk powder as residue) → 3. Evaporate filtrate (sugar)",
+          "explanation": "Magnetism → Solubility/Filtration → Evaporation.",
+          "id": "g6_ch09_ws_s09_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why is it better to perform SEDIMENTATION + DECANTATION before FILTRATION when cleaning very muddy floodwater?",
+          "options": [
+            "Filter paper cannot touch wet mud",
+            "Decantation sterilizes germs",
+            "Heavy mud settles out first so the filter paper does not clog up immediately, making filtration much faster",
+            "Sedimentation dissolves the mud"
+          ],
+          "answer_index": 2,
+          "answer": "Heavy mud settles out first so the filter paper does not clog up immediately, making filtration much faster",
+          "explanation": "Two-step solid–liquid cleaning is standard in water treatment.",
+          "id": "g6_ch09_ws_s09_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "A mixture contains SAWDUST, SAND, and SALT. If you add water and stir well, where do the three components go?",
+          "options": [
+            "Sand floats and salt sinks",
+            "All three sink together",
+            "Sawdust floats on top (skim/filter off), sand sinks to the bottom (sediment), and salt dissolves in the water (evaporate to recover)",
+            "All three dissolve"
+          ],
+          "answer_index": 2,
+          "answer": "Sawdust floats on top (skim/filter off), sand sinks to the bottom (sediment), and salt dissolves in the water (evaporate to recover)",
+          "explanation": "Density + solubility cleanly separates all three in water!",
+          "id": "g6_ch09_ws_s09_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why does adding water to a mixture of sand and salt BEFORE using a magnet NOT work well if iron filings were also present?",
+          "options": [
+            "Sand becomes magnetic when wet",
+            "Salt dissolves iron",
+            "Magnets stop working in water",
+            "Wet iron filings clump with wet sand and rust—always use magnetic separation FIRST while the mixture is dry!"
+          ],
+          "answer_index": 3,
+          "answer": "Wet iron filings clump with wet sand and rust—always use magnetic separation FIRST while the mixture is dry!",
+          "explanation": "Order of steps matters in practical lab separations.",
+          "id": "g6_ch09_ws_s09_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To separate sand and salt, we first dissolve the mixture in ______ so that salt dissolves while sand stays insoluble.",
+          "answer": "water",
+          "explanation": "Uses solubility difference.",
+          "id": "g6_ch09_ws_s09_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "After harvesting wheat, farmers first perform ______ and then winnowing.",
+          "answer": "threshing",
+          "explanation": "Frees grains from stalks before blowing husk away.",
+          "id": "g6_ch09_ws_s09_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To separate iron filings, sand, and salt, the very first step should be ______ separation.",
+          "answer": "magnetic",
+          "explanation": "Best done while dry.",
+          "id": "g6_ch09_ws_s09_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "To recover both pure water and salt from saltwater, we combine evaporation with ______.",
+          "answer": "condensation",
+          "explanation": "Distillation principle.",
+          "id": "g6_ch09_ws_s09_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Before filtering very muddy water, letting heavy mud settle by ______ prevents clogging the filter paper.",
+          "answer": "sedimentation",
+          "explanation": "Smart two-step filtration.",
+          "id": "g6_ch09_ws_s09_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A single separation method is always enough to separate every mixture.",
+          "answer": false,
+          "explanation": "Complex mixtures often require two or more methods in sequence.",
+          "id": "g6_ch09_ws_s09_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Sand and common salt can be separated by dissolving in water, filtering out the sand, and evaporating the filtrate to get salt.",
+          "answer": true,
+          "explanation": "Classic multi-step separation.",
+          "id": "g6_ch09_ws_s09_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "When separating iron filings, sand, and salt, it is best to use a magnet FIRST while the mixture is dry.",
+          "answer": true,
+          "explanation": "Cleanest and fastest first step.",
+          "id": "g6_ch09_ws_s09_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Combining evaporation and condensation lets you collect pure liquid water from salty seawater.",
+          "answer": true,
+          "explanation": "Recovers the vapour as liquid water.",
+          "id": "g6_ch09_ws_s09_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Farmers perform winnowing BEFORE threshing.",
+          "answer": false,
+          "explanation": "Threshing must happen first to separate grains from stalks.",
+          "id": "g6_ch09_ws_s09_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe step-by-step how to separate a mixture of sand and common salt.",
+          "model_answer": "1. Add water to the mixture and stir well—salt dissolves completely while sand remains insoluble. 2. Filter the mixture through filter paper—sand stays on the paper as residue and salty water passes through as filtrate. 3. Evaporate the salty filtrate by heating—water turns to vapour, leaving solid common salt behind.",
+          "explanation": "Classic 3-step NCERT procedure.",
+          "id": "g6_ch09_ws_s09_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Outline the correct sequence of methods to separate a 3-component mixture of iron filings, sand, and sugar.",
+          "model_answer": "Step 1: Magnetic separation (move a magnet through the dry mixture to remove iron filings). Step 2: Add water and stir (sugar dissolves; sand does not). Step 3: Filtration (sand is trapped as residue; sugar water passes as filtrate). Step 4: Evaporation (water evaporates, leaving solid sugar).",
+          "explanation": "Complete 4-step logic.",
+          "id": "g6_ch09_ws_s09_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you separate a mixture of sawdust, sand, and common salt?",
+          "model_answer": "Add water and stir: salt dissolves, light sawdust floats on top (skim it off), and heavy sand sinks to the bottom. Filter out the remaining sand, then evaporate the salty filtrate to recover solid salt.",
+          "explanation": "Clever use of floating, sinking, and solubility.",
+          "id": "g6_ch09_ws_s09_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why farmers must perform threshing, winnowing, and sometimes handpicking/sieving in sequence after harvesting grain.",
+          "model_answer": "Threshing frees grains from stalks; winnowing blows away the lighter dry husk; and handpicking or sieving removes any remaining small stones or broken bits to yield clean grain.",
+          "explanation": "Real-world agricultural chain.",
+          "id": "g6_ch09_ws_s09_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Suppose you only want to recover pure DRINKING WATER from muddy seawater. Which two methods would you combine in order?",
+          "model_answer": "First, filtration (after sedimentation/decantation) to remove insoluble mud; second, evaporation followed by condensation (distillation) to separate pure water vapour from dissolved salt and condense it into clean drinking water.",
+          "explanation": "Integrates Chapters 8 and 9.",
+          "id": "g6_ch09_ws_s09_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "title": "Comprehensive Chapter Review & Mixed Application",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which of the following is an INCORRECT match between a mixture and its separation method?",
+          "options": [
+            "Wheat and husk — Winnowing",
+            "Iron nails and sawdust — Magnetic separation",
+            "Sand and pebbles — Sieving",
+            "Salt and water — Filtration"
+          ],
+          "answer_index": 3,
+          "answer": "Salt and water — Filtration",
+          "explanation": "Dissolved salt passes through filter paper; evaporation is needed.",
+          "id": "g6_ch09_ws_s10_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "A student filters muddy water through filter paper. Mud stays on the paper and clear water collects in the beaker below. Which statement is TRUE?",
+          "options": [
+            "Mud is the filtrate",
+            "Clear water is the residue, and mud is the filtrate",
+            "Neither is residue",
+            "Mud is the residue, and clear water is the filtrate"
+          ],
+          "answer_index": 3,
+          "answer": "Mud is the residue, and clear water is the filtrate",
+          "explanation": "Residue = trapped solid; Filtrate = clear liquid.",
+          "id": "g6_ch09_ws_s10_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Why does a cloth strainer work for separating paneer from whey, yet fail to separate dissolved salt from water?",
+          "options": [
+            "Paneer is an insoluble solid much larger than cloth pores, whereas dissolved salt particles are microscopically tiny and pass right through",
+            "Whey is a solid",
+            "Cloth dissolves salt",
+            "Salt is heavier than paneer"
+          ],
+          "answer_index": 0,
+          "answer": "Paneer is an insoluble solid much larger than cloth pores, whereas dissolved salt particles are microscopically tiny and pass right through",
+          "explanation": "Distinguishes insoluble curds from dissolved solutes.",
+          "id": "g6_ch09_ws_s10_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "A mixture contains two solids: Solid A (heavy, non-magnetic, insoluble, large) and Solid B (light, non-magnetic, insoluble, tiny). Which TWO methods could separate A and B?",
+          "options": [
+            "Either Sieving (different sizes) OR Winnowing (different weights)!",
+            "Only magnetic separation",
+            "Only churning",
+            "Only evaporation"
+          ],
+          "answer_index": 0,
+          "answer": "Either Sieving (different sizes) OR Winnowing (different weights)!",
+          "explanation": "When two components differ in multiple properties, more than one method can work!",
+          "id": "g6_ch09_ws_s10_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "In a home kitchen, which THREE separation methods are commonly used in a single morning while making tea, chapatis, and butter?",
+          "options": [
+            "Filtration (straining tea), Sieving (sifting flour), and Churning (butter from curd)",
+            "Only handpicking",
+            "Threshing, winnowing, and magnetic separation",
+            "Only evaporation"
+          ],
+          "answer_index": 0,
+          "answer": "Filtration (straining tea), Sieving (sifting flour), and Churning (butter from curd)",
+          "explanation": "Connects multiple separation methods to daily kitchen life.",
+          "id": "g6_ch09_ws_s10_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why is decantation followed by filtration better than filtration alone for very muddy water?",
+          "options": [
+            "Both are identical",
+            "Filtration only works on dry mud",
+            "Sedimentation and decantation remove the heavy mud first so the filter paper's fine pores don't clog quickly",
+            "Decantation dissolves the mud"
+          ],
+          "answer_index": 2,
+          "answer": "Sedimentation and decantation remove the heavy mud first so the filter paper's fine pores don't clog quickly",
+          "explanation": "Practical lab efficiency.",
+          "id": "g6_ch09_ws_s10_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "A student tries to separate a mixture of fine wheat flour and fine chalk powder using a kitchen sieve. Why does this FAIL?",
+          "options": [
+            "Because both wheat flour and chalk powder have similarly tiny particle sizes, so BOTH pass through the sieve together!",
+            "Because sieves only work on stones",
+            "Because chalk is magnetic",
+            "Because flour is liquid"
+          ],
+          "answer_index": 0,
+          "answer": "Because both wheat flour and chalk powder have similarly tiny particle sizes, so BOTH pass through the sieve together!",
+          "explanation": "Sieving requires a clear difference in particle size.",
+          "id": "g6_ch09_ws_s10_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which separation method is used in BOTH (1) making sea salt in Gujarat and (2) recovering sugar from sugar syrup?",
+          "options": [
+            "Winnowing",
+            "Threshing",
+            "Evaporation",
+            "Magnetic separation"
+          ],
+          "answer_index": 2,
+          "answer": "Evaporation",
+          "explanation": "Both recover a soluble solid from water by evaporation.",
+          "id": "g6_ch09_ws_s10_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "In a recycling factory, mixed waste passes on a conveyor belt under a giant rotating magnet. What gets pulled out, and what stays on the belt?",
+          "options": [
+            "Nothing gets pulled out",
+            "Iron and steel scrap get pulled out; plastic, paper, glass, wood, and aluminum stay on the belt",
+            "All metals including aluminum and copper get pulled out",
+            "Plastic gets pulled out"
+          ],
+          "answer_index": 1,
+          "answer": "Iron and steel scrap get pulled out; plastic, paper, glass, wood, and aluminum stay on the belt",
+          "explanation": "Only magnetic metals (iron/steel) respond to magnetic separation.",
+          "id": "g6_ch09_ws_s10_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which single sentence BEST summarizes Chapter 9: 'Methods of Separation in Everyday Life'?",
+          "options": [
+            "Filtration can separate every mixture on Earth",
+            "We always throw away half of every mixture",
+            "Separation is only used in chemistry labs",
+            "By matching separation methods (handpicking, threshing, winnowing, sieving, evaporation, sedimentation, decantation, filtration, churning, magnetic separation) to differences in physical properties, we cleanly remove impurities and recover useful substances"
+          ],
+          "answer_index": 3,
+          "answer": "By matching separation methods (handpicking, threshing, winnowing, sieving, evaporation, sedimentation, decantation, filtration, churning, magnetic separation) to differences in physical properties, we cleanly remove impurities and recover useful substances",
+          "explanation": "Synthesizes the entire chapter.",
+          "id": "g6_ch09_ws_s10_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In filtration, the solid left on the filter paper is called ______ and the clear liquid passing through is called ______.",
+          "answer": "residue, filtrate",
+          "explanation": "Core filtration vocabulary.",
+          "id": "g6_ch09_ws_s10_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Heavier grains and lighter husk are separated by ______.",
+          "answer": "winnowing",
+          "explanation": "Uses blowing air.",
+          "id": "g6_ch09_ws_s10_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Solid paneer is separated from liquid whey by ______ through muslin cloth.",
+          "answer": "filtration",
+          "explanation": "Everyday kitchen separation.",
+          "id": "g6_ch09_ws_s10_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Butter is separated from curd by ______.",
+          "answer": "churning",
+          "explanation": "Both butter and buttermilk are useful.",
+          "id": "g6_ch09_ws_s10_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Common salt is obtained from seawater by ______.",
+          "answer": "evaporation",
+          "explanation": "Solar evaporation in coastal salt pans.",
+          "id": "g6_ch09_ws_s10_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Magnetic separation can separate iron filings from sand.",
+          "answer": true,
+          "explanation": "Iron is magnetic; sand is non-magnetic.",
+          "id": "g6_ch09_ws_s10_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Sieving separates components based on a difference in their solubility.",
+          "answer": false,
+          "explanation": "Sieving separates solids based on particle SIZE.",
+          "id": "g6_ch09_ws_s10_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Evaporation leaves solid dissolved salt behind when saltwater is heated.",
+          "answer": true,
+          "explanation": "Water turns to vapour; salt stays behind.",
+          "id": "g6_ch09_ws_s10_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Decantation can separate mustard oil floating on top of water.",
+          "answer": true,
+          "explanation": "Immiscible liquids form distinct layers.",
+          "id": "g6_ch09_ws_s10_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Threshing is used to separate grains from dry harvested plant stalks.",
+          "answer": true,
+          "explanation": "First post-harvest grain separation step.",
+          "id": "g6_ch09_ws_s10_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Name the separation method and the physical property difference used for: (a) Tea leaves from tea, (b) Iron pins from sand, (c) Salt from seawater.",
+          "model_answer": "(a) Filtration — insoluble solid vs. liquid (pore size). (b) Magnetic separation — magnetic vs. non-magnetic. (c) Evaporation — volatile liquid vs. non-volatile soluble solid.",
+          "explanation": "Links methods directly to properties.",
+          "id": "g6_ch09_ws_s10_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "A student accidentally drops a handful of salt into a bowl of dry sand and iron nails. Write the 4 steps to get all three back cleanly.",
+          "model_answer": "1. Magnetic separation (removes iron nails). 2. Add water and stir (dissolves salt; sand stays insoluble). 3. Filtration (traps sand as residue; salty water passes as filtrate). 4. Evaporation (recovers solid salt from filtrate).",
+          "explanation": "Complete multi-step mastery.",
+          "id": "g6_ch09_ws_s10_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why can't you separate a mixture of water and lemon juice by filtration or decantation?",
+          "model_answer": "Because lemon juice is completely miscible (mixes uniformly) with water—there are no insoluble solid particles for filtration and no separate liquid layers for decantation.",
+          "explanation": "Tests limits of separation methods.",
+          "id": "g6_ch09_ws_s10_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Compare winnowing and sieving on (a) the property difference used and (b) one real-life example of each.",
+          "model_answer": "(a) Winnowing uses weight difference (heavier vs. lighter) with wind; Sieving uses particle-size difference with a mesh. (b) Winnowing: wheat and husk; Sieving: flour and bran (or sand and pebbles).",
+          "explanation": "Crisp side-by-side comparison.",
+          "id": "g6_ch09_ws_s10_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Give one example where separation removes a harmful impurity and one example where separation gives two useful products.",
+          "model_answer": "Removing harmful impurity: handpicking stones from rice. Two useful products: churning curd to obtain both butter and buttermilk.",
+          "explanation": "Closes the chapter cleanly.",
+          "id": "g6_ch09_ws_s10_q25",
+          "question_number": 25
+        }
+      ]
+    }
+  ]
+}
