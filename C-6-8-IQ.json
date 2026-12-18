@@ -1,0 +1,3816 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 8,
+    "chapter_title": "A Journey through States of Water",
+    "section": "interactive_quizzes",
+    "file_code": "C-6-8-IQ",
+    "total_sets": 5,
+    "questions_per_set": 50,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "quizzes": [
+    {
+      "set_number": 1,
+      "level": 1,
+      "title": "Level 1: Foundational — Evaporation, Condensation & Three States",
+      "difficulty": "Beginner",
+      "recommended_time_minutes": 25,
+      "passing_score_percent": 60,
+      "questions": [
+        {
+          "question": "What is the process of conversion of liquid water into water vapour (gas) called?",
+          "options": [
+            "Evaporation",
+            "Condensation",
+            "Melting",
+            "Freezing"
+          ],
+          "answer_index": 0,
+          "answer": "Evaporation",
+          "explanation": "Evaporation changes liquid water into gaseous water vapour.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s01_q01",
+          "question_number": 1
+        },
+        {
+          "question": "What is the process of conversion of water vapour (gas) into liquid water on cooling called?",
+          "options": [
+            "Melting",
+            "Freezing",
+            "Evaporation",
+            "Condensation"
+          ],
+          "answer_index": 3,
+          "answer": "Condensation",
+          "explanation": "Condensation turns water vapour back into liquid water.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s01_q02",
+          "question_number": 2
+        },
+        {
+          "question": "What is the process of conversion of solid ice into liquid water on heating called?",
+          "options": [
+            "Freezing",
+            "Condensation",
+            "Melting",
+            "Evaporation"
+          ],
+          "answer_index": 2,
+          "answer": "Melting",
+          "explanation": "Ice melts into liquid water when heated.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s01_q03",
+          "question_number": 3
+        },
+        {
+          "question": "What is the process of conversion of liquid water into solid ice on cooling called?",
+          "options": [
+            "Condensation",
+            "Melting",
+            "Freezing",
+            "Evaporation"
+          ],
+          "answer_index": 2,
+          "answer": "Freezing",
+          "explanation": "Water freezes into solid ice when cooled to 0 °C.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s01_q04",
+          "question_number": 4
+        },
+        {
+          "question": "What are the three natural physical states of water?",
+          "options": [
+            "Hard, Soft, and Shiny",
+            "Clear, Cloudy, and Opaque",
+            "Solid (ice), Liquid (water), and Gas (water vapour)",
+            "Hot, Warm, and Cold"
+          ],
+          "answer_index": 2,
+          "answer": "Solid (ice), Liquid (water), and Gas (water vapour)",
+          "explanation": "Water exists naturally as ice, liquid water, and water vapour.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q05",
+          "question_number": 5
+        },
+        {
+          "question": "What is the solid state of water called?",
+          "options": [
+            "Water vapour",
+            "Steam",
+            "Dew",
+            "Ice"
+          ],
+          "answer_index": 3,
+          "answer": "Ice",
+          "explanation": "Ice, snow, and hail are solid forms of water.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q06",
+          "question_number": 6
+        },
+        {
+          "question": "What is the invisible gaseous state of water present in the air called?",
+          "options": [
+            "Hail",
+            "Ice",
+            "Water vapour",
+            "Dew"
+          ],
+          "answer_index": 2,
+          "answer": "Water vapour",
+          "explanation": "Water vapour is water in its invisible gaseous state.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Which state of water has BOTH a fixed shape AND a fixed volume?",
+          "options": [
+            "Solid (ice)",
+            "Liquid (water)",
+            "Gas (water vapour)",
+            "None of these"
+          ],
+          "answer_index": 0,
+          "answer": "Solid (ice)",
+          "explanation": "Solids like ice keep a fixed shape and fixed volume.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Which state of water has a fixed volume, but takes the shape of its container?",
+          "options": [
+            "Liquid (water)",
+            "Solid (ice)",
+            "Gas (water vapour)",
+            "All of these"
+          ],
+          "answer_index": 0,
+          "answer": "Liquid (water)",
+          "explanation": "Liquids flow and take the shape of their container while keeping fixed volume.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Which state of water has NEITHER a fixed shape NOR a fixed volume and spreads to fill all available space?",
+          "options": [
+            "Gas (water vapour)",
+            "Solid (ice)",
+            "Ice cube",
+            "Liquid (water)"
+          ],
+          "answer_index": 0,
+          "answer": "Gas (water vapour)",
+          "explanation": "Gases spread out freely to fill any available space.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q10",
+          "question_number": 10
+        },
+        {
+          "question": "When wet clothes dry on a clothesline, which process is taking place?",
+          "options": [
+            "Melting",
+            "Evaporation",
+            "Condensation",
+            "Freezing"
+          ],
+          "answer_index": 1,
+          "answer": "Evaporation",
+          "explanation": "Liquid water in wet clothes evaporates into water vapour.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s01_q11",
+          "question_number": 11
+        },
+        {
+          "question": "When rain puddles on a playground dry up after rain, where does the water go?",
+          "options": [
+            "It disappears forever from Earth",
+            "It turns into solid sand",
+            "It evaporates into the air as water vapour",
+            "It turns into oil"
+          ],
+          "answer_index": 2,
+          "answer": "It evaporates into the air as water vapour",
+          "explanation": "The water turns into invisible water vapour and mixes with air.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s01_q12",
+          "question_number": 12
+        },
+        {
+          "question": "At what temperatures can evaporation of water occur?",
+          "options": [
+            "Only at 100 °C",
+            "Only at 0 °C",
+            "Only above 60 °C",
+            "At all temperatures"
+          ],
+          "answer_index": 3,
+          "answer": "At all temperatures",
+          "explanation": "Evaporation takes place continuously at all temperatures.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s01_q13",
+          "question_number": 13
+        },
+        {
+          "question": "When ice cubes are kept in a dry steel glass, tiny water droplets appear on the OUTSIDE of the glass because of:",
+          "options": [
+            "Condensation of water vapour from the surrounding air",
+            "Steel melting into water",
+            "Water leaking through solid steel",
+            "Ice jumping over the rim"
+          ],
+          "answer_index": 0,
+          "answer": "Condensation of water vapour from the surrounding air",
+          "explanation": "Water vapour in the air cools on the cold outer surface and condenses.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s01_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Morning dew drops seen on grass and leaves are formed by:",
+          "options": [
+            "Freezing",
+            "Condensation",
+            "Melting",
+            "Evaporation"
+          ],
+          "answer_index": 1,
+          "answer": "Condensation",
+          "explanation": "Cool night air causes water vapour to condense as dew on cold leaves.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s01_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Water droplets seen on the underside of a steel lid covering a pot of boiling rice are formed by:",
+          "options": [
+            "Filtration",
+            "Condensation",
+            "Freezing",
+            "Melting"
+          ],
+          "answer_index": 1,
+          "answer": "Condensation",
+          "explanation": "Rising hot water vapour cools on the lid and condenses into liquid drops.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s01_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Which process is the exact REVERSE of evaporation?",
+          "options": [
+            "Melting",
+            "Condensation",
+            "Freezing",
+            "Boiling"
+          ],
+          "answer_index": 1,
+          "answer": "Condensation",
+          "explanation": "Evaporation is liquid → gas; condensation is gas → liquid.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s01_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Which process is the exact REVERSE of melting?",
+          "options": [
+            "Freezing",
+            "Evaporation",
+            "Condensation",
+            "Boiling"
+          ],
+          "answer_index": 0,
+          "answer": "Freezing",
+          "explanation": "Melting is solid → liquid; freezing is liquid → solid.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s01_q18",
+          "question_number": 18
+        },
+        {
+          "question": "At what temperature does pure ice melt into liquid water?",
+          "options": [
+            "50 °C",
+            "100 °C",
+            "37 °C",
+            "0 °C"
+          ],
+          "answer_index": 3,
+          "answer": "0 °C",
+          "explanation": "Pure ice melts (and pure water freezes) at 0 °C.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s01_q19",
+          "question_number": 19
+        },
+        {
+          "question": "At what temperature does pure water boil rapidly at sea level?",
+          "options": [
+            "37 °C",
+            "−10 °C",
+            "100 °C",
+            "0 °C"
+          ],
+          "answer_index": 2,
+          "answer": "100 °C",
+          "explanation": "Pure water boils at 100 °C at standard sea-level pressure.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s01_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which of the following is a solid form of water that falls from the sky in very cold weather?",
+          "options": [
+            "Snow and hail",
+            "Rain",
+            "Water vapour",
+            "Dew"
+          ],
+          "answer_index": 0,
+          "answer": "Snow and hail",
+          "explanation": "Snow and hail are frozen solid forms of precipitation.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s01_q21",
+          "question_number": 21
+        },
+        {
+          "question": "What is the amount of water vapour present in the air called?",
+          "options": [
+            "Humidity",
+            "Lustre",
+            "Volume",
+            "Temperature"
+          ],
+          "answer_index": 0,
+          "answer": "Humidity",
+          "explanation": "Humidity measures how much water vapour is in the air.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s01_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Why do we spread wet clothes out wide on a rope to dry them?",
+          "options": [
+            "To make them heavier",
+            "To increase the exposed surface area for faster evaporation",
+            "To reduce airflow",
+            "To freeze the water"
+          ],
+          "answer_index": 1,
+          "answer": "To increase the exposed surface area for faster evaporation",
+          "explanation": "Larger exposed surface area speeds up evaporation.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s01_q23",
+          "question_number": 23
+        },
+        {
+          "question": "On which day will wet clothes dry FASTER?",
+          "options": [
+            "A cold, rainy, calm day",
+            "A hot, sunny, windy day",
+            "A damp, foggy night",
+            "A humid, cloudy evening"
+          ],
+          "answer_index": 1,
+          "answer": "A hot, sunny, windy day",
+          "explanation": "High temperature, low humidity, and wind speed up evaporation.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s01_q24",
+          "question_number": 24
+        },
+        {
+          "question": "On a rainy day with high humidity, wet clothes dry:",
+          "options": [
+            "Slowly",
+            "Faster than on a dry summer day",
+            "Without evaporation",
+            "Instantly"
+          ],
+          "answer_index": 0,
+          "answer": "Slowly",
+          "explanation": "High humidity slows down evaporation.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s01_q25",
+          "question_number": 25
+        },
+        {
+          "question": "What effect does evaporation have on the surface from which water evaporates?",
+          "options": [
+            "Cooling effect",
+            "Magnetic effect",
+            "No effect",
+            "Heating effect"
+          ],
+          "answer_index": 0,
+          "answer": "Cooling effect",
+          "explanation": "Evaporating water absorbs heat from the surface, causing cooling.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s01_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Why does drinking water stay naturally cool in an earthen clay pot (matka) during summer?",
+          "options": [
+            "Water seeps through tiny clay pores and evaporates from the outer surface, cooling the water inside",
+            "Clay blocks air",
+            "Matkas run on batteries",
+            "Clay is made of ice"
+          ],
+          "answer_index": 0,
+          "answer": "Water seeps through tiny clay pores and evaporates from the outer surface, cooling the water inside",
+          "explanation": "Evaporative cooling through porous clay keeps matka water cool.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s01_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Why does your palm feel cool when you rub hand sanitizer on it?",
+          "options": [
+            "Your palm stops being warm",
+            "Sanitizer turns into metal",
+            "Sanitizer is frozen ice",
+            "Sanitizer evaporates quickly, absorbing heat from your palm"
+          ],
+          "answer_index": 3,
+          "answer": "Sanitizer evaporates quickly, absorbing heat from your palm",
+          "explanation": "Rapid evaporation absorbs heat from the skin.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s01_q28",
+          "question_number": 28
+        },
+        {
+          "question": "How does sweating help keep our body cool on a hot day?",
+          "options": [
+            "Sweat is at 0 °C",
+            "Sweat blocks sunlight",
+            "Sweat turns into ice",
+            "Sweat evaporates from the skin and absorbs body heat"
+          ],
+          "answer_index": 3,
+          "answer": "Sweat evaporates from the skin and absorbs body heat",
+          "explanation": "Evaporation of sweat cools the human body.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s01_q29",
+          "question_number": 29
+        },
+        {
+          "question": "What is a 'pot-in-pot cooler' used for?",
+          "options": [
+            "Boiling water quickly",
+            "Measuring air temperature",
+            "Freezing ice cubes electrically",
+            "Keeping fruits and vegetables cool and fresh without electricity using evaporative cooling"
+          ],
+          "answer_index": 3,
+          "answer": "Keeping fruits and vegetables cool and fresh without electricity using evaporative cooling",
+          "explanation": "Two clay pots with damp sand in between cool food via evaporation.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s01_q30",
+          "question_number": 30
+        },
+        {
+          "question": "As air rises higher above Earth's surface, what happens to its temperature?",
+          "options": [
+            "It becomes boiling hot",
+            "It becomes cooler",
+            "It stays at 100 °C",
+            "It never changes"
+          ],
+          "answer_index": 1,
+          "answer": "It becomes cooler",
+          "explanation": "Higher altitudes in the atmosphere are cooler.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s01_q31",
+          "question_number": 31
+        },
+        {
+          "question": "How are clouds formed in the sky?",
+          "options": [
+            "Rising water vapour cools and condenses around tiny dust particles to form microscopic water droplets",
+            "Ocean waves jump up to the sky",
+            "Cotton floats up from fields",
+            "Smoke turns into rock"
+          ],
+          "answer_index": 0,
+          "answer": "Rising water vapour cools and condenses around tiny dust particles to form microscopic water droplets",
+          "explanation": "Condensation of cooling water vapour around dust particles forms clouds.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s01_q32",
+          "question_number": 32
+        },
+        {
+          "question": "When tiny water droplets in clouds combine and become heavy, they fall back to Earth as:",
+          "options": [
+            "Sunlight",
+            "Wind",
+            "Water vapour",
+            "Rain"
+          ],
+          "answer_index": 3,
+          "answer": "Rain",
+          "explanation": "Heavy droplets fall due to gravity as rain.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s01_q33",
+          "question_number": 33
+        },
+        {
+          "question": "What is the continuous natural circulation of water between Earth's surface and the atmosphere called?",
+          "options": [
+            "The food cycle",
+            "The rock cycle",
+            "The water cycle",
+            "The magnetic cycle"
+          ],
+          "answer_index": 2,
+          "answer": "The water cycle",
+          "explanation": "The water cycle circulates water via evaporation, condensation, and precipitation.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s01_q34",
+          "question_number": 34
+        },
+        {
+          "question": "What is the main source of heat energy that drives evaporation in the water cycle?",
+          "options": [
+            "The Sun",
+            "Electric fans",
+            "The Moon",
+            "Ocean fish"
+          ],
+          "answer_index": 0,
+          "answer": "The Sun",
+          "explanation": "Solar heat evaporates water from oceans, rivers, lakes, and soil.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s01_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Which two states of matter can FLOW easily?",
+          "options": [
+            "Solids and gases",
+            "Solids and liquids",
+            "Liquids and gases",
+            "Only solids"
+          ],
+          "answer_index": 2,
+          "answer": "Liquids and gases",
+          "explanation": "Liquids and gases are fluids; solids have rigid fixed shapes.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which of the following is an example of a liquid?",
+          "options": [
+            "Milk",
+            "Ice cube",
+            "Oxygen",
+            "Stone"
+          ],
+          "answer_index": 0,
+          "answer": "Milk",
+          "explanation": "Milk flows and takes the shape of its container.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which of the following is an example of a gas?",
+          "options": [
+            "Iron",
+            "Wax",
+            "Water",
+            "Oxygen"
+          ],
+          "answer_index": 3,
+          "answer": "Oxygen",
+          "explanation": "Oxygen spreads out to fill its container.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Which of the following is an example of a solid?",
+          "options": [
+            "Vinegar",
+            "Stone",
+            "Steam",
+            "Air"
+          ],
+          "answer_index": 1,
+          "answer": "Stone",
+          "explanation": "Stone has a fixed shape and fixed volume.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q39",
+          "question_number": 39
+        },
+        {
+          "question": "When water is sprinkled on a hot tawa, it vanishes quickly due to:",
+          "options": [
+            "Evaporation",
+            "Melting",
+            "Freezing",
+            "Condensation"
+          ],
+          "answer_index": 0,
+          "answer": "Evaporation",
+          "explanation": "Heat from the tawa causes rapid evaporation.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s01_q40",
+          "question_number": 40
+        },
+        {
+          "question": "When a wet mopped floor dries up under a spinning fan, which process dries it?",
+          "options": [
+            "Evaporation",
+            "Freezing",
+            "Condensation",
+            "Melting"
+          ],
+          "answer_index": 0,
+          "answer": "Evaporation",
+          "explanation": "Moving air from the fan speeds up evaporation.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s01_q41",
+          "question_number": 41
+        },
+        {
+          "question": "If you pour 100 mL of water from a bottle into a wide bowl, what happens to its volume?",
+          "options": [
+            "It becomes zero",
+            "It becomes 50 mL",
+            "It remains 100 mL",
+            "It becomes 200 mL"
+          ],
+          "answer_index": 2,
+          "answer": "It remains 100 mL",
+          "explanation": "Liquids keep a fixed volume even when their shape changes.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Are state changes of water (ice ↔ water ↔ vapour) reversible?",
+          "options": [
+            "Yes, they are reversible",
+            "No, they are permanent",
+            "Only freezing is reversible",
+            "Only melting is reversible"
+          ],
+          "answer_index": 0,
+          "answer": "Yes, they are reversible",
+          "explanation": "Heating and cooling can reverse all state changes of water.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s01_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Water vapour cools and turns into tiny liquid droplets around tiny ______ particles in the sky to form clouds.",
+          "options": [
+            "iron",
+            "dust",
+            "plastic",
+            "sandstone"
+          ],
+          "answer_index": 1,
+          "answer": "dust",
+          "explanation": "Airborne dust particles provide surfaces for cloud droplet condensation.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s01_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Why should we conserve freshwater even though Earth has a water cycle?",
+          "options": [
+            "Because oceans are dry",
+            "Because rain no longer falls",
+            "Because water disappears from Earth",
+            "Because only a tiny fraction of Earth's water is usable freshwater"
+          ],
+          "answer_index": 3,
+          "answer": "Because only a tiny fraction of Earth's water is usable freshwater",
+          "explanation": "Most of Earth's water is salty ocean water; usable freshwater is limited.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s01_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which habit helps save water at home?",
+          "options": [
+            "Wasting drinking water",
+            "Turning off the tap while brushing teeth",
+            "Washing cars with a running hose",
+            "Leaving taps dripping all night"
+          ],
+          "answer_index": 1,
+          "answer": "Turning off the tap while brushing teeth",
+          "explanation": "Simple daily conservation habits protect freshwater.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s01_q46",
+          "question_number": 46
+        },
+        {
+          "question": "In winter, coconut oil often turns into a white solid inside its bottle due to:",
+          "options": [
+            "Freezing (solidification) on cooling",
+            "Evaporation",
+            "Condensation",
+            "Boiling"
+          ],
+          "answer_index": 0,
+          "answer": "Freezing (solidification) on cooling",
+          "explanation": "Cooling below its freezing point turns liquid coconut oil solid.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s01_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Water kept in a wide plate evaporates ______ than the same amount of water in a narrow bottle cap.",
+          "options": [
+            "faster",
+            "at the exact same speed",
+            "slower",
+            "never"
+          ],
+          "answer_index": 0,
+          "answer": "faster",
+          "explanation": "Larger surface area accelerates evaporation.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s01_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Which of the following is NOT a state of water?",
+          "options": [
+            "Ice",
+            "Water vapour",
+            "Plasma rock",
+            "Liquid water"
+          ],
+          "answer_index": 2,
+          "answer": "Plasma rock",
+          "explanation": "The three natural states of water are ice, liquid water, and water vapour.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s01_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Which two processes require COOLING?",
+          "options": [
+            "Melting and freezing",
+            "Condensation and freezing",
+            "Evaporation and condensation",
+            "Melting and evaporation"
+          ],
+          "answer_index": 1,
+          "answer": "Condensation and freezing",
+          "explanation": "Removing heat causes gas → liquid (condensation) and liquid → solid (freezing).",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s01_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "level": 2,
+      "title": "Level 2: Developing — State Interconversion, Factors & Cooling",
+      "difficulty": "Easy-Medium",
+      "recommended_time_minutes": 30,
+      "passing_score_percent": 65,
+      "questions": [
+        {
+          "question": "Why does a wet floor dry up even inside a shady room where the temperature is only 25 °C?",
+          "options": [
+            "Because evaporation happens continuously at all temperatures, not only at 100 °C",
+            "Because shade turns water into ice",
+            "Because water boils at 25 °C",
+            "Because tiles drink all the water"
+          ],
+          "answer_index": 0,
+          "answer": "Because evaporation happens continuously at all temperatures, not only at 100 °C",
+          "explanation": "Evaporation occurs at room temperature without needing boiling.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s02_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Which two processes require HEATING (absorbing heat)?",
+          "options": [
+            "Freezing and melting",
+            "Condensation and freezing",
+            "Condensation and evaporation",
+            "Melting and evaporation"
+          ],
+          "answer_index": 3,
+          "answer": "Melting and evaporation",
+          "explanation": "Supplying heat drives solid → liquid (melting) and liquid → gas (evaporation).",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s02_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Why do spectacle lenses fog up when you step out of a cold AC car into warm, humid air?",
+          "options": [
+            "Air freezes on the lenses",
+            "Water vapour in the warm humid air touches the cold lenses, cools down, and condenses into tiny water droplets",
+            "The glass melts in warm air",
+            "Sweat comes out of the glass"
+          ],
+          "answer_index": 1,
+          "answer": "Water vapour in the warm humid air touches the cold lenses, cools down, and condenses into tiny water droplets",
+          "explanation": "Warm humid air condenses on cold surfaces.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s02_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Why can you see a misty white puff when you breathe out on a chilly winter morning?",
+          "options": [
+            "Oxygen freezes into snow",
+            "Air turns white in winter",
+            "Warm water vapour in your breath cools in the cold air and condenses into tiny visible droplets",
+            "Your lungs make smoke in winter"
+          ],
+          "answer_index": 2,
+          "answer": "Warm water vapour in your breath cools in the cold air and condenses into tiny visible droplets",
+          "explanation": "Condensation of warm moist breath in cold air creates a tiny mist.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s02_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Why does a bathroom mirror turn misty during a hot shower?",
+          "options": [
+            "Hot water vapour from the shower cools on the mirror glass and condenses into tiny droplets",
+            "Soap sticks to the mirror",
+            "Water leaks through the wall",
+            "Hot air melts the mirror"
+          ],
+          "answer_index": 0,
+          "answer": "Hot water vapour from the shower cools on the mirror glass and condenses into tiny droplets",
+          "explanation": "Condensation on cooler glass fogs up the mirror.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s02_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Why do water droplets NOT appear on the outside of a glass filled with lukewarm tap water?",
+          "options": [
+            "Tap water has no water vapour",
+            "The outer glass surface is not cold enough to cool and condense the water vapour in the air",
+            "Air disappears near warm glass",
+            "Glass stops condensation"
+          ],
+          "answer_index": 1,
+          "answer": "The outer glass surface is not cold enough to cool and condense the water vapour in the air",
+          "explanation": "Condensation requires cooling the surrounding air's water vapour.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s02_q06",
+          "question_number": 6
+        },
+        {
+          "question": "How do you know that the water droplets on the outside of a sealed ice-filled steel tumbler came from the air and NOT from inside?",
+          "options": [
+            "Solid steel is waterproof, and weighing the sealed tumbler shows its total mass increases slightly as droplets form",
+            "Steel has big holes",
+            "The droplets taste like steel",
+            "Ice cubes vanish instantly"
+          ],
+          "answer_index": 0,
+          "answer": "Solid steel is waterproof, and weighing the sealed tumbler shows its total mass increases slightly as droplets form",
+          "explanation": "Mass gain on a sealed waterproof tumbler proves the water came from outside air.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s02_q07",
+          "question_number": 7
+        },
+        {
+          "question": "If you transfer an ice cube from a round cup into a tall rectangular jar without melting it, what happens to its shape and volume?",
+          "options": [
+            "Its volume doubles",
+            "Both its shape and its volume stay fixed",
+            "It spreads to fill the jar",
+            "Its shape changes to rectangular"
+          ],
+          "answer_index": 1,
+          "answer": "Both its shape and its volume stay fixed",
+          "explanation": "Solids retain both fixed shape and fixed volume.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s02_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Why does the fragrance of an incense stick lit in one corner of a room soon reach every corner?",
+          "options": [
+            "Because walls pull smells magnetically",
+            "Because gases have neither fixed shape nor fixed volume and spread out freely to fill all available space",
+            "Because liquids flow upward",
+            "Because smoke is a hard solid"
+          ],
+          "answer_index": 1,
+          "answer": "Because gases have neither fixed shape nor fixed volume and spread out freely to fill all available space",
+          "explanation": "Gaseous diffusion fills the entire available space.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s02_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Which statement accurately compares liquid water and water vapour?",
+          "options": [
+            "Liquid water has fixed volume and variable shape; water vapour has neither fixed shape nor fixed volume",
+            "Both have fixed volume",
+            "Water vapour cannot flow",
+            "Both have fixed shape"
+          ],
+          "answer_index": 0,
+          "answer": "Liquid water has fixed volume and variable shape; water vapour has neither fixed shape nor fixed volume",
+          "explanation": "Liquids have fixed volume; gases expand to fill any volume.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s02_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Complete the sequence: Solid ice —(heating)→ [ 1 ] —(heating)→ [ 2 ]",
+          "options": [
+            "[1] Liquid water, [2] Water vapour",
+            "[1] Ice, [2] Dew",
+            "[1] Water vapour, [2] Liquid water",
+            "[1] Snow, [2] Hail"
+          ],
+          "answer_index": 0,
+          "answer": "[1] Liquid water, [2] Water vapour",
+          "explanation": "Heating melts ice into liquid water and evaporates water into water vapour.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s02_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Complete the sequence: Water vapour —(cooling)→ [ 1 ] —(cooling)→ [ 2 ]",
+          "options": [
+            "[1] Liquid water, [2] Solid ice",
+            "[1] Steam, [2] Clouds",
+            "[1] Vapour, [2] Gas",
+            "[1] Solid ice, [2] Liquid water"
+          ],
+          "answer_index": 0,
+          "answer": "[1] Liquid water, [2] Solid ice",
+          "explanation": "Cooling condenses vapour into liquid water and freezes water into ice.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s02_q12",
+          "question_number": 12
+        },
+        {
+          "question": "How does pouring hot milk from a narrow tumbler into a wide saucer help cool it faster?",
+          "options": [
+            "Saucers are always colder than ice",
+            "It reduces the surface area",
+            "Milk cannot evaporate in a tumbler",
+            "It increases the exposed surface area, speeding up evaporation and heat loss"
+          ],
+          "answer_index": 3,
+          "answer": "It increases the exposed surface area, speeding up evaporation and heat loss",
+          "explanation": "Larger surface area speeds up evaporative cooling.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s02_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Why do farmers spread freshly harvested wet grains in a thin, wide layer under the Sun?",
+          "options": [
+            "Large exposed surface area plus high solar temperature speeds up evaporation of moisture",
+            "To block wind",
+            "To freeze the grains",
+            "To make grains absorb more water"
+          ],
+          "answer_index": 0,
+          "answer": "Large exposed surface area plus high solar temperature speeds up evaporation of moisture",
+          "explanation": "Combines surface area and temperature for rapid drying.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s02_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Why do we open up a wet umbrella indoors after walking in the rain?",
+          "options": [
+            "To keep it wet longer",
+            "Opening it increases the exposed surface area so water evaporates much faster",
+            "To increase humidity",
+            "To make it heavier"
+          ],
+          "answer_index": 1,
+          "answer": "Opening it increases the exposed surface area so water evaporates much faster",
+          "explanation": "Spreading wet fabric exposes maximum surface area to air.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s02_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Why does switching ON a ceiling fan help a wet floor dry faster?",
+          "options": [
+            "The fan heats the floor to 100 °C",
+            "Moving air sweeps away water vapour from above the floor, accelerating evaporation",
+            "The fan increases humidity",
+            "The fan absorbs liquid water"
+          ],
+          "answer_index": 1,
+          "answer": "Moving air sweeps away water vapour from above the floor, accelerating evaporation",
+          "explanation": "Higher airflow/wind speed increases evaporation rate.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s02_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Why do wet clothes take much longer to dry on a humid monsoon day than on a dry summer day?",
+          "options": [
+            "Humid air already holds a lot of water vapour, which slows down further evaporation",
+            "Monsoon air has zero temperature",
+            "Rainwater cannot evaporate",
+            "Clothes shrink in monsoon"
+          ],
+          "answer_index": 0,
+          "answer": "Humid air already holds a lot of water vapour, which slows down further evaporation",
+          "explanation": "High humidity slows evaporation.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s02_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Why do people feel hot and sticky on a 35 °C humid coastal day compared to a 35 °C dry day?",
+          "options": [
+            "Sweat turns to oil in humidity",
+            "High humidity slows down the evaporation of sweat from the skin, reducing cooling",
+            "Coastal air is at 100 °C",
+            "People cannot sweat on dry days"
+          ],
+          "answer_index": 1,
+          "answer": "High humidity slows down the evaporation of sweat from the skin, reducing cooling",
+          "explanation": "Slow sweat evaporation means less evaporative cooling.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s02_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Which four factors control the rate of evaporation of water?",
+          "options": [
+            "Mass, lustre, hardness, and magnetism",
+            "Surface area, temperature, wind speed, and humidity",
+            "Color, shape, weight, and sound",
+            "Length, time, speed, and friction"
+          ],
+          "answer_index": 1,
+          "answer": "Surface area, temperature, wind speed, and humidity",
+          "explanation": "The four core factors of evaporation.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s02_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Which factor SLOWS DOWN evaporation when it increases?",
+          "options": [
+            "Humidity",
+            "Surface area",
+            "Wind speed",
+            "Temperature"
+          ],
+          "answer_index": 0,
+          "answer": "Humidity",
+          "explanation": "Higher humidity slows evaporation; the other three speed it up.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s02_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Why does water in a non-porous steel vessel NOT cool down on its own in summer like water in a porous clay matka?",
+          "options": [
+            "Water cannot evaporate in summer",
+            "Steel heats water by itself",
+            "Clay is frozen at 0 °C",
+            "Steel has no microscopic pores for water to seep out and evaporate from the outer surface"
+          ],
+          "answer_index": 3,
+          "answer": "Steel has no microscopic pores for water to seep out and evaporate from the outer surface",
+          "explanation": "Evaporative cooling requires porous walls for slow seepage.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s02_q21",
+          "question_number": 21
+        },
+        {
+          "question": "In a pot-in-pot cooler, what is packed in the gap between the inner and outer earthen pots?",
+          "options": [
+            "Damp (wet) sand",
+            "Cooking oil",
+            "Dry stones",
+            "Plastic beads"
+          ],
+          "answer_index": 0,
+          "answer": "Damp (wet) sand",
+          "explanation": "Water from the damp sand evaporates through the outer pot to cool the inner pot.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s02_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Why do people sprinkle water on hot courtyards or rooftops during summer evenings?",
+          "options": [
+            "To freeze the concrete",
+            "Evaporating water absorbs heat from the hot surface, cooling it down",
+            "To make the roof shiny",
+            "To increase humidity indoors"
+          ],
+          "answer_index": 1,
+          "answer": "Evaporating water absorbs heat from the hot surface, cooling it down",
+          "explanation": "Evaporation absorbs heat from the hot floor.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s02_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why does a desert air cooler work poorly during the humid rainy monsoon?",
+          "options": [
+            "Monsoon air has no dust",
+            "Water freezes on the pads",
+            "High air humidity slows down water evaporation from the cooler's wet pads, reducing cooling",
+            "The fan stops spinning in rain"
+          ],
+          "answer_index": 2,
+          "answer": "High air humidity slows down water evaporation from the cooler's wet pads, reducing cooling",
+          "explanation": "Evaporative coolers depend on fast evaporation in dry air.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s02_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Why does sitting under a fan after exercising feel extra cool when you are sweaty?",
+          "options": [
+            "Sweat stops evaporating under a fan",
+            "Fans lower room temperature to 0 °C",
+            "The fan blows ice cubes",
+            "Moving air speeds up the evaporation of sweat, drawing body heat away faster"
+          ],
+          "answer_index": 3,
+          "answer": "Moving air speeds up the evaporation of sweat, drawing body heat away faster",
+          "explanation": "Faster evaporation produces stronger cooling.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s02_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Are clouds made of invisible water vapour gas?",
+          "options": [
+            "No—clouds are made of millions of tiny visible liquid water droplets (and ice crystals) formed by condensation",
+            "Yes—clouds are solid white rocks",
+            "Yes—clouds are pure invisible gas",
+            "No—clouds are made of dry cotton"
+          ],
+          "answer_index": 0,
+          "answer": "No—clouds are made of millions of tiny visible liquid water droplets (and ice crystals) formed by condensation",
+          "explanation": "Water vapour is invisible; clouds are visible condensed droplets.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s02_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Why did adding a tiny puff of smoke inside the squeezed plastic bottle make the 'cloud in a bottle' much clearer?",
+          "options": [
+            "Smoke made the plastic opaque",
+            "Smoke provided tiny airborne particles (like atmospheric dust) for water vapour to condense around",
+            "Smoke froze the water",
+            "Smoke turned into rain on its own"
+          ],
+          "answer_index": 1,
+          "answer": "Smoke provided tiny airborne particles (like atmospheric dust) for water vapour to condense around",
+          "explanation": "Airborne dust/smoke particles serve as condensation nuclei for cloud droplets.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s02_q27",
+          "question_number": 27
+        },
+        {
+          "question": "What is the collective scientific term for rain, snow, and hail falling from clouds to Earth?",
+          "options": [
+            "Evaporation",
+            "Condensation",
+            "Precipitation",
+            "Transpiration"
+          ],
+          "answer_index": 2,
+          "answer": "Precipitation",
+          "explanation": "Precipitation returns condensed atmospheric water to Earth.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s02_q28",
+          "question_number": 28
+        },
+        {
+          "question": "How do clouds produce rain?",
+          "options": [
+            "Clouds melt into invisible gas",
+            "Tiny cloud droplets collide and combine into larger, heavier drops that fall under gravity",
+            "Wind freezes the ocean",
+            "Sunlight pushes drops down"
+          ],
+          "answer_index": 1,
+          "answer": "Tiny cloud droplets collide and combine into larger, heavier drops that fall under gravity",
+          "explanation": "Droplets grow too heavy to stay suspended in air and fall as rain.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s02_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Why do clouds stay floating high in the sky instead of crashing down all at once?",
+          "options": [
+            "Gravity does not exist in the sky",
+            "Clouds are filled with helium",
+            "Individual cloud droplets are microscopically tiny and light enough to stay suspended by rising air currents",
+            "Water has no mass in the sky"
+          ],
+          "answer_index": 2,
+          "answer": "Individual cloud droplets are microscopically tiny and light enough to stay suspended by rising air currents",
+          "explanation": "Microscopic droplets stay afloat until they merge into heavy raindrops.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s02_q30",
+          "question_number": 30
+        },
+        {
+          "question": "What happens to rainwater after it falls onto land?",
+          "options": [
+            "It stays frozen forever",
+            "Some flows into streams, rivers, and oceans, and some seeps into the soil to recharge groundwater",
+            "All of it evaporates in 1 second",
+            "It turns into solid sand"
+          ],
+          "answer_index": 1,
+          "answer": "Some flows into streams, rivers, and oceans, and some seeps into the soil to recharge groundwater",
+          "explanation": "Runoff and infiltration complete the land phase of the water cycle.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s02_q31",
+          "question_number": 31
+        },
+        {
+          "question": "How does salty seawater from the oceans become FRESH rainwater over land?",
+          "options": [
+            "Rainwater is actually salty",
+            "Fish eat all the salt first",
+            "When seawater evaporates under solar heat, dissolved salt is left behind—only pure water vapour rises, condenses, and falls as fresh rain",
+            "Clouds filter out salt with cloth"
+          ],
+          "answer_index": 2,
+          "answer": "When seawater evaporates under solar heat, dissolved salt is left behind—only pure water vapour rises, condenses, and falls as fresh rain",
+          "explanation": "Evaporation leaves non-volatile salts behind, naturally distilling freshwater!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s02_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Besides oceans and rivers, how do plants contribute to the water cycle?",
+          "options": [
+            "Plants produce salt",
+            "Plants stop evaporation",
+            "Plants freeze rainwater",
+            "Plants release water vapour into the air through their leaves (transpiration)"
+          ],
+          "answer_index": 3,
+          "answer": "Plants release water vapour into the air through their leaves (transpiration)",
+          "explanation": "Plant transpiration adds huge amounts of water vapour to the atmosphere.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s02_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which statement about Earth's water supply is TRUE?",
+          "options": [
+            "Most of Earth's water is salty ocean water; only a tiny fraction is usable freshwater",
+            "Oceans contain fresh water",
+            "Over 90% of Earth's water is fresh drinking water",
+            "Freshwater is unlimited and can never run short locally"
+          ],
+          "answer_index": 0,
+          "answer": "Most of Earth's water is salty ocean water; only a tiny fraction is usable freshwater",
+          "explanation": "Limited freshwater makes conservation essential.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s02_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Which of the following is a reversible physical change?",
+          "options": [
+            "Melting of candle wax or ice",
+            "Burning of a sheet of paper into ash",
+            "Cooking raw rice into boiled rice",
+            "Rusting of an iron gate"
+          ],
+          "answer_index": 0,
+          "answer": "Melting of candle wax or ice",
+          "explanation": "Melting and freezing simply change physical state and are easily reversed.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s02_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Which pair of everyday examples BOTH show CONDENSATION?",
+          "options": [
+            "Wet clothes drying and puddles disappearing",
+            "Ice melting and water freezing",
+            "Matka cooling water and sanitizer cooling skin",
+            "Morning dew on grass and water droplets under a hot pot lid"
+          ],
+          "answer_index": 3,
+          "answer": "Morning dew on grass and water droplets under a hot pot lid",
+          "explanation": "Both involve water vapour cooling into liquid droplets.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s02_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which pair of everyday examples BOTH show EVAPORATION?",
+          "options": [
+            "Ice melting and wax solidifying",
+            "Dew on grass and fog on spectacles",
+            "Drying of wet hair and drying of a mopped floor",
+            "Rain falling and snow freezing"
+          ],
+          "answer_index": 2,
+          "answer": "Drying of wet hair and drying of a mopped floor",
+          "explanation": "Both involve liquid water turning into water vapour.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s02_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Why does a wet cloth on a feverish person's forehead help cool the forehead?",
+          "options": [
+            "Water turns into ice on skin",
+            "Cloth blocks air",
+            "The cloth is frozen at −10 °C",
+            "Water evaporating from the cloth absorbs heat from the warm forehead"
+          ],
+          "answer_index": 3,
+          "answer": "Water evaporating from the cloth absorbs heat from the warm forehead",
+          "explanation": "Evaporative cooling removes surface heat.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s02_q38",
+          "question_number": 38
+        },
+        {
+          "question": "If you put 20 mL of water in a narrow test tube and 20 mL in a wide petri dish in the same sunlit spot, which one loses water faster?",
+          "options": [
+            "Neither loses water",
+            "Both lose water at the exact same rate",
+            "The wide petri dish",
+            "The narrow test tube"
+          ],
+          "answer_index": 2,
+          "answer": "The wide petri dish",
+          "explanation": "Larger surface area in the petri dish accelerates evaporation.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s02_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Why does an open water bottle lose water very slowly compared to water spilled across a tabletop?",
+          "options": [
+            "The bottle's tiny neck exposes a very small surface area compared to the wide spill on the table",
+            "Plastic stops evaporation completely",
+            "Tables are hotter than 100 °C",
+            "Water freezes inside bottles"
+          ],
+          "answer_index": 0,
+          "answer": "The bottle's tiny neck exposes a very small surface area compared to the wide spill on the table",
+          "explanation": "Small surface area severely limits the evaporation rate.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s02_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of the following is an example of water in its LIQUID state?",
+          "options": [
+            "Invisible water vapour",
+            "Hailstones",
+            "Raindrops and morning dew",
+            "Snowflakes"
+          ],
+          "answer_index": 2,
+          "answer": "Raindrops and morning dew",
+          "explanation": "Rain and dew are liquid water; hail and snow are solid; vapour is gas.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s02_q41",
+          "question_number": 41
+        },
+        {
+          "question": "When you blow across the surface of a bowl of hot soup, why does it cool down faster?",
+          "options": [
+            "Blowing sweeps away hot water vapour above the soup, speeding up evaporation and cooling",
+            "Your breath is at 0 °C",
+            "Soup stops evaporating when blown on",
+            "Blowing freezes the bowl"
+          ],
+          "answer_index": 0,
+          "answer": "Blowing sweeps away hot water vapour above the soup, speeding up evaporation and cooling",
+          "explanation": "Airflow accelerates evaporative cooling.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s02_q42",
+          "question_number": 42
+        },
+        {
+          "question": "What happens to the rate of evaporation from an earthen matka if you place it in a breezy shady spot instead of a closed stuffy cupboard?",
+          "options": [
+            "Both are identical",
+            "The matka stops working in a breeze",
+            "It cools better inside the closed cupboard",
+            "Evaporation is faster in the breezy spot, so the matka cools water BETTER"
+          ],
+          "answer_index": 3,
+          "answer": "Evaporation is faster in the breezy spot, so the matka cools water BETTER",
+          "explanation": "Airflow sweeps away moisture around the matka, boosting evaporative cooling.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s02_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which of the following helps recharge underground water (groundwater)?",
+          "options": [
+            "Covering all soil with solid concrete",
+            "Rainwater harvesting and planting trees",
+            "Wasting tap water",
+            "Polluting lakes"
+          ],
+          "answer_index": 1,
+          "answer": "Rainwater harvesting and planting trees",
+          "explanation": "Permeable soil and rainwater harvesting allow rain to seep underground.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s02_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Why is boiling NOT the same as evaporation?",
+          "options": [
+            "Boiling happens at 0 °C",
+            "Boiling happens rapidly throughout the liquid at a fixed temperature (100 °C), whereas evaporation happens slowly from the surface at all temperatures",
+            "Evaporation happens only at 100 °C",
+            "They are identical in every way"
+          ],
+          "answer_index": 1,
+          "answer": "Boiling happens rapidly throughout the liquid at a fixed temperature (100 °C), whereas evaporation happens slowly from the surface at all temperatures",
+          "explanation": "Clear distinction between surface evaporation and bulk boiling.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s02_q45",
+          "question_number": 45
+        },
+        {
+          "question": "When hot steam from a boiling kettle hits a cold steel plate held above it, drops of water drip off the plate. Which TWO processes happened in order?",
+          "options": [
+            "Freezing followed by melting",
+            "Evaporation/boiling (water → vapour) followed by condensation (vapour → water drops)",
+            "Melting followed by evaporation",
+            "Condensation followed by freezing"
+          ],
+          "answer_index": 1,
+          "answer": "Evaporation/boiling (water → vapour) followed by condensation (vapour → water drops)",
+          "explanation": "Water turned to vapour in the kettle and condensed back to liquid on the cold plate.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s02_q46",
+          "question_number": 46
+        },
+        {
+          "question": "If you leave a sealed, tightly capped bottle of water on a sunny windowsill for 5 days, will the total amount of water inside decrease noticeably?",
+          "options": [
+            "Yes—it turns into solid salt",
+            "Yes—all water vanishes through sealed plastic",
+            "No—water cannot evaporate in sunlight",
+            "No—water evaporates inside, hits the cap/walls, and condenses back down inside the sealed bottle, so none escapes"
+          ],
+          "answer_index": 3,
+          "answer": "No—water evaporates inside, hits the cap/walls, and condenses back down inside the sealed bottle, so none escapes",
+          "explanation": "A closed container traps water vapour, creating a mini water cycle inside!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s02_q47",
+          "question_number": 47
+        },
+        {
+          "question": "What are the tiny water droplets you sometimes see clinging to the INSIDE top of a half-full plastic water bottle left in the sun?",
+          "options": [
+            "Plastic melting",
+            "Rainwater leaking in",
+            "Air turning into solid",
+            "Water that evaporated inside the bottle and then condensed on the slightly cooler upper plastic walls"
+          ],
+          "answer_index": 3,
+          "answer": "Water that evaporated inside the bottle and then condensed on the slightly cooler upper plastic walls",
+          "explanation": "Mini evaporation + condensation cycle inside a closed bottle!",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s02_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Which of the following is a FALSE statement about the three states of water?",
+          "options": [
+            "Heating and cooling can convert water from one state to another",
+            "Ice, water, and water vapour are three completely different chemical substances",
+            "Ice is the solid state of water",
+            "Water vapour is the gaseous state of water"
+          ],
+          "answer_index": 1,
+          "answer": "Ice, water, and water vapour are three completely different chemical substances",
+          "explanation": "All three are the exact same chemical substance (water, H₂O) in different physical states.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s02_q49",
+          "question_number": 49
+        },
+        {
+          "question": "What happens to the rate of evaporation as you move from a dry desert to a humid coastal city at the same temperature?",
+          "options": [
+            "The rate of evaporation increases",
+            "Evaporation stops completely",
+            "The rate of evaporation DECREASES because coastal air has higher humidity",
+            "Nothing changes"
+          ],
+          "answer_index": 2,
+          "answer": "The rate of evaporation DECREASES because coastal air has higher humidity",
+          "explanation": "Higher humidity reduces the net rate of evaporation.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s02_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "level": 3,
+      "title": "Level 3: Intermediate — Lab Demos, Matkas, Clouds & Water Cycle",
+      "difficulty": "Medium",
+      "recommended_time_minutes": 35,
+      "passing_score_percent": 70,
+      "questions": [
+        {
+          "question": "A student places 50 mL of water in Dish A (diameter 15 cm) and 50 mL in Cup B (diameter 5 cm) on the same sunny windowsill. After 4 hours, Dish A has 20 mL left while Cup B has 44 mL left. Which factor did this experiment test?",
+          "options": [
+            "Temperature",
+            "Wind speed",
+            "Humidity",
+            "Exposed surface area (larger surface area in Dish A caused 30 mL to evaporate vs. only 6 mL in Cup B)"
+          ],
+          "answer_index": 3,
+          "answer": "Exposed surface area (larger surface area in Dish A caused 30 mL to evaporate vs. only 6 mL in Cup B)",
+          "explanation": "All other variables were identical; only surface area differed.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch08_qz_s03_q01",
+          "question_number": 1
+        },
+        {
+          "question": "In the experiment above, how many times MORE water evaporated from Dish A (30 mL) than from Cup B (6 mL)?",
+          "options": [
+            "5 times more (30 ÷ 6 = 5)",
+            "24 times more",
+            "2 times more",
+            "3 times more"
+          ],
+          "answer_index": 0,
+          "answer": "5 times more (30 ÷ 6 = 5)",
+          "explanation": "Dish A lost 50 − 20 = 30 mL; Cup B lost 50 − 44 = 6 mL; 30 ÷ 6 = 5 times more!",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch08_qz_s03_q02",
+          "question_number": 2
+        },
+        {
+          "question": "A student wants to test if WIND speeds up evaporation. They place two identical wet handkerchiefs indoors: Handkerchief 1 under a spinning ceiling fan, Handkerchief 2 in a still-air room at the same temperature and humidity. What are the independent and dependent variables?",
+          "options": [
+            "Independent: Cloth color; Dependent: Room temperature",
+            "Independent: Time taken; Dependent: Fan speed",
+            "Independent: Air movement (fan ON vs. OFF); Dependent: Time taken for the handkerchief to dry",
+            "Both are controlled variables"
+          ],
+          "answer_index": 2,
+          "answer": "Independent: Air movement (fan ON vs. OFF); Dependent: Time taken for the handkerchief to dry",
+          "explanation": "We intentionally vary airflow (independent) and measure drying time (dependent).",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch08_qz_s03_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Two identical steel tumblers are filled: Tumbler 1 with ice-cold water (2 °C) and Tumbler 2 with hot water (75 °C), both placed on a 28 °C kitchen table. On which tumbler will water droplets condense on the OUTSIDE, and why?",
+          "options": [
+            "Only on Tumbler 1 (2 °C), because only a cold surface cools the surrounding air's water vapour to condensation",
+            "On both tumblers equally",
+            "Only on Tumbler 2 (75 °C)",
+            "On neither tumbler"
+          ],
+          "answer_index": 0,
+          "answer": "Only on Tumbler 1 (2 °C), because only a cold surface cools the surrounding air's water vapour to condensation",
+          "explanation": "Condensation on the outside requires a surface colder than the surrounding air.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s03_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Suppose you cover Tumbler 2 (75 °C hot water) from the question above with a cool steel plate. Where do water droplets appear now?",
+          "options": [
+            "On the UNDERSIDE (inside) of the steel plate, because rising hot water vapour condenses on the cooler lid",
+            "On the outside bottom of the tumbler",
+            "Nowhere",
+            "On the top surface of the plate"
+          ],
+          "answer_index": 0,
+          "answer": "On the UNDERSIDE (inside) of the steel plate, because rising hot water vapour condenses on the cooler lid",
+          "explanation": "Rising vapour from hot water condenses on the cooler inner lid.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s03_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Why does a visible 'white cloud' appear just above the spout of a boiling kettle, while right AT the spout opening there is a tiny clear invisible gap?",
+          "options": [
+            "The kettle is leaking milk",
+            "Right at the spout is invisible hot water vapour (gas); a centimetre out, it hits cooler room air and condenses into a visible mist of tiny liquid droplets!",
+            "Water vapour is only white when cold",
+            "The spout is blocked by glass"
+          ],
+          "answer_index": 1,
+          "answer": "Right at the spout is invisible hot water vapour (gas); a centimetre out, it hits cooler room air and condenses into a visible mist of tiny liquid droplets!",
+          "explanation": "Proves pure water vapour is invisible, whereas visible 'steam' mist is condensed liquid droplets!",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s03_q06",
+          "question_number": 6
+        },
+        {
+          "question": "A student places a drop of water on their left palm and a drop of alcohol-based hand sanitizer on their right palm. Both are at room temperature (28 °C), yet the right palm feels MUCH colder! Why?",
+          "options": [
+            "Alcohol evaporates much faster than water at 28 °C, absorbing heat from the skin far more rapidly",
+            "Right palms feel cold better",
+            "Alcohol is stored at 0 °C",
+            "Water cannot evaporate on skin"
+          ],
+          "answer_index": 0,
+          "answer": "Alcohol evaporates much faster than water at 28 °C, absorbing heat from the skin far more rapidly",
+          "explanation": "Faster-evaporating (more volatile) liquids produce stronger immediate cooling.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s03_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Why does an earthen matka work MUCH better in hot, dry Rajasthan (April) than in humid, rainy Kerala (July)?",
+          "options": [
+            "Rajasthan water is naturally icy",
+            "Clay pots melt in Kerala",
+            "In dry Rajasthan air, low humidity allows rapid evaporation from the clay pores, giving strong cooling; high humidity in July slows evaporation",
+            "Kerala has no clay"
+          ],
+          "answer_index": 2,
+          "answer": "In dry Rajasthan air, low humidity allows rapid evaporation from the clay pores, giving strong cooling; high humidity in July slows evaporation",
+          "explanation": "Evaporative cooling efficiency depends strongly on low humidity.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s03_q08",
+          "question_number": 8
+        },
+        {
+          "question": "If you paint the entire outside of an earthen clay matka with waterproof oil paint to make it look pretty, what happens to its ability to cool water?",
+          "options": [
+            "Nothing changes at all",
+            "It loses its cooling ability because the paint blocks the microscopic clay pores, stopping water seepage and evaporation!",
+            "It cools water twice as fast",
+            "The water freezes"
+          ],
+          "answer_index": 1,
+          "answer": "It loses its cooling ability because the paint blocks the microscopic clay pores, stopping water seepage and evaporation!",
+          "explanation": "Blocking the clay pores stops seepage and kills evaporative cooling!",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s03_q09",
+          "question_number": 9
+        },
+        {
+          "question": "A student wraps a wet cotton cloth around an earthen matka and places it near a breezy window. Why does the water inside get EVEN COOLER?",
+          "options": [
+            "The cloth insulates the matka from cooling",
+            "The wet cloth increases the wet evaporating surface and the breeze speeds up evaporation, drawing even more heat out of the matka",
+            "Cotton turns water into ice",
+            "Wind freezes cotton"
+          ],
+          "answer_index": 1,
+          "answer": "The wet cloth increases the wet evaporating surface and the breeze speeds up evaporation, drawing even more heat out of the matka",
+          "explanation": "Combining extra moisture + airflow maximizes evaporative cooling.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s03_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Why does a dog stick out its wet tongue and pant rapidly on a hot summer afternoon?",
+          "options": [
+            "To taste the sunlight",
+            "To condense clouds",
+            "Dogs have very few sweat glands, so evaporating saliva from their wet tongue cools their body!",
+            "To freeze their tongue"
+          ],
+          "answer_index": 2,
+          "answer": "Dogs have very few sweat glands, so evaporating saliva from their wet tongue cools their body!",
+          "explanation": "A brilliant biological example of evaporative cooling!",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s03_q11",
+          "question_number": 11
+        },
+        {
+          "question": "In a pot-in-pot cooler, why is a DAMP cloth placed over the top opening of the inner pot?",
+          "options": [
+            "To let insects inside",
+            "To seal it with plastic",
+            "It keeps warm outside air from entering while allowing additional evaporative cooling from the top",
+            "To boil the vegetables"
+          ],
+          "answer_index": 2,
+          "answer": "It keeps warm outside air from entering while allowing additional evaporative cooling from the top",
+          "explanation": "Prevents warm air inflow and adds evaporative cooling.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s03_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Why does dew form mostly on clear, calm, cool mornings rather than on hot, windy afternoons?",
+          "options": [
+            "Grass produces water only in winter",
+            "Wind creates dew",
+            "At night, grass and leaves cool down enough for water vapour in calm air to condense on them; hot windy afternoons evaporate any moisture immediately",
+            "Dew falls from clouds like rain"
+          ],
+          "answer_index": 2,
+          "answer": "At night, grass and leaves cool down enough for water vapour in calm air to condense on them; hot windy afternoons evaporate any moisture immediately",
+          "explanation": "Cool surfaces + calm air favor condensation (dew).",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s03_q13",
+          "question_number": 13
+        },
+        {
+          "question": "On a very humid morning (90% humidity) vs. a very dry morning (20% humidity) at the same 25 °C temperature, on which morning will MORE water droplets form on the outside of an ice-cold glass?",
+          "options": [
+            "Both form identical amounts",
+            "On the humid morning (90% humidity), because the air holds far more water vapour ready to condense on the cold glass",
+            "On the dry morning (20% humidity)",
+            "Neither forms droplets"
+          ],
+          "answer_index": 1,
+          "answer": "On the humid morning (90% humidity), because the air holds far more water vapour ready to condense on the cold glass",
+          "explanation": "More atmospheric water vapour → heavier condensation on a cold surface!",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s03_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Why do wet clothes sometimes dry EVEN on a freezing cold, dry, sunny winter day (below 0 °C) in places like Ladakh?",
+          "options": [
+            "Ladakh has no air",
+            "Clothes cannot dry below 20 °C",
+            "Sunlight boils the clothes",
+            "Water can still escape into dry air (even ice slowly turns directly into vapour—sublimation—in dry sunny wind!)"
+          ],
+          "answer_index": 3,
+          "answer": "Water can still escape into dry air (even ice slowly turns directly into vapour—sublimation—in dry sunny wind!)",
+          "explanation": "Dry air and sunlight still pull moisture off clothes even in freezing weather.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s03_q15",
+          "question_number": 15
+        },
+        {
+          "question": "A student compares two identical wet T-shirts: T-shirt 1 is hung folded in half on a clothesline; T-shirt 2 is hung fully unfolded on the same clothesline. Which dries faster, and why?",
+          "options": [
+            "Neither dries",
+            "T-shirt 2 dries faster because unfolding doubles the exposed surface area for evaporation",
+            "Both dry at the exact same time",
+            "T-shirt 1 dries faster"
+          ],
+          "answer_index": 1,
+          "answer": "T-shirt 2 dries faster because unfolding doubles the exposed surface area for evaporation",
+          "explanation": "Unfolding maximizes exposed surface area.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s03_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Why does a pressure cooker whistle release a jet of hot mist that disappears a metre away in the kitchen?",
+          "options": [
+            "The mist freezes and falls",
+            "The whistle shoots milk",
+            "The mist turns into dust",
+            "Invisible vapour exits, condenses briefly into visible tiny mist droplets in cooler air, and then those tiny droplets quickly evaporate back into invisible vapour in the drier room air!"
+          ],
+          "answer_index": 3,
+          "answer": "Invisible vapour exits, condenses briefly into visible tiny mist droplets in cooler air, and then those tiny droplets quickly evaporate back into invisible vapour in the drier room air!",
+          "explanation": "Shows condensation followed immediately by re-evaporation!",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s03_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Which of the following is a TRUE statement about snow, rain, and hail?",
+          "options": [
+            "All three are forms of precipitation in the water cycle: rain is liquid, while snow and hail are solid",
+            "Snow is made of salt",
+            "Hail is a liquid and rain is a gas",
+            "All three are gases"
+          ],
+          "answer_index": 0,
+          "answer": "All three are forms of precipitation in the water cycle: rain is liquid, while snow and hail are solid",
+          "explanation": "Precipitation occurs in both liquid and solid states of water.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s03_q18",
+          "question_number": 18
+        },
+        {
+          "question": "In the NCERT 'cloud in a bottle' demo, why does the air inside the sealed plastic bottle COOL DOWN the moment you stop squeezing and release the bottle?",
+          "options": [
+            "Squeezing freezes the water",
+            "Releasing adds ice from outside",
+            "Plastic cools air magnetically",
+            "Allowing the compressed air to expand rapidly cools it down, causing water vapour inside to condense around smoke/dust particles into a cloud!"
+          ],
+          "answer_index": 3,
+          "answer": "Allowing the compressed air to expand rapidly cools it down, causing water vapour inside to condense around smoke/dust particles into a cloud!",
+          "explanation": "Rapid expansion of air cools it—just like rising air expanding at high altitudes in Earth's atmosphere!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s03_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Why does air get cooler as it rises higher in the sky during cloud formation?",
+          "options": [
+            "Clouds push heat away",
+            "Space ice falls down",
+            "The Sun is farther away by 1 km",
+            "At higher altitudes atmospheric pressure is lower, so rising air expands and cools down"
+          ],
+          "answer_index": 3,
+          "answer": "At higher altitudes atmospheric pressure is lower, so rising air expands and cools down",
+          "explanation": "Expansion cooling of rising air drives cloud condensation in nature.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s03_q20",
+          "question_number": 20
+        },
+        {
+          "question": "If you dissolve 2 spoons of salt in a bowl of water and leave the bowl in the hot sun for 4 days until completely dry, what is left at the bottom of the bowl?",
+          "options": [
+            "Solid ice",
+            "Nothing at all—salt evaporated too",
+            "Liquid oil",
+            "White solid salt crystals, because only pure water evaporated while the salt stayed behind"
+          ],
+          "answer_index": 3,
+          "answer": "White solid salt crystals, because only pure water evaporated while the salt stayed behind",
+          "explanation": "This is exactly how sea salt is harvested from seawater in coastal salt pans!",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s03_q21",
+          "question_number": 21
+        },
+        {
+          "question": "How do coastal salt farmers in Gujarat and Tamil Nadu obtain common salt from seawater?",
+          "options": [
+            "They boil the whole sea",
+            "They filter salt through cloth",
+            "They trap shallow seawater in wide flat pans (large surface area) under the hot Sun so water evaporates, leaving solid salt behind",
+            "They freeze the ocean"
+          ],
+          "answer_index": 2,
+          "answer": "They trap shallow seawater in wide flat pans (large surface area) under the hot Sun so water evaporates, leaving solid salt behind",
+          "explanation": "Large-scale everyday industrial application of surface area + solar evaporation!",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s03_q22",
+          "question_number": 22
+        },
+        {
+          "question": "A student has a sealed plastic bag containing a leafy green branch of a potted plant left in the sun. After 2 hours, tiny water droplets appear on the INSIDE of the plastic bag. Why?",
+          "options": [
+            "Water vapour released by the plant's leaves (transpiration) condensed into liquid droplets on the inside of the bag",
+            "The plastic melted",
+            "Rain leaked into the sealed bag",
+            "Soil jumped into the bag"
+          ],
+          "answer_index": 0,
+          "answer": "Water vapour released by the plant's leaves (transpiration) condensed into liquid droplets on the inside of the bag",
+          "explanation": "Proves plants release water vapour into the water cycle!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s03_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why do farmers in dry regions often irrigate their crops early in the morning or late in the evening rather than at scorching 2:00 PM noon?",
+          "options": [
+            "Lower temperatures in the morning/evening reduce wasteful evaporation from the soil, so more water reaches plant roots!",
+            "Water freezes at noon",
+            "Plants only drink at night",
+            "Noon sunlight turns water salty"
+          ],
+          "answer_index": 0,
+          "answer": "Lower temperatures in the morning/evening reduce wasteful evaporation from the soil, so more water reaches plant roots!",
+          "explanation": "Smart water conservation based on temperature's effect on evaporation!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s03_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Why does covering a swimming pool with a sheet when not in use save thousands of litres of water?",
+          "options": [
+            "The cover creates new water",
+            "The cover turns water into ice",
+            "The cover blocks air exposure and sunlight, drastically reducing evaporation from the pool's huge surface area",
+            "Pools never evaporate"
+          ],
+          "answer_index": 2,
+          "answer": "The cover blocks air exposure and sunlight, drastically reducing evaporation from the pool's huge surface area",
+          "explanation": "Reducing exposed surface area conserves water.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s03_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Which state of matter has particles packed tightly in fixed positions (giving fixed shape), and which has particles moving freely far apart (filling any container)?",
+          "options": [
+            "Gas and Solid",
+            "Liquid and Solid",
+            "Solid (tightly packed, fixed shape) and Gas (far apart, fills any container)",
+            "Both are liquids"
+          ],
+          "answer_index": 2,
+          "answer": "Solid (tightly packed, fixed shape) and Gas (far apart, fills any container)",
+          "explanation": "Connects observable properties to particle arrangement.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s03_q26",
+          "question_number": 26
+        },
+        {
+          "question": "A student puts an ice cube in a closed glass jar and weighs it: 150 g. An hour later, the ice has completely melted into liquid water inside the closed jar. What does the balance read now?",
+          "options": [
+            "0 g",
+            "Less than 150 g",
+            "More than 150 g",
+            "Still 150 g (melting changes physical state, NOT mass!)"
+          ],
+          "answer_index": 3,
+          "answer": "Still 150 g (melting changes physical state, NOT mass!)",
+          "explanation": "Mass is conserved during state changes in a closed system.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s03_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Why do earthen pots (matkas) sometimes develop a thin white powdery crust on their outside after months of use?",
+          "options": [
+            "The clay turns into sugar",
+            "Ice builds up on the outside",
+            "Dissolved minerals/salts in tap water seep through the clay pores with the water and are left behind on the outer wall when the pure water evaporates!",
+            "Dust turns into salt"
+          ],
+          "answer_index": 2,
+          "answer": "Dissolved minerals/salts in tap water seep through the clay pores with the water and are left behind on the outer wall when the pure water evaporates!",
+          "explanation": "A real-world observation combining porosity, solubility, and evaporation!",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s03_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Why does air blown from a hair dryer dry wet hair MUCH faster than a normal room fan?",
+          "options": [
+            "Hair dryers add humidity",
+            "Room fans cannot move air",
+            "A hair dryer provides BOTH high wind speed AND high temperature (hot air), doubling down on two evaporation factors!",
+            "Hair dryers reduce surface area"
+          ],
+          "answer_index": 2,
+          "answer": "A hair dryer provides BOTH high wind speed AND high temperature (hot air), doubling down on two evaporation factors!",
+          "explanation": "Combines wind speed + heat for maximum evaporation.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s03_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which of the following is an example of CONDENSATION happening in nature?",
+          "options": [
+            "Freezing of a lake in Ladakh",
+            "Drying of a river in summer",
+            "Formation of fog, clouds, and morning dew",
+            "Melting of Himalayan glaciers"
+          ],
+          "answer_index": 2,
+          "answer": "Formation of fog, clouds, and morning dew",
+          "explanation": "Fog, clouds, and dew all form when water vapour cools and condenses.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s03_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Why does a cold soda can taken from a fridge feel wet on the outside within 2 minutes, whereas a warm soda can from a cupboard stays completely dry?",
+          "options": [
+            "Fridges spray water on cans",
+            "The cold can cools surrounding air's water vapour to condensation; the warm can does not cool the air",
+            "Cold cans leak through aluminum",
+            "Warm cans absorb water"
+          ],
+          "answer_index": 1,
+          "answer": "The cold can cools surrounding air's water vapour to condensation; the warm can does not cool the air",
+          "explanation": "Surface temperature relative to air controls condensation.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s03_q31",
+          "question_number": 31
+        },
+        {
+          "question": "What happens to the rate of evaporation if you double the exposed surface area of a puddle while keeping temperature, wind, and humidity constant?",
+          "options": [
+            "It drops to half",
+            "It stops",
+            "It stays unchanged",
+            "The rate of evaporation increases significantly (roughly doubles)"
+          ],
+          "answer_index": 3,
+          "answer": "The rate of evaporation increases significantly (roughly doubles)",
+          "explanation": "Evaporation rate is directly proportional to exposed surface area.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s03_q32",
+          "question_number": 32
+        },
+        {
+          "question": "In the water cycle, which process converts liquid water on Earth's surface into invisible gas, and which converts that gas back into visible clouds?",
+          "options": [
+            "Freezing and evaporation",
+            "Evaporation (liquid → gas) and Condensation (gas → cloud droplets)",
+            "Precipitation and melting",
+            "Melting and freezing"
+          ],
+          "answer_index": 1,
+          "answer": "Evaporation (liquid → gas) and Condensation (gas → cloud droplets)",
+          "explanation": "The two core state transitions of the atmospheric water cycle.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s03_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Why is rain falling on forested hills cleaner and better for groundwater than rain falling on bare concrete cities?",
+          "options": [
+            "Concrete absorbs more rainwater than soil",
+            "Trees stop rain from touching the ground",
+            "Tree roots and soil absorb and filter rainwater slowly into underground aquifers, whereas bare concrete causes fast polluted runoff",
+            "Cities have no water cycle"
+          ],
+          "answer_index": 2,
+          "answer": "Tree roots and soil absorb and filter rainwater slowly into underground aquifers, whereas bare concrete causes fast polluted runoff",
+          "explanation": "Connects the water cycle to urban water conservation.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s03_q34",
+          "question_number": 34
+        },
+        {
+          "question": "A student places 100 mL of water in a saucer and 100 mL of water in a narrow tall glass in the SAME cool room. After 24 hours, both have lost water, but the saucer lost more. What TWO conclusions does this prove?",
+          "options": [
+            "Water boils in a cool room",
+            "Glass prevents all evaporation",
+            "Water only evaporates in a saucer",
+            "1. Evaporation happens even in a cool room; 2. Larger surface area makes evaporation faster"
+          ],
+          "answer_index": 3,
+          "answer": "1. Evaporation happens even in a cool room; 2. Larger surface area makes evaporation faster",
+          "explanation": "Directly synthesizes two chapter concepts from one dataset.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s03_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Why do people wear light cotton clothes in summer rather than thick waterproof plastic raincoats?",
+          "options": [
+            "Plastic makes people freeze",
+            "Cotton is waterproof",
+            "Plastic dissolves in sweat",
+            "Cotton absorbs sweat and exposes it to air so it can evaporate and cool the body, whereas plastic traps sweat and stops evaporative cooling"
+          ],
+          "answer_index": 3,
+          "answer": "Cotton absorbs sweat and exposes it to air so it can evaporate and cool the body, whereas plastic traps sweat and stops evaporative cooling",
+          "explanation": "Everyday application of evaporative cooling!",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s03_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which of the following is NOT a direct part of the natural water cycle?",
+          "options": [
+            "Evaporation from oceans",
+            "Rusting of iron nails",
+            "Condensation into clouds",
+            "Precipitation as rain and snow"
+          ],
+          "answer_index": 1,
+          "answer": "Rusting of iron nails",
+          "explanation": "Rusting is a chemical change of iron, unrelated to the water cycle.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s03_q37",
+          "question_number": 37
+        },
+        {
+          "question": "If you take a chilled water bottle out of a freezer in a VERY DRY desert vs. a VERY HUMID coastal town, where will the bottle get wetter on the outside?",
+          "options": [
+            "In the very humid coastal town (more water vapour in the air to condense!)",
+            "Both will stay dry",
+            "In the very dry desert",
+            "Both will get equally wet"
+          ],
+          "answer_index": 0,
+          "answer": "In the very humid coastal town (more water vapour in the air to condense!)",
+          "explanation": "Higher humidity supplies more water vapour for condensation.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s03_q38",
+          "question_number": 38
+        },
+        {
+          "question": "When ice melts into liquid water, does the water absorb heat or release heat?",
+          "options": [
+            "It destroys heat",
+            "It absorbs heat from its surroundings",
+            "No heat is involved",
+            "It releases heat"
+          ],
+          "answer_index": 1,
+          "answer": "It absorbs heat from its surroundings",
+          "explanation": "Melting requires absorbing heat energy.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s03_q39",
+          "question_number": 39
+        },
+        {
+          "question": "When water vapour condenses into liquid water droplets, does it absorb heat or release heat?",
+          "options": [
+            "It releases heat as it cools down",
+            "It absorbs heat",
+            "No heat is involved",
+            "It turns into solid ice directly"
+          ],
+          "answer_index": 0,
+          "answer": "It releases heat as it cools down",
+          "explanation": "Condensation occurs on cooling (releasing heat).",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s03_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Why do mountain glaciers melting in summer feed perennial rivers like the Ganga and Yamuna?",
+          "options": [
+            "Evaporation creates glaciers",
+            "Rivers freeze in summer",
+            "Summer warmth melts solid glacier ice into liquid water that flows down into rivers",
+            "Glaciers condense into rocks"
+          ],
+          "answer_index": 2,
+          "answer": "Summer warmth melts solid glacier ice into liquid water that flows down into rivers",
+          "explanation": "Connects melting to India's major river systems.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s03_q41",
+          "question_number": 41
+        },
+        {
+          "question": "A student puts 50 mL of water in a saucer in sunlight (38 °C) and 50 mL in an identical saucer in shade (26 °C). Which variable is the INDEPENDENT variable?",
+          "options": [
+            "Type of liquid",
+            "Volume of water (50 mL)",
+            "Shape/size of the saucer",
+            "Temperature (sunlight vs. shade)"
+          ],
+          "answer_index": 3,
+          "answer": "Temperature (sunlight vs. shade)",
+          "explanation": "Only temperature is intentionally varied.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch08_qz_s03_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Why should we NEVER dump factory waste or plastic garbage into rivers and lakes?",
+          "options": [
+            "Because rivers and lakes hold our limited usable freshwater, and polluting them harms aquatic life and makes drinking water unsafe",
+            "Because oceans need more plastic",
+            "Because polluted water cannot evaporate",
+            "Because garbage turns rivers into ice"
+          ],
+          "answer_index": 0,
+          "answer": "Because rivers and lakes hold our limited usable freshwater, and polluting them harms aquatic life and makes drinking water unsafe",
+          "explanation": "Reinforces water protection from NCERT Curiosity Chapter 8.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s03_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which of the following sequences correctly represents a reversible loop of water?",
+          "options": [
+            "Ice → Melting → Water → Evaporation → Water vapour → Condensation → Water → Freezing → Ice",
+            "Vapour → Evaporation → Water → Condensation → Ice",
+            "Ice → Freezing → Water → Melting → Vapour",
+            "Water → Melting → Ice → Boiling → Vapour"
+          ],
+          "answer_index": 0,
+          "answer": "Ice → Melting → Water → Evaporation → Water vapour → Condensation → Water → Freezing → Ice",
+          "explanation": "Traces all four reversible transitions accurately.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s03_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Why does water poured onto a hot frying pan sizzle and vanish in 2 seconds, whereas the same drop on a cold marble slab takes 20 minutes to vanish?",
+          "options": [
+            "Cold water cannot evaporate",
+            "Marble absorbs water like a sponge",
+            "Frying pans destroy matter",
+            "High temperature on the pan supplies heat far faster, causing instant rapid evaporation/boiling"
+          ],
+          "answer_index": 3,
+          "answer": "High temperature on the pan supplies heat far faster, causing instant rapid evaporation/boiling",
+          "explanation": "Temperature dramatically controls evaporation rate.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s03_q45",
+          "question_number": 45
+        },
+        {
+          "question": "What happens to the temperature of a wet thermometer bulb when you wave it through dry air?",
+          "options": [
+            "Its temperature rises to 100 °C",
+            "It freezes immediately",
+            "Its temperature stays unchanged",
+            "Its temperature drops below room air temperature because evaporation of water absorbs heat from the bulb"
+          ],
+          "answer_index": 3,
+          "answer": "Its temperature drops below room air temperature because evaporation of water absorbs heat from the bulb",
+          "explanation": "Demonstrates evaporative cooling quantitatively.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s03_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Why do clouds often look flat at the bottom and puffy on top?",
+          "options": [
+            "Clouds rest on invisible glass",
+            "Gravity flattens only the bottom",
+            "Rising warm air reaches a specific cool altitude (condensation level) where water vapour starts condensing into visible droplets all along that flat height!",
+            "Airplanes cut the bottoms flat"
+          ],
+          "answer_index": 2,
+          "answer": "Rising warm air reaches a specific cool altitude (condensation level) where water vapour starts condensing into visible droplets all along that flat height!",
+          "explanation": "Fun meteorological link to condensation altitude!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s03_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which state of water is invisible, flows easily, and fills any room it enters?",
+          "options": [
+            "Water vapour (gas)",
+            "Solid ice",
+            "Snow",
+            "Liquid water"
+          ],
+          "answer_index": 0,
+          "answer": "Water vapour (gas)",
+          "explanation": "Water vapour is an invisible gas.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s03_q48",
+          "question_number": 48
+        },
+        {
+          "question": "If you leave a wet sponge on a sunny window ledge on a windy dry day, what happens to its mass over 3 hours?",
+          "options": [
+            "Its mass stays identical",
+            "Its mass decreases steadily as the liquid water inside evaporates into the air",
+            "Its mass drops to zero",
+            "Its mass increases"
+          ],
+          "answer_index": 1,
+          "answer": "Its mass decreases steadily as the liquid water inside evaporates into the air",
+          "explanation": "Losing water to evaporation reduces the sponge's total mass.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s03_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Which everyday device works on the EXACT SAME scientific principle as an earthen clay matka?",
+          "options": [
+            "A bar magnet",
+            "A magnetic compass",
+            "A pot-in-pot cooler or a desert air cooler (evaporative cooling)",
+            "An electric toaster"
+          ],
+          "answer_index": 2,
+          "answer": "A pot-in-pot cooler or a desert air cooler (evaporative cooling)",
+          "explanation": "All three rely on the cooling effect of evaporation.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s03_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "level": 4,
+      "title": "Level 4: Proficient — Multi-Factor Analysis, Humidity & Conservation",
+      "difficulty": "Medium-Hard",
+      "recommended_time_minutes": 40,
+      "passing_score_percent": 75,
+      "questions": [
+        {
+          "question": "Four identical shallow dishes each hold 50 mL of water under different conditions:\n• Dish 1: 38 °C, windy, low humidity (25%)\n• Dish 2: 38 °C, calm, high humidity (85%)\n• Dish 3: 20 °C, calm, high humidity (85%)\n• Dish 4: 38 °C, calm, low humidity (25%)\nArrange the dishes from FASTEST evaporation to SLOWEST evaporation:",
+          "options": [
+            "Dish 4 > Dish 1 > Dish 3 > Dish 2",
+            "Dish 1 > Dish 4 > Dish 2 > Dish 3",
+            "Dish 3 > Dish 2 > Dish 4 > Dish 1",
+            "Dish 1 > Dish 2 > Dish 4 > Dish 3"
+          ],
+          "answer_index": 1,
+          "answer": "Dish 1 > Dish 4 > Dish 2 > Dish 3",
+          "explanation": "Dish 1 (hot+windy+dry) > Dish 4 (hot+calm+dry) > Dish 2 (hot+calm+humid) > Dish 3 (cool+calm+humid).",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s04_q01",
+          "question_number": 1
+        },
+        {
+          "question": "A student weighs a sealed glass jar containing 50 g of ice cubes (total mass = 250 g). They leave it on a table in a humid room. Twenty minutes later, the ice has melted AND water droplets have formed on the OUTSIDE of the jar. The student weighs the jar again WITHOUT wiping the outside—it now reads 252 g! Where did the extra 2 g come from?",
+          "options": [
+            "The balance is broken",
+            "The glass absorbed air inside",
+            "From invisible water vapour in the room air that condensed onto the cold outside of the jar!",
+            "Melting ice creates extra mass"
+          ],
+          "answer_index": 2,
+          "answer": "From invisible water vapour in the room air that condensed onto the cold outside of the jar!",
+          "explanation": "Melting conserves internal mass (250 g), while external condensation adds 2 g from the surrounding air!",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s04_q02",
+          "question_number": 2
+        },
+        {
+          "question": "If the student wipes the outside of that sealed jar completely dry with a tissue and weighs it again, what will it weigh?",
+          "options": [
+            "200 g",
+            "250 g (exact original mass, proving melting conserved mass and the 2 g was external condensation!)",
+            "248 g",
+            "252 g"
+          ],
+          "answer_index": 1,
+          "answer": "250 g (exact original mass, proving melting conserved mass and the 2 g was external condensation!)",
+          "explanation": "Wiping external condensed water restores the exact 250 g closed-system mass!",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s04_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Why does evaporation cool the remaining liquid water in a bowl even when the room air is warm?",
+          "options": [
+            "Slowest molecules leave first",
+            "Water turns into ice before evaporating",
+            "Cold air sinks into the liquid",
+            "The fastest, highest-energy water molecules escape first as vapour, lowering the average heat energy (temperature) of the molecules left behind!"
+          ],
+          "answer_index": 3,
+          "answer": "The fastest, highest-energy water molecules escape first as vapour, lowering the average heat energy (temperature) of the molecules left behind!",
+          "explanation": "Particle-level explanation of evaporative cooling!",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s04_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Why does boiling happen throughout the ENTIRE volume of water (forming bubbles everywhere), whereas evaporation happens ONLY at the top surface?",
+          "options": [
+            "Evaporation only happens at the bottom",
+            "At the boiling point (100 °C), molecules deep inside have enough energy to form vapour bubbles everywhere; below 100 °C, only surface molecules can escape into the air",
+            "Surface water is always at 100 °C",
+            "Boiling has no bubbles"
+          ],
+          "answer_index": 1,
+          "answer": "At the boiling point (100 °C), molecules deep inside have enough energy to form vapour bubbles everywhere; below 100 °C, only surface molecules can escape into the air",
+          "explanation": "Distinguishes bulk boiling from surface evaporation cleanly.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s04_q05",
+          "question_number": 5
+        },
+        {
+          "question": "A student places a thermometer in a beaker of crushed pure ice (−5 °C) and heats it steadily over a gentle burner. They notice the temperature rises from −5 °C to 0 °C, then STOPS rising at 0 °C for 4 minutes while the ice melts, and then rises again after all ice becomes water. Why did it pause at 0 °C?",
+          "options": [
+            "The thermometer got stuck",
+            "The burner turned off for 4 minutes",
+            "Ice cannot get warmer than −5 °C",
+            "During melting, all supplied heat is used to break the solid structure of ice into liquid water rather than raising temperature"
+          ],
+          "answer_index": 3,
+          "answer": "During melting, all supplied heat is used to break the solid structure of ice into liquid water rather than raising temperature",
+          "explanation": "Phase change (melting) occurs at constant 0 °C for pure ice!",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s04_q06",
+          "question_number": 6
+        },
+        {
+          "question": "In a dry summer afternoon (40 °C, 15% humidity), a family uses a pot-in-pot cooler with wet sand. The inner pot cools down to 22 °C. One rainy day (30 °C, 90% humidity), the same cooler only reaches 28 °C. Why was the cooling drop 18 °C in summer but only 2 °C on the rainy day?",
+          "options": [
+            "The cooler only works above 35 °C",
+            "Low summer humidity allowed rapid evaporation (18 °C cooling drop), whereas 90% humidity on the rainy day severely slowed evaporation (only 2 °C drop)!",
+            "Clay pots stop being porous in rain",
+            "Rainwater cannot evaporate"
+          ],
+          "answer_index": 1,
+          "answer": "Low summer humidity allowed rapid evaporation (18 °C cooling drop), whereas 90% humidity on the rainy day severely slowed evaporation (only 2 °C drop)!",
+          "explanation": "Quantifies how humidity governs evaporative cooling drop.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s04_q07",
+          "question_number": 7
+        },
+        {
+          "question": "On a cold winter day, why do water droplets form on the INSIDE of a closed car's windshield when four people sit inside?",
+          "options": [
+            "Rain is leaking through the glass",
+            "Warm, moist water vapour from the passengers' breath hits the cold inner glass of the windshield and condenses into mist!",
+            "The car heater sprays water",
+            "Cold outside air enters the glass"
+          ],
+          "answer_index": 1,
+          "answer": "Warm, moist water vapour from the passengers' breath hits the cold inner glass of the windshield and condenses into mist!",
+          "explanation": "Classic everyday condensation on the warmer/moister side of cold glass!",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s04_q08",
+          "question_number": 8
+        },
+        {
+          "question": "How does turning ON the car's windshield defogger (blowing warm dry air onto the inside glass) clear the foggy windshield?",
+          "options": [
+            "It wipes the glass with rubber",
+            "It freezes the droplets off",
+            "It pushes droplets through the glass",
+            "Warm, moving air raises the glass temperature and rapidly evaporates the condensed tiny droplets back into invisible water vapour!"
+          ],
+          "answer_index": 3,
+          "answer": "Warm, moving air raises the glass temperature and rapidly evaporates the condensed tiny droplets back into invisible water vapour!",
+          "explanation": "Reverses condensation via warm-air evaporation!",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s04_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Why does a wet shirt dry faster on a hanger outdoors at 25 °C with a brisk 20 km/h breeze and 30% humidity than in a closed 32 °C bathroom with 95% humidity and zero airflow?",
+          "options": [
+            "Clothes cannot dry above 30 °C",
+            "25 °C is hotter than 32 °C",
+            "Although the bathroom is warmer, its 95% humidity and stagnant air trap water vapour and nearly halt evaporation, while dry breezy outdoor air sweeps vapour away fast!",
+            "Bathrooms have no gravity"
+          ],
+          "answer_index": 2,
+          "answer": "Although the bathroom is warmer, its 95% humidity and stagnant air trap water vapour and nearly halt evaporation, while dry breezy outdoor air sweeps vapour away fast!",
+          "explanation": "Shows how humidity and wind can outweigh a moderate temperature difference!",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s04_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Which statement BEST explains why Earth's oceans do NOT overflow even though thousands of huge rivers pour trillions of litres of water into them every day?",
+          "options": [
+            "Continuous solar evaporation from the vast ocean surface removes water vapour at roughly the same rate that rivers and rain return it, balancing the water cycle!",
+            "Ocean bottoms sink every day",
+            "Oceans leak into outer space",
+            "Fish drink all the extra water"
+          ],
+          "answer_index": 0,
+          "answer": "Continuous solar evaporation from the vast ocean surface removes water vapour at roughly the same rate that rivers and rain return it, balancing the water cycle!",
+          "explanation": "Dynamic equilibrium of Earth's global water cycle!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s04_q11",
+          "question_number": 11
+        },
+        {
+          "question": "A student boils 100 mL of seawater in a flask fitted with a bent glass tube leading into a cold empty test tube surrounded by ice. Clear, salt-free drinking water collects in the cold test tube! Which TWO processes from Chapter 8 purified the seawater?",
+          "options": [
+            "Evaporation/boiling (leaving salt behind) followed by condensation (turning pure vapour back into fresh liquid water)",
+            "Melting followed by evaporation",
+            "Filtration followed by magnetism",
+            "Freezing followed by melting"
+          ],
+          "answer_index": 0,
+          "answer": "Evaporation/boiling (leaving salt behind) followed by condensation (turning pure vapour back into fresh liquid water)",
+          "explanation": "Distillation is simply controlled evaporation + condensation—just like the water cycle!",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s04_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Why is dew on grass a LIQUID, whereas frost on grass on a sub-zero (−3 °C) winter morning is a SOLID?",
+          "options": [
+            "Frost is made of white salt",
+            "Dew is frozen ice",
+            "Grass freezes water at 20 °C",
+            "Dew forms when water vapour condenses above 0 °C into liquid drops; frost forms when surfaces are below 0 °C so water vapour turns into solid ice crystals!"
+          ],
+          "answer_index": 3,
+          "answer": "Dew forms when water vapour condenses above 0 °C into liquid drops; frost forms when surfaces are below 0 °C so water vapour turns into solid ice crystals!",
+          "explanation": "Temperature relative to 0 °C determines liquid dew vs. solid frost.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s04_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which of the following is TRUE about the mass of 1 L of water vs. the volume when it freezes into solid ice?",
+          "options": [
+            "Volume shrinks to half",
+            "Both mass and volume drop to zero",
+            "Mass doubles when frozen",
+            "Mass stays the SAME, while volume EXPANDS slightly (which is why ice floats on water and overfilled glass bottles crack in a freezer!)"
+          ],
+          "answer_index": 3,
+          "answer": "Mass stays the SAME, while volume EXPANDS slightly (which is why ice floats on water and overfilled glass bottles crack in a freezer!)",
+          "explanation": "Water is unique: it expands slightly on freezing, lowering ice's density so ice floats!",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s04_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Why does a damp cotton cloth wrapped around a milk bottle help keep the milk cool during a summer train journey without a fridge?",
+          "options": [
+            "The cloth traps heat inside",
+            "Milk turns into ice in cotton",
+            "Cotton is naturally frozen",
+            "Water evaporating from the damp cloth in the train breeze absorbs heat from the bottle, keeping the milk cool"
+          ],
+          "answer_index": 3,
+          "answer": "Water evaporating from the damp cloth in the train breeze absorbs heat from the bottle, keeping the milk cool",
+          "explanation": "Practical travel application of evaporative cooling!",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s04_q15",
+          "question_number": 15
+        },
+        {
+          "question": "In a science lab, 100 mL of water is poured into 3 containers:\n• Container X: Tall narrow cylinder (top area = 10 cm²)\n• Container Y: Medium beaker (top area = 30 cm²)\n• Container Z: Wide tray (top area = 120 cm²)\nAll are kept side-by-side. After 6 hours, Container X loses 2 mL of water. Roughly how much water would Container Z lose?",
+          "options": [
+            "About 24 mL (12 times larger surface area → roughly 12 × 2 mL = 24 mL!)",
+            "About 100 mL",
+            "About 2 mL",
+            "About 0.5 mL"
+          ],
+          "answer_index": 0,
+          "answer": "About 24 mL (12 times larger surface area → roughly 12 × 2 mL = 24 mL!)",
+          "explanation": "Evaporation rate scales with surface area: 120 ÷ 10 = 12× → 12 × 2 = 24 mL.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s04_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Why do desert plants like cacti have tiny spines instead of wide flat leaves, connecting Chapter 2 and Chapter 8?",
+          "options": [
+            "Tiny spines drastically reduce exposed surface area, minimizing water loss by evaporation/transpiration in hot dry desert air!",
+            "Wide leaves freeze in deserts",
+            "Spines absorb rain from clouds",
+            "Cacti do not contain water"
+          ],
+          "answer_index": 0,
+          "answer": "Tiny spines drastically reduce exposed surface area, minimizing water loss by evaporation/transpiration in hot dry desert air!",
+          "explanation": "Brilliant cross-chapter link between adaptation (Ch 2) and surface area of evaporation (Ch 8)!",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s04_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Why does a cold glass of water left in an air-conditioned room (very dry air, low humidity) form FAR fewer outside droplets than the same cold glass on a humid verandah?",
+          "options": [
+            "Humidity increases condensation only in winter",
+            "AC rooms have no air",
+            "Air conditioners remove moisture (lower humidity), leaving less water vapour in indoor air to condense on the glass",
+            "Glasses don't get cold indoors"
+          ],
+          "answer_index": 2,
+          "answer": "Air conditioners remove moisture (lower humidity), leaving less water vapour in indoor air to condense on the glass",
+          "explanation": "Directly links indoor humidity to condensation rate.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s04_q18",
+          "question_number": 18
+        },
+        {
+          "question": "During a severe drought (very little rain for months), what happens to groundwater levels and lakes?",
+          "options": [
+            "Lakes freeze solid",
+            "Groundwater rises automatically",
+            "Continuous evaporation and human pumping lower lakes and groundwater because precipitation is not refilling them",
+            "Evaporation stops during droughts"
+          ],
+          "answer_index": 2,
+          "answer": "Continuous evaporation and human pumping lower lakes and groundwater because precipitation is not refilling them",
+          "explanation": "Explains water-cycle imbalance during droughts.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s04_q19",
+          "question_number": 19
+        },
+        {
+          "question": "A student breathes onto a cold mirror and sees fog; 15 seconds later, the fog vanishes completely! Name the TWO processes that occurred in order:",
+          "options": [
+            "Evaporation followed by freezing",
+            "Condensation (breath vapour → tiny droplets on cold mirror) followed by Evaporation (droplets → vapour back into room air)",
+            "Melting followed by freezing",
+            "Freezing followed by condensation"
+          ],
+          "answer_index": 1,
+          "answer": "Condensation (breath vapour → tiny droplets on cold mirror) followed by Evaporation (droplets → vapour back into room air)",
+          "explanation": "Instant back-and-forth between condensation and evaporation!",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s04_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Why does sprinkling water on a hot floor cool the room ONLY for a while, and then stop cooling if the room is completely sealed with no ventilation?",
+          "options": [
+            "Water turns into plastic",
+            "Gravity stops evaporation",
+            "In a sealed room, evaporating water raises indoor humidity until the air becomes saturated, slowing further evaporation and cooling!",
+            "Floors absorb all coolness"
+          ],
+          "answer_index": 2,
+          "answer": "In a sealed room, evaporating water raises indoor humidity until the air becomes saturated, slowing further evaporation and cooling!",
+          "explanation": "Shows why ventilation (airflow) is needed alongside evaporative cooling!",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s04_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Which of the following is an example of water vapour condensing at GROUND LEVEL rather than high up in the sky?",
+          "options": [
+            "High cumulus clouds",
+            "Fog / mist on a cold winter morning",
+            "Melting snow on a roof",
+            "Hailstones falling from a storm"
+          ],
+          "answer_index": 1,
+          "answer": "Fog / mist on a cold winter morning",
+          "explanation": "Fog is literally a cloud formed right at ground level by condensation!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s04_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Why does a metal water bottle filled with ice water get covered in outside condensation droplets FASTER than a thick insulated thermos flask filled with the exact same ice water?",
+          "options": [
+            "Air cannot touch thermoses",
+            "Metal leaks water",
+            "Metal conducts cold rapidly to its outer surface (making the outside icy cold), whereas an insulated thermos keeps its outer wall at room temperature so air vapour does not condense on it!",
+            "Thermos flasks repel water vapour"
+          ],
+          "answer_index": 2,
+          "answer": "Metal conducts cold rapidly to its outer surface (making the outside icy cold), whereas an insulated thermos keeps its outer wall at room temperature so air vapour does not condense on it!",
+          "explanation": "Connects insulation to surface temperature and condensation!",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s04_q23",
+          "question_number": 23
+        },
+        {
+          "question": "A town receives 800 mm of rain in monsoon, yet faces water shortages in summer. Which TWO sustainable water-cycle strategies help the town most?",
+          "options": [
+            "1. Rooftop rainwater harvesting to recharge groundwater; 2. Restoring local lakes/ponds and reducing water wastage/pollution",
+            "Paving all soil with concrete",
+            "Increasing factory waste in rivers",
+            "Letting all rainwater drain rapidly into sewers"
+          ],
+          "answer_index": 0,
+          "answer": "1. Rooftop rainwater harvesting to recharge groundwater; 2. Restoring local lakes/ponds and reducing water wastage/pollution",
+          "explanation": "Applies water-cycle knowledge to community water security.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s04_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Which pair of processes BOTH involve a change between LIQUID and GAS states?",
+          "options": [
+            "Melting and freezing",
+            "Melting and evaporation",
+            "Freezing and condensation",
+            "Evaporation and condensation"
+          ],
+          "answer_index": 3,
+          "answer": "Evaporation and condensation",
+          "explanation": "Evaporation: liquid → gas; Condensation: gas → liquid.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s04_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Which pair of processes BOTH involve a change between SOLID and LIQUID states?",
+          "options": [
+            "Evaporation and condensation",
+            "Melting and condensation",
+            "Evaporation and freezing",
+            "Melting and freezing"
+          ],
+          "answer_index": 3,
+          "answer": "Melting and freezing",
+          "explanation": "Melting: solid → liquid; Freezing: liquid → solid.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s04_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Why does hot soup cool faster if you stir it continuously with a spoon?",
+          "options": [
+            "Stirring brings hotter liquid from the bottom up to the exposed surface, speeding up evaporation and heat loss",
+            "Stirring stops evaporation",
+            "Metal spoons freeze soup",
+            "Stirring lowers surface area"
+          ],
+          "answer_index": 0,
+          "answer": "Stirring brings hotter liquid from the bottom up to the exposed surface, speeding up evaporation and heat loss",
+          "explanation": "Brings hot liquid to the evaporating surface continuously.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s04_q27",
+          "question_number": 27
+        },
+        {
+          "question": "If you place an open saucer of water inside a closed, airtight glass bell jar on a sunny table, why does the saucer NOT dry up completely even after a week?",
+          "options": [
+            "The trapped air inside the bell jar quickly reaches 100% humidity (saturated with water vapour), so evaporation balances condensation!",
+            "Glass blocks all sunlight",
+            "Air disappears in a bell jar",
+            "Water cannot evaporate inside glass"
+          ],
+          "answer_index": 0,
+          "answer": "The trapped air inside the bell jar quickly reaches 100% humidity (saturated with water vapour), so evaporation balances condensation!",
+          "explanation": "Introduces saturation equilibrium in a closed space!",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s04_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Why does a clay surahi (narrow-necked earthen pitcher) keep water cool AND clean?",
+          "options": [
+            "Its narrow neck increases boiling",
+            "Surahis are made of glass",
+            "Its porous clay walls allow evaporative cooling all around the body, while its narrow neck keeps dust and insects out",
+            "Surahis use electric coils"
+          ],
+          "answer_index": 2,
+          "answer": "Its porous clay walls allow evaporative cooling all around the body, while its narrow neck keeps dust and insects out",
+          "explanation": "Traditional Indian design combining evaporative cooling with hygiene.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s04_q29",
+          "question_number": 29
+        },
+        {
+          "question": "In the water cycle, where does MOST of Earth's atmospheric water vapour originate?",
+          "options": [
+            "From desert sand",
+            "From household kettles",
+            "From the vast surface area of Earth's oceans!",
+            "From swimming pools"
+          ],
+          "answer_index": 2,
+          "answer": "From the vast surface area of Earth's oceans!",
+          "explanation": "Oceans cover ~71% of Earth's surface, providing massive surface area for solar evaporation.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s04_q30",
+          "question_number": 30
+        },
+        {
+          "question": "A student notices that acetone (nail-polish remover) feels much colder on their finger than water, and dries in 3 seconds while water takes 2 minutes. What does this prove?",
+          "options": [
+            "Water does not cool when evaporating",
+            "Acetone freezes skin",
+            "Acetone is colder than room temperature in the bottle",
+            "Faster evaporation produces a stronger cooling effect"
+          ],
+          "answer_index": 3,
+          "answer": "Faster evaporation produces a stronger cooling effect",
+          "explanation": "Higher evaporation rate → faster heat absorption → stronger cooling sensation.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s04_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why do clouds release heavy rain when moist ocean winds hit tall mountains like the Western Ghats or Himalayas?",
+          "options": [
+            "Rocks squeeze clouds physically",
+            "Mountains force moist air upward to high, cold altitudes, where rapid cooling condenses massive amounts of water vapour into rain clouds!",
+            "Mountains heat the air to 100 °C",
+            "Mountains attract water magnetically"
+          ],
+          "answer_index": 1,
+          "answer": "Mountains force moist air upward to high, cold altitudes, where rapid cooling condenses massive amounts of water vapour into rain clouds!",
+          "explanation": "Orographic cooling explains India's monsoon rainfall patterns!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s04_q32",
+          "question_number": 32
+        },
+        {
+          "question": "What happens to the humidity of a small closed bathroom while someone takes a long hot shower?",
+          "options": [
+            "Humidity increases rapidly toward 100% as hot water evaporates into the trapped air",
+            "Humidity drops to 0%",
+            "Humidity stays completely unchanged",
+            "The air turns into solid ice"
+          ],
+          "answer_index": 0,
+          "answer": "Humidity increases rapidly toward 100% as hot water evaporates into the trapped air",
+          "explanation": "Evaporating hot water fills the closed room with water vapour.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s04_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of the following is an example of water in ALL THREE STATES present at the same time in one scene?",
+          "options": [
+            "A dry desert rock",
+            "A sealed block of iron",
+            "A glass of pure mustard oil",
+            "A snowy mountain glacier (solid) melting into a flowing river (liquid) under the warm Sun with invisible water vapour (gas) rising into the air"
+          ],
+          "answer_index": 3,
+          "answer": "A snowy mountain glacier (solid) melting into a flowing river (liquid) under the warm Sun with invisible water vapour (gas) rising into the air",
+          "explanation": "Nature constantly displays all three states of water together!",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s04_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Why do we blow on a hot spoonful of khichdi before eating it?",
+          "options": [
+            "Moving air sweeps away warm vapour and speeds up evaporative cooling on the surface of the khichdi",
+            "Human breath is at −5 °C",
+            "Blowing melts the spoon",
+            "Blowing adds water"
+          ],
+          "answer_index": 0,
+          "answer": "Moving air sweeps away warm vapour and speeds up evaporative cooling on the surface of the khichdi",
+          "explanation": "Everyday evaporative + convective cooling.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s04_q35",
+          "question_number": 35
+        },
+        {
+          "question": "A student tests two identical wet towels: Towel A is hung in a 30 °C dry room; Towel B is hung in a 30 °C room right next to a steaming humidifier. Which dries faster?",
+          "options": [
+            "Both dry identically",
+            "Neither dries",
+            "Towel A (lower humidity allows much faster evaporation)",
+            "Towel B"
+          ],
+          "answer_index": 2,
+          "answer": "Towel A (lower humidity allows much faster evaporation)",
+          "explanation": "Isolates humidity cleanly at constant 30 °C temperature.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s04_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Why are tiny dust, salt, or pollen particles in the sky called 'helpers of rain'?",
+          "options": [
+            "Without tiny airborne particles for water vapour to condense around, cloud droplets form much less easily!",
+            "Dust heats the clouds",
+            "Dust makes rain salty",
+            "Dust turns into liquid water"
+          ],
+          "answer_index": 0,
+          "answer": "Without tiny airborne particles for water vapour to condense around, cloud droplets form much less easily!",
+          "explanation": "Condensation nuclei are essential for cloud formation.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s04_q37",
+          "question_number": 37
+        },
+        {
+          "question": "If you place a dry sponge in a plate of water, it soaks up water. Is soaking up water into a sponge an example of evaporation or condensation?",
+          "options": [
+            "Freezing",
+            "Neither—it is absorption of liquid water into porous spaces; evaporation happens later when the wet sponge dries out!",
+            "Evaporation",
+            "Condensation"
+          ],
+          "answer_index": 1,
+          "answer": "Neither—it is absorption of liquid water into porous spaces; evaporation happens later when the wet sponge dries out!",
+          "explanation": "Distinguishes liquid absorption from phase changes.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s04_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Why do earthen pots need to be scrubbed gently with plain water (without soap) occasionally?",
+          "options": [
+            "To make them waterproof",
+            "To keep their microscopic clay pores unclogged so water continues seeping and evaporating cleanly",
+            "To freeze the pores",
+            "To turn clay into steel"
+          ],
+          "answer_index": 1,
+          "answer": "To keep their microscopic clay pores unclogged so water continues seeping and evaporating cleanly",
+          "explanation": "Unclogged pores maintain evaporative cooling efficiency.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s04_q39",
+          "question_number": 39
+        },
+        {
+          "question": "What would happen to Earth's climate and life if water could NOT evaporate below 100 °C?",
+          "options": [
+            "Ice would never melt",
+            "It would rain twice as much",
+            "Oceans and rivers would never evaporate at normal temperatures, stopping cloud formation, rain, and the entire water cycle on land!",
+            "Nothing would change"
+          ],
+          "answer_index": 2,
+          "answer": "Oceans and rivers would never evaporate at normal temperatures, stopping cloud formation, rain, and the entire water cycle on land!",
+          "explanation": "All-temperature evaporation is literally what makes life on land possible!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s04_q40",
+          "question_number": 40
+        },
+        {
+          "question": "A student pours 100 mL of water into a wide pan at 8:00 AM. By 2:00 PM, 40 mL has evaporated. What is the average rate of evaporation in mL per hour?",
+          "options": [
+            "40 mL/hour",
+            "About 6.7 mL/hour (40 mL ÷ 6 hours)",
+            "10 mL/hour",
+            "60 mL/hour"
+          ],
+          "answer_index": 1,
+          "answer": "About 6.7 mL/hour (40 mL ÷ 6 hours)",
+          "explanation": "6 hours elapsed (8 AM to 2 PM); 40 ÷ 6 ≈ 6.67 mL/h.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch08_qz_s04_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Why does a wet blackboard dry from the EDGES inward rather than all at once?",
+          "options": [
+            "The center is waterproof",
+            "Edges often have thinner water layers and better air circulation, so water evaporates there slightly faster",
+            "Edges are at 100 °C",
+            "Chalk stops evaporation"
+          ],
+          "answer_index": 1,
+          "answer": "Edges often have thinner water layers and better air circulation, so water evaporates there slightly faster",
+          "explanation": "Subtle real-world classroom observation of evaporation.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s04_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which of the following is a FALSE statement about water vapour?",
+          "options": [
+            "Water vapour is white and looks like cotton clouds",
+            "Water vapour condenses into liquid water on cooling",
+            "Water vapour is an invisible gas",
+            "Water vapour has no fixed shape or fixed volume"
+          ],
+          "answer_index": 0,
+          "answer": "Water vapour is white and looks like cotton clouds",
+          "explanation": "Pure water vapour is completely invisible; visible mist/clouds are tiny condensed liquid droplets!",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s04_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Why do desert air coolers have a small water pump that continuously trickles water down thick straw/honeycomb pads?",
+          "options": [
+            "To keep a huge wet surface area exposed to the fan's airflow, maximizing evaporation and cooling!",
+            "To wash dust off the fan only",
+            "To freeze the straw",
+            "To boil the water"
+          ],
+          "answer_index": 0,
+          "answer": "To keep a huge wet surface area exposed to the fan's airflow, maximizing evaporation and cooling!",
+          "explanation": "Combines huge surface area + strong airflow for maximum evaporative cooling.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s04_q44",
+          "question_number": 44
+        },
+        {
+          "question": "If you leave an ice cube on a steel plate vs. on a wooden board in the same 30 °C room, the ice melts faster on the steel plate. Why?",
+          "options": [
+            "Steel conducts heat from the warm room into the ice cube much faster than wood",
+            "Wood freezes ice",
+            "Steel is hotter than 30 °C",
+            "Ice cannot melt on wood"
+          ],
+          "answer_index": 0,
+          "answer": "Steel conducts heat from the warm room into the ice cube much faster than wood",
+          "explanation": "Connects heat conduction to melting rate.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s04_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Why does a cold mirror in a bathroom stay clear if you gently warm the mirror slightly before taking a hot shower?",
+          "options": [
+            "If the mirror is warm, hot water vapour does not cool down enough on its surface to condense into fog droplets!",
+            "Warm mirrors repel water magnetically",
+            "Warm mirrors absorb steam",
+            "Steam disappears near warm glass"
+          ],
+          "answer_index": 0,
+          "answer": "If the mirror is warm, hot water vapour does not cool down enough on its surface to condense into fog droplets!",
+          "explanation": "Preventing surface cooling prevents condensation!",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s04_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Which statement correctly describes the state of water in (1) Hail, (2) Dew, and (3) Invisible air moisture?",
+          "options": [
+            "(1) Solid, (2) Gas, (3) Liquid",
+            "(1) Liquid, (2) Solid, (3) Gas",
+            "(1) Solid, (2) Liquid, (3) Gas",
+            "(1) Gas, (2) Liquid, (3) Solid"
+          ],
+          "answer_index": 2,
+          "answer": "(1) Solid, (2) Liquid, (3) Gas",
+          "explanation": "Hail = solid ice; Dew = liquid droplets; Air moisture = gaseous water vapour.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s04_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Why do wet streets dry up much faster after a brief summer shower than after a chilly winter shower?",
+          "options": [
+            "Summer streets absorb all rain",
+            "Hot asphalt and warm dry summer air supply much more heat, accelerating evaporation dramatically",
+            "Wind does not exist in winter",
+            "Winter rain is made of oil"
+          ],
+          "answer_index": 1,
+          "answer": "Hot asphalt and warm dry summer air supply much more heat, accelerating evaporation dramatically",
+          "explanation": "Higher surface and air temperatures boost evaporation.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s04_q48",
+          "question_number": 48
+        },
+        {
+          "question": "A gardener waters potted plants in the evening and places a layer of dry leaves (mulch) on top of the soil. How does mulch conserve water?",
+          "options": [
+            "Mulch heats the soil to 100 °C",
+            "Mulch turns into water",
+            "Mulch stops roots from drinking",
+            "Mulch shades the soil and blocks wind, drastically reducing water loss by evaporation from the soil surface"
+          ],
+          "answer_index": 3,
+          "answer": "Mulch shades the soil and blocks wind, drastically reducing water loss by evaporation from the soil surface",
+          "explanation": "Eco-friendly gardening application of reducing evaporation!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s04_q49",
+          "question_number": 49
+        },
+        {
+          "question": "What is the single most important physical difference between a liquid (like water) and a gas (like water vapour)?",
+          "options": [
+            "A liquid is always invisible",
+            "A liquid has a FIXED volume (though variable shape), whereas a gas has NEITHER fixed shape NOR fixed volume and expands to fill all available space",
+            "A liquid cannot flow, while a gas can",
+            "A gas has fixed shape"
+          ],
+          "answer_index": 1,
+          "answer": "A liquid has a FIXED volume (though variable shape), whereas a gas has NEITHER fixed shape NOR fixed volume and expands to fill all available space",
+          "explanation": "Cleanly distinguishes the liquid and gaseous states.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s04_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "level": 5,
+      "title": "Level 5: Mastery — Assertion-Reason, Experiments & HOTS",
+      "difficulty": "Hard",
+      "recommended_time_minutes": 45,
+      "passing_score_percent": 80,
+      "questions": [
+        {
+          "question": "Assertion (A): Tiny water droplets appear on the outside of a dry steel tumbler filled with ice cubes.\nReason (R): Water vapour present in the surrounding air cools down upon touching the cold outer surface of the tumbler and condenses into liquid water.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "External droplets come from condensation of atmospheric water vapour.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch08_qz_s05_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Assertion (A): Water kept in an earthen clay pot (matka) stays cool during hot summer days.\nReason (R): Water seeping through tiny pores in the clay evaporates from the outer surface, absorbing heat from the pot and the water inside.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Evaporative cooling through porous clay explains how matkas work.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch08_qz_s05_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Assertion (A): Wet clothes dry much faster on a humid rainy day than on a dry sunny day.\nReason (R): High humidity means the air already contains a large amount of water vapour, which slows down further evaporation.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is FALSE (clothes dry SLOWER on a humid rainy day); R is true and explains why A is false!",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch08_qz_s05_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Assertion (A): Evaporation of water can take place only when water is heated to its boiling point of 100 °C.\nReason (R): Puddles on a playground and wet clothes on a rope dry up even at normal room temperatures.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is FALSE (evaporation happens at ALL temperatures); R is true and disproves A!",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch08_qz_s05_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Assertion (A): Clouds in the sky are visible even though water vapour is completely invisible.\nReason (R): Clouds are formed when rising water vapour cools and condenses around tiny dust particles into millions of visible microscopic liquid water droplets.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Condensed liquid droplets scatter light, making clouds visible.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch08_qz_s05_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Statement I: Spreading wet clothes out wide increases their exposed surface area and speeds up evaporation.\nStatement II: Increasing wind speed sweeps away water vapour from above a wet surface and speeds up evaporation.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both surface area and wind speed directly increase the rate of evaporation.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch08_qz_s05_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Statement I: A pot-in-pot cooler uses electricity to freeze sand between two clay pots.\nStatement II: Sweating cools the human body because evaporating sweat absorbs heat from the skin.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 3,
+          "answer": "Statement I is false, but Statement II is true",
+          "explanation": "Statement I is false (pot-in-pot coolers work naturally without electricity via evaporation); Statement II is true.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch08_qz_s05_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Statement I: Melting and evaporation both occur on heating (absorbing heat).\nStatement II: Condensation and freezing both occur on cooling (releasing heat).",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both accurately classify heating vs. cooling state transitions.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch08_qz_s05_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Statement I: Liquid water has a fixed shape and a fixed volume.\nStatement II: Water vapour has neither a fixed shape nor a fixed volume.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 3,
+          "answer": "Statement I is false, but Statement II is true",
+          "explanation": "Statement I is false (liquids have NO fixed shape—they take their container's shape); Statement II is true.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch08_qz_s05_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Statement I: When salty ocean water evaporates under the Sun, the salt stays behind in the sea and only pure water vapour rises to form fresh rain.\nStatement II: Because the water cycle never stops, Earth has unlimited usable freshwater and conservation is unnecessary.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 2,
+          "answer": "Statement I is true, but Statement II is false",
+          "explanation": "Statement I is true; Statement II is FALSE (only a tiny fraction of Earth's water is usable freshwater, so conservation is vital!).",
+          "topic_tag": "statement_based",
+          "id": "g6_ch08_qz_s05_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Match Column I (Process) with Column II (Everyday Example):\n(P) Evaporation — (1) Morning dew on cool grass\n(Q) Condensation — (2) Coconut oil turning solid in winter\n(R) Melting — (3) Wet clothes drying on a clothesline\n(S) Freezing — (4) Ice cube turning into water in a warm room",
+          "options": [
+            "P-4, Q-2, R-1, S-3",
+            "P-3, Q-1, R-4, S-2",
+            "P-1, Q-3, R-4, S-2",
+            "P-3, Q-1, R-2, S-4"
+          ],
+          "answer_index": 1,
+          "answer": "P-3, Q-1, R-4, S-2",
+          "explanation": "Evaporation (3), Condensation (1), Melting (4), Freezing (2).",
+          "topic_tag": "matching",
+          "id": "g6_ch08_qz_s05_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Match Column I (Factor) with Column II (Effect on Evaporation Rate):\n(P) Larger exposed surface area — (1) Slower evaporation\n(Q) Higher temperature — (2) Faster evaporation (sweeps vapour away)\n(R) Higher wind speed — (3) Faster evaporation (more molecules escape at surface)\n(S) Higher humidity — (4) Faster evaporation (molecules gain more heat energy)",
+          "options": [
+            "P-3, Q-2, R-4, S-1",
+            "P-4, Q-3, R-2, S-1",
+            "P-3, Q-4, R-2, S-1",
+            "P-1, Q-2, R-3, S-4"
+          ],
+          "answer_index": 2,
+          "answer": "P-3, Q-4, R-2, S-1",
+          "explanation": "Surface area (3), Temperature (4), Wind speed (2), Humidity (1).",
+          "topic_tag": "matching",
+          "id": "g6_ch08_qz_s05_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on whether it speeds up or slows down evaporation?",
+          "options": [
+            "Increasing temperature",
+            "Increasing surface area",
+            "Increasing wind speed",
+            "Increasing humidity"
+          ],
+          "answer_index": 3,
+          "answer": "Increasing humidity",
+          "explanation": "Increasing humidity SLOWS evaporation; the other three speed it up.",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch08_qz_s05_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on whether it requires heating or cooling?",
+          "options": [
+            "Evaporation",
+            "Condensation",
+            "Dew formation",
+            "Freezing"
+          ],
+          "answer_index": 0,
+          "answer": "Evaporation",
+          "explanation": "Evaporation requires heating; condensation, freezing, and dew formation all occur on cooling.",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch08_qz_s05_q14",
+          "question_number": 14
+        },
+        {
+          "question": "A student puts 100 mL of water in four identical wide plates and places them in 4 cities at noon:\n• City A: 40 °C, 20% humidity, 25 km/h wind\n• City B: 40 °C, 80% humidity, 5 km/h wind\n• City C: 18 °C, 80% humidity, 5 km/h wind\n• City D: 30 °C, 20% humidity, 25 km/h wind\nIn which city will the plate dry FIRST, and in which city will it dry LAST?",
+          "options": [
+            "First: City D | Last: City B",
+            "First: City B | Last: City C",
+            "First: City A | Last: City B",
+            "First: City A | Last: City C"
+          ],
+          "answer_index": 3,
+          "answer": "First: City A | Last: City C",
+          "explanation": "City A has max temp + min humidity + max wind (fastest); City C has min temp + max humidity + min wind (slowest)!",
+          "topic_tag": "hots_application",
+          "id": "g6_ch08_qz_s05_q15",
+          "question_number": 15
+        },
+        {
+          "question": "A student coats the outside of Earthen Pot 1 with glossy waterproof varnish, leaves Earthen Pot 2 uncoated, and uses Steel Jug 3 as a control. All three hold 1 L of 30 °C water on a hot, dry 40 °C verandah. After 3 hours, which container holds the COOLEST water?",
+          "options": [
+            "All three will be at 22 °C",
+            "Earthen Pot 1 (varnished)",
+            "Earthen Pot 2 (uncoated) only, because varnish sealed the pores of Pot 1 and steel Jug 3 has no pores!",
+            "Steel Jug 3"
+          ],
+          "answer_index": 2,
+          "answer": "Earthen Pot 2 (uncoated) only, because varnish sealed the pores of Pot 1 and steel Jug 3 has no pores!",
+          "explanation": "Only unsealed porous clay allows seepage and evaporative cooling!",
+          "topic_tag": "hots_application",
+          "id": "g6_ch08_qz_s05_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Two students debate why a cold glass of water gets wet on the outside:\n• Student X says: 'Water leaked out through invisible pores in the glass.'\n• Student Y says: 'Water vapour from the air condensed on the cold outside.'\nWhich SINGLE experiment cleanly proves Student Y right and Student X wrong?",
+          "options": [
+            "Use warm water instead",
+            "Fill the dry glass with ice + bright RED food coloring: the outside droplets are completely CLEAR/COLORLESS (not red!), proving they came from the air, not from inside!",
+            "Stir the water faster",
+            "Shake the glass"
+          ],
+          "answer_index": 1,
+          "answer": "Fill the dry glass with ice + bright RED food coloring: the outside droplets are completely CLEAR/COLORLESS (not red!), proving they came from the air, not from inside!",
+          "explanation": "Colorless outside droplets with red dyed water inside is a brilliant, decisive proof of condensation!",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch08_qz_s05_q17",
+          "question_number": 17
+        },
+        {
+          "question": "A student notices that when they step out of a swimming pool on a breezy 30 °C day, they shiver and feel cold—even though the air is 30 °C! Why?",
+          "options": [
+            "Wind rapidly evaporates the thin film of pool water on their wet skin, absorbing large amounts of heat directly from their body!",
+            "30 °C air is colder than ice",
+            "Pool water is always at 0 °C",
+            "Breezes freeze skin"
+          ],
+          "answer_index": 0,
+          "answer": "Wind rapidly evaporates the thin film of pool water on their wet skin, absorbing large amounts of heat directly from their body!",
+          "explanation": "Classic vivid experience of wind-accelerated evaporative cooling.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s05_q18",
+          "question_number": 18
+        },
+        {
+          "question": "In a cloud-in-a-bottle experiment, a student tests Bottle 1 (warm water + tiny puff of smoke) and Bottle 2 (warm water + NO smoke), squeezing and releasing both identically. Bottle 1 forms a thick visible cloud while Bottle 2 barely clouds up. What is the scientific conclusion?",
+          "options": [
+            "Plastic blocks clouds without smoke",
+            "Tiny airborne particles (dust/smoke) are crucial condensation nuclei that help cooling water vapour form visible cloud droplets",
+            "Bottle 2 had no water vapour",
+            "Smoke itself is made of water"
+          ],
+          "answer_index": 1,
+          "answer": "Tiny airborne particles (dust/smoke) are crucial condensation nuclei that help cooling water vapour form visible cloud droplets",
+          "explanation": "Directly isolates the role of dust/smoke particles in cloud formation.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s05_q19",
+          "question_number": 19
+        },
+        {
+          "question": "A student heats a beaker of pure ice-water on a stove and plots Temperature vs. Time:\n• 0–3 min: stays flat at 0 °C (ice melting)\n• 3–10 min: rises steadily from 0 °C to 100 °C\n• 10–15 min: stays flat at 100 °C (water boiling)\nAt minute 12, what TWO states of water exist together in the beaker?",
+          "options": [
+            "Liquid water AND gaseous water vapour (steam bubbles)",
+            "Only solid ice",
+            "Solid ice AND water vapour",
+            "Solid ice AND liquid water"
+          ],
+          "answer_index": 0,
+          "answer": "Liquid water AND gaseous water vapour (steam bubbles)",
+          "explanation": "At minute 12 (on the 100 °C boiling plateau), liquid water is actively turning into gaseous water vapour!",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s05_q20",
+          "question_number": 20
+        },
+        {
+          "question": "In the same Temperature vs. Time heating graph above, at minute 2 (on the 0 °C flat plateau), what TWO states of water exist together?",
+          "options": [
+            "Solid ice AND liquid water",
+            "Only liquid water",
+            "Only solid ice",
+            "Liquid water AND water vapour"
+          ],
+          "answer_index": 0,
+          "answer": "Solid ice AND liquid water",
+          "explanation": "During melting at 0 °C, both solid ice and liquid water coexist.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s05_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Why does a desert air cooler blow refreshing cool air in Delhi in May (42 °C, 15% humidity), yet feel almost useless and muggy in Mumbai in August (31 °C, 90% humidity)?",
+          "options": [
+            "Coolers only work above 40 °C",
+            "Mumbai water cannot evaporate",
+            "In May's 15% humidity, water evaporates rapidly off the cooler pads (strong cooling); in August's 90% humidity, air is nearly saturated so evaporation—and cooling—almost stops!",
+            "Delhi has no humidity at all"
+          ],
+          "answer_index": 2,
+          "answer": "In May's 15% humidity, water evaporates rapidly off the cooler pads (strong cooling); in August's 90% humidity, air is nearly saturated so evaporation—and cooling—almost stops!",
+          "explanation": "Connects Indian regional climate directly to evaporative cooling physics.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s05_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Why do farmers cover newly transplanted seedlings or damp soil with straw mulch during hot summer afternoons?",
+          "options": [
+            "Mulch increases evaporation",
+            "Mulch turns straw into water",
+            "Mulch freezes the soil",
+            "Mulch shields soil from direct sun and wind, sharply lowering evaporation and keeping root-zone moisture intact"
+          ],
+          "answer_index": 3,
+          "answer": "Mulch shields soil from direct sun and wind, sharply lowering evaporation and keeping root-zone moisture intact",
+          "explanation": "Practical water conservation via evaporation control.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s05_q23",
+          "question_number": 23
+        },
+        {
+          "question": "A wet sponge weighs 180 g at 9:00 AM. Left in a warm windy yard, it weighs 150 g at 10:00 AM and 120 g at 11:00 AM. Assuming steady evaporation and that the completely dry sponge weighs 60 g, at what time will the sponge be COMPLETELY dry?",
+          "options": [
+            "12:00 PM",
+            "1:00 PM (loses 30 g/hour; remaining 60 g of water takes 2 more hours: 11 AM + 2 h = 1 PM)",
+            "11:30 AM",
+            "2:00 PM"
+          ],
+          "answer_index": 1,
+          "answer": "1:00 PM (loses 30 g/hour; remaining 60 g of water takes 2 more hours: 11 AM + 2 h = 1 PM)",
+          "explanation": "Evaporation rate = 30 g/h. Water left at 11 AM = 120 − 60 = 60 g. Time needed = 60 ÷ 30 = 2 hours → 1:00 PM!",
+          "topic_tag": "hots_application",
+          "id": "g6_ch08_qz_s05_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Why do high-flying jet airplanes sometimes leave long white streaks (contrails) across a clear blue sky?",
+          "options": [
+            "Air turns into salt behind jets",
+            "Hot jet exhaust contains water vapour that hits the freezing upper-atmosphere air (−40 °C) and immediately condenses/freezes into tiny visible ice-crystal clouds!",
+            "Jets melt clouds",
+            "Airplanes spray white paint"
+          ],
+          "answer_index": 1,
+          "answer": "Hot jet exhaust contains water vapour that hits the freezing upper-atmosphere air (−40 °C) and immediately condenses/freezes into tiny visible ice-crystal clouds!",
+          "explanation": "Real-world atmospheric condensation in the freezing upper sky!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s05_q25",
+          "question_number": 25
+        },
+        {
+          "question": "If you place an open glass of pure water and an open glass of very salty water side-by-side in the same room, which evaporates slightly faster?",
+          "options": [
+            "Pure water evaporates slightly faster (dissolved salt particles at the surface slightly hinder water molecules from escaping!)",
+            "Neither evaporates",
+            "Salty water cannot evaporate at all",
+            "Salty water evaporates 10 times faster"
+          ],
+          "answer_index": 0,
+          "answer": "Pure water evaporates slightly faster (dissolved salt particles at the surface slightly hinder water molecules from escaping!)",
+          "explanation": "Nice foundation insight: dissolved solutes slightly lower a liquid's evaporation rate.",
+          "topic_tag": "evaporation",
+          "id": "g6_ch08_qz_s05_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Why does a pot-in-pot cooler work BEST when placed in a SHADY, BREEZY spot rather than in direct scorching sunlight?",
+          "options": [
+            "Shade freezes the sand",
+            "Breeze speeds up evaporation from the outer clay pot for maximum cooling, while shade prevents direct sunlight from heating up the pot!",
+            "Direct sunlight stops evaporation",
+            "Clay melts in sunlight"
+          ],
+          "answer_index": 1,
+          "answer": "Breeze speeds up evaporation from the outer clay pot for maximum cooling, while shade prevents direct sunlight from heating up the pot!",
+          "explanation": "Balances airflow for evaporation against unwanted solar heating!",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s05_q27",
+          "question_number": 27
+        },
+        {
+          "question": "In a closed terrarium (a sealed clear glass jar with soil, small plants, and a little water), plants can survive for months without ever being watered again! How?",
+          "options": [
+            "Water evaporates from soil and transpires from leaves, condenses on the cooler glass walls, and drips back down into the soil—creating a self-sustaining mini water cycle!",
+            "Soil turns into water",
+            "Plants stop needing water in jars",
+            "Glass manufactures new water"
+          ],
+          "answer_index": 0,
+          "answer": "Water evaporates from soil and transpires from leaves, condenses on the cooler glass walls, and drips back down into the soil—creating a self-sustaining mini water cycle!",
+          "explanation": "A terrarium is a living miniature model of Earth's water cycle!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s05_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Which of the following is a TRUE difference between DEW and RAIN?",
+          "options": [
+            "Dew falls from clouds",
+            "Rain is formed by evaporation only",
+            "Dew is solid and rain is gas",
+            "Dew condenses directly onto cold ground surfaces (grass/leaves), whereas rain condenses high in the sky as clouds and falls down as heavy drops"
+          ],
+          "answer_index": 3,
+          "answer": "Dew condenses directly onto cold ground surfaces (grass/leaves), whereas rain condenses high in the sky as clouds and falls down as heavy drops",
+          "explanation": "Both involve condensation, but differ in where condensation occurs.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s05_q29",
+          "question_number": 29
+        },
+        {
+          "question": "A student breathes onto a cold windowpane in winter and draws a smiley face in the fog. What state of water is the fog on the windowpane?",
+          "options": [
+            "Dry dust",
+            "Gas (invisible water vapour)",
+            "Solid rock",
+            "Liquid (millions of microscopic condensed liquid water droplets)"
+          ],
+          "answer_index": 3,
+          "answer": "Liquid (millions of microscopic condensed liquid water droplets)",
+          "explanation": "Visible window fog is condensed liquid droplets.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s05_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Why does a large lake take much longer to dry up in summer than a shallow puddle of the exact same surface area?",
+          "options": [
+            "Lakes cannot evaporate",
+            "Even though both have the same surface area, the deep lake holds a vastly larger TOTAL VOLUME of water to evaporate",
+            "Puddles are always at 100 °C",
+            "Lakes have higher humidity"
+          ],
+          "answer_index": 1,
+          "answer": "Even though both have the same surface area, the deep lake holds a vastly larger TOTAL VOLUME of water to evaporate",
+          "explanation": "Surface area controls the RATE (mL/hour), while total volume determines how long it takes to empty!",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s05_q31",
+          "question_number": 31
+        },
+        {
+          "question": "If Earth suddenly lost ALL tiny dust, pollen, and sea-salt particles from its atmosphere, what would happen to cloud formation?",
+          "options": [
+            "Nothing would change",
+            "Oceans would freeze immediately",
+            "Clouds would double in size",
+            "Cloud formation would become much harder because water vapour would lack condensation nuclei (surfaces) to condense around!"
+          ],
+          "answer_index": 3,
+          "answer": "Cloud formation would become much harder because water vapour would lack condensation nuclei (surfaces) to condense around!",
+          "explanation": "Highlights the vital role of atmospheric dust/aerosols in clouds.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s05_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Why does a steel spoon dipped in boiling water feel burning hot, while holding your hand 10 cm ABOVE boiling water in rising steam can also cause a severe burn?",
+          "options": [
+            "Hot water vapour (steam) condenses on your cooler skin and releases a huge amount of stored heat energy!",
+            "Steam is colder than liquid water",
+            "Steam is a solid",
+            "Air freezes near steam"
+          ],
+          "answer_index": 0,
+          "answer": "Hot water vapour (steam) condenses on your cooler skin and releases a huge amount of stored heat energy!",
+          "explanation": "Condensation releases the latent heat absorbed during evaporation/boiling!",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s05_q33",
+          "question_number": 33
+        },
+        {
+          "question": "A student wants to recover BOTH pure water AND solid salt from a beaker of salty water. Which combination of Chapter 8 processes achieves BOTH?",
+          "options": [
+            "Stirring with a fan only",
+            "Evaporation/boiling (leaves solid salt behind) + Condensation of the escaping vapour on a cold surface (collects pure liquid water)",
+            "Freezing only",
+            "Melting only"
+          ],
+          "answer_index": 1,
+          "answer": "Evaporation/boiling (leaves solid salt behind) + Condensation of the escaping vapour on a cold surface (collects pure liquid water)",
+          "explanation": "Evaporation alone loses the water to the air; adding condensation recovers pure water too!",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s05_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Why do coastal areas like Chennai or Kochi feel humid almost all year round?",
+          "options": [
+            "Oceans absorb all humidity",
+            "Coastal cities have no wind",
+            "Rain never falls near coasts",
+            "Continuous evaporation from the huge nearby ocean supplies constant water vapour to the coastal air"
+          ],
+          "answer_index": 3,
+          "answer": "Continuous evaporation from the huge nearby ocean supplies constant water vapour to the coastal air",
+          "explanation": "Proximity to warm oceans keeps coastal humidity high.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s05_q35",
+          "question_number": 35
+        },
+        {
+          "question": "When a glacier in the Himalayas melts in summer, flows down the Ganga River, evaporates from the Bay of Bengal, condenses into monsoon clouds, and falls as snow back on the Himalayas, how many state changes occurred?",
+          "options": [
+            "Zero state changes",
+            "4 state changes: Melting (solid→liquid), Evaporation (liquid→gas), Condensation (gas→liquid), Freezing (liquid→solid)!",
+            "Only 2 state changes",
+            "Only 1 state change"
+          ],
+          "answer_index": 1,
+          "answer": "4 state changes: Melting (solid→liquid), Evaporation (liquid→gas), Condensation (gas→liquid), Freezing (liquid→solid)!",
+          "explanation": "A complete journey through all three states of water!",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s05_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Why does rubbing surgical spirit (alcohol) on a patient's arm before an injection make the skin feel chilly?",
+          "options": [
+            "Surgical spirit is kept in a freezer at −10 °C",
+            "Surgical spirit evaporates very rapidly at body temperature, absorbing heat from the skin",
+            "It freezes the skin",
+            "It condenses on the arm"
+          ],
+          "answer_index": 1,
+          "answer": "Surgical spirit evaporates very rapidly at body temperature, absorbing heat from the skin",
+          "explanation": "Rapid evaporative cooling from a volatile liquid.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s05_q37",
+          "question_number": 37
+        },
+        {
+          "question": "A student records that 20 mL of water in a saucer evaporates in 4 hours on Day 1, and in 1.5 hours on Day 2 in the exact same saucer. Which change in weather from Day 1 to Day 2 BEST explains this?",
+          "options": [
+            "Day 2 had zero wind and heavy rain",
+            "The saucer shrank on Day 2",
+            "Day 2 was colder and more humid",
+            "Day 2 was hotter, windier, and/or drier (lower humidity) than Day 1"
+          ],
+          "answer_index": 3,
+          "answer": "Day 2 was hotter, windier, and/or drier (lower humidity) than Day 1",
+          "explanation": "Faster evaporation points to higher temperature, stronger wind, or lower humidity.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s05_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Why is it important to fix a single dripping tap that leaks just 1 drop per second?",
+          "options": [
+            "Leaking water turns salty",
+            "Over days and months, continuous drips waste thousands of litres of treated, precious freshwater!",
+            "Dripping taps stop the water cycle",
+            "It makes the house humid"
+          ],
+          "answer_index": 1,
+          "answer": "Over days and months, continuous drips waste thousands of litres of treated, precious freshwater!",
+          "explanation": "Small steady leaks add up to massive freshwater waste.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s05_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Which of the following correctly describes BOTH evaporation and condensation?",
+          "options": [
+            "Both turn water into solid ice",
+            "Both are reversible physical state changes between liquid water and gaseous water vapour, happening in opposite directions",
+            "Both require heating to 100 °C",
+            "Both happen only in clouds"
+          ],
+          "answer_index": 1,
+          "answer": "Both are reversible physical state changes between liquid water and gaseous water vapour, happening in opposite directions",
+          "explanation": "Opposite reversible transitions between liquid and gas.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s05_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Why does wet hair feel cold right after a bath, and stop feeling cold once completely dry?",
+          "options": [
+            "Dry hair generates fire",
+            "While hair is wet, continuous evaporation absorbs heat from your head; once dry, evaporation stops so cooling stops!",
+            "Wet hair is at 0 °C",
+            "Air warms up only when hair dries"
+          ],
+          "answer_index": 1,
+          "answer": "While hair is wet, continuous evaporation absorbs heat from your head; once dry, evaporation stops so cooling stops!",
+          "explanation": "Evaporative cooling continues only while liquid water is still evaporating.",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s05_q41",
+          "question_number": 41
+        },
+        {
+          "question": "In a closed kitchen with a boiling pot of soup, water droplets begin forming on the cool windowpanes. Trace the exact 2-step journey of that water:",
+          "options": [
+            "Step 1: Condensation → Step 2: Freezing",
+            "Step 1: Evaporation/boiling from the hot soup into kitchen air → Step 2: Condensation of that vapour onto the cool window glass",
+            "Step 1: Melting → Step 2: Evaporation",
+            "Step 1: Freezing → Step 2: Melting"
+          ],
+          "answer_index": 1,
+          "answer": "Step 1: Evaporation/boiling from the hot soup into kitchen air → Step 2: Condensation of that vapour onto the cool window glass",
+          "explanation": "Classic indoor evaporation-to-condensation transfer.",
+          "topic_tag": "interconversion",
+          "id": "g6_ch08_qz_s05_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Why does ice float on liquid water, and how does this help fish survive in frozen winter lakes?",
+          "options": [
+            "Fish freeze solid and wake up",
+            "Ice is heavier than water and sinks to the bottom",
+            "Ice is slightly less dense than liquid water, so it forms an insulating floating crust on top while liquid water stays underneath where fish can survive!",
+            "Lakes never freeze on top"
+          ],
+          "answer_index": 2,
+          "answer": "Ice is slightly less dense than liquid water, so it forms an insulating floating crust on top while liquid water stays underneath where fish can survive!",
+          "explanation": "Connects water's solid-state property to aquatic survival!",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s05_q43",
+          "question_number": 43
+        },
+        {
+          "question": "A student compares two drying setups: Setup 1 = wet towel crumpled in a ball on a warm sunny balcony; Setup 2 = identical wet towel spread out wide on the same sunny balcony. Which dries first and why?",
+          "options": [
+            "Both dry identically",
+            "Setup 2 dries first because spreading it maximizes exposed surface area at the same temperature and wind",
+            "Neither dries",
+            "Setup 1 dries first"
+          ],
+          "answer_index": 1,
+          "answer": "Setup 2 dries first because spreading it maximizes exposed surface area at the same temperature and wind",
+          "explanation": "Isolates surface area cleanly.",
+          "topic_tag": "factors_evaporation",
+          "id": "g6_ch08_qz_s05_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Why do clouds turn dark grey just before a heavy downpour?",
+          "options": [
+            "Rain clouds are filled with black smoke",
+            "Water turns black before raining",
+            "The Sun turns off",
+            "Thick, tall rain clouds packed with dense, larger water droplets block and absorb more sunlight from passing through to the bottom!"
+          ],
+          "answer_index": 3,
+          "answer": "Thick, tall rain clouds packed with dense, larger water droplets block and absorb more sunlight from passing through to the bottom!",
+          "explanation": "Optical thickness of dense condensed cloud droplets makes storm clouds look dark underneath.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s05_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which combination of properties belongs ONLY to a GAS (like water vapour)?",
+          "options": [
+            "Fixed volume and takes container's shape",
+            "Fixed shape and fixed volume",
+            "Hard, lustrous, and opaque",
+            "No fixed shape, no fixed volume, flows easily, and compresses easily"
+          ],
+          "answer_index": 3,
+          "answer": "No fixed shape, no fixed volume, flows easily, and compresses easily",
+          "explanation": "Defines the gaseous state completely.",
+          "topic_tag": "three_states",
+          "id": "g6_ch08_qz_s05_q46",
+          "question_number": 46
+        },
+        {
+          "question": "A wet earthen pot (matka) is placed in a room at 34 °C. The water inside cools to 25 °C. Can the water inside the matka EVER cool all the way down to 0 °C (freeze into ice) in a 34 °C room through evaporation alone?",
+          "options": [
+            "No—evaporation lowers the temperature noticeably (by several degrees), but heat flowing in from the 34 °C room balances evaporative cooling well above 0 °C",
+            "Yes—if you paint it",
+            "Yes—matkas freeze water into ice cubes in summer",
+            "Yes—if you add a lid"
+          ],
+          "answer_index": 0,
+          "answer": "No—evaporation lowers the temperature noticeably (by several degrees), but heat flowing in from the 34 °C room balances evaporative cooling well above 0 °C",
+          "explanation": "Realistic physical boundary on evaporative cooling!",
+          "topic_tag": "cooling_effect",
+          "id": "g6_ch08_qz_s05_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which natural process in the water cycle is responsible for filling mountain snowpacks and glaciers?",
+          "options": [
+            "Condensation at 50 °C",
+            "Evaporation from glaciers",
+            "Freezing / solid precipitation (snowfall) when cloud temperatures drop at or below 0 °C",
+            "Melting of rivers"
+          ],
+          "answer_index": 2,
+          "answer": "Freezing / solid precipitation (snowfall) when cloud temperatures drop at or below 0 °C",
+          "explanation": "Cold atmospheric temperatures produce solid snowfall that feeds glaciers.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s05_q48",
+          "question_number": 48
+        },
+        {
+          "question": "If a sealed plastic bottle half-full of water is moved from a hot sunny balcony (38 °C) into an air-conditioned room (20 °C), what appears on the INSIDE upper walls of the bottle?",
+          "options": [
+            "Ice cubes",
+            "Nothing at all",
+            "Tiny condensed water droplets, because warm water vapour trapped inside cools down in the 20 °C room and condenses on the inner walls!",
+            "Droplets only on the outside"
+          ],
+          "answer_index": 2,
+          "answer": "Tiny condensed water droplets, because warm water vapour trapped inside cools down in the 20 °C room and condenses on the inner walls!",
+          "explanation": "Cooling trapped moist air inside the bottle triggers internal condensation.",
+          "topic_tag": "condensation",
+          "id": "g6_ch08_qz_s05_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Why is Chapter 8 titled 'A Journey through States of Water'?",
+          "options": [
+            "Because ice never melts",
+            "Because a single drop of water continuously journeys through solid (ice/snow), liquid (oceans/rivers/rain), and gas (water vapour) via melting, evaporation, condensation, and freezing across our daily lives and Earth's water cycle",
+            "Because water only travels in pipes",
+            "Because water is only ever a liquid"
+          ],
+          "answer_index": 1,
+          "answer": "Because a single drop of water continuously journeys through solid (ice/snow), liquid (oceans/rivers/rain), and gas (water vapour) via melting, evaporation, condensation, and freezing across our daily lives and Earth's water cycle",
+          "explanation": "Captures the overarching theme of Chapter 8.",
+          "topic_tag": "clouds_water_cycle",
+          "id": "g6_ch08_qz_s05_q50",
+          "question_number": 50
+        }
+      ]
+    }
+  ]
+}
