@@ -1,0 +1,945 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 9,
+    "chapter_title": "Methods of Separation in Everyday Life",
+    "section": "foundation_olympiad",
+    "file_code": "C-6-9-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c9_01",
+      "title": "True Solutions, Suspensions & Colloids: Why Filtration Works or Fails",
+      "summary": "Whether a mixture can be separated by ordinary filter paper depends on particle size—a core Chemistry Foundation bridge to Grades 8–9.",
+      "detailed_notes": [
+        {
+          "term": "True Solutions (Particle Size < 1 nm)",
+          "explanation": "Examples: common salt in water, sugar in water. Solute particles are molecular/ionic, completely invisible, never settle under gravity (no sedimentation), and pass straight through filter paper—requiring evaporation or distillation."
+        },
+        {
+          "term": "Suspensions (Particle Size > 1000 nm)",
+          "explanation": "Examples: chalk powder in water, muddy pond water, sand in water. Insoluble solid particles are visible, settle down on standing (sedimentation), and are cleanly trapped as residue on filter paper (filtration)."
+        },
+        {
+          "term": "Colloids / Emulsions (Particle Size 1 nm to 1000 nm)",
+          "explanation": "Examples: milk, fog, blood. Particles are too small to settle quickly or be trapped by ordinary filter paper, yet large enough to scatter light—requiring churning or high-speed centrifugation to separate!"
+        }
+      ],
+      "olympiad_key_point": "Ordinary filter paper traps SUSPENSIONS (mud, chalk, sand), but CANNOT trap TRUE SOLUTIONS (salt, sugar) or COLLOIDS (homogenized milk fat)!"
+    },
+    {
+      "id": "fo_c9_02",
+      "title": "Loading (Alum), Multi-Layer Filtration & Water Purification",
+      "summary": "Cleaning muddy river water at city scale combines physical separation (screening, loading, sedimentation, sand filtration) with biological disinfection.",
+      "detailed_notes": [
+        {
+          "term": "Loading (Coagulation with Alum / Fitkari)",
+          "explanation": "Ultra-fine clay particles stay suspended for hours because they are tiny and repel each other. Swirling alum (potassium aluminium sulphate) makes fine clay particles stick together into heavier clumps (flocs) that settle rapidly."
+        },
+        {
+          "term": "Coarse-to-Fine Multi-Layer Filtration",
+          "explanation": "Water filters stack layers from COARSE at the top (gravel/pebbles) to FINE at the bottom (fine sand + activated charcoal). Big debris is caught first so fine layers do not clog immediately, and charcoal absorbs odors."
+        },
+        {
+          "term": "Clear Water ≠ Germ-Free Water",
+          "explanation": "Physical filtration removes visible insoluble dirt, but microscopic bacteria and viruses are smaller than ordinary sand/paper pores—boiling, chlorination, or UV treatment is still required for safe drinking water."
+        }
+      ],
+      "olympiad_key_point": "Alum speeds up SEDIMENTATION (loading), not filtration! And remember: filtration removes suspended dirt, NOT dissolved salts or microscopic germs."
+    },
+    {
+      "id": "fo_c9_03",
+      "title": "Separating Funnel, Distillation & Immiscible vs. Miscible Liquids",
+      "summary": "Choosing between decantation, a separating funnel, open evaporation, and distillation depends on miscibility and whether you need to recover the liquid.",
+      "detailed_notes": [
+        {
+          "term": "Separating Funnel (Immiscible Liquids)",
+          "explanation": "For immiscible liquids of different densities (e.g., kerosene 0.8 g/mL floating on water 1.0 g/mL), a separating funnel drains the HEAVIER bottom layer first through a precision stopcock tap—much cleaner than tilting a beaker."
+        },
+        {
+          "term": "Open Evaporation vs. Simple Distillation",
+          "explanation": "Open evaporation recovers ONLY the dissolved solid (salt) while water escapes as vapour. Simple distillation combines EVAPORATION + CONDENSATION to recover BOTH the pure liquid solvent (distilled water) AND the solid salt."
+        },
+        {
+          "term": "Miscible Liquids Preview (Fractional Distillation)",
+          "explanation": "Miscible liquids (like alcohol + water or vinegar + water) form a single uniform layer—decantation and separating funnels fail. They are separated in higher grades by fractional distillation using their different boiling points."
+        }
+      ],
+      "olympiad_key_point": "Tilting a beaker (decantation) pours out the TOP lighter liquid first; opening a separating funnel tap drains the BOTTOM heavier liquid first!"
+    },
+    {
+      "id": "fo_c9_04",
+      "title": "Centrifugation & Industrial Magnetic Separation",
+      "summary": "High-speed spinning and electromagnetism scale simple household separation methods into powerful medical, dairy, and recycling technologies.",
+      "detailed_notes": [
+        {
+          "term": "Centrifugation (High-Speed Churning)",
+          "explanation": "Spinning a mixture rapidly forces denser particles outward/downward while lighter particles stay near the center/top. Used in dairies (cream from milk), medical labs (blood cells from plasma), and washing machines (spin-drying wet clothes)."
+        },
+        {
+          "term": "Electromagnetic Cranes in Recycling",
+          "explanation": "Scrapyard cranes use electromagnets (which can be switched ON to lift tonnes of iron/steel scrap and switched OFF to drop it into a recycling bin!). Non-magnetic metals like aluminum and copper are NOT lifted."
+        },
+        {
+          "term": "Food-Safety Magnetic Traps",
+          "explanation": "Industrial flour and grain mills pass dry grain over powerful magnets before grinding to trap stray iron nails or wire fragments."
+        }
+      ],
+      "olympiad_key_point": "Magnetic separation ONLY pulls out ferromagnetic materials (iron, steel, nickel, cobalt)—it will NEVER separate aluminum, copper, brass, gold, or plastic!"
+    },
+    {
+      "id": "fo_c9_05",
+      "title": "Sublimation & Crystallization: Advanced Solid Separation",
+      "summary": "NSO and IIT/NEET Foundation exams frequently test sublimation for dry solid–solid mixtures and explain why crystallization beats harsh evaporation for pure crystals.",
+      "detailed_notes": [
+        {
+          "term": "Sublimation Separation",
+          "explanation": "Separates a sublimable solid (turns directly from solid → gas on heating, like camphor, naphthalene, ammonium chloride, or iodine) from a non-sublimable solid (like sand or common salt). The vapour deposits back as pure crystals on a cool inverted funnel."
+        },
+        {
+          "term": "Crystallization vs. Harsh Evaporation",
+          "explanation": "Evaporating a sugar solution completely to dryness over a strong flame chars/burns the sugar! Instead, concentrating a hot saturated solution and letting it cool slowly forms pure, dry crystals (crystallization) without charring or trapping soluble impurities."
+        }
+      ],
+      "olympiad_key_point": "Mixture of camphor (or naphthalene) + salt/sand → Sublimation! Mixture of sugar + water → Gentle evaporation or crystallization (never scorch dry sugar!)."
+    },
+    {
+      "id": "fo_c9_06",
+      "title": "Multi-Step Separation Flowcharts & Mass Conservation",
+      "summary": "Solving 3- and 4-component Olympiad separation puzzles requires executing dry steps before wet steps and tracking mass conservation across every stage.",
+      "detailed_notes": [
+        {
+          "term": "The Golden Order of Multi-Step Separation",
+          "explanation": "Always perform DRY steps first: (1) Magnetic separation → (2) Sublimation (if camphor/naphthalene present) → (3) Sieving / Winnowing (size/weight). Then perform WET steps: (4) Add water (skim floating solids like sawdust/plastic; filter insoluble sinking solids like sand/chalk) → (5) Evaporate or distill the clear filtrate."
+        },
+        {
+          "term": "Conservation of Mass in Separation",
+          "explanation": "Physical separation neither creates nor destroys matter: Mass of Original Mixture = Sum of Masses of All Recovered Dry Components (e.g., 10 g iron + 25 g sand + 15 g salt = 50 g total)."
+        },
+        {
+          "term": "Choosing a Liquid Medium When Water Fails",
+          "explanation": "If two solids are BOTH insoluble in water (like plastic beads 0.9 g/cm³ and glass beads 2.5 g/cm³), water separates them by float-vs.-sink density difference!"
+        }
+      ],
+      "olympiad_key_point": "Golden Rule for 4-Component Mixtures: Magnet FIRST (while dry) → Sieve/Sublime → Add Water & Filter → Evaporate/Distill LAST!"
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g6_ch09_fo_hots_01",
+      "question_number": 1,
+      "topic": "4-Component Separation Flowchart & Mass Conservation",
+      "difficulty": "High",
+      "question": "A dry mixture weighing 100 g contains FOUR components: 15 g iron filings, 25 g large pebbles (10 mm), 40 g fine sand (0.5 mm), and 20 g fine common salt (0.5 mm). (a) Design the cleanest 4-step separation sequence to recover all four components. (b) Explain why you should NOT add water as Step 1. (c) After drying every recovered component, what mass of each should you obtain?",
+      "hint": "Do dry steps (magnet, sieve) before wet steps (dissolve + filter, evaporate).",
+      "model_answer": "(a) Step 1: Magnetic separation — move a magnet wrapped in plastic through the dry mixture to pull out 15 g iron filings. Step 2: Sieving — pass remaining dry solids through a 2 mm mesh; 25 g large pebbles stay on top while fine sand + salt fall through. Step 3: Dissolving & Filtration — stir sand + salt in water (salt dissolves; sand stays insoluble) and filter through filter paper; 40 g sand stays as residue. Step 4: Evaporation — evaporate the clear salty filtrate to recover 20 g solid common salt. (b) Adding water first makes iron filings clump with wet sand and rust, and wets the pebbles unnecessarily. (c) By conservation of mass: 15 g iron, 25 g pebbles, 40 g sand, and 20 g salt (total = 100 g)."
+    },
+    {
+      "id": "g6_ch09_fo_hots_02",
+      "question_number": 2,
+      "topic": "Separating Funnel vs. Beaker Decantation (3-Layer Liquid Column)",
+      "difficulty": "High",
+      "question": "A student shakes 100 mL of water (1.0 g/mL), 50 mL of vinegar (miscible with water, 1.01 g/mL), and 60 mL of kerosene (immiscible, 0.80 g/mL) inside a separating funnel and lets it stand for 5 minutes. (a) How many distinct liquid layers form, and what is the volume of each layer? (b) When the bottom stopcock tap is opened, which layer drains out first? (c) Why can't this separating funnel separate the vinegar from the water?",
+      "hint": "Miscible liquids merge into one single layer; bottom tap drains the densest layer first.",
+      "model_answer": "(a) Only TWO distinct layers form: Bottom layer = 150 mL (100 mL water + 50 mL vinegar mixed uniformly); Top layer = 60 mL (kerosene floating on top). (b) The heavier bottom layer (150 mL of water + vinegar) drains out first. (c) Because vinegar and water are MISCIBLE—they mix completely into one uniform layer with no boundary line for the separating funnel to separate."
+    },
+    {
+      "id": "g6_ch09_fo_hots_03",
+      "question_number": 3,
+      "topic": "Sublimation + Magnetism + Solubility 3-Component Puzzle",
+      "difficulty": "High",
+      "question": "A chemistry lab gives you a dry powdered mixture of camphor (sublimes on gentle heating, insoluble in water), iron filings (magnetic), and common salt (soluble in water, does not sublime). Outline TWO different valid sequences to separate all three—and explain which step MUST happen before heating.",
+      "hint": "Camphor sublimes directly to gas on heating; remove iron first or after sublimation?",
+      "model_answer": "Best Sequence: Step 1 (Magnetic separation): Pull out dry iron filings with a magnet first. Step 2 (Sublimation): Gently heat the remaining camphor + salt in a china dish covered with a cool inverted funnel (plugged with cotton at the stem). Camphor sublimes and deposits as pure white crystals on the cool inner funnel walls, leaving pure common salt in the dish! (Alternative Step 2: Add water, filter out insoluble camphor residue, and evaporate salty filtrate—though sublimation keeps both dry and pure.) Removing iron filings FIRST prevents iron from trapping camphor or oxidizing during heating."
+    },
+    {
+      "id": "g6_ch09_fo_hots_04",
+      "question_number": 4,
+      "topic": "True Solution vs. Colloid vs. Suspension Filtration Test",
+      "difficulty": "Medium-High",
+      "question": "Three beakers contain: Beaker A = 100 mL water + 10 g chalk powder; Beaker B = 100 mL water + 10 g common salt; Beaker C = 100 mL fresh milk. All three are poured through identical laboratory filter papers. Predict what stays as RESIDUE and what passes as FILTRATE in each beaker, and explain why Beaker C (milk) behaves differently from Beaker A (chalk).",
+      "hint": "Compare suspension (> 1000 nm), true solution (< 1 nm), and colloid (1–1000 nm).",
+      "model_answer": "Beaker A (Chalk + water = Suspension): 10 g chalk stays on filter paper as residue; clear water passes as filtrate. Beaker B (Salt + water = True solution): 0 g residue; clear salty water passes completely as filtrate. Beaker C (Milk = Colloid): Virtually 0 g residue; opaque white milk passes right through the filter paper as filtrate because milk's fat and protein globules are tiny colloidal droplets (smaller than filter paper pores)—requiring churning/centrifugation instead of ordinary filtration!"
+    },
+    {
+      "id": "g6_ch09_fo_hots_05",
+      "question_number": 5,
+      "topic": "Coastal Salt Pan Quantitative Yield & Multi-Stage Design",
+      "difficulty": "High",
+      "question": "Seawater contains approximately 3.5% dissolved salt by mass (35 g of salt per 1 kg of seawater) plus tiny amounts of suspended sand/mud. (a) Why do commercial coastal salt farms pump seawater into an initial 'settling pond' BEFORE letting it flow into final shallow 'evaporation pans'? (b) How many kilograms of seawater must evaporate completely to yield 140 kg of raw sea salt? (c) How many kilograms of pure water vapour escape into the atmosphere during this process?",
+      "hint": "Divide 140,000 g by 35 g/kg to find seawater mass.",
+      "model_answer": "(a) The initial settling pond uses SEDIMENTATION so insoluble mud and sand sink to the bottom, ensuring only clear salty water flows into the evaporation pans to produce cleaner salt. (b) Mass of seawater needed = 140,000 g ÷ 35 g/kg = 4000 kg of seawater. (c) Mass of water evaporated = 4000 kg − 140 kg = 3860 kg of pure water vapour!"
+    },
+    {
+      "id": "g6_ch09_fo_hots_06",
+      "question_number": 6,
+      "topic": "Separating Identical-Size, Identical-Color Non-Magnetic Beads",
+      "difficulty": "High",
+      "question": "A toy factory accidentally mixes 10,000 white 3 mm plastic beads (density = 0.90 g/cm³) with 10,000 white 3 mm glass beads (density = 2.50 g/cm³). Handpicking, sieving, and magnetic separation ALL fail. Explain why each of those three methods fails, and design a 1-minute separation method using a bucket of water.",
+      "hint": "Compare both densities with pure water (1.00 g/cm³).",
+      "model_answer": "Why standard methods fail: Handpicking fails because both look identical and there are 20,000 beads; Sieving fails because both have the exact same 3 mm size; Magnetic separation fails because both plastic and glass are non-magnetic. 1-Minute Method: Pour the mixture into a bucket of pure water (density = 1.00 g/cm³). The plastic beads (0.90 < 1.00) immediately FLOAT to the top and can be skimmed off with a strainer, while the glass beads (2.50 > 1.00) SINK to the bottom and are collected after decanting the water!"
+    },
+    {
+      "id": "g6_ch09_fo_hots_07",
+      "question_number": 7,
+      "topic": "Municipal Water Treatment Plant: Order of Stages & Alum",
+      "difficulty": "Medium-High",
+      "question": "A city draws muddy river water containing floating plastic/twigs, heavy sand, fine suspended clay, and invisible disease-causing bacteria. Put these four treatment stages in the exact logical order and explain what each stage removes: [Filtration through sand-gravel beds | Disinfection (chlorine/UV) | Coarse metal screening | Loading with alum & sedimentation].",
+      "hint": "Remove largest solids first, then fine suspended solids, then microscopic germs last.",
+      "model_answer": "Correct Order: 1. Coarse metal screening (sieving) — traps large floating plastic, leaves, and twigs. 2. Loading with alum & sedimentation — alum clumps ultra-fine clay into heavier flocs so heavy sand and clay settle at the bottom. 3. Filtration through sand-gravel-charcoal beds — traps remaining fine suspended particles to produce crystal-clear water. 4. Disinfection (chlorine/UV) — kills invisible microscopic bacteria and viruses that passed through the physical filters, making water safe to drink."
+    },
+    {
+      "id": "g6_ch09_fo_hots_08",
+      "question_number": 8,
+      "topic": "Diagnosing Errors in a Lab Filtration & Evaporation Experiment",
+      "difficulty": "Medium-High",
+      "question": "Two students are separating a mixture of sand and sugar:\n• Student A pours the stirred sand–sugar–water mixture so fast into the funnel that the liquid rises ABOVE the top rim of the filter paper cone.\n• Student B filters carefully, collects crystal-clear sugar water, and then heats the porcelain dish strongly over a roaring flame until dry, ending up with a smoking black sticky mess!\nIdentify the exact mistake each student made and how to fix it.",
+      "hint": "Check filter paper rim height for Student A, and thermal stability of dry sugar for Student B.",
+      "model_answer": "Student A's mistake: Pouring above the filter paper's top edge allowed unfiltered sandy water to bypass the paper directly into the funnel stem, contaminating the filtrate with sand. Fix: Pour slowly down a glass rod, keeping the liquid level below the rim of the paper cone. Student B's mistake: Overheating dry sugar over a roaring flame charred/caramelized it into black carbon. Fix: Use gentle heating (or a water bath / crystallization) and stop heating as soon as water evaporates."
+    },
+    {
+      "id": "g6_ch09_fo_hots_09",
+      "question_number": 9,
+      "topic": "Open Evaporation vs. Simple Distillation (Solar Still)",
+      "difficulty": "Medium-High",
+      "question": "Stranded on a sunny desert island surrounded by salty ocean water, a survivor needs FRESH DRINKING WATER (not salt). Explain why simply boiling seawater in an open pot will NOT help them, and draw/describe how a simple solar still using a bowl, a smaller cup, clear plastic wrap, and a small pebble solves the problem.",
+      "hint": "You need BOTH evaporation AND condensation directed into a clean cup.",
+      "model_answer": "Open boiling lets all the pure water vapour escape into the air, leaving only undrinkable salt behind! Solar Still Design: Pour seawater into a wide bowl and place an empty clean cup upright in the center (above the water level). Cover the bowl tightly with clear plastic wrap and place a small pebble in the center of the plastic right above the empty cup so it dips slightly downward. Sunlight evaporates pure water vapour (leaving salt in the outer bowl); the vapour condenses into fresh droplets on the cooler underside of the plastic, rolls down to the pebble's lowest point, and drips cleanly into the center cup!"
+    },
+    {
+      "id": "g6_ch09_fo_hots_10",
+      "question_number": 10,
+      "topic": "Multi-Mesh Sieving & Industrial Recycling Sorting",
+      "difficulty": "Medium-High",
+      "question": "A recycling plant receives a dry conveyor-belt stream of mixed waste containing: (1) steel tin cans, (2) lightweight shredded paper, (3) large 5 cm plastic chunks, and (4) fine 1 mm broken glass sand. Design a 3-stage automated sorting line using methods from Chapter 9 (no water needed!) to separate all four materials into four separate bins.",
+      "hint": "Use an electromagnet, an air blower (winnowing), and a vibrating sieve.",
+      "model_answer": "Stage 1 (Magnetic Separation): Pass the belt under a strong overhead electromagnet—pulls out all steel tin cans into Bin 1 (leaving paper, plastic, and glass on the belt). Stage 2 (Air Blowing / Winnowing): Blow a controlled horizontal air stream across the falling stream—carries lightweight shredded paper into Bin 2 while heavier plastic chunks and glass sand drop down. Stage 3 (Vibrating Sieve): Drop plastic chunks + glass sand onto a 5 mm mesh sieve—fine 1 mm glass sand falls through into Bin 4 while large 5 cm plastic chunks roll off the top into Bin 3!"
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "Particle Size & Filtration",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Which of the following three mixtures will pass COMPLETELY through ordinary laboratory filter paper leaving ZERO residue?",
+      "options": [
+        "Fine sand in water only",
+        "Both common salt solution (true solution) AND homogenized milk (colloid)",
+        "Muddy pond water (suspension) only",
+        "Chalk powder in water only"
+      ],
+      "answer_index": 1,
+      "answer": "Both common salt solution (true solution) AND homogenized milk (colloid)",
+      "explanation": "True solution particles (< 1 nm) and colloidal milk droplets (1–1000 nm) are both smaller than ordinary filter paper pores!",
+      "id": "g6_ch09_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Loading (Alum)",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why is a piece of alum (fitkari) swirled gently in a bucket of very muddy river water before decantation?",
+      "options": [
+        "Alum dissolves the mud into clear water",
+        "Alum kills 100% of viruses instantly",
+        "Alum makes ultra-fine suspended clay particles clump together into heavier flocs that settle rapidly to the bottom (loading)",
+        "Alum makes the mud float to the top"
+      ],
+      "answer_index": 2,
+      "answer": "Alum makes ultra-fine suspended clay particles clump together into heavier flocs that settle rapidly to the bottom (loading)",
+      "explanation": "Loading accelerates gravity sedimentation of fine suspended clay.",
+      "id": "g6_ch09_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "Separating Funnel",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "A separating funnel contains 100 mL of mustard oil (0.91 g/mL) and 100 mL of water (1.00 g/mL). When the bottom stopcock tap is opened, which liquid drains out FIRST?",
+      "options": [
+        "Both mixed together",
+        "Neither drains out",
+        "Mustard oil (the lighter top layer)",
+        "Water (the denser bottom layer)"
+      ],
+      "answer_index": 3,
+      "answer": "Water (the denser bottom layer)",
+      "explanation": "A separating funnel always drains the denser bottom layer first—opposite to tilting a beaker!",
+      "id": "g6_ch09_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Separating Funnel",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A student shakes 80 mL of water, 40 mL of vinegar, and 50 mL of kerosene in a separating funnel and lets it rest. What drains out FIRST when the bottom tap is opened, and what is its volume?",
+      "options": [
+        "80 mL of pure water alone",
+        "50 mL of kerosene",
+        "120 mL of water + vinegar mixture (miscible bottom layer)",
+        "40 mL of pure vinegar alone"
+      ],
+      "answer_index": 2,
+      "answer": "120 mL of water + vinegar mixture (miscible bottom layer)",
+      "explanation": "Water (80 mL) and vinegar (40 mL) are miscible and form a single 120 mL bottom layer under floating kerosene (50 mL).",
+      "id": "g6_ch09_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Sublimation",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Which separation method is BEST for separating a dry mixture of powdered camphor (or naphthalene) and common salt WITHOUT using water?",
+      "options": [
+        "Sieving",
+        "Sublimation (gentle heating under a cool inverted funnel)",
+        "Magnetic separation",
+        "Decantation"
+      ],
+      "answer_index": 1,
+      "answer": "Sublimation (gentle heating under a cool inverted funnel)",
+      "explanation": "Camphor sublimes directly from solid to gas and deposits on the cool funnel, leaving non-sublimable salt behind.",
+      "id": "g6_ch09_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Distillation vs Evaporation",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "What is the key advantage of SIMPLE DISTILLATION (evaporation + condensation) over open evaporation when processing seawater?",
+      "options": [
+        "Simple distillation recovers BOTH pure liquid drinking water AND solid salt, whereas open evaporation loses the water to the air",
+        "Distillation removes sand only",
+        "Distillation uses magnets",
+        "Open evaporation is impossible for salt"
+      ],
+      "answer_index": 0,
+      "answer": "Simple distillation recovers BOTH pure liquid drinking water AND solid salt, whereas open evaporation loses the water to the air",
+      "explanation": "Condensing the escaping vapour collects pure distilled liquid water.",
+      "id": "g6_ch09_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Centrifugation",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "In a hospital laboratory, how are denser red blood cells rapidly separated from lighter liquid blood plasma, using the same spinning principle as churning curd?",
+      "options": [
+        "Sieving",
+        "Handpicking",
+        "Winnowing",
+        "Centrifugation (high-speed spinning)"
+      ],
+      "answer_index": 3,
+      "answer": "Centrifugation (high-speed spinning)",
+      "explanation": "Centrifugation spins tubes at thousands of RPM to separate components by density.",
+      "id": "g6_ch09_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Magnetic Separation",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "An electromagnetic crane sweeps over a scrapyard heap containing steel girders, aluminum cans, copper pipes, and iron nails. Which items are lifted by the magnet?",
+      "options": [
+        "All four metal items",
+        "Iron nails and copper pipes only",
+        "Aluminum cans and copper pipes only",
+        "Steel girders and iron nails only"
+      ],
+      "answer_index": 3,
+      "answer": "Steel girders and iron nails only",
+      "explanation": "Only ferromagnetic iron and steel are attracted; aluminum and copper are non-magnetic.",
+      "id": "g6_ch09_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Multi-Step Separation",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A dry mixture contains iron filings, large pebbles, fine sand, and common salt. What is the CLEANEST, most logical 4-step order to separate all four?",
+      "options": [
+        "Magnetic separation → Sieving → Dissolving in water & Filtration → Evaporation",
+        "Sieving → Churning → Decantation → Magnetic separation",
+        "Dissolving in water → Magnetic separation → Winnowing → Churning",
+        "Evaporation → Filtration → Sieving → Magnetic separation"
+      ],
+      "answer_index": 0,
+      "answer": "Magnetic separation → Sieving → Dissolving in water & Filtration → Evaporation",
+      "explanation": "Dry steps (magnet → sieve) before wet steps (dissolve/filter → evaporate) is optimal!",
+      "id": "g6_ch09_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Ordinary filter paper cannot separate dissolved sugar from sugar water.\nReason (R): In a true solution, dissolved sugar molecules (< 1 nm) are far smaller than the microscopic pores of filter paper and pass straight into the filtrate.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Particle size relative to filter pore size explains why true solutions pass through filter paper.",
+      "id": "g6_ch09_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Crystal-clear water obtained after passing muddy river water through filter paper is automatically 100% safe to drink without boiling.\nReason (R): Filter paper traps insoluble mud particles, but microscopic bacteria and viruses can still pass into the filtrate.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (clear filtered water still needs boiling/disinfection); R is true and explains why A is false!",
+      "id": "g6_ch09_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): In a multi-layer sand-gravel water filter, coarse gravel is placed at the TOP and fine sand/charcoal at the BOTTOM.\nReason (R): Catching larger debris in coarse layers first prevents the fine lower layers from clogging up rapidly.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Coarse-to-fine grading prevents rapid clogging and improves filtration efficiency.",
+      "id": "g6_ch09_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A separating funnel can cleanly separate a mixture of vinegar and water.\nReason (R): A separating funnel separates two immiscible liquids that form two distinct layers of different densities.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (vinegar and water are MISCIBLE and form only one layer); R is true!",
+      "id": "g6_ch09_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Crystallization is preferred over harsh boiling to dryness when recovering pure sugar from sugar water because harsh dry heating chars sugar.\nStatement II: Sublimation can separate camphor from sand without adding any water.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both advanced separation principles are completely true.",
+      "id": "g6_ch09_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: When separating 30 g of chalk powder and 20 g of salt mixed in water by filtration and evaporation, the dry residue on the filter paper weighs 30 g.\nStatement II: The dry solid left in the evaporating dish weighs 20 g.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Mass is conserved: insoluble chalk (30 g) stays as residue; soluble salt (20 g) is recovered by evaporation.",
+      "id": "g6_ch09_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Mixture) with Column II (Best Advanced Separation Technique):\n(P) Camphor and common salt — (1) Centrifugation\n(Q) Kerosene oil and water — (2) Simple distillation\n(R) Blood cells and plasma (or cream and milk) — (3) Sublimation\n(S) Recovering pure water from seawater — (4) Separating funnel",
+      "options": [
+        "P-4, Q-3, R-1, S-2",
+        "P-3, Q-4, R-2, S-1",
+        "P-3, Q-4, R-1, S-2",
+        "P-1, Q-4, R-3, S-2"
+      ],
+      "answer_index": 2,
+      "answer": "P-3, Q-4, R-1, S-2",
+      "explanation": "Camphor/salt (3), Kerosene/water (4), Blood/cream (1), Pure water from seawater (2).",
+      "id": "g6_ch09_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Water Treatment Step) with Column II (What It Removes):\n(P) Coarse metal screen — (1) Invisible disease-causing germs\n(Q) Loading with alum & sedimentation — (2) Floating twigs, leaves, and plastic\n(R) Sand-gravel-charcoal filter bed — (3) Heavy sand and clumped clay flocs\n(S) Chlorination / UV disinfection — (4) Remaining fine suspended dirt and odors",
+      "options": [
+        "P-2, Q-3, R-4, S-1",
+        "P-2, Q-4, R-3, S-1",
+        "P-3, Q-2, R-4, S-1",
+        "P-1, Q-3, R-4, S-2"
+      ],
+      "answer_index": 0,
+      "answer": "P-2, Q-3, R-4, S-1",
+      "explanation": "Screen (2), Loading/sedimentation (3), Sand/charcoal filter (4), Disinfection (1).",
+      "id": "g6_ch09_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Density Separation",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A mixture contains 3 mm white plastic beads (0.9 g/cm³), 3 mm white glass beads (2.5 g/cm³), and 3 mm iron beads (7.8 g/cm³). Which 2-step plan separates ALL THREE cleanly?",
+      "options": [
+        "1. Handpicking → 2. Evaporation",
+        "1. Filtration → 2. Churning",
+        "1. Magnetic separation (iron beads) → 2. Drop remaining beads in water (plastic floats on top; glass sinks to bottom)",
+        "1. Sieving → 2. Winnowing"
+      ],
+      "answer_index": 2,
+      "answer": "1. Magnetic separation (iron beads) → 2. Drop remaining beads in water (plastic floats on top; glass sinks to bottom)",
+      "explanation": "Identical 3 mm size rules out sieving; magnetism + water density separates all three cleanly!",
+      "id": "g6_ch09_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Salt Pan Math",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Seawater contains 35 g of dissolved salt per 1 kg of seawater. How many kilograms of seawater must completely evaporate in a coastal salt pan to yield 70 kg of raw sea salt?",
+      "options": [
+        "2000 kg",
+        "700 kg",
+        "2450 kg",
+        "200 kg"
+      ],
+      "answer_index": 0,
+      "answer": "2000 kg",
+      "explanation": "70 kg = 70,000 g. Mass of seawater = 70,000 g ÷ 35 g/kg = 2000 kg!",
+      "id": "g6_ch09_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Multi-Mesh Sieving",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "A flour mill stacks a 2 mm sieve ABOVE a 0.5 mm sieve and shakes a mixture of 4 mm pebbles, 1 mm sooji (semolina), and 0.1 mm fine flour. What collects in the MIDDLE (on top of the 0.5 mm sieve)?",
+      "options": [
+        "All three mixed together",
+        "4 mm pebbles only",
+        "1 mm sooji (semolina) only",
+        "0.1 mm fine flour only"
+      ],
+      "answer_index": 2,
+      "answer": "1 mm sooji (semolina) only",
+      "explanation": "4 mm pebbles stop on top 2 mm sieve; 1 mm sooji passes 2 mm and stops on 0.5 mm; 0.1 mm flour passes both!",
+      "id": "g6_ch09_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Lab Technique",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why do chemists pour liquid down a glass stirring rod when decanting or pouring into a filter paper funnel?",
+      "options": [
+        "To heat the liquid",
+        "To dissolve the residue",
+        "To magnetize the filtrate",
+        "To guide the liquid smoothly without splashing or spilling over the rim of the filter paper"
+      ],
+      "answer_index": 3,
+      "answer": "To guide the liquid smoothly without splashing or spilling over the rim of the filter paper",
+      "explanation": "Adhesion along the glass rod prevents splashing and bypass spills.",
+      "id": "g6_ch09_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Solid-Gas Filtration",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Air purifiers, car air filters, vacuum cleaners, and N95 face masks all use which Chapter 9 separation method?",
+      "options": [
+        "Evaporation",
+        "Winnowing",
+        "Filtration (trapping solid dust/pollen from air)",
+        "Decantation"
+      ],
+      "answer_index": 2,
+      "answer": "Filtration (trapping solid dust/pollen from air)",
+      "explanation": "Filtration applies to solid–gas mixtures just as effectively as solid–liquid mixtures.",
+      "id": "g6_ch09_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Electromagnets",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why do scrapyard cranes use ELECTROMAGNETS rather than permanent bar magnets for magnetic separation?",
+      "options": [
+        "Electromagnets can be switched ON to lift tonnes of iron scrap and switched OFF to drop the scrap neatly into a recycling bin!",
+        "Permanent magnets melt in sunlight",
+        "Electromagnets attract plastic too",
+        "Permanent magnets do not attract iron"
+      ],
+      "answer_index": 0,
+      "answer": "Electromagnets can be switched ON to lift tonnes of iron scrap and switched OFF to drop the scrap neatly into a recycling bin!",
+      "explanation": "Switchable magnetism makes automated loading and unloading possible.",
+      "id": "g6_ch09_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "Miscible Liquids",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Which method (studied in higher grades) is required to separate two MISCIBLE liquids like alcohol (boiling point 78 °C) and water (boiling point 100 °C)?",
+      "options": [
+        "Sieving",
+        "Fractional distillation (using their difference in boiling points)",
+        "Decantation",
+        "Filtration"
+      ],
+      "answer_index": 1,
+      "answer": "Fractional distillation (using their difference in boiling points)",
+      "explanation": "Miscible liquids cannot be separated by decantation or filtration; boiling-point difference is used.",
+      "id": "g6_ch09_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "Solar Still",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "In a desert solar still (seawater in a wide bowl, empty cup in the center, plastic sheet weighted by a pebble), which TWO physical processes happen in order to produce drinking water?",
+      "options": [
+        "Filtration followed by churning",
+        "Evaporation (from seawater) followed by Condensation (on the cooler underside of the plastic sheet)",
+        "Sieving followed by winnowing",
+        "Freezing followed by melting"
+      ],
+      "answer_index": 1,
+      "answer": "Evaporation (from seawater) followed by Condensation (on the cooler underside of the plastic sheet)",
+      "explanation": "Solar distillation uses evaporation + condensation.",
+      "id": "g6_ch09_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Order of Steps",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A student tries to separate muddy salty water by EVAPORATING it first without filtering. What happens?",
+      "options": [
+        "The water evaporates, leaving a dirty solid mixture of mud AND salt stuck together at the bottom",
+        "Mud evaporates away first",
+        "Pure white salt forms at the bottom",
+        "Clear drinking water stays in the dish"
+      ],
+      "answer_index": 0,
+      "answer": "The water evaporates, leaving a dirty solid mixture of mud AND salt stuck together at the bottom",
+      "explanation": "Always filter insoluble mud BEFORE evaporating to recover clean salt!",
+      "id": "g6_ch09_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "Mass Conservation",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "A farmer winnows 250 kg of threshed wheat–husk mixture and collects 215 kg of clean wheat grains. Assuming no losses, how much dry husk was separated?",
+      "options": [
+        "465 kg",
+        "35 kg",
+        "45 kg",
+        "215 kg"
+      ],
+      "answer_index": 1,
+      "answer": "35 kg",
+      "explanation": "250 − 215 = 35 kg of husk.",
+      "id": "g6_ch09_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "Filtration Trade-Off",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why does filtering muddy water through laboratory filter paper take much longer than pouring it through a kitchen tea strainer?",
+      "options": [
+        "Tea strainers pull water magnetically",
+        "Filter paper is waterproof",
+        "Filter paper has microscopically tiny pores that trap fine mud particles but resist fast liquid flow",
+        "Gravity is weaker in filter paper"
+      ],
+      "answer_index": 2,
+      "answer": "Filter paper has microscopically tiny pores that trap fine mud particles but resist fast liquid flow",
+      "explanation": "Smaller pores give higher purity at the cost of slower flow rate.",
+      "id": "g6_ch09_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "Lab Safety",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Wrapping a bar magnet in a thin plastic bag before dipping it into iron filings + sand works well because:",
+      "options": [
+        "Iron dissolves plastic",
+        "Sand sticks to plastic",
+        "Magnetic force passes right through non-magnetic plastic, and peeling the bag inside-out drops the iron filings cleanly off the magnet",
+        "Plastic doubles the magnetic strength"
+      ],
+      "answer_index": 2,
+      "answer": "Magnetic force passes right through non-magnetic plastic, and peeling the bag inside-out drops the iron filings cleanly off the magnet",
+      "explanation": "Combines Chapter 4 magnetic transmission with clean lab separation.",
+      "id": "g6_ch09_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A student is handed a 3-liquid immiscible column inside a separating funnel: Honey (1.42 g/mL), Salty Water (1.15 g/mL), and Mustard Oil (0.91 g/mL). They want to recover ONLY the solid salt from the salty water. What is the exact sequence?",
+      "options": [
+        "1. Drain bottom Honey into Beaker 1 → 2. Drain middle Salty Water into Beaker 2 (leaving Oil in funnel) → 3. Evaporate Beaker 2 to recover solid salt!",
+        "1. Filter the funnel through paper → 2. Churn",
+        "1. Evaporate all three together → 2. Filter",
+        "1. Drain Mustard Oil first → 2. Sieve"
+      ],
+      "answer_index": 0,
+      "answer": "1. Drain bottom Honey into Beaker 1 → 2. Drain middle Salty Water into Beaker 2 (leaving Oil in funnel) → 3. Evaporate Beaker 2 to recover solid salt!",
+      "explanation": "Bottom tap drains Honey (1.42) first, then Salty Water (1.15) second, then evaporation of Beaker 2 recovers solid salt!",
+      "id": "g6_ch09_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g6_ch09_fo_cs_01",
+      "title": "Case Study 1: The 4-Component Mystery Mixture Lab",
+      "scenario": "During a Grade 6 Olympiad practical, a team was given 80 g of a dry mystery mixture containing four substances (W, X, Y, Z) and performed four sequential steps:\n\n• Step 1 (Magnet wrapped in plastic): 12 g of Substance W stuck to the magnet.\n• Step 2 (Gentle heating under a cool inverted funnel): 8 g of Substance X turned directly into white vapour and crystallized on the cool funnel walls.\n• Step 3 (Add 100 mL water, stir thoroughly, and pour through filter paper): 35 g of Substance Y stayed on the filter paper as dry residue.\n• Step 4 (Evaporate the clear filtrate gently to dryness): Substance Z remained as white crystals in the porcelain dish.",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which set of real-world substances BEST matches W, X, Y, and Z?",
+          "options": [
+            "W = Pebbles, X = Iron, Y = Salt, Z = Sand",
+            "W = Copper, X = Salt, Y = Sugar, Z = Sand",
+            "W = Iron filings, X = Camphor, Y = Sand, Z = Common salt",
+            "W = Iron filings, X = Sand, Y = Camphor, Z = Salt"
+          ],
+          "answer_index": 2,
+          "answer": "W = Iron filings, X = Camphor, Y = Sand, Z = Common salt",
+          "explanation": "W is magnetic (iron); X sublimes (camphor); Y is insoluble residue (sand); Z is soluble evaporated solid (salt).",
+          "id": "g6_ch09_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Assuming zero material was lost during the four steps, what mass of Substance Z (white crystals) was recovered in Step 4?",
+          "options": [
+            "20 g",
+            "35 g",
+            "15 g",
+            "25 g (80 − 12 − 8 − 35 = 25 g)"
+          ],
+          "answer_index": 3,
+          "answer": "25 g (80 − 12 − 8 − 35 = 25 g)",
+          "explanation": "Conservation of mass: 12 + 8 + 35 = 55 g → Z = 80 − 55 = 25 g!",
+          "id": "g6_ch09_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "Why did the team perform Step 2 (sublimation) BEFORE Step 3 (adding water)?",
+          "options": [
+            "Salt sublimes when wet",
+            "Water makes iron magnetic",
+            "Heating the dry mixture cleanly sublimes camphor without wetting it; adding water first would leave camphor mixed with wet sand on the filter paper!",
+            "Camphor dissolves completely in water"
+          ],
+          "answer_index": 2,
+          "answer": "Heating the dry mixture cleanly sublimes camphor without wetting it; adding water first would leave camphor mixed with wet sand on the filter paper!",
+          "explanation": "Doing dry separation steps (magnet → sublimation) before wet steps keeps every component pure!",
+          "id": "g6_ch09_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch09_fo_cs_02",
+      "title": "Case Study 2: City River-to-Tap Water Purification Plant",
+      "scenario": "A municipal water-treatment plant draws muddy river water containing floating leaves and plastic wrappers, heavy sand, ultra-fine suspended clay, and invisible bacteria. The water passes sequentially through four tanks:\n\n• Tank 1: Large vertical metal bar screens (5 mm spacing)\n• Tank 2: Alum (fitkari) is mixed gently and water rests undisturbed for 2 hours\n• Tank 3: Water trickles down through layers of coarse gravel (top), medium sand (middle), and fine sand + activated charcoal (bottom)\n• Tank 4: Small controlled doses of chlorine / UV light are applied before pumping to homes",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which separation process occurs primarily in Tank 2, and why is alum added?",
+          "options": [
+            "Evaporation — alum boils the water",
+            "Churning — alum floats the mud",
+            "Magnetic separation — alum attracts mud",
+            "Loading and Sedimentation — alum clumps ultra-fine clay into heavier flocs so they settle rapidly at the bottom"
+          ],
+          "answer_index": 3,
+          "answer": "Loading and Sedimentation — alum clumps ultra-fine clay into heavier flocs so they settle rapidly at the bottom",
+          "explanation": "Alum accelerates sedimentation (loading) of fine suspended clay.",
+          "id": "g6_ch09_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "In Tank 3 (multi-layer filtration), why is COARSE gravel placed at the top and FINE sand at the bottom instead of the reverse?",
+          "options": [
+            "Fine sand floats on top of gravel",
+            "Coarse gravel traps larger remaining particles first so the fine sand layer below does not clog immediately",
+            "Charcoal dissolves gravel",
+            "Gravel kills bacteria"
+          ],
+          "answer_index": 1,
+          "answer": "Coarse gravel traps larger remaining particles first so the fine sand layer below does not clog immediately",
+          "explanation": "Coarse-to-fine grading keeps flow steady and prevents rapid clogging.",
+          "id": "g6_ch09_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Even though water leaving Tank 3 looks crystal clear, why is Tank 4 (chlorination/UV) still strictly necessary?",
+          "options": [
+            "Because Tank 3 adds mud back",
+            "Because Tank 4 removes pebbles",
+            "Because microscopic bacteria and viruses are far smaller than sand pores and pass through Tank 3 into the filtrate",
+            "Because clear water has too much salt"
+          ],
+          "answer_index": 2,
+          "answer": "Because microscopic bacteria and viruses are far smaller than sand pores and pass through Tank 3 into the filtrate",
+          "explanation": "Physical filtration removes suspended solids, not microscopic pathogens.",
+          "id": "g6_ch09_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch09_fo_cs_03",
+      "title": "Case Study 3: Comparing Three Filters on Muddy Water & Milk",
+      "scenario": "A student tested three filtering materials on two 100 mL samples—Sample 1 (muddy pond water) and Sample 2 (fresh white milk)—recording both filtration time and filtrate clarity:\n\n• Filter A (Metal tea strainer): Muddy water = 4 sec (very cloudy) | Milk = 4 sec (white opaque)\n• Filter B (4-layer cotton cloth): Muddy water = 18 sec (slightly hazy) | Milk = 15 sec (white opaque)\n• Filter C (Lab filter paper): Muddy water = 85 sec (crystal clear!) | Milk = 90 sec (still white opaque!)",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "For Sample 1 (muddy pond water), what pattern connects pore size, filtrate clarity, and filtration time across Filters A, B, and C?",
+          "options": [
+            "All three give identical clarity",
+            "Smaller pores produce clearer filtrate (Filter C = crystal clear) but take longer to filter (85 sec vs. 4 sec)",
+            "Smaller pores filter faster",
+            "Larger pores produce clearer water"
+          ],
+          "answer_index": 1,
+          "answer": "Smaller pores produce clearer filtrate (Filter C = crystal clear) but take longer to filter (85 sec vs. 4 sec)",
+          "explanation": "Classic filtration trade-off: finer pores = higher clarity, slower flow.",
+          "id": "g6_ch09_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "Why did Sample 2 (milk) remain white and opaque even after passing through fine laboratory filter paper (Filter C)?",
+          "options": [
+            "Filter paper turned the milk white",
+            "Milk is a colloid whose suspended fat and protein droplets are smaller than ordinary filter paper pores, so they pass right into the filtrate",
+            "Milk dissolved the filter paper",
+            "Milk is a pure solid"
+          ],
+          "answer_index": 1,
+          "answer": "Milk is a colloid whose suspended fat and protein droplets are smaller than ordinary filter paper pores, so they pass right into the filtrate",
+          "explanation": "Colloids pass through ordinary filter paper; churning or centrifugation is needed to separate butter/cream!",
+          "id": "g6_ch09_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "How could the student cut down Filter C's slow 85-second filtration time on muddy pond water without losing crystal-clear filtrate?",
+          "options": [
+            "Let heavy mud settle by sedimentation and decant the upper water FIRST before pouring through Filter C so the paper doesn't clog!",
+            "Pour muddy water over the top rim of the paper",
+            "Poke holes in Filter C with a pin",
+            "Use Filter A instead"
+          ],
+          "answer_index": 0,
+          "answer": "Let heavy mud settle by sedimentation and decant the upper water FIRST before pouring through Filter C so the paper doesn't clog!",
+          "explanation": "Pre-sedimentation + decantation keeps fine filter pores open longer.",
+          "id": "g6_ch09_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Thinking Filtration Can Separate Dissolved Salt/Sugar or Homogenized Milk",
+      "how_to_avoid": "Check particle size! Ordinary filter paper traps INSOLUBLE suspensions (mud, sand, chalk), NOT true solutions (salt, sugar → use evaporation/distillation) and NOT colloids (milk → use churning/centrifugation)."
+    },
+    {
+      "trap": "Confusing Beaker Decantation with a Separating Funnel Tap",
+      "how_to_avoid": "Tilting a beaker pours the TOP lighter liquid (oil) first; opening a separating funnel's bottom tap drains the BOTTOM heavier liquid (water) first!"
+    },
+    {
+      "trap": "Thinking Magnets Attract ALL Metals (Like Aluminum, Copper, or Gold)",
+      "how_to_avoid": "Only ferromagnetic metals (iron, steel, nickel, cobalt) respond to magnetic separation—aluminum, copper, brass, silver, and gold are non-magnetic!"
+    },
+    {
+      "trap": "Adding Water First When Separating Iron Filings + Sand + Salt",
+      "how_to_avoid": "Always run DRY steps FIRST (Magnet → Sublimation → Sieving/Winnowing) before WET steps (Dissolve → Filter → Evaporate)!"
+    },
+    {
+      "trap": "Assuming Crystal-Clear Filtered Water Is Automatically Germ-Free",
+      "how_to_avoid": "Filtration removes visible insoluble dirt, NOT microscopic bacteria/viruses—boiling, chlorination, or UV disinfection is still needed for safe drinking water."
+    }
+  ]
+}
