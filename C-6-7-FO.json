@@ -1,0 +1,961 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 7,
+    "chapter_title": "Temperature and its Measurement",
+    "section": "foundation_olympiad",
+    "file_code": "C-6-7-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c7_01",
+      "title": "Temperature Scales, Conversions & Step-Size Ratios",
+      "summary": "Converting between Celsius (°C), Fahrenheit (°F), and Kelvin (K)—and distinguishing absolute temperatures from temperature differences—is a cornerstone of Olympiad physics.",
+      "detailed_notes": [
+        {
+          "term": "Fixed Points Across the Three Scales",
+          "explanation": "Pure water's Lower Fixed Point (freezing) and Upper Fixed Point (boiling) at sea level are: Celsius = 0 °C to 100 °C (100 divisions); Fahrenheit = 32 °F to 212 °F (180 divisions); Kelvin = 273.15 K to 373.15 K (100 divisions)."
+        },
+        {
+          "term": "Exact Conversion Formulas",
+          "explanation": "K = °C + 273.15  |  °F = (9/5 × °C) + 32  |  °C = 5/9 × (°F − 32). A famous landmark: −40 °C = −40 °F (the only temperature where Celsius and Fahrenheit show the exact same number!)."
+        },
+        {
+          "term": "Temperature DIFFERENCES (ΔT)",
+          "explanation": "Because Celsius and Kelvin both have 100 divisions between freezing and boiling, a change of 1 °C equals a change of 1 K (ΔK = Δ°C). Because Fahrenheit has 180 divisions, a change of 1 °C equals 9/5 = 1.8 °F (Δ°F = 9/5 × Δ°C—do NOT add 32 for differences!)."
+        },
+        {
+          "term": "Absolute Zero (0 K)",
+          "explanation": "0 K = −273.15 °C is the lowest theoretically possible temperature where atomic thermal motion reaches its minimum. Kelvin has NO negative values and uses NO degree (°) sign."
+        }
+      ],
+      "olympiad_key_point": "Classic NSO Trap: A RISE of 10 °C is a rise of 10 K (NOT 283.15 K) and a rise of 18 °F (NOT 50 °F)!"
+    },
+    {
+      "id": "fo_c7_02",
+      "title": "Faulty & Custom Thermometers: Linear Calibration Formula",
+      "summary": "NSO Achievers and IIT/NEET Foundation exams frequently test thermometers with wrong ice-point and steam-point markings using linear interpolation.",
+      "detailed_notes": [
+        {
+          "term": "Universal Linear Scale Equation",
+          "explanation": "For ANY uniform thermometer with Lower Fixed Point (LFP, in melting ice) and Upper Fixed Point (UFP, in boiling water), a reading X maps to true Celsius temperature C via: (X − LFP) ÷ (UFP − LFP) = C ÷ 100."
+        },
+        {
+          "term": "Pure Zero-Shift Error",
+          "explanation": "If UFP − LFP = 100 (e.g., LFP = +2 °C, UFP = 102 °C), each division is still 1 °C, just shifted by +2 °C. Simply subtract the zero error: True C = Reading − 2."
+        },
+        {
+          "term": "Stem Length Sensitivity (mm per °C)",
+          "explanation": "If the liquid column moves length L between 0 °C and 100 °C, the rise per degree is L ÷ 100. For any column height h above the 0 °C mark, Temperature C = (h ÷ L) × 100."
+        }
+      ],
+      "olympiad_key_point": "Memorize the universal proportion: (Reading − LFP) ÷ (UFP − LFP) = C ÷ 100. It solves every faulty, custom, and unmarked-stem thermometer problem!"
+    },
+    {
+      "id": "fo_c7_03",
+      "title": "Thermometric Liquids & Thermometer Engineering",
+      "summary": "Why mercury and colored alcohol are chosen over water—and why clinical and laboratory thermometers are engineered differently—comes down to thermal expansion and freezing/boiling limits.",
+      "detailed_notes": [
+        {
+          "term": "Mercury vs. Alcohol Operating Limits",
+          "explanation": "Mercury freezes at −39 °C and boils at 357 °C—great for hot liquids (like 100 °C boiling water), but freezes solid in polar winters (−55 °C)! Pure alcohol freezes at −114 °C and boils at 78 °C—ideal for extreme polar cold, but boils before 100 °C unless specially pressurized."
+        },
+        {
+          "term": "Why Water Fails as a Thermometric Liquid",
+          "explanation": "Water freezes at 0 °C (expanding and bursting the glass), boils at 100 °C, wets/sticks to glass walls, is colorless, and expands irregularly between 0 °C and 4 °C."
+        },
+        {
+          "term": "Design Anatomy of Glass Thermometers",
+          "explanation": "Thin glass bulb walls ensure fast heat conduction into the liquid; a very narrow uniform capillary bore amplifies tiny volume expansions into large visible rises; a thick outer glass stem adds mechanical strength and acts as a magnifying lens."
+        },
+        {
+          "term": "The Kink (Constriction) vs. Digital Hold",
+          "explanation": "Older mercury clinical thermometers had a tiny kink above the bulb to stop mercury from falling back after removal from the mouth. Laboratory thermometers have NO kink, so they must be read WHILE still immersed."
+        }
+      ],
+      "olympiad_key_point": "Polar winter (−50 °C) → Alcohol thermometer (mercury freezes at −39 °C). Boiling water (100 °C) → Mercury or high-range lab thermometer (simple alcohol boils at 78 °C)."
+    },
+    {
+      "id": "fo_c7_04",
+      "title": "Heat vs. Temperature, Thermal Equilibrium & Mixing",
+      "summary": "Temperature is NOT the same thing as heat energy—understanding the difference clarifies why metal feels colder than wood and how hot and cold water mix.",
+      "detailed_notes": [
+        {
+          "term": "Heat Energy vs. Temperature",
+          "explanation": "Heat is a form of energy transferred due to temperature difference (measured in joules, J). Temperature measures the average thermal intensity (degree of hotness) and decides the DIRECTION of heat flow (always from hotter body → colder body)."
+        },
+        {
+          "term": "Thermal Equilibrium",
+          "explanation": "When a hot object touches a cold object, heat flows from hot to cold until both reach the exact same intermediate temperature—at that point, net heat flow stops (thermal equilibrium)."
+        },
+        {
+          "term": "Equal-Mass Mixing Rule",
+          "explanation": "Mixing equal masses of the same liquid (e.g., 100 mL of water at T₁ and 100 mL of water at T₂ in an insulated cup) yields the exact average temperature: T_mix = (T₁ + T₂) ÷ 2."
+        },
+        {
+          "term": "Why Touch Is Fooled by Metal vs. Wood",
+          "explanation": "At 20 °C room temperature, both metal and wood are at 20 °C, yet metal feels colder to a 37 °C hand because metal conducts heat away from your skin much faster than wood."
+        }
+      ],
+      "olympiad_key_point": "A huge swimming pool at 25 °C holds vastly more total thermal energy than a tiny cup of boiling tea at 95 °C, yet heat flows from the 95 °C tea TO the 25 °C pool because temperature controls direction!"
+    },
+    {
+      "id": "fo_c7_05",
+      "title": "Melting & Boiling Plateaus, Altitude & Impurities",
+      "summary": "Pure substances hold steady temperatures while changing state, but altitude and dissolved impurities shift those fixed points.",
+      "detailed_notes": [
+        {
+          "term": "Constant Temperature During Phase Change",
+          "explanation": "While pure ice melts in a stirred ice-water bath, the thermometer stays steady at 0 °C until ALL ice has melted. Likewise, pure boiling water at sea level stays steady at 100 °C even while heated continuously."
+        },
+        {
+          "term": "Effect of Altitude (Air Pressure) on Boiling Point",
+          "explanation": "On high mountains (like Shimla or Leh), atmospheric air pressure is lower, so water boils BELOW 100 °C (around 90–93 °C). Inside a sealed pressure cooker, higher pressure raises the boiling point above 100 °C, cooking food faster."
+        },
+        {
+          "term": "Effect of Impurities (Salt + Ice)",
+          "explanation": "Adding common salt to crushed ice lowers its freezing/melting point below 0 °C (down to −10 °C or lower)—used in traditional kulfi/ice-cream makers and to melt snow on icy roads."
+        }
+      ],
+      "olympiad_key_point": "Pure melting ice = 0 °C; Pure sea-level boiling water = 100 °C. Adding salt lowers the freezing point below 0 °C; climbing a high mountain lowers the boiling point below 100 °C!"
+    },
+    {
+      "id": "fo_c7_06",
+      "title": "Meteorology, Shade Air Temperature & Wet-Bulb Cooling",
+      "summary": "Measuring atmospheric temperature accurately requires shielding from direct solar radiation and understanding evaporative cooling.",
+      "detailed_notes": [
+        {
+          "term": "Stevenson Screen (Shade Air Temperature)",
+          "explanation": "Official weather stations place thermometers inside a white, louvered wooden box (Stevenson screen) above grass. White reflects sunlight and louvers let air circulate freely, measuring true shade air temperature."
+        },
+        {
+          "term": "Wet-Bulb Evaporative Cooling",
+          "explanation": "Wrapping a damp cloth around a thermometer bulb cools it below dry-air temperature because evaporating water absorbs heat from the bulb. Dry air causes faster evaporation and a larger temperature drop (used to measure humidity)."
+        },
+        {
+          "term": "Anna Mani's Scientific Legacy",
+          "explanation": "Anna Mani (1918–2001), the 'Weather Woman of India,' standardized nearly 100 indigenous meteorological instruments at IMD and mapped India's solar and wind energy resources."
+        }
+      ],
+      "olympiad_key_point": "Official city temperatures are ALWAYS shade air temperatures—never a thermometer sitting on hot sunlit asphalt!"
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g6_ch07_fo_hots_01",
+      "question_number": 1,
+      "topic": "Faulty Thermometer Calibration (Both LFP & UFP Wrong)",
+      "difficulty": "High",
+      "question": "A faulty uniform glass thermometer reads +5° when dipped in pure melting ice (0 °C) and +95° when held in steam above pure boiling water (100 °C). (a) Calculate the TRUE Celsius temperature when this faulty thermometer reads 50°. (b) What will this faulty thermometer read when dipped in warm water whose true temperature is 40 °C?",
+      "hint": "Use the universal linear formula: (X − LFP) ÷ (UFP − LFP) = C ÷ 100, with LFP = 5 and UFP = 95.",
+      "model_answer": "(a) UFP − LFP = 95 − 5 = 90 divisions for 100 °C. For X = 50: (50 − 5) ÷ 90 = C ÷ 100 → 45 ÷ 90 = C ÷ 100 → 0.5 = C ÷ 100 → True C = 50 °C. (b) For true C = 40 °C: (X − 5) ÷ 90 = 40 ÷ 100 = 0.4 → X − 5 = 0.4 × 90 = 36 → X = 36 + 5 = 41°."
+    },
+    {
+      "id": "g6_ch07_fo_hots_02",
+      "question_number": 2,
+      "topic": "Finding Where Celsius and Fahrenheit Match (−40°)",
+      "difficulty": "High",
+      "question": "Using the conversion equation °F = (9/5 × °C) + 32, algebraically find the exact temperature at which a Celsius thermometer and a Fahrenheit thermometer display the EXACT SAME numerical reading. Also convert that temperature into Kelvin.",
+      "hint": "Set °F = °C = x, so x = (9/5)x + 32, and solve for x.",
+      "model_answer": "Let x be the common reading: x = (9/5)x + 32. Multiply both sides by 5: 5x = 9x + 160 → 5x − 9x = 160 → −4x = 160 → x = −40. Thus, −40 °C = −40 °F! In Kelvin: K = −40 + 273.15 = 233.15 K."
+    },
+    {
+      "id": "g6_ch07_fo_hots_03",
+      "question_number": 3,
+      "topic": "Temperature Differences Across °C, K, and °F",
+      "difficulty": "Medium-High",
+      "question": "A beaker of water is heated from 20 °C to 65 °C. Calculate the temperature RISE (difference) on (a) the Celsius scale, (b) the Kelvin scale, and (c) the Fahrenheit scale. Explain why you do NOT add 273.15 or 32 when finding temperature differences.",
+      "hint": "Use ΔK = Δ°C and Δ°F = (9/5) × Δ°C.",
+      "model_answer": "(a) Δ°C = 65 − 20 = 45 °C. (b) ΔK = Δ°C = 45 K (since 338.15 K − 293.15 K = 45 K). (c) Δ°F = (9/5) × 45 = 81 °F (check: 65 °C = 149 °F, 20 °C = 68 °F, and 149 − 68 = 81 °F). When subtracting two temperatures, the constant offsets (+273.15 and +32) cancel out completely!"
+    },
+    {
+      "id": "g6_ch07_fo_hots_04",
+      "question_number": 4,
+      "topic": "Unmarked Thermometer Stem Length Calibration",
+      "difficulty": "High",
+      "question": "An unmarked mercury thermometer has its mercury thread at a length of 4.0 cm above the bulb in pure melting ice (0 °C), and at 24.0 cm above the bulb in pure boiling water (100 °C). (a) How many millimetres does the mercury rise per 1 °C? (b) If the mercury thread stands at 11.4 cm above the bulb in a student's palm/mouth test, what is the temperature in °C?",
+      "hint": "Total span for 100 °C = 24.0 − 4.0 = 20.0 cm. Use (h − h₀) ÷ (h₁₀₀ − h₀) × 100.",
+      "model_answer": "(a) Total rise for 100 °C = 24.0 cm − 4.0 cm = 20.0 cm = 200 mm. Sensitivity = 200 mm ÷ 100 °C = 2.0 mm per °C (0.2 cm/°C). (b) Height above ice mark = 11.4 − 4.0 = 7.4 cm = 74 mm. Temperature = 74 mm ÷ 2.0 mm/°C = 37.0 °C!"
+    },
+    {
+      "id": "g6_ch07_fo_hots_05",
+      "question_number": 5,
+      "topic": "Why Mercury Dips Briefly Before Rising in Boiling Water",
+      "difficulty": "High",
+      "question": "A physics student plunges a room-temperature glass mercury thermometer suddenly into boiling water (100 °C) and watches closely through a magnifying glass. For a split second, the mercury thread actually DROPS slightly before shooting up to 100 °C. Explain this surprising observation step-by-step.",
+      "hint": "Which part touches the boiling water FIRST—the outer glass bulb or the inner mercury?",
+      "model_answer": "The outer glass bulb touches the 100 °C water FIRST, so the glass bulb heats up and expands slightly before heat conducts through the glass into the mercury inside. Because the bulb's internal volume increases momentarily while the mercury has not yet expanded, the mercury thread dips down briefly. A moment later, heat reaches the mercury—and since mercury expands much more than glass, the mercury shoots rapidly upward to 100 °C!"
+    },
+    {
+      "id": "g6_ch07_fo_hots_06",
+      "question_number": 6,
+      "topic": "Choosing Between Mercury and Alcohol Thermometers",
+      "difficulty": "Medium-High",
+      "question": "An expedition plans two scientific measurements: (1) Measuring winter air temperature in Antarctica (−60 °C), and (2) Measuring hot oil temperature in a chemistry lab (140 °C). Given that mercury freezes at −39 °C and boils at 357 °C, while alcohol freezes at −114 °C and boils at 78 °C, state which thermometer works for each task and why the other fails.",
+      "hint": "Compare each target temperature against the freezing and boiling points of mercury and alcohol.",
+      "model_answer": "(1) Antarctica (−60 °C): Use an ALCOHOL thermometer (remains liquid down to −114 °C). Mercury fails because it freezes solid at −39 °C. (2) Hot oil (140 °C): Use a MERCURY (or digital high-range) thermometer (mercury stays liquid up to 357 °C). A simple alcohol thermometer fails because alcohol boils at 78 °C and would burst the glass."
+    },
+    {
+      "id": "g6_ch07_fo_hots_07",
+      "question_number": 7,
+      "topic": "Heat Energy vs. Temperature & Mixing Calculation",
+      "difficulty": "Medium-High",
+      "question": "In an insulated flask, a student mixes 200 mL of cold water at 15 °C with 200 mL of hot water at 75 °C. (a) Predict the final equilibrium temperature in °C and in K. (b) Explain why a 10,000 L swimming pool at 25 °C contains far more heat energy than a 200 mL cup of boiling tea at 95 °C, yet heat still flows from the tea to the pool if the cup is lowered in.",
+      "hint": "Equal masses of water average their temperatures; temperature governs direction of heat flow.",
+      "model_answer": "(a) Since equal volumes (masses) of water are mixed: T_final = (15 + 75) ÷ 2 = 45 °C. In Kelvin: 45 + 273.15 = 318.15 K. (b) Total heat energy depends on BOTH temperature and total mass/number of particles (so the massive pool holds more total thermal energy), whereas temperature measures thermal intensity per particle and always dictates heat flow direction: higher temperature (95 °C) → lower temperature (25 °C)."
+    },
+    {
+      "id": "g6_ch07_fo_hots_08",
+      "question_number": 8,
+      "topic": "Why '40 °C Is Twice As Hot As 20 °C' Is Scientifically False",
+      "difficulty": "High",
+      "question": "A friend looks at a weather chart showing 20 °C in winter and 40 °C in summer and says, 'Summer is literally twice as hot as winter!' Use the Kelvin scale to explain clearly why that statement is scientifically incorrect.",
+      "hint": "Convert both 20 °C and 40 °C to Kelvin and compare their true ratio.",
+      "model_answer": "The Celsius zero (0 °C) is merely the freezing point of water, NOT zero thermal energy! True absolute temperature must be compared on the Kelvin scale (where 0 K is true zero thermal energy): 20 °C = 293.15 K and 40 °C = 313.15 K. The ratio is 313.15 ÷ 293.15 ≈ 1.07 (only about 7% higher in absolute temperature, nowhere near twice as hot!)."
+    },
+    {
+      "id": "g6_ch07_fo_hots_09",
+      "question_number": 9,
+      "topic": "Wet-Bulb Thermometer & Evaporative Cooling",
+      "difficulty": "Medium-High",
+      "question": "Two identical laboratory thermometers hang side-by-side in a dry 32 °C classroom. Thermometer A's bulb is left dry; Thermometer B's bulb is wrapped in a wet cotton wick dipped in room-temperature water (32 °C). After 5 minutes, Thermometer A still reads 32 °C, while Thermometer B drops to 25 °C! Explain the physics behind this 7 °C drop.",
+      "hint": "What does water need in order to evaporate from the wet cotton cloth?",
+      "model_answer": "Water evaporating from the wet cotton wick around Bulb B absorbs heat energy (latent heat of evaporation) directly from the thermometer bulb to turn from liquid into vapour. This continuous heat removal cools Bulb B below the surrounding air temperature (down to 25 °C). In meteorology, comparing dry-bulb and wet-bulb temperatures measures air humidity!"
+    },
+    {
+      "id": "g6_ch07_fo_hots_10",
+      "question_number": 10,
+      "topic": "Designing a Fair Calibration & Shade-Air Experiment",
+      "difficulty": "Medium-High",
+      "question": "A student wants to check whether an old classroom laboratory thermometer is still accurate before using it in an experiment. Describe a simple 2-point calibration check they can perform in a school lab, and explain how to correct future readings if the thermometer reads +1.5 °C in pure melting ice and 101.5 °C in pure boiling water at sea level.",
+      "hint": "Test at 0 °C (crushed pure ice-water bath) and 100 °C (boiling pure water).",
+      "model_answer": "2-Point Check: (1) Dip the bulb vertically into a stirred bath of pure crushed melting ice and record the steady reading (should be 0 °C). (2) Hold the bulb in pure boiling water/steam at sea level and record the steady reading (should be 100 °C). Since this thermometer reads +1.5 °C at 0 °C and 101.5 °C at 100 °C, its span is exactly 100 divisions with a constant +1.5 °C zero error. To correct any future reading, simply subtract 1.5 °C (True T = Reading − 1.5 °C)."
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "Scale Conversion",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "At what exact temperature do the Celsius and Fahrenheit scales give the SAME numerical reading?",
+      "options": [
+        "−273.15 °C = −273.15 °F",
+        "−32 °C = −32 °F",
+        "−40 °C = −40 °F",
+        "0 °C = 0 °F"
+      ],
+      "answer_index": 2,
+      "answer": "−40 °C = −40 °F",
+      "explanation": "Check: (9/5 × −40) + 32 = −72 + 32 = −40 °F.",
+      "id": "g6_ch07_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Scale Conversion",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "At what Celsius temperature is the Fahrenheit reading EXACTLY TWICE the Celsius reading (°F = 2 × °C)?",
+      "options": [
+        "32 °C",
+        "100 °C",
+        "80 °C",
+        "160 °C (320 °F)"
+      ],
+      "answer_index": 3,
+      "answer": "160 °C (320 °F)",
+      "explanation": "(9/5 × 160) + 32 = 288 + 32 = 320 °F = 2 × 160!",
+      "id": "g6_ch07_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "Temperature Differences",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "The temperature of a beaker of water increases by 25 °C. What is this temperature INCREASE on (i) the Kelvin scale and (ii) the Fahrenheit scale?",
+      "options": [
+        "(i) 25 K, (ii) 25 °F",
+        "(i) 25 K, (ii) 45 °F",
+        "(i) 45 K, (ii) 25 °F",
+        "(i) 298.15 K, (ii) 77 °F"
+      ],
+      "answer_index": 1,
+      "answer": "(i) 25 K, (ii) 45 °F",
+      "explanation": "ΔK = Δ°C = 25 K; Δ°F = (9/5) × 25 = 45 °F (never add 273.15 or 32 for differences!).",
+      "id": "g6_ch07_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Faulty Thermometer",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A faulty thermometer reads −2 °C in pure melting ice (0 °C) and 98 °C in pure boiling water (100 °C). If it reads 35 °C in a bath of warm water, what is the TRUE temperature of the water?",
+      "options": [
+        "37 °C",
+        "35 °C",
+        "33 °C",
+        "39 °C"
+      ],
+      "answer_index": 0,
+      "answer": "37 °C",
+      "explanation": "Span = 98 − (−2) = 100 divisions (1 div = 1 °C), shifted 2 °C too low → True T = 35 + 2 = 37 °C!",
+      "id": "g6_ch07_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Faulty Thermometer",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A custom uniform thermometer marks the ice point (0 °C) as 20° and the steam point (100 °C) as 170°. What TRUE Celsius temperature corresponds to a reading of 80° on this thermometer?",
+      "options": [
+        "50 °C",
+        "80 °C",
+        "60 °C",
+        "40 °C"
+      ],
+      "answer_index": 3,
+      "answer": "40 °C",
+      "explanation": "C = (80 − 20) ÷ (170 − 20) × 100 = (60 ÷ 150) × 100 = 0.4 × 100 = 40 °C!",
+      "id": "g6_ch07_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Stem Calibration",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "On an unmarked mercury thermometer, the mercury column is 2.0 cm long at 0 °C and 22.0 cm long at 100 °C. What temperature corresponds to a column length of 12.0 cm?",
+      "options": [
+        "40 °C",
+        "60 °C",
+        "55 °C",
+        "50 °C"
+      ],
+      "answer_index": 3,
+      "answer": "50 °C",
+      "explanation": "Span = 22.0 − 2.0 = 20.0 cm. C = (12.0 − 2.0) ÷ 20.0 × 100 = (10 ÷ 20) × 100 = 50 °C!",
+      "id": "g6_ch07_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Thermometric Liquids",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Mercury freezes at −39 °C and boils at 357 °C; alcohol freezes at −114 °C and boils at 78 °C. Which thermometer MUST be used to measure −50 °C winter air in Siberia?",
+      "options": [
+        "Clinical thermometer",
+        "Water thermometer",
+        "Mercury thermometer",
+        "Alcohol thermometer (mercury freezes solid at −39 °C!)"
+      ],
+      "answer_index": 3,
+      "answer": "Alcohol thermometer (mercury freezes solid at −39 °C!)",
+      "explanation": "Alcohol stays liquid down to −114 °C, well below −50 °C.",
+      "id": "g6_ch07_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Thermometric Liquids",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why is water NEVER used as the liquid inside a −10 °C to 110 °C laboratory thermometer?",
+      "options": [
+        "Water freezes at 0 °C (bursting the glass), boils at 100 °C, sticks to glass, and expands irregularly between 0 °C and 4 °C",
+        "Water is too heavy",
+        "Water is magnetic",
+        "Water is opaque"
+      ],
+      "answer_index": 0,
+      "answer": "Water freezes at 0 °C (bursting the glass), boils at 100 °C, sticks to glass, and expands irregularly between 0 °C and 4 °C",
+      "explanation": "Multiple physical properties make water completely unsuitable for glass thermometers.",
+      "id": "g6_ch07_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Thermal Expansion",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "When a glass mercury thermometer at 25 °C is suddenly plunged into boiling water (100 °C), the mercury level dips downward very briefly for a split second before rising rapidly. Why?",
+      "options": [
+        "Mercury contracts when heated",
+        "Boiling water starts at 0 °C",
+        "The outer glass bulb heats up and expands slightly FIRST before heat reaches and expands the mercury inside",
+        "Gravity increases in hot water"
+      ],
+      "answer_index": 2,
+      "answer": "The outer glass bulb heats up and expands slightly FIRST before heat reaches and expands the mercury inside",
+      "explanation": "Glass expands first, momentarily increasing bulb volume before mercury expands.",
+      "id": "g6_ch07_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A laboratory thermometer has a thin-walled glass bulb and a very narrow uniform capillary bore.\nReason (R): Thin bulb walls speed up heat transfer to the liquid, and a narrow bore makes small thermal expansions clearly visible.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Both engineering features directly optimize response speed and sensitivity.",
+      "id": "g6_ch07_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A room at 40 °C is scientifically twice as hot as a room at 20 °C.\nReason (R): 0 °C is the freezing point of water, not true absolute zero (0 K = −273.15 °C).",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (ratios only work on the absolute Kelvin scale: 313.15 K vs. 293.15 K); R is true and explains why A is false!",
+      "id": "g6_ch07_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): While pure ice is melting in a stirred ice-water bath, a laboratory thermometer stays steady at 0 °C until all the ice has melted.\nReason (R): Heat absorbed during melting is used to change solid ice into liquid water rather than raising its temperature.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Phase change occurs at constant temperature for pure substances.",
+      "id": "g6_ch07_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Official weather stations measure air temperature inside a white louvered wooden box (Stevenson screen) rather than in direct sunlight.\nReason (R): Direct sunlight heats the thermometer bulb above the actual temperature of the surrounding air.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Shielding from direct solar radiation while allowing airflow measures true shade air temperature.",
+      "id": "g6_ch07_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: At high-altitude mountain towns like Leh, pure water boils slightly BELOW 100 °C because atmospheric pressure is lower.\nStatement II: Adding common salt to crushed ice lowers its melting/freezing point below 0 °C.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both pressure and dissolved impurities shift water's phase-change temperatures!",
+      "id": "g6_ch07_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: The SI unit of temperature is kelvin (K), written without a degree (°) sign.\nStatement II: A temperature of −50 K is commonly recorded in polar winter weather reports.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 2,
+      "answer": "Statement I is true, but Statement II is false",
+      "explanation": "Statement I is true; Statement II is FALSE (0 K = −273.15 °C is absolute zero—Kelvin has NO negative temperatures!).",
+      "id": "g6_ch07_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I with Column II:\n(P) Absolute zero — (1) −40 °C = −40 °F\n(Q) Celsius = Fahrenheit point — (2) 0 K (−273.15 °C)\n(R) Normal human body temperature — (3) 373.15 K (212 °F)\n(S) Boiling point of pure water — (4) 310.15 K (98.6 °F)",
+      "options": [
+        "P-2, Q-1, R-3, S-4",
+        "P-1, Q-2, R-4, S-3",
+        "P-4, Q-1, R-2, S-3",
+        "P-2, Q-1, R-4, S-3"
+      ],
+      "answer_index": 3,
+      "answer": "P-2, Q-1, R-4, S-3",
+      "explanation": "Absolute zero (2), −40° match (1), Human body (4), Boiling water (3).",
+      "id": "g6_ch07_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Feature / Instrument) with Column II (Purpose / Principle):\n(P) Kink in mercury clinical thermometer — (1) Measures true shade air temperature\n(Q) Stevenson screen — (2) Prevents mercury from falling back before reading\n(R) Wet-bulb thermometer — (3) Measures temperature without skin contact\n(S) Infrared thermometer — (4) Evaporative cooling measures air humidity",
+      "options": [
+        "P-2, Q-4, R-1, S-3",
+        "P-3, Q-1, R-4, S-2",
+        "P-1, Q-2, R-4, S-3",
+        "P-2, Q-1, R-4, S-3"
+      ],
+      "answer_index": 3,
+      "answer": "P-2, Q-1, R-4, S-3",
+      "explanation": "Kink (2), Stevenson screen (1), Wet-bulb (4), Infrared (3).",
+      "id": "g6_ch07_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Heat vs Temperature",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A 100 mL cup of boiling water (100 °C) and a 10,000 L swimming pool (25 °C) are compared. Which statement is TRUE?",
+      "options": [
+        "The cup has both higher temperature and more total heat energy",
+        "The cup has a HIGHER temperature, while the swimming pool contains MORE total thermal (heat) energy",
+        "Heat flows from the 25 °C pool into the 100 °C cup",
+        "Both have the same temperature"
+      ],
+      "answer_index": 1,
+      "answer": "The cup has a HIGHER temperature, while the swimming pool contains MORE total thermal (heat) energy",
+      "explanation": "Temperature is thermal intensity; total heat energy also depends on total mass!",
+      "id": "g6_ch07_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Mixing Calculation",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "In an insulated thermos, 150 mL of water at 20 °C is mixed with 150 mL of water at 60 °C. What is the final equilibrium temperature in °F?",
+      "options": [
+        "112 °F",
+        "104 °F (40 °C)",
+        "80 °F",
+        "40 °F"
+      ],
+      "answer_index": 1,
+      "answer": "104 °F (40 °C)",
+      "explanation": "Midpoint = (20 + 60) ÷ 2 = 40 °C. In °F: (9/5 × 40) + 32 = 72 + 32 = 104 °F!",
+      "id": "g6_ch07_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Least Count",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "A laboratory thermometer has 20 equal small divisions between −10 °C and 0 °C. If the red alcohol meniscus stands 7 divisions BELOW 0 °C, what is the reading?",
+      "options": [
+        "+3.5 °C",
+        "−7.0 °C",
+        "−6.5 °C",
+        "−3.5 °C"
+      ],
+      "answer_index": 3,
+      "answer": "−3.5 °C",
+      "explanation": "Least count = 10 ÷ 20 = 0.5 °C. 7 divisions below 0 °C = −(7 × 0.5) = −3.5 °C!",
+      "id": "g6_ch07_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Scale Conversion",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A weather report in the USA says the afternoon temperature is 86 °F. What is this temperature in °C and in K?",
+      "options": [
+        "30 °C and 303.15 K",
+        "54 °C and 327.15 K",
+        "35 °C and 308.15 K",
+        "25 °C and 298.15 K"
+      ],
+      "answer_index": 0,
+      "answer": "30 °C and 303.15 K",
+      "explanation": "°C = 5/9 × (86 − 32) = 5/9 × 54 = 30 °C. K = 30 + 273.15 = 303.15 K.",
+      "id": "g6_ch07_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Clinical Range",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "A healthy child's body temperature is 98.6 °F. During a viral infection, it rises to 104.0 °F. What is the child's fever temperature in °C?",
+      "options": [
+        "38.0 °C",
+        "39.0 °C",
+        "40.0 °C",
+        "41.0 °C"
+      ],
+      "answer_index": 2,
+      "answer": "40.0 °C",
+      "explanation": "5/9 × (104.0 − 32) = 5/9 × 72 = 40.0 °C.",
+      "id": "g6_ch07_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Parallax Error",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "While reading a vertical laboratory thermometer immersed in 60.0 °C water, Student A looks downward from above the meniscus and Student B looks upward from below the meniscus. How do their readings compare to 60.0 °C?",
+      "options": [
+        "Both read exact 60.0 °C",
+        "Both read higher",
+        "Student A reads slightly LOWER than 60.0 °C; Student B reads slightly HIGHER than 60.0 °C",
+        "Student A reads higher; Student B reads lower"
+      ],
+      "answer_index": 2,
+      "answer": "Student A reads slightly LOWER than 60.0 °C; Student B reads slightly HIGHER than 60.0 °C",
+      "explanation": "Viewing from above projects the meniscus downward onto a lower scale mark; viewing from below projects it upward.",
+      "id": "g6_ch07_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "Wet-Bulb Cooling",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "When a wet cotton cloth is wrapped around a thermometer bulb in a breezy dry room at 30 °C, the temperature drops to 23 °C. What causes this cooling?",
+      "options": [
+        "Evaporation of water absorbs heat from the thermometer bulb",
+        "Breeze turns water into ice",
+        "Wet cotton is naturally at 23 °C",
+        "Glass loses heat only when wet"
+      ],
+      "answer_index": 0,
+      "answer": "Evaporation of water absorbs heat from the thermometer bulb",
+      "explanation": "Evaporation is an endothermic (heat-absorbing) cooling process.",
+      "id": "g6_ch07_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "Anna Mani",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Anna Mani (1918–2001), the 'Weather Woman of India', made pioneering contributions at the India Meteorological Department (IMD) by:",
+      "options": [
+        "Discovering liquid mercury",
+        "Designing and standardizing indigenous weather instruments and mapping India's solar and wind energy potential",
+        "Building the first space shuttle",
+        "Inventing the Kelvin scale"
+      ],
+      "answer_index": 1,
+      "answer": "Designing and standardizing indigenous weather instruments and mapping India's solar and wind energy potential",
+      "explanation": "Highlights her dual legacy in indigenous weather instrumentation and renewable energy.",
+      "id": "g6_ch07_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Touch Illusion",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "A marble floor tile and a wool carpet lie side-by-side in the same 18 °C room all night. Why does the marble tile feel much colder to bare feet than the carpet?",
+      "options": [
+        "Marble is actually at 5 °C",
+        "Marble conducts heat away from your warm feet much faster than wool, even though both are at 18 °C",
+        "Wool generates its own heat",
+        "Feet cannot feel marble"
+      ],
+      "answer_index": 1,
+      "answer": "Marble conducts heat away from your warm feet much faster than wool, even though both are at 18 °C",
+      "explanation": "Thermal conductivity—not temperature difference—causes the illusion!",
+      "id": "g6_ch07_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "SI Notation",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which of the following temperature expressions follows EVERY official SI writing rule?",
+      "options": [
+        "The water boiled at 100 degree celsius (373.15 Kelvin).",
+        "The water boiled at 100 °Cs (373.15 Ks).",
+        "The water boiled at 100°c (373.15 °K).",
+        "The water boiled at 100 °C (373.15 K)."
+      ],
+      "answer_index": 3,
+      "answer": "The water boiled at 100 °C (373.15 K).",
+      "explanation": "Space before symbol, capital C and K, NO degree sign with K, no plural 's'.",
+      "id": "g6_ch07_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "Daily Weather Range",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "On a winter night in Shimla, the temperature drops from +5 °C at 4 PM to −3 °C at 5 AM. What is the total temperature DROP in Kelvin?",
+      "options": [
+        "281.15 K",
+        "2 K",
+        "−8 K",
+        "8 K"
+      ],
+      "answer_index": 3,
+      "answer": "8 K",
+      "explanation": "Drop = 5 − (−3) = 8 °C = 8 K!",
+      "id": "g6_ch07_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "Scale Comparison",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Which of the following is the HOTTEST temperature?",
+      "options": [
+        "40 °C",
+        "102 °F",
+        "315 K",
+        "310 K"
+      ],
+      "answer_index": 2,
+      "answer": "315 K",
+      "explanation": "Convert all to °C: 315 K = 41.85 °C; 40 °C; 102 °F = 38.89 °C; 310 K = 36.85 °C. Hottest is 315 K!",
+      "id": "g6_ch07_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A faulty thermometer has its lower fixed point (0 °C) at 4° and its upper fixed point (100 °C) at 84°. What will this faulty thermometer read when placed in a healthy human mouth (37 °C) — wait, suppose it's used in a 37.5 °C warm water bath?",
+      "options": [
+        "30°",
+        "41.5°",
+        "37.5°",
+        "34°"
+      ],
+      "answer_index": 3,
+      "answer": "34°",
+      "explanation": "Span = 84 − 4 = 80 divisions for 100 °C (0.8 div/°C). Reading = 4 + (0.8 × 37.5) = 4 + 30 = 34°!",
+      "id": "g6_ch07_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g6_ch07_fo_cs_01",
+      "title": "Case Study 1: Calibrating a Faulty Lab Thermometer",
+      "scenario": "During a Grade 6 Olympiad physics practical, a team was handed an old uniform glass thermometer whose markings had shifted. Before using it to measure an unknown warm liquid, they ran a 2-point calibration check:\n\n• In pure crushed melting ice (true 0 °C): the faulty thermometer read +6°.\n• In steam above pure boiling water at sea level (true 100 °C): the faulty thermometer read +126°.\n• In Unknown Liquid X: the faulty thermometer read +66°.",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "How many divisions on this faulty thermometer span between the freezing point and boiling point of pure water?",
+          "options": [
+            "100 divisions",
+            "126 divisions",
+            "120 divisions (126 − 6 = 120)",
+            "132 divisions"
+          ],
+          "answer_index": 2,
+          "answer": "120 divisions (126 − 6 = 120)",
+          "explanation": "UFP − LFP = 126 − 6 = 120 divisions for a true 100 °C span.",
+          "id": "g6_ch07_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "What is the TRUE Celsius temperature of Unknown Liquid X (where the faulty thermometer read +66°)?",
+          "options": [
+            "50 °C",
+            "60 °C",
+            "66 °C",
+            "55 °C"
+          ],
+          "answer_index": 0,
+          "answer": "50 °C",
+          "explanation": "C = (66 − 6) ÷ (126 − 6) × 100 = (60 ÷ 120) × 100 = 0.5 × 100 = 50 °C!",
+          "id": "g6_ch07_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Express the TRUE temperature of Unknown Liquid X (50 °C) on BOTH the Kelvin and Fahrenheit scales:",
+          "options": [
+            "323.15 K and 122 °F",
+            "223.15 K and 90 °F",
+            "350 K and 122 °F",
+            "323.15 °K and 100 °F"
+          ],
+          "answer_index": 0,
+          "answer": "323.15 K and 122 °F",
+          "explanation": "K = 50 + 273.15 = 323.15 K; °F = (9/5 × 50) + 32 = 90 + 32 = 122 °F.",
+          "id": "g6_ch07_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch07_fo_cs_02",
+      "title": "Case Study 2: Three-City Indian Weather Station Report",
+      "scenario": "On a January day, three Indian weather stations (equipped with indigenous maximum–minimum thermometers kept inside white Stevenson screens) reported:\n\n• Leh (Ladakh, high altitude): Max = 2 °C, Min = −12 °C\n• Jaisalmer (Rajasthan, desert): Max = 26 °C, Min = 8 °C\n• Mumbai (Maharashtra, coast): Max = 30 °C, Min = 21 °C",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which city had the LARGEST daily temperature range (Max − Min), and what was that range?",
+          "options": [
+            "Leh: 14 °C",
+            "Jaisalmer: 18 °C (26 − 8 = 18 °C)",
+            "Mumbai: 9 °C",
+            "Leh: 10 °C"
+          ],
+          "answer_index": 1,
+          "answer": "Jaisalmer: 18 °C (26 − 8 = 18 °C)",
+          "explanation": "Leh = 2 − (−12) = 14 °C; Jaisalmer = 26 − 8 = 18 °C; Mumbai = 30 − 21 = 9 °C. Jaisalmer has the largest desert range (18 °C)!",
+          "id": "g6_ch07_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What was Leh's minimum temperature (−12 °C) on the Kelvin scale?",
+          "options": [
+            "−285.15 K",
+            "261.15 °K",
+            "285.15 K",
+            "261.15 K"
+          ],
+          "answer_index": 3,
+          "answer": "261.15 K",
+          "explanation": "−12 + 273.15 = 261.15 K (no degree sign!).",
+          "id": "g6_ch07_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why did coastal Mumbai have a much smaller daily temperature range (9 °C) than desert Jaisalmer (18 °C)?",
+          "options": [
+            "The nearby Arabian Sea heats up and cools down slowly, moderating Mumbai's coastal air temperature day and night",
+            "Jaisalmer uses Fahrenheit",
+            "Mumbai has no sunlight",
+            "Stevenson screens only work in deserts"
+          ],
+          "answer_index": 0,
+          "answer": "The nearby Arabian Sea heats up and cools down slowly, moderating Mumbai's coastal air temperature day and night",
+          "explanation": "Water's moderating effect keeps coastal temperatures steady compared to dry desert sand.",
+          "id": "g6_ch07_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch07_fo_cs_03",
+      "title": "Case Study 3: Fever Clinic — Digital, Infrared & Lab Thermometers",
+      "scenario": "At a school health camp, a nurse tests three students using different thermometers:\n• Student A: Digital clinical thermometer under the tongue → 37.1 °C\n• Student B: Digital clinical thermometer under the tongue → 102.2 °F (display accidentally set to °F)\n• Student C (toddler): Digital clinical thermometer in the armpit → 36.4 °C\nMeanwhile, a student volunteer accidentally tries to check a fourth student's fever using a −10 °C to 110 °C glass laboratory thermometer.",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Convert Student B's reading (102.2 °F) into °C. Does Student B have a fever?",
+          "options": [
+            "40.5 °C — Extreme fever",
+            "35.0 °C — Below normal",
+            "39.0 °C — Yes, Student B has a fever!",
+            "37.0 °C — No fever"
+          ],
+          "answer_index": 2,
+          "answer": "39.0 °C — Yes, Student B has a fever!",
+          "explanation": "°C = 5/9 × (102.2 − 32) = 5/9 × 70.2 = 39.0 °C (2 °C above normal 37.0 °C!).",
+          "id": "g6_ch07_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why is Student C's armpit reading (36.4 °C) considered completely healthy?",
+          "options": [
+            "Toddlers normally have a temperature of 30 °C",
+            "Armpit readings are naturally about 0.5 °C to 1.0 °C lower than core body temperature, putting Student C's core temperature right around 37.0 °C",
+            "36.4 °C is a high fever",
+            "Digital thermometers always read 5 °C low"
+          ],
+          "answer_index": 1,
+          "answer": "Armpit readings are naturally about 0.5 °C to 1.0 °C lower than core body temperature, putting Student C's core temperature right around 37.0 °C",
+          "explanation": "Armpit readings run 0.5–1.0 °C below oral/core temperature.",
+          "id": "g6_ch07_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why did the nurse immediately stop the volunteer from using the glass laboratory thermometer on the fourth student?",
+          "options": [
+            "It is powered by a dead battery",
+            "A laboratory thermometer cannot measure 37 °C",
+            "It only works in Kelvin",
+            "A laboratory thermometer is not meant for oral use, has no kink/lock (its liquid drops immediately when taken out to read), and its glass can break"
+          ],
+          "answer_index": 3,
+          "answer": "A laboratory thermometer is not meant for oral use, has no kink/lock (its liquid drops immediately when taken out to read), and its glass can break",
+          "explanation": "Safety and immediate liquid drop upon removal make lab thermometers unsuitable for clinical use.",
+          "id": "g6_ch07_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Adding 273.15 or 32 When Converting a Temperature DIFFERENCE (Rise/Drop)",
+      "how_to_avoid": "Offsets cancel when subtracting! For a temperature CHANGE: ΔK = Δ°C (so a 10 °C rise = 10 K rise) and Δ°F = (9/5) × Δ°C (so a 10 °C rise = 18 °F rise)."
+    },
+    {
+      "trap": "Writing a Degree Sign (°) with Kelvin (e.g., '300 °K')",
+      "how_to_avoid": "NEVER write °K! Always write '300 K' with a space, capital K, and no degree sign—and spell 'kelvin' lowercase in sentences."
+    },
+    {
+      "trap": "Saying '40 °C Is Twice As Hot As 20 °C'",
+      "how_to_avoid": "Only Kelvin starts at true zero (0 K = −273.15 °C). Convert to Kelvin first: 20 °C = 293.15 K and 40 °C = 313.15 K (only ~7% higher!)."
+    },
+    {
+      "trap": "Misreading Negative Temperatures Below 0 °C on a Lab Thermometer",
+      "how_to_avoid": "Below 0 °C, numbers get MORE negative as you go DOWN! 3 divisions (at 1 °C/div) below 0 °C is −3 °C, while 3 divisions ABOVE −10 °C is −7 °C."
+    },
+    {
+      "trap": "Forgetting to Use the Universal Formula on Faulty Thermometers",
+      "how_to_avoid": "Whenever LFP ≠ 0 or UFP ≠ 100, always plug into: (Reading − LFP) ÷ (UFP − LFP) = C ÷ 100."
+    }
+  ]
+}

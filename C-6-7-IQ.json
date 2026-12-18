@@ -1,0 +1,3816 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 7,
+    "chapter_title": "Temperature and its Measurement",
+    "section": "interactive_quizzes",
+    "file_code": "C-6-7-IQ",
+    "total_sets": 5,
+    "questions_per_set": 50,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "quizzes": [
+    {
+      "set_number": 1,
+      "level": 1,
+      "title": "Level 1: Foundational — Hot/Cold, Touch & Basic Thermometers",
+      "difficulty": "Beginner",
+      "recommended_time_minutes": 25,
+      "passing_score_percent": 60,
+      "questions": [
+        {
+          "question": "What is a reliable measure of the degree of hotness or coldness of an object called?",
+          "options": [
+            "Temperature",
+            "Mass",
+            "Volume",
+            "Length"
+          ],
+          "answer_index": 0,
+          "answer": "Temperature",
+          "explanation": "Temperature accurately quantifies how hot or cold an object is.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s01_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Which instrument is used to measure temperature accurately?",
+          "options": [
+            "Beam balance",
+            "Ruler",
+            "Thermometer",
+            "Compass"
+          ],
+          "answer_index": 2,
+          "answer": "Thermometer",
+          "explanation": "A thermometer measures temperature objectively.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s01_q02",
+          "question_number": 2
+        },
+        {
+          "question": "A hotter object always has a ______ temperature than a colder object.",
+          "options": [
+            "higher",
+            "zero",
+            "lower",
+            "negative"
+          ],
+          "answer_index": 0,
+          "answer": "higher",
+          "explanation": "Greater hotness corresponds to a higher temperature.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s01_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Can we always rely on our sense of touch to judge the exact hotness or coldness of water?",
+          "options": [
+            "Yes, only in summer",
+            "Yes, if we use our left hand",
+            "Yes, touch is always 100% exact",
+            "No, our sense of touch is relative and easily fooled"
+          ],
+          "answer_index": 3,
+          "answer": "No, our sense of touch is relative and easily fooled",
+          "explanation": "The three-bowl water activity proves touch is unreliable.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s01_q04",
+          "question_number": 4
+        },
+        {
+          "question": "In the three-bowl activity (Bowl A = warm, Bowl B = tap water, Bowl C = ice-cold), if your right hand comes from Bowl A and enters Bowl B, how does Bowl B feel to your right hand?",
+          "options": [
+            "Boiling hot",
+            "Cool",
+            "Frozen",
+            "Unchanged"
+          ],
+          "answer_index": 1,
+          "answer": "Cool",
+          "explanation": "Relative to warm water, tap water feels cool.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s01_q05",
+          "question_number": 5
+        },
+        {
+          "question": "In the same three-bowl activity, how does Bowl B (tap water) feel to your left hand that was just dipped in Bowl C (ice-cold water)?",
+          "options": [
+            "Freezing",
+            "Dry",
+            "Warm",
+            "Ice-cold"
+          ],
+          "answer_index": 2,
+          "answer": "Warm",
+          "explanation": "Relative to ice-cold water, tap water feels warm.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s01_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Which of the following normally has the HIGHEST temperature?",
+          "options": [
+            "Ice cube",
+            "Tap water",
+            "Cold milk from a fridge",
+            "Boiling water"
+          ],
+          "answer_index": 3,
+          "answer": "Boiling water",
+          "explanation": "Boiling water is around 100 °C.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s01_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Which of the following normally has the LOWEST temperature?",
+          "options": [
+            "Human body",
+            "Ice cubes in a freezer",
+            "Warm soup",
+            "Summer afternoon air"
+          ],
+          "answer_index": 1,
+          "answer": "Ice cubes in a freezer",
+          "explanation": "Ice in a freezer is at or below 0 °C.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s01_q08",
+          "question_number": 8
+        },
+        {
+          "question": "What is the official SI unit of temperature?",
+          "options": [
+            "degree Fahrenheit (°F)",
+            "joule (J)",
+            "degree Celsius (°C)",
+            "kelvin (K)"
+          ],
+          "answer_index": 3,
+          "answer": "kelvin (K)",
+          "explanation": "The SI base unit of temperature is the kelvin (K).",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s01_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Which temperature scale is most commonly used in everyday life and school labs in India?",
+          "options": [
+            "Richter scale",
+            "Mohs scale",
+            "Kelvin scale (K)",
+            "Celsius scale (°C)"
+          ],
+          "answer_index": 3,
+          "answer": "Celsius scale (°C)",
+          "explanation": "The Celsius scale is standard for daily weather and school science.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s01_q10",
+          "question_number": 10
+        },
+        {
+          "question": "What is the symbol for degree Celsius?",
+          "options": [
+            "deg C",
+            "c",
+            "C°",
+            "°C"
+          ],
+          "answer_index": 3,
+          "answer": "°C",
+          "explanation": "Degree sign followed by capital C: °C.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s01_q11",
+          "question_number": 11
+        },
+        {
+          "question": "What is the symbol for degree Fahrenheit?",
+          "options": [
+            "°F",
+            "deg F",
+            "f",
+            "F°"
+          ],
+          "answer_index": 0,
+          "answer": "°F",
+          "explanation": "Degree sign followed by capital F: °F.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s01_q12",
+          "question_number": 12
+        },
+        {
+          "question": "What is the correct symbol for kelvin?",
+          "options": [
+            "k",
+            "°K",
+            "K",
+            "Ks"
+          ],
+          "answer_index": 2,
+          "answer": "K",
+          "explanation": "Kelvin uses capital K with NO degree sign (°).",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s01_q13",
+          "question_number": 13
+        },
+        {
+          "question": "At what temperature does pure water freeze on the Celsius scale?",
+          "options": [
+            "100 °C",
+            "0 °C",
+            "−10 °C",
+            "37 °C"
+          ],
+          "answer_index": 1,
+          "answer": "0 °C",
+          "explanation": "Pure water freezes at 0 °C at standard pressure.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s01_q14",
+          "question_number": 14
+        },
+        {
+          "question": "At what temperature does pure water boil on the Celsius scale?",
+          "options": [
+            "37 °C",
+            "0 °C",
+            "50 °C",
+            "100 °C"
+          ],
+          "answer_index": 3,
+          "answer": "100 °C",
+          "explanation": "Pure water boils at 100 °C at standard sea-level pressure.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s01_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Which thermometer is designed specifically to measure human body temperature?",
+          "options": [
+            "Laboratory thermometer",
+            "Clinical thermometer",
+            "Wind vane",
+            "Room thermometer"
+          ],
+          "answer_index": 1,
+          "answer": "Clinical thermometer",
+          "explanation": "Clinical thermometers measure human body temperature.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q16",
+          "question_number": 16
+        },
+        {
+          "question": "What is the normal temperature of a healthy human body on the Celsius scale?",
+          "options": [
+            "35.0 °C",
+            "40.0 °C",
+            "100.0 °C",
+            "37.0 °C"
+          ],
+          "answer_index": 3,
+          "answer": "37.0 °C",
+          "explanation": "Normal healthy human body temperature is 37.0 °C.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q17",
+          "question_number": 17
+        },
+        {
+          "question": "What is the normal temperature of a healthy human body on the Fahrenheit scale?",
+          "options": [
+            "98.6 °F",
+            "32.0 °F",
+            "37.0 °F",
+            "100.0 °F"
+          ],
+          "answer_index": 0,
+          "answer": "98.6 °F",
+          "explanation": "37.0 °C equals 98.6 °F.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Which liquid metal was used in older glass clinical thermometers and is toxic if the glass breaks?",
+          "options": [
+            "Milk",
+            "Mercury",
+            "Water",
+            "Mustard oil"
+          ],
+          "answer_index": 1,
+          "answer": "Mercury",
+          "explanation": "Mercury is toxic and difficult to dispose of safely.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Which type of clinical thermometer is safer, battery-powered, and shows numbers directly on a screen?",
+          "options": [
+            "Mercury glass thermometer",
+            "Water thermometer",
+            "Wooden thermometer",
+            "Digital clinical thermometer"
+          ],
+          "answer_index": 3,
+          "answer": "Digital clinical thermometer",
+          "explanation": "Digital clinical thermometers are non-toxic and easy to read.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which type of thermometer measures body temperature from a short distance without touching the skin?",
+          "options": [
+            "Infrared thermometer",
+            "Laboratory alcohol thermometer",
+            "Room thermometer",
+            "Mercury thermometer"
+          ],
+          "answer_index": 0,
+          "answer": "Infrared thermometer",
+          "explanation": "Non-contact infrared thermometers detect thermal radiation.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Which thermometer is used in school science experiments to measure the temperature of ice or hot water?",
+          "options": [
+            "Ruler",
+            "Laboratory thermometer",
+            "Clinical thermometer",
+            "Compass"
+          ],
+          "answer_index": 1,
+          "answer": "Laboratory thermometer",
+          "explanation": "Laboratory thermometers have a wide range suited for experiments.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s01_q22",
+          "question_number": 22
+        },
+        {
+          "question": "What is the typical temperature range of a standard laboratory thermometer?",
+          "options": [
+            "35 °C to 42 °C",
+            "0 °C to 40 °C",
+            "50 °C to 200 °C",
+            "−10 °C to 110 °C"
+          ],
+          "answer_index": 3,
+          "answer": "−10 °C to 110 °C",
+          "explanation": "A −10 °C to 110 °C range covers both below-freezing and above-boiling water.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s01_q23",
+          "question_number": 23
+        },
+        {
+          "question": "What is the typical temperature range of a clinical thermometer?",
+          "options": [
+            "−10 °C to 110 °C",
+            "−50 °C to 50 °C",
+            "0 °C to 100 °C",
+            "35 °C to 42 °C"
+          ],
+          "answer_index": 3,
+          "answer": "35 °C to 42 °C",
+          "explanation": "Human body temperature normally stays within 35 °C to 42 °C.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Which colored liquid is often used instead of mercury inside modern laboratory thermometers?",
+          "options": [
+            "Blue tap water",
+            "White milk",
+            "Red-colored alcohol",
+            "Yellow oil"
+          ],
+          "answer_index": 2,
+          "answer": "Red-colored alcohol",
+          "explanation": "Alcohol dyed red is safer than mercury and easy to read.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s01_q25",
+          "question_number": 25
+        },
+        {
+          "question": "What do daily weather reports always mention about air temperature?",
+          "options": [
+            "Only midnight temperature",
+            "Only boiling point of water",
+            "Maximum and minimum temperatures of the day",
+            "Only body temperature"
+          ],
+          "answer_index": 2,
+          "answer": "Maximum and minimum temperatures of the day",
+          "explanation": "Weather forecasts report daily highs (maximum) and lows (minimum).",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s01_q26",
+          "question_number": 26
+        },
+        {
+          "question": "At what time of the day is outdoor air temperature usually the HIGHEST?",
+          "options": [
+            "Early morning before sunrise",
+            "Midnight",
+            "3:00 AM",
+            "Afternoon"
+          ],
+          "answer_index": 3,
+          "answer": "Afternoon",
+          "explanation": "Hours of sunlight heat the air to its peak in the afternoon.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s01_q27",
+          "question_number": 27
+        },
+        {
+          "question": "At what time of the day is outdoor air temperature usually the LOWEST?",
+          "options": [
+            "4:00 PM",
+            "2:00 PM afternoon",
+            "Early morning (just before sunrise)",
+            "12:00 noon"
+          ],
+          "answer_index": 2,
+          "answer": "Early morning (just before sunrise)",
+          "explanation": "Overnight cooling brings air temperature to its minimum before dawn.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s01_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Which thermometer hangs on a wall to show the surrounding air temperature of a classroom?",
+          "options": [
+            "Boiling-point probe",
+            "Compass",
+            "Room thermometer",
+            "Clinical thermometer"
+          ],
+          "answer_index": 2,
+          "answer": "Room thermometer",
+          "explanation": "Room thermometers display ambient indoor air temperature.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s01_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Who is celebrated as the 'Weather Woman of India' in Chapter 7?",
+          "options": [
+            "Ada Lovelace",
+            "Anna Mani",
+            "Marie Curie",
+            "Kalpana Chawla"
+          ],
+          "answer_index": 1,
+          "answer": "Anna Mani",
+          "explanation": "Anna Mani (1918–2001) pioneered weather instrumentation in India.",
+          "topic_tag": "anna_mani",
+          "id": "g6_ch07_qz_s01_q30",
+          "question_number": 30
+        },
+        {
+          "question": "What is the scientific study of weather and the atmosphere called?",
+          "options": [
+            "Geology",
+            "Botany",
+            "Astronomy",
+            "Meteorology"
+          ],
+          "answer_index": 3,
+          "answer": "Meteorology",
+          "explanation": "Meteorologists study atmospheric weather conditions.",
+          "topic_tag": "anna_mani",
+          "id": "g6_ch07_qz_s01_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Which of the following is the CORRECT way to write 25 degrees Celsius?",
+          "options": [
+            "25 °Cs",
+            "25 °C.",
+            "25°c",
+            "25 °C"
+          ],
+          "answer_index": 3,
+          "answer": "25 °C",
+          "explanation": "Space between number and °C, capital C, no 's', no trailing period.",
+          "topic_tag": "si_rules",
+          "id": "g6_ch07_qz_s01_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which of the following is the CORRECT way to write 300 kelvin?",
+          "options": [
+            "300 °K",
+            "300 K",
+            "300 k",
+            "300 Ks"
+          ],
+          "answer_index": 1,
+          "answer": "300 K",
+          "explanation": "Capital K, space after number, NO degree sign, no 's'.",
+          "topic_tag": "si_rules",
+          "id": "g6_ch07_qz_s01_q33",
+          "question_number": 33
+        },
+        {
+          "question": "What is 0 °C on the Kelvin scale?",
+          "options": [
+            "100 K",
+            "373.15 K",
+            "273.15 K",
+            "0 K"
+          ],
+          "answer_index": 2,
+          "answer": "273.15 K",
+          "explanation": "K = °C + 273.15 → 0 + 273.15 = 273.15 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s01_q34",
+          "question_number": 34
+        },
+        {
+          "question": "What is 100 °C on the Kelvin scale?",
+          "options": [
+            "100 K",
+            "273.15 K",
+            "373.15 K",
+            "173.15 K"
+          ],
+          "answer_index": 2,
+          "answer": "373.15 K",
+          "explanation": "100 + 273.15 = 373.15 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s01_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Where is a digital clinical thermometer tip usually placed for an adult or older child?",
+          "options": [
+            "In a glass of juice",
+            "On top of a hat",
+            "Under the tongue",
+            "In boiling water"
+          ],
+          "answer_index": 2,
+          "answer": "Under the tongue",
+          "explanation": "Placing the tip under the tongue with mouth closed gives an accurate oral reading.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q36",
+          "question_number": 36
+        },
+        {
+          "question": "For very young babies, where is a digital clinical thermometer safely placed?",
+          "options": [
+            "On their shoes",
+            "In hot tea",
+            "Under the tongue",
+            "In the armpit"
+          ],
+          "answer_index": 3,
+          "answer": "In the armpit",
+          "explanation": "Armpit placement is safe for infants and toddlers.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q37",
+          "question_number": 37
+        },
+        {
+          "question": "What sound does a digital clinical thermometer usually make when the reading is ready?",
+          "options": [
+            "A beep",
+            "A loud siren",
+            "A musical song",
+            "No signal at all"
+          ],
+          "answer_index": 0,
+          "answer": "A beep",
+          "explanation": "The beep indicates the sensor has reached a steady body temperature.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q38",
+          "question_number": 38
+        },
+        {
+          "question": "What should you wash a digital clinical thermometer tip with before and after use?",
+          "options": [
+            "Soap and water",
+            "Boiling oil",
+            "Sand",
+            "Glue"
+          ],
+          "answer_index": 0,
+          "answer": "Soap and water",
+          "explanation": "Washing the tip keeps it hygienic and germ-free.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q39",
+          "question_number": 39
+        },
+        {
+          "question": "When you dip a laboratory thermometer in hot water, what happens to the liquid column inside?",
+          "options": [
+            "It rises",
+            "It freezes",
+            "It disappears",
+            "It falls to zero"
+          ],
+          "answer_index": 0,
+          "answer": "It rises",
+          "explanation": "Heating causes the liquid to expand and rise up the narrow tube.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s01_q40",
+          "question_number": 40
+        },
+        {
+          "question": "When you dip a laboratory thermometer in ice-cold water, what happens to the liquid column inside?",
+          "options": [
+            "It turns into iron",
+            "It rises to 110 °C",
+            "It boils",
+            "It falls"
+          ],
+          "answer_index": 3,
+          "answer": "It falls",
+          "explanation": "Cooling causes the liquid to contract and move downward.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s01_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Should you use a clinical thermometer to measure the temperature of boiling water?",
+          "options": [
+            "No, it will get damaged or break because its range only goes up to 42 °C",
+            "Yes, only in winter",
+            "Yes, if you hold it sideways",
+            "Yes, it works up to 200 °C"
+          ],
+          "answer_index": 0,
+          "answer": "No, it will get damaged or break because its range only goes up to 42 °C",
+          "explanation": "Boiling water (100 °C) far exceeds a clinical thermometer's 42 °C limit.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Should you use a laboratory thermometer to measure a child's fever?",
+          "options": [
+            "Yes, if placed on a desk",
+            "Yes, it is better than a digital clinical thermometer",
+            "No, it is not designed for body temperature and its reading drops as soon as it is removed",
+            "Yes, only if it is red alcohol"
+          ],
+          "answer_index": 2,
+          "answer": "No, it is not designed for body temperature and its reading drops as soon as it is removed",
+          "explanation": "Always use a clinical thermometer for human body temperature.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s01_q43",
+          "question_number": 43
+        },
+        {
+          "question": "How should a laboratory thermometer be held while measuring the temperature of water in a beaker?",
+          "options": [
+            "Tilted against the bottom",
+            "Flat on the table",
+            "Vertically (upright)",
+            "Upside down"
+          ],
+          "answer_index": 2,
+          "answer": "Vertically (upright)",
+          "explanation": "Holding it vertically keeps the bulb immersed properly.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s01_q44",
+          "question_number": 44
+        },
+        {
+          "question": "If a person's body temperature reads 39.2 °C, what does it mean?",
+          "options": [
+            "The thermometer is in Kelvin",
+            "They have a fever",
+            "They are frozen",
+            "They are completely normal"
+          ],
+          "answer_index": 1,
+          "answer": "They have a fever",
+          "explanation": "39.2 °C is well above normal body temperature (37.0 °C).",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which three temperature scales are taught in Grade 6 Chapter 7?",
+          "options": [
+            "Fahrenheit, Newton, and Watt",
+            "Kelvin, Kilogram, and Second",
+            "Celsius, Fahrenheit, and Kelvin",
+            "Celsius, Metre, and Litre"
+          ],
+          "answer_index": 2,
+          "answer": "Celsius, Fahrenheit, and Kelvin",
+          "explanation": "Celsius (°C), Fahrenheit (°F), and Kelvin (K) are the three scales.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s01_q46",
+          "question_number": 46
+        },
+        {
+          "question": "What happens to the temperature of hot tea if you leave it in a cool room for 30 minutes?",
+          "options": [
+            "Its temperature stays at 90 °C forever",
+            "Its temperature decreases until it approaches room temperature",
+            "It freezes to 0 °C",
+            "Its temperature increases to 100 °C"
+          ],
+          "answer_index": 1,
+          "answer": "Its temperature decreases until it approaches room temperature",
+          "explanation": "Hot objects lose heat to cooler surroundings.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s01_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which part of a digital clinical thermometer must be kept DRY when washing it?",
+          "options": [
+            "The digital display screen",
+            "The metal tip",
+            "It cannot be cleaned",
+            "Neither part"
+          ],
+          "answer_index": 0,
+          "answer": "The digital display screen",
+          "explanation": "Water can damage the electronic display and battery compartment.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s01_q48",
+          "question_number": 48
+        },
+        {
+          "question": "What does the 'maximum–minimum thermometer' record at a weather station?",
+          "options": [
+            "Human fever",
+            "The highest and lowest air temperatures of the day",
+            "The length of rainfall",
+            "Boiling point of milk"
+          ],
+          "answer_index": 1,
+          "answer": "The highest and lowest air temperatures of the day",
+          "explanation": "It records daily air temperature extremes.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s01_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Why do scientists use thermometers instead of relying on their hands to judge temperature?",
+          "options": [
+            "Hands cannot feel warmth at all",
+            "Hands only work in Celsius",
+            "Thermometers give accurate, objective, repeatable numerical readings",
+            "Thermometers are heavier"
+          ],
+          "answer_index": 2,
+          "answer": "Thermometers give accurate, objective, repeatable numerical readings",
+          "explanation": "Objective instruments eliminate the bias of human touch.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s01_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "level": 2,
+      "title": "Level 2: Developing — Scales, Least Count & Precautions",
+      "difficulty": "Easy-Medium",
+      "recommended_time_minutes": 30,
+      "passing_score_percent": 65,
+      "questions": [
+        {
+          "question": "Why is the alcohol inside a laboratory thermometer dyed red?",
+          "options": [
+            "To make it look like blood",
+            "Red alcohol is toxic like mercury",
+            "Red dye makes alcohol expand 10 times faster",
+            "Pure alcohol is colorless, so red dye makes the thin column clearly visible against the scale"
+          ],
+          "answer_index": 3,
+          "answer": "Pure alcohol is colorless, so red dye makes the thin column clearly visible against the scale",
+          "explanation": "Coloring lets students read the narrow liquid meniscus accurately.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Why does a digital clinical thermometer NOT require toxic mercury?",
+          "options": [
+            "It uses red paint",
+            "It uses a bar magnet",
+            "It uses tap water inside",
+            "It uses a tiny electronic heat sensor powered by a battery"
+          ],
+          "answer_index": 3,
+          "answer": "It uses a tiny electronic heat sensor powered by a battery",
+          "explanation": "Electronic heat sensors safely detect temperature without toxic mercury.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s02_q02",
+          "question_number": 2
+        },
+        {
+          "question": "If a healthy person's body temperature is 37.0 °C, is a reading of 36.8 °C or 37.3 °C still considered normal?",
+          "options": [
+            "Yes—normal healthy body temperature varies slightly around 37.0 °C (roughly 36.5 °C to 37.5 °C)",
+            "No—anything other than 37.0 °C is a medical emergency",
+            "Only 37.3 °C is normal",
+            "Only 36.8 °C is normal"
+          ],
+          "answer_index": 0,
+          "answer": "Yes—normal healthy body temperature varies slightly around 37.0 °C (roughly 36.5 °C to 37.5 °C)",
+          "explanation": "Age, time of day, and activity cause minor healthy variations.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s02_q03",
+          "question_number": 3
+        },
+        {
+          "question": "How does an armpit temperature reading generally compare to an oral (under-the-tongue) reading?",
+          "options": [
+            "It is always identical to 0.01 °C",
+            "It is 5 °C higher",
+            "It reads 0 °C",
+            "It is typically about 0.5 °C to 1 °C lower than the actual core body temperature"
+          ],
+          "answer_index": 3,
+          "answer": "It is typically about 0.5 °C to 1 °C lower than the actual core body temperature",
+          "explanation": "NCERT Curiosity highlights that armpit readings are slightly lower than oral readings.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s02_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Why were non-contact infrared thermometers widely used at airports, schools, and clinics during the COVID-19 pandemic?",
+          "options": [
+            "They measure temperature in metres",
+            "They use mercury safely",
+            "They measure temperature from a distance without touching the skin, reducing infection spread",
+            "They cure fevers instantly"
+          ],
+          "answer_index": 2,
+          "answer": "They measure temperature from a distance without touching the skin, reducing infection spread",
+          "explanation": "Non-contact screening prevents germ transmission.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s02_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Which precaution must you take with the bulb of a laboratory thermometer inside a beaker of water?",
+          "options": [
+            "Lean the bulb against the side wall",
+            "Press the bulb firmly against the bottom glass",
+            "Keep the bulb completely surrounded by water WITHOUT touching the bottom or sides of the beaker",
+            "Hold the bulb above the water surface"
+          ],
+          "answer_index": 2,
+          "answer": "Keep the bulb completely surrounded by water WITHOUT touching the bottom or sides of the beaker",
+          "explanation": "Touching the container measures the glass/burner temperature instead of the water.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q06",
+          "question_number": 6
+        },
+        {
+          "question": "WHEN must you read a laboratory thermometer?",
+          "options": [
+            "WHILE the bulb is still immersed in the substance",
+            "After pulling it out and wiping it dry",
+            "Before dipping it in",
+            "1 minute after removing it from the beaker"
+          ],
+          "answer_index": 0,
+          "answer": "WHILE the bulb is still immersed in the substance",
+          "explanation": "Removing a lab thermometer causes its liquid level to change immediately toward air temperature.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Where should your eye be while reading the liquid level on a laboratory thermometer?",
+          "options": [
+            "Directly at the exact horizontal level of the meniscus (liquid top)",
+            "From across the classroom",
+            "Looking steeply up from below",
+            "Looking steeply down from above"
+          ],
+          "answer_index": 0,
+          "answer": "Directly at the exact horizontal level of the meniscus (liquid top)",
+          "explanation": "Eye-level reading prevents parallax error.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Why should you NEVER hold a laboratory thermometer by its glass bulb while taking a reading?",
+          "options": [
+            "The glass will instantly melt",
+            "The bulb is too slippery",
+            "Your hand's body warmth will heat the bulb and alter the reading",
+            "The bulb is magnetic"
+          ],
+          "answer_index": 2,
+          "answer": "Your hand's body warmth will heat the bulb and alter the reading",
+          "explanation": "Always hold a thermometer by its upper stem.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Why should you NOT drink hot tea or ice-cold water immediately before taking your oral temperature?",
+          "options": [
+            "It breaks the digital screen",
+            "It converts °F into °C",
+            "It temporarily warms or cools your mouth, causing an inaccurate body temperature reading",
+            "It drains the battery"
+          ],
+          "answer_index": 2,
+          "answer": "It temporarily warms or cools your mouth, causing an inaccurate body temperature reading",
+          "explanation": "Wait 10–15 minutes after hot or cold drinks for an accurate oral reading.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s02_q10",
+          "question_number": 10
+        },
+        {
+          "question": "What is the value of ONE small division on a laboratory thermometer that has 10 equal divisions between 20 °C and 30 °C?",
+          "options": [
+            "2 °C",
+            "10 °C",
+            "0.5 °C",
+            "1 °C"
+          ],
+          "answer_index": 3,
+          "answer": "1 °C",
+          "explanation": "(30 − 20) ÷ 10 = 1 °C.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s02_q11",
+          "question_number": 11
+        },
+        {
+          "question": "What is the value of ONE small division on a thermometer that has 5 equal divisions between 10 °C and 20 °C?",
+          "options": [
+            "5 °C",
+            "1 °C",
+            "2 °C",
+            "0.2 °C"
+          ],
+          "answer_index": 2,
+          "answer": "2 °C",
+          "explanation": "(20 − 10) ÷ 5 = 2 °C.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s02_q12",
+          "question_number": 12
+        },
+        {
+          "question": "What is the value of ONE small division on a thermometer that has 20 equal divisions between 0 °C and 10 °C?",
+          "options": [
+            "0.2 °C",
+            "0.5 °C",
+            "1 °C",
+            "2 °C"
+          ],
+          "answer_index": 1,
+          "answer": "0.5 °C",
+          "explanation": "(10 − 0) ÷ 20 = 0.5 °C.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s02_q13",
+          "question_number": 13
+        },
+        {
+          "question": "On a thermometer with 1 °C per division, the red liquid stands 7 small divisions above 40 °C. What is the reading?",
+          "options": [
+            "40.7 °C",
+            "47 °C",
+            "54 °C",
+            "33 °C"
+          ],
+          "answer_index": 1,
+          "answer": "47 °C",
+          "explanation": "40 + (7 × 1) = 47 °C.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s02_q14",
+          "question_number": 14
+        },
+        {
+          "question": "On a thermometer with 2 °C per division, the liquid stands 4 small divisions above 30 °C. What is the reading?",
+          "options": [
+            "34 °C",
+            "30.4 °C",
+            "32 °C",
+            "38 °C"
+          ],
+          "answer_index": 3,
+          "answer": "38 °C",
+          "explanation": "30 + (4 × 2) = 38 °C.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s02_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Convert 20 °C into Kelvin:",
+          "options": [
+            "273.15 K",
+            "320.15 K",
+            "253.15 K",
+            "293.15 K"
+          ],
+          "answer_index": 3,
+          "answer": "293.15 K",
+          "explanation": "20 + 273.15 = 293.15 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s02_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Convert 30 °C into Kelvin:",
+          "options": [
+            "243.15 K",
+            "273.15 K",
+            "303.15 K",
+            "330.15 K"
+          ],
+          "answer_index": 2,
+          "answer": "303.15 K",
+          "explanation": "30 + 273.15 = 303.15 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s02_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Convert 37 °C into Kelvin:",
+          "options": [
+            "236.15 K",
+            "310.15 K",
+            "337.15 K",
+            "300.15 K"
+          ],
+          "answer_index": 1,
+          "answer": "310.15 K",
+          "explanation": "37 + 273.15 = 310.15 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s02_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Convert 283.15 K into degree Celsius:",
+          "options": [
+            "20 °C",
+            "10 °C",
+            "556.30 °C",
+            "−10 °C"
+          ],
+          "answer_index": 1,
+          "answer": "10 °C",
+          "explanation": "283.15 − 273.15 = 10 °C.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s02_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Convert 323.15 K into degree Celsius:",
+          "options": [
+            "50 °C",
+            "−50 °C",
+            "60 °C",
+            "40 °C"
+          ],
+          "answer_index": 0,
+          "answer": "50 °C",
+          "explanation": "323.15 − 273.15 = 50 °C.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s02_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which of the following is written CORRECTLY in full words inside a sentence?",
+          "options": [
+            "The water is at 40 DEGREE CELSIUS and 313.15 KELVIN.",
+            "The water is at 40 degree Celsius and 313.15 kelvin.",
+            "The water is at 40 Degree celsius and 313.15 Kelvin.",
+            "The water is at 40 degree celsius and 313.15 Kelvin."
+          ],
+          "answer_index": 1,
+          "answer": "The water is at 40 degree Celsius and 313.15 kelvin.",
+          "explanation": "Capitalize Celsius/Fahrenheit; keep 'degree' and 'kelvin' lowercase.",
+          "topic_tag": "si_rules",
+          "id": "g6_ch07_qz_s02_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Which of the following contains an SI symbol error?",
+          "options": [
+            "37 °C",
+            "310 °K",
+            "310 K",
+            "98.6 °F"
+          ],
+          "answer_index": 1,
+          "answer": "310 °K",
+          "explanation": "Never put a degree sign (°) before K.",
+          "topic_tag": "si_rules",
+          "id": "g6_ch07_qz_s02_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Why does Anna Mani hold a special place in Indian physics and meteorology?",
+          "options": [
+            "She invented the Celsius scale",
+            "She invented the clinical mercury thermometer",
+            "She designed and built accurate indigenous weather instruments in India and advanced renewable energy research",
+            "She discovered Antarctica"
+          ],
+          "answer_index": 2,
+          "answer": "She designed and built accurate indigenous weather instruments in India and advanced renewable energy research",
+          "explanation": "Anna Mani ('Weather Woman of India') revolutionized Indian weather instrumentation.",
+          "topic_tag": "anna_mani",
+          "id": "g6_ch07_qz_s02_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Besides weather instruments, which clean-energy field did Anna Mani help pioneer in India?",
+          "options": [
+            "Nuclear submarines",
+            "Solar and wind (renewable) energy",
+            "Diesel engines",
+            "Coal mining"
+          ],
+          "answer_index": 1,
+          "answer": "Solar and wind (renewable) energy",
+          "explanation": "Her solar radiation and wind measurements laid the foundation for India's renewable energy.",
+          "topic_tag": "anna_mani",
+          "id": "g6_ch07_qz_s02_q24",
+          "question_number": 24
+        },
+        {
+          "question": "In a city's weather report, Maximum = 35 °C and Minimum = 21 °C. What is the daily temperature range?",
+          "options": [
+            "56 °C",
+            "21 °C",
+            "14 °C",
+            "35 °C"
+          ],
+          "answer_index": 2,
+          "answer": "14 °C",
+          "explanation": "35 − 21 = 14 °C.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s02_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Why do outdoor weather stations keep air thermometers in the SHADE inside a ventilated white box rather than in direct sunlight?",
+          "options": [
+            "Direct sunlight heats the glass bulb above the true air temperature",
+            "Shade makes the thermometer read 0 °C",
+            "Air only exists in the shade",
+            "Sunlight breaks glass instantly"
+          ],
+          "answer_index": 0,
+          "answer": "Direct sunlight heats the glass bulb above the true air temperature",
+          "explanation": "Weather reports measure true shade air temperature.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s02_q26",
+          "question_number": 26
+        },
+        {
+          "question": "What happens if a glass mercury clinical thermometer is accidentally dipped into boiling water (100 °C)?",
+          "options": [
+            "It accurately reads 100 °C",
+            "The mercury expands far beyond the 42 °C scale and can burst the glass tube",
+            "It turns into a digital thermometer",
+            "It freezes"
+          ],
+          "answer_index": 1,
+          "answer": "The mercury expands far beyond the 42 °C scale and can burst the glass tube",
+          "explanation": "Never expose a thermometer to temperatures beyond its maximum range.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s02_q27",
+          "question_number": 27
+        },
+        {
+          "question": "When measuring warm water with a laboratory thermometer, when should you note down the reading?",
+          "options": [
+            "Once the liquid column stops rising and becomes steady",
+            "After shaking it hard",
+            "After taking it out of the water",
+            "The instant the bulb touches the water"
+          ],
+          "answer_index": 0,
+          "answer": "Once the liquid column stops rising and becomes steady",
+          "explanation": "Wait until the thermometer reaches thermal equilibrium with the water.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Why is a laboratory thermometer's glass tube made very narrow (capillary bore)?",
+          "options": [
+            "To make it unbreakable",
+            "To block light",
+            "So even a tiny expansion of the liquid in the bulb produces a clear, easily readable rise in the tube",
+            "To hold 1 litre of mercury"
+          ],
+          "answer_index": 2,
+          "answer": "So even a tiny expansion of the liquid in the bulb produces a clear, easily readable rise in the tube",
+          "explanation": "A narrow bore amplifies small volume expansions into visible height changes.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which of the following is a SIMILARITY between a digital clinical thermometer and a laboratory thermometer?",
+          "options": [
+            "Both have a range of −10 °C to 110 °C",
+            "Both use batteries",
+            "Both measure temperature accurately on the Celsius scale",
+            "Both must be read while still immersed"
+          ],
+          "answer_index": 2,
+          "answer": "Both measure temperature accurately on the Celsius scale",
+          "explanation": "Both are calibrated temperature-measuring instruments.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which of the following is a DIFFERENCE between a clinical thermometer and a laboratory thermometer?",
+          "options": [
+            "Clinical has a narrow range (35–42 °C) for body temperature; laboratory has a wide range (−10 to 110 °C) for experiments",
+            "Clinical is used for boiling water; laboratory is used for fever",
+            "There is no difference",
+            "Laboratory uses batteries only; clinical never uses batteries"
+          ],
+          "answer_index": 0,
+          "answer": "Clinical has a narrow range (35–42 °C) for body temperature; laboratory has a wide range (−10 to 110 °C) for experiments",
+          "explanation": "Range and intended purpose clearly distinguish the two.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q31",
+          "question_number": 31
+        },
+        {
+          "question": "What should you do if an older glass mercury thermometer breaks on the floor?",
+          "options": [
+            "Do not touch the toxic mercury; inform an adult for safe cleanup and disposal",
+            "Sweep it into a cooking pot",
+            "Pick up the shiny droplets with bare fingers",
+            "Ignore it"
+          ],
+          "answer_index": 0,
+          "answer": "Do not touch the toxic mercury; inform an adult for safe cleanup and disposal",
+          "explanation": "Mercury is toxic and hazardous.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s02_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which of the following temperatures is COLDEST?",
+          "options": [
+            "0 °C",
+            "5 °C",
+            "15 °C",
+            "−5 °C"
+          ],
+          "answer_index": 3,
+          "answer": "−5 °C",
+          "explanation": "Negative Celsius temperatures are below the freezing point of water (0 °C).",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s02_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of the following temperatures is HOTTEST?",
+          "options": [
+            "37 °C",
+            "290 K",
+            "25 °C",
+            "320 K"
+          ],
+          "answer_index": 3,
+          "answer": "320 K",
+          "explanation": "Convert to °C: 320 K = 46.85 °C; 25 °C; 37 °C; 290 K = 16.85 °C. Hottest is 320 K!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s02_q34",
+          "question_number": 34
+        },
+        {
+          "question": "If the air temperature in Leh (Ladakh) is −8 °C on a winter morning, what is it in Kelvin?",
+          "options": [
+            "−281.15 K",
+            "265.15 K",
+            "281.15 K",
+            "8 K"
+          ],
+          "answer_index": 1,
+          "answer": "265.15 K",
+          "explanation": "−8 + 273.15 = 265.15 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s02_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Why does a rainy, cloudy afternoon usually have a lower maximum temperature than a clear sunny afternoon?",
+          "options": [
+            "Clouds add extra sunlight",
+            "Thermometers stop working in rain",
+            "Rain is always at 100 °C",
+            "Clouds block direct sunlight and evaporating rain cools the air"
+          ],
+          "answer_index": 3,
+          "answer": "Clouds block direct sunlight and evaporating rain cools the air",
+          "explanation": "Solar heating drops when clouds block the Sun.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s02_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Why does a doctor ask you to keep your mouth closed while a digital clinical thermometer is under your tongue?",
+          "options": [
+            "To keep the display wet",
+            "Breathing open-mouthed lets cooler room air enter and lower the oral reading",
+            "To stop the thermometer from beeping",
+            "To increase parallax error"
+          ],
+          "answer_index": 1,
+          "answer": "Breathing open-mouthed lets cooler room air enter and lower the oral reading",
+          "explanation": "Closed mouth ensures true internal oral temperature.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s02_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which thermometer is BEST for checking whether a freezer is cold enough (around −15 °C)?",
+          "options": [
+            "A clinical fever thermometer",
+            "Touch alone",
+            "A handspan",
+            "A low-range laboratory or digital freezer thermometer (NOT a clinical thermometer)"
+          ],
+          "answer_index": 3,
+          "answer": "A low-range laboratory or digital freezer thermometer (NOT a clinical thermometer)",
+          "explanation": "Clinical thermometers only go down to 35 °C.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q38",
+          "question_number": 38
+        },
+        {
+          "question": "A student dips a laboratory thermometer into a beaker of crushed melting ice and waits until it becomes steady. What reading should they observe?",
+          "options": [
+            "0 °C",
+            "37 °C",
+            "100 °C",
+            "−10 °C"
+          ],
+          "answer_index": 0,
+          "answer": "0 °C",
+          "explanation": "Pure melting ice is at 0 °C.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s02_q39",
+          "question_number": 39
+        },
+        {
+          "question": "A student dips a laboratory thermometer into boiling pure water at sea level and waits until steady. What reading should they observe?",
+          "options": [
+            "0 °C",
+            "100 °C",
+            "37 °C",
+            "110 °C"
+          ],
+          "answer_index": 1,
+          "answer": "100 °C",
+          "explanation": "Pure water boils at 100 °C at sea level.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s02_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Why is it wrong to write '37 °C.' in the middle of a sentence?",
+          "options": [
+            "SI symbols should never be followed by a full stop unless they come at the very end of a sentence",
+            "There should be no space",
+            "37 is too small",
+            "°C should be lowercase"
+          ],
+          "answer_index": 0,
+          "answer": "SI symbols should never be followed by a full stop unless they come at the very end of a sentence",
+          "explanation": "No trailing full stop inside a sentence.",
+          "topic_tag": "si_rules",
+          "id": "g6_ch07_qz_s02_q41",
+          "question_number": 41
+        },
+        {
+          "question": "What is the difference in temperature between boiling pure water (100 °C) and freezing pure water (0 °C) on the Kelvin scale?",
+          "options": [
+            "273.15 K",
+            "0 K",
+            "100 K (373.15 K − 273.15 K = 100 K)",
+            "373.15 K"
+          ],
+          "answer_index": 2,
+          "answer": "100 K (373.15 K − 273.15 K = 100 K)",
+          "explanation": "A temperature difference of 1 °C equals a difference of exactly 1 K!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s02_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Why does a metal spoon in a 20 °C room feel colder to your hand than a wooden spoon in the exact same 20 °C room?",
+          "options": [
+            "Thermometers cannot measure wood",
+            "Wood produces its own heat",
+            "Metal is always at 0 °C",
+            "Metal conducts heat away from your warm 37 °C hand faster than wood, fooling your sense of touch even though both are at 20 °C"
+          ],
+          "answer_index": 3,
+          "answer": "Metal conducts heat away from your warm 37 °C hand faster than wood, fooling your sense of touch even though both are at 20 °C",
+          "explanation": "Classic proof that touch senses heat flow, not true temperature.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s02_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which of the following is NOT a unit of temperature?",
+          "options": [
+            "kelvin",
+            "degree Fahrenheit",
+            "kilogram",
+            "degree Celsius"
+          ],
+          "answer_index": 2,
+          "answer": "kilogram",
+          "explanation": "Kilogram is the SI unit of mass.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s02_q44",
+          "question_number": 44
+        },
+        {
+          "question": "If you measure the temperature of 10 healthy classmates with a digital clinical thermometer, what will you notice?",
+          "options": [
+            "Half of them read 20 °C",
+            "Their readings cluster closely around 37.0 °C, with slight individual differences of a few tenths of a degree",
+            "Every single student reads 37.000 °C identically",
+            "All of them read 100 °C"
+          ],
+          "answer_index": 1,
+          "answer": "Their readings cluster closely around 37.0 °C, with slight individual differences of a few tenths of a degree",
+          "explanation": "Direct observation from the NCERT Curiosity classroom activity.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s02_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Why is a maximum–minimum thermometer better than a normal room thermometer for weather stations?",
+          "options": [
+            "It only measures noon temperature",
+            "It measures fever too",
+            "It automatically records the highest and lowest temperatures reached over 24 hours even when nobody is watching",
+            "It works without glass"
+          ],
+          "answer_index": 2,
+          "answer": "It automatically records the highest and lowest temperatures reached over 24 hours even when nobody is watching",
+          "explanation": "Weather extremes happen at dawn and afternoon, so automatic recording is essential.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s02_q46",
+          "question_number": 46
+        },
+        {
+          "question": "What happens to the temperature reading on a laboratory thermometer if you lift it out of a beaker of 70 °C water into a 25 °C room?",
+          "options": [
+            "It rises to 100 °C",
+            "It freezes",
+            "It stays locked at 70 °C",
+            "The liquid column begins dropping immediately toward 25 °C"
+          ],
+          "answer_index": 3,
+          "answer": "The liquid column begins dropping immediately toward 25 °C",
+          "explanation": "Without a kink/hold feature, the liquid contracts immediately in cooler air.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which of these is a good practice before starting any experiment with a glass laboratory thermometer?",
+          "options": [
+            "Dip it in a candle flame",
+            "Inspect it for cracks and check its range and least count (value of 1 small division)",
+            "Hold it by the bulb",
+            "Shake it violently against a table"
+          ],
+          "answer_index": 1,
+          "answer": "Inspect it for cracks and check its range and least count (value of 1 small division)",
+          "explanation": "Checking range and least count prevents breakage and reading mistakes.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s02_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Convert 273.15 K into degree Celsius:",
+          "options": [
+            "100 °C",
+            "273 °C",
+            "0 °C",
+            "−273 °C"
+          ],
+          "answer_index": 2,
+          "answer": "0 °C",
+          "explanation": "273.15 − 273.15 = 0 °C.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s02_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Why is standardizing temperature scales (like Celsius and Kelvin) important across the world?",
+          "options": [
+            "So people stop using digital screens",
+            "To make thermometers heavier",
+            "So doctors, weather scientists, and researchers everywhere understand and compare temperatures identically",
+            "Because only one country has winter"
+          ],
+          "answer_index": 2,
+          "answer": "So doctors, weather scientists, and researchers everywhere understand and compare temperatures identically",
+          "explanation": "Universal scales ensure clear global scientific communication.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s02_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "level": 3,
+      "title": "Level 3: Intermediate — Kelvin Conversions, Weather & Lab Skills",
+      "difficulty": "Medium",
+      "recommended_time_minutes": 35,
+      "passing_score_percent": 70,
+      "questions": [
+        {
+          "question": "A laboratory thermometer has 10 small divisions between 30 °C and 40 °C. The red alcohol column rests 6 divisions above 30 °C. What is the temperature in °C and in K?",
+          "options": [
+            "36 °C and 237.15 K",
+            "46 °C and 319.15 K",
+            "36 °C and 309.15 K",
+            "30.6 °C and 303.75 K"
+          ],
+          "answer_index": 2,
+          "answer": "36 °C and 309.15 K",
+          "explanation": "1 division = 1 °C → 30 + 6 = 36 °C. In K: 36 + 273.15 = 309.15 K.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s03_q01",
+          "question_number": 1
+        },
+        {
+          "question": "A thermometer has 5 equal divisions between 20 °C and 30 °C. The liquid meniscus rests 3 divisions above 20 °C. What is the temperature?",
+          "options": [
+            "20.3 °C",
+            "23 °C",
+            "26 °C",
+            "25 °C"
+          ],
+          "answer_index": 2,
+          "answer": "26 °C",
+          "explanation": "1 division = (30 − 20) ÷ 5 = 2 °C → 20 + (3 × 2) = 26 °C.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s03_q02",
+          "question_number": 2
+        },
+        {
+          "question": "A precision thermometer has 20 equal divisions between 40 °C and 50 °C. If the column rests 9 divisions above 40 °C, what is the temperature?",
+          "options": [
+            "40.9 °C",
+            "49.0 °C",
+            "45.0 °C",
+            "44.5 °C"
+          ],
+          "answer_index": 3,
+          "answer": "44.5 °C",
+          "explanation": "1 division = 10 ÷ 20 = 0.5 °C → 40 + (9 × 0.5) = 44.5 °C.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s03_q03",
+          "question_number": 3
+        },
+        {
+          "question": "A cold-storage room thermometer has 10 divisions between −10 °C and 0 °C. If the column is 3 divisions BELOW 0 °C, what is the temperature?",
+          "options": [
+            "−13 °C",
+            "−3 °C",
+            "−7 °C",
+            "+3 °C"
+          ],
+          "answer_index": 1,
+          "answer": "−3 °C",
+          "explanation": "3 divisions below 0 °C (at 1 °C/div) = −3 °C! Watch the downward direction below zero!",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s03_q04",
+          "question_number": 4
+        },
+        {
+          "question": "On that same thermometer (1 °C per division), what temperature is 2 divisions ABOVE −10 °C?",
+          "options": [
+            "−2 °C",
+            "+2 °C",
+            "−12 °C",
+            "−8 °C"
+          ],
+          "answer_index": 3,
+          "answer": "−8 °C",
+          "explanation": "Moving upward from −10 °C adds +2 °C: −10 + 2 = −8 °C!",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s03_q05",
+          "question_number": 5
+        },
+        {
+          "question": "A student measures hot water heated on a burner with a laboratory thermometer, letting the bulb rest on the bottom glass of the beaker. They record 88 °C when the true water temperature is 82 °C. Why was their reading 6 °C too high?",
+          "options": [
+            "Alcohol expands downward",
+            "Water boils at 88 °C",
+            "The bottom glass directly over the flame is hotter than the water, overheating the bulb",
+            "The beaker cooled the bulb"
+          ],
+          "answer_index": 2,
+          "answer": "The bottom glass directly over the flame is hotter than the water, overheating the bulb",
+          "explanation": "Always suspend the bulb in the liquid without touching the heated bottom.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s03_q06",
+          "question_number": 6
+        },
+        {
+          "question": "A student dips a laboratory thermometer in 65 °C water, pulls it out into a 22 °C room, walks over to the window, and reads 51 °C. What mistake caused this 14 °C error?",
+          "options": [
+            "Using Celsius instead of Kelvin",
+            "Not holding it by the bulb",
+            "Reading the laboratory thermometer AFTER taking it out of the hot water instead of WHILE still immersed",
+            "Using a glass beaker"
+          ],
+          "answer_index": 2,
+          "answer": "Reading the laboratory thermometer AFTER taking it out of the hot water instead of WHILE still immersed",
+          "explanation": "Lab thermometers drop rapidly toward room air temperature the moment they are removed.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s03_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Two students measure the same beaker of 50 °C water with a laboratory thermometer. Student A looks from ABOVE at an angle; Student B looks at exact horizontal eye level; Student C looks from BELOW at an angle. Whose reading is accurate?",
+          "options": [
+            "All three",
+            "Student A only",
+            "Student C only",
+            "Student B only"
+          ],
+          "answer_index": 3,
+          "answer": "Student B only",
+          "explanation": "Only eye-level viewing avoids parallax error.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s03_q08",
+          "question_number": 8
+        },
+        {
+          "question": "A student in Bengaluru checks the weather: Morning Minimum = 16 °C, Afternoon Maximum = 29 °C. Convert BOTH to Kelvin:",
+          "options": [
+            "Minimum = 289.15 °K; Maximum = 302.15 °K",
+            "Minimum = 160 K; Maximum = 290 K",
+            "Minimum = 257.15 K; Maximum = 244.15 K",
+            "Minimum = 289.15 K; Maximum = 302.15 K"
+          ],
+          "answer_index": 3,
+          "answer": "Minimum = 289.15 K; Maximum = 302.15 K",
+          "explanation": "16 + 273.15 = 289.15 K; 29 + 273.15 = 302.15 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s03_q09",
+          "question_number": 9
+        },
+        {
+          "question": "In the Bengaluru weather data above (Min = 16 °C, Max = 29 °C), what is the temperature rise from morning to afternoon in °C AND in K?",
+          "options": [
+            "13 °C and 13 K",
+            "45 °C and 45 K",
+            "13 °C and 260.15 K",
+            "13 °C and 286.15 K"
+          ],
+          "answer_index": 0,
+          "answer": "13 °C and 13 K",
+          "explanation": "302.15 K − 289.15 K = 13 K! A temperature DIFFERENCE is identical in °C and K!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s03_q10",
+          "question_number": 10
+        },
+        {
+          "question": "A student has a fever of 39.5 °C. By how many degrees Celsius—and by how many kelvin—is their temperature above normal human body temperature (37.0 °C)?",
+          "options": [
+            "2.5 °C (which is also 2.5 K)",
+            "1.5 °C and 1.5 K",
+            "2.5 °C and 275.65 K",
+            "3.5 °C and 3.5 K"
+          ],
+          "answer_index": 0,
+          "answer": "2.5 °C (which is also 2.5 K)",
+          "explanation": "39.5 − 37.0 = 2.5 °C = 2.5 K difference.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s03_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Which of the following temperatures is equivalent to 315.15 K?",
+          "options": [
+            "42 °C",
+            "37 °C",
+            "45 °C",
+            "32 °C"
+          ],
+          "answer_index": 0,
+          "answer": "42 °C",
+          "explanation": "315.15 − 273.15 = 42 °C.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s03_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Which of the following temperatures is equivalent to 253.15 K?",
+          "options": [
+            "+20 °C",
+            "−10 °C",
+            "0 °C",
+            "−20 °C"
+          ],
+          "answer_index": 3,
+          "answer": "−20 °C",
+          "explanation": "253.15 − 273.15 = −20 °C.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s03_q13",
+          "question_number": 13
+        },
+        {
+          "question": "A clinical thermometer is placed under a child's tongue right after they finish drinking cold lassi (8 °C), and it reads 35.4 °C. Ten minutes later, it reads 37.0 °C. Why did the reading change?",
+          "options": [
+            "The battery recharged",
+            "Cold lassi temporarily chilled the mouth; after 10 minutes, the mouth returned to true body temperature",
+            "The child suddenly caught a fever",
+            "Lassi turned into heat"
+          ],
+          "answer_index": 1,
+          "answer": "Cold lassi temporarily chilled the mouth; after 10 minutes, the mouth returned to true body temperature",
+          "explanation": "Cold or hot drinks temporarily distort oral temperature readings.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s03_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Why can't we use plain water inside a glass laboratory thermometer designed for −10 °C to 110 °C?",
+          "options": [
+            "Water is opaque",
+            "Water is too expensive",
+            "Water is magnetic",
+            "Water freezes solid at 0 °C (bursting the glass!), boils at 100 °C, and is colorless/sticks to glass"
+          ],
+          "answer_index": 3,
+          "answer": "Water freezes solid at 0 °C (bursting the glass!), boils at 100 °C, and is colorless/sticks to glass",
+          "explanation": "Mercury and colored alcohol stay liquid across wide temperature ranges and do not freeze at 0 °C.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s03_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Why is a digital clinical thermometer display kept out of water while washing the tip?",
+          "options": [
+            "Soap dissolves the tip",
+            "Water turns Celsius into Fahrenheit",
+            "Water washes the numbers off the glass",
+            "Water can seep into the electronic circuit/battery compartment and permanently damage it"
+          ],
+          "answer_index": 3,
+          "answer": "Water can seep into the electronic circuit/battery compartment and permanently damage it",
+          "explanation": "Electronics are sensitive to water.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s03_q16",
+          "question_number": 16
+        },
+        {
+          "question": "A student holds a digital clinical thermometer by its metal tip with warm fingers (37 °C) while turning it ON in a 22 °C room. What happens?",
+          "options": [
+            "Nothing happens",
+            "The metal tip warms up from their fingers, giving a falsely high starting reading",
+            "The screen turns red",
+            "The battery charges up"
+          ],
+          "answer_index": 1,
+          "answer": "The metal tip warms up from their fingers, giving a falsely high starting reading",
+          "explanation": "Always hold a thermometer by its handle, never by the sensing tip.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s03_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Three bowls of water are prepared: Bowl 1 = 48 °C, Bowl 2 = 28 °C, Bowl 3 = 8 °C. You dip a laboratory thermometer in Bowl 1, then in Bowl 2. Next, you dip it in Bowl 3, then in Bowl 2. What will the thermometer read in Bowl 2 both times?",
+          "options": [
+            "28 °C both times",
+            "38 °C then 18 °C",
+            "48 °C then 8 °C",
+            "20 °C then 36 °C"
+          ],
+          "answer_index": 0,
+          "answer": "28 °C both times",
+          "explanation": "Unlike human hands, a thermometer measures objective temperature regardless of previous readings.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s03_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Why do coastal cities have smaller daily temperature ranges (e.g., Max 31 °C, Min 25 °C) compared to desert cities (e.g., Max 44 °C, Min 22 °C)?",
+          "options": [
+            "Sand freezes at night",
+            "Coastal cities have no daytime",
+            "Deserts have no thermometers",
+            "Large bodies of water heat up and cool down slowly, keeping coastal air temperatures moderate"
+          ],
+          "answer_index": 3,
+          "answer": "Large bodies of water heat up and cool down slowly, keeping coastal air temperatures moderate",
+          "explanation": "Water's high heat capacity moderates coastal air temperatures.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s03_q19",
+          "question_number": 19
+        },
+        {
+          "question": "In a 7-day weather log, the daily maximum temperatures are: 31 °C, 32 °C, 30 °C, 26 °C, 27 °C, 31 °C, 33 °C. What is the difference between the hottest and coolest afternoon of the week?",
+          "options": [
+            "5 °C",
+            "7 °C",
+            "33 °C",
+            "26 °C"
+          ],
+          "answer_index": 1,
+          "answer": "7 °C",
+          "explanation": "Hottest = 33 °C; Coolest = 26 °C; Difference = 33 − 26 = 7 °C.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s03_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Why did Anna Mani's indigenous weather instruments reduce India's dependence on other countries?",
+          "options": [
+            "Indian instruments only used Fahrenheit",
+            "Because she imported more instruments",
+            "Foreign countries stopped having weather",
+            "India could design, calibrate, and manufacture its own reliable thermometers, barometers, and rain gauges locally at lower cost"
+          ],
+          "answer_index": 3,
+          "answer": "India could design, calibrate, and manufacture its own reliable thermometers, barometers, and rain gauges locally at lower cost",
+          "explanation": "Self-reliance in scientific instruments strengthened Indian meteorology.",
+          "topic_tag": "anna_mani",
+          "id": "g6_ch07_qz_s03_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Which of the following is a CORRECTLY written SI temperature statement?",
+          "options": [
+            "Room temperature is 26 °C (299.15 K).",
+            "Room temperature is 26 °c (299.15 k).",
+            "Room temperature is 26 °Cs (299.15 ks).",
+            "Room temperature is 26°C (299.15 °K)."
+          ],
+          "answer_index": 0,
+          "answer": "Room temperature is 26 °C (299.15 K).",
+          "explanation": "Space before symbol, capital C and K, no ° with K, no plural 's'.",
+          "topic_tag": "si_rules",
+          "id": "g6_ch07_qz_s03_q22",
+          "question_number": 22
+        },
+        {
+          "question": "A patient's temperature is recorded at 38.2 °C at 8 AM, 39.0 °C at 12 PM, and 37.2 °C at 6 PM after medicine. By how much did the fever drop between 12 PM and 6 PM?",
+          "options": [
+            "2.0 °C",
+            "0.8 °C",
+            "1.8 °C",
+            "1.0 °C"
+          ],
+          "answer_index": 2,
+          "answer": "1.8 °C",
+          "explanation": "39.0 − 37.2 = 1.8 °C.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s03_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why does an older mercury clinical thermometer have a tiny bend (kink/constriction) just above the bulb, whereas a laboratory thermometer does NOT?",
+          "options": [
+            "The kink stops the mercury column from falling back on its own so the doctor can read the patient's temperature after removing it from the mouth",
+            "To make the mercury turn red",
+            "To make it break faster",
+            "To measure boiling water"
+          ],
+          "answer_index": 0,
+          "answer": "The kink stops the mercury column from falling back on its own so the doctor can read the patient's temperature after removing it from the mouth",
+          "explanation": "The kink locks the maximum mercury level until shaken down—which is why lab thermometers (with no kink) must be read while immersed!",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s03_q24",
+          "question_number": 24
+        },
+        {
+          "question": "If you accidentally shake a digital clinical thermometer vigorously like an old mercury thermometer, is shaking necessary?",
+          "options": [
+            "Yes, shaking charges the battery",
+            "Yes, digital thermometers need 50 shakes",
+            "Yes, shaking converts °C to °F",
+            "No—digital thermometers reset automatically with a power button and shaking could cause you to drop and damage them"
+          ],
+          "answer_index": 3,
+          "answer": "No—digital thermometers reset automatically with a power button and shaking could cause you to drop and damage them",
+          "explanation": "Only old mercury thermometers with a kink needed shaking down.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s03_q25",
+          "question_number": 25
+        },
+        {
+          "question": "A student wants to measure the temperature of a mixture of crushed ice and salt (which gets colder than 0 °C, around −6 °C). Which thermometer should they use?",
+          "options": [
+            "A clinical thermometer (range 35 °C to 42 °C)",
+            "A laboratory thermometer (range −10 °C to 110 °C)",
+            "A 0 °C to 100 °C thermometer",
+            "Touch with bare fingers"
+          ],
+          "answer_index": 1,
+          "answer": "A laboratory thermometer (range −10 °C to 110 °C)",
+          "explanation": "Only the −10 °C to 110 °C lab thermometer reaches below 0 °C.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s03_q26",
+          "question_number": 26
+        },
+        {
+          "question": "A thermometer has 5 equal divisions between 0 °C and 5 °C. What is its least count?",
+          "options": [
+            "0.5 °C",
+            "5 °C",
+            "2 °C",
+            "1 °C"
+          ],
+          "answer_index": 3,
+          "answer": "1 °C",
+          "explanation": "(5 − 0) ÷ 5 = 1 °C.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s03_q27",
+          "question_number": 27
+        },
+        {
+          "question": "A clinical digital thermometer displays readings like 37.2 °C, 37.3 °C, 37.4 °C. What is its least count (smallest step)?",
+          "options": [
+            "1 °C",
+            "0.01 °C",
+            "0.5 °C",
+            "0.1 °C"
+          ],
+          "answer_index": 3,
+          "answer": "0.1 °C",
+          "explanation": "It resolves temperature to the nearest tenth of a degree (0.1 °C).",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s03_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Why is 0.1 °C precision important in a clinical thermometer, whereas 1 °C precision is usually enough in a basic school laboratory thermometer?",
+          "options": [
+            "Lab thermometers are always digital",
+            "Even a 0.5 °C–1.0 °C rise in human body temperature signals fever, so fine 0.1 °C resolution matters medically",
+            "Clinical thermometers cannot read whole numbers",
+            "Lab water never changes by 1 °C"
+          ],
+          "answer_index": 1,
+          "answer": "Even a 0.5 °C–1.0 °C rise in human body temperature signals fever, so fine 0.1 °C resolution matters medically",
+          "explanation": "Human physiology operates in a tight temperature window.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s03_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Convert 310.15 K into °C and identify what this temperature represents:",
+          "options": [
+            "0 °C — Freezing point of water",
+            "25 °C — Room temperature",
+            "100 °C — Boiling point of water",
+            "37 °C — Normal human body temperature"
+          ],
+          "answer_index": 3,
+          "answer": "37 °C — Normal human body temperature",
+          "explanation": "310.15 − 273.15 = 37 °C.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s03_q30",
+          "question_number": 30
+        },
+        {
+          "question": "A hot metal ball (80 °C) is dropped into a beaker of cool water (20 °C). After 5 minutes, what happens to the temperatures of both?",
+          "options": [
+            "The ball heats up to 100 °C",
+            "The water freezes to 0 °C",
+            "Both stay unchanged forever",
+            "The ball cools down and the water warms up until both reach the same intermediate temperature"
+          ],
+          "answer_index": 3,
+          "answer": "The ball cools down and the water warms up until both reach the same intermediate temperature",
+          "explanation": "Heat flows from hotter to colder objects until thermal equilibrium is reached.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s03_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why do nurses clean a reusable clinical thermometer tip between two different patients?",
+          "options": [
+            "To make it shiny",
+            "To prevent transferring germs/infections from one patient to another",
+            "To cool it to 0 °C",
+            "To change °F to °C"
+          ],
+          "answer_index": 1,
+          "answer": "To prevent transferring germs/infections from one patient to another",
+          "explanation": "Basic medical hygiene prevents cross-infection.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s03_q32",
+          "question_number": 32
+        },
+        {
+          "question": "A student places a room thermometer right next to a hot running room heater and records 42 °C, claiming the whole bedroom is at 42 °C. What is the flaw?",
+          "options": [
+            "Placing the thermometer directly beside a heat source measures the heater's hot plume rather than the true average air temperature of the room",
+            "Room thermometers cannot read above 30 °C",
+            "Heaters cool the air",
+            "Air has no temperature"
+          ],
+          "answer_index": 0,
+          "answer": "Placing the thermometer directly beside a heat source measures the heater's hot plume rather than the true average air temperature of the room",
+          "explanation": "Room thermometers should be hung on an interior wall away from direct heaters, ACs, or sunlight.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s03_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of the following temperatures CANNOT be measured by a standard laboratory thermometer (−10 °C to 110 °C)?",
+          "options": [
+            "100 °C (boiling water)",
+            "−5 °C (ice-salt mix)",
+            "150 °C (hot cooking oil)",
+            "37 °C (warm water)"
+          ],
+          "answer_index": 2,
+          "answer": "150 °C (hot cooking oil)",
+          "explanation": "150 °C exceeds the 110 °C upper limit of a standard school lab thermometer.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s03_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Which of the following temperatures CANNOT be measured by a standard clinical thermometer (35 °C to 42 °C)?",
+          "options": [
+            "36.8 °C (healthy child)",
+            "25 °C (room-temperature water)",
+            "39.4 °C (fever)",
+            "40.5 °C (high fever)"
+          ],
+          "answer_index": 1,
+          "answer": "25 °C (room-temperature water)",
+          "explanation": "25 °C is below the 35 °C lower limit of a clinical thermometer.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s03_q35",
+          "question_number": 35
+        },
+        {
+          "question": "A student reads a laboratory thermometer placed in warm water while tilting the thermometer at 45°. Why is vertical placement recommended instead?",
+          "options": [
+            "Liquid only expands vertically",
+            "Tilting freezes mercury",
+            "Tilting converts °C to K",
+            "Vertical placement ensures uniform bulb immersion, avoids touching beaker walls, and makes horizontal eye-level reading easy"
+          ],
+          "answer_index": 3,
+          "answer": "Vertical placement ensures uniform bulb immersion, avoids touching beaker walls, and makes horizontal eye-level reading easy",
+          "explanation": "Proper vertical immersion minimizes wall contact and parallax.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s03_q36",
+          "question_number": 36
+        },
+        {
+          "question": "What is the temperature of pure melting ice in Kelvin?",
+          "options": [
+            "0 K",
+            "373.15 K",
+            "273.15 K",
+            "100 K"
+          ],
+          "answer_index": 2,
+          "answer": "273.15 K",
+          "explanation": "0 °C = 273.15 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s03_q37",
+          "question_number": 37
+        },
+        {
+          "question": "What is the temperature of boiling pure water at sea level in Kelvin?",
+          "options": [
+            "373.15 K",
+            "273.15 K",
+            "473.15 K",
+            "100 K"
+          ],
+          "answer_index": 0,
+          "answer": "373.15 K",
+          "explanation": "100 °C = 373.15 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s03_q38",
+          "question_number": 38
+        },
+        {
+          "question": "In a weather report, City A has Max 40 °C / Min 28 °C, and City B has Max 28 °C / Min 18 °C. Which city had the warmer night?",
+          "options": [
+            "City B",
+            "City A (Min 28 °C > Min 18 °C)",
+            "Cannot be determined",
+            "Both had identical nights"
+          ],
+          "answer_index": 1,
+          "answer": "City A (Min 28 °C > Min 18 °C)",
+          "explanation": "Minimum temperature reflects the coolest nighttime/early-morning temperature.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s03_q39",
+          "question_number": 39
+        },
+        {
+          "question": "In the same weather report (City A: 40 °C / 28 °C; City B: 28 °C / 18 °C), which city had the LARGER daily temperature difference?",
+          "options": [
+            "Both have the exact same difference",
+            "City B by 10 °C",
+            "City B",
+            "City A (40 − 28 = 12 °C vs. City B: 28 − 18 = 10 °C)"
+          ],
+          "answer_index": 3,
+          "answer": "City A (40 − 28 = 12 °C vs. City B: 28 − 18 = 10 °C)",
+          "explanation": "12 °C > 10 °C.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s03_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Why is it unsafe to leave a glass mercury thermometer lying loose on a slanted desk?",
+          "options": [
+            "It will absorb wood",
+            "It will point North",
+            "It will lose its battery",
+            "It can roll off the desk, shatter on the floor, and spill toxic mercury"
+          ],
+          "answer_index": 3,
+          "answer": "It can roll off the desk, shatter on the floor, and spill toxic mercury",
+          "explanation": "Glass thermometers roll easily and must be stored in protective cases.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s03_q41",
+          "question_number": 41
+        },
+        {
+          "question": "When measuring air temperature outdoors with a lab thermometer, why should you hold it by the top string/stem and NOT cup the bulb in your palm?",
+          "options": [
+            "It turns into a clinical thermometer",
+            "Glass sticks to skin",
+            "Body heat from your palm would warm the bulb toward 37 °C instead of measuring the air",
+            "Air disappears near hands"
+          ],
+          "answer_index": 2,
+          "answer": "Body heat from your palm would warm the bulb toward 37 °C instead of measuring the air",
+          "explanation": "Direct skin contact contaminates the air reading.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s03_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which pair of scales have the EXACT SAME size of 1 degree/unit step (so a rise of 10 units on one equals a rise of 10 units on the other)?",
+          "options": [
+            "Celsius (°C) and Kelvin (K)",
+            "None of them",
+            "Fahrenheit (°F) and Kelvin (K)",
+            "Celsius (°C) and Fahrenheit (°F)"
+          ],
+          "answer_index": 0,
+          "answer": "Celsius (°C) and Kelvin (K)",
+          "explanation": "Since K = °C + 273.15, ΔK = Δ°C!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s03_q43",
+          "question_number": 43
+        },
+        {
+          "question": "A thermometer has 10 divisions between 0 °C and 20 °C. What is the value of 1 small division?",
+          "options": [
+            "0.5 °C",
+            "20 °C",
+            "1 °C",
+            "2 °C"
+          ],
+          "answer_index": 3,
+          "answer": "2 °C",
+          "explanation": "(20 − 0) ÷ 10 = 2 °C.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s03_q44",
+          "question_number": 44
+        },
+        {
+          "question": "If a thermometer's scale shows 10 divisions between 35 °C and 36 °C, what is its least count?",
+          "options": [
+            "0.2 °C",
+            "1 °C",
+            "0.5 °C",
+            "0.1 °C"
+          ],
+          "answer_index": 3,
+          "answer": "0.1 °C",
+          "explanation": "(36 − 35) ÷ 10 = 0.1 °C (typical of clinical thermometers!).",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s03_q45",
+          "question_number": 45
+        },
+        {
+          "question": "A student records 4 readings of room temperature at 9 AM, 12 PM, 3 PM, and 9 PM: 24 °C, 30 °C, 32 °C, 25 °C. At which recorded time was the room warmest?",
+          "options": [
+            "9 PM (25 °C)",
+            "12 PM (30 °C)",
+            "9 AM (24 °C)",
+            "3 PM (32 °C)"
+          ],
+          "answer_index": 3,
+          "answer": "3 PM (32 °C)",
+          "explanation": "Air temperature typically peaks in mid-afternoon (around 2–3 PM).",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s03_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Why are alcohol thermometers preferred over mercury thermometers in extremely cold polar regions (below −40 °C)?",
+          "options": [
+            "Mercury is too red",
+            "Mercury freezes solid at −39 °C, whereas alcohol stays liquid down to −114 °C!",
+            "Alcohol boils at −40 °C",
+            "Alcohol is heavier than iron"
+          ],
+          "answer_index": 1,
+          "answer": "Mercury freezes solid at −39 °C, whereas alcohol stays liquid down to −114 °C!",
+          "explanation": "Alcohol's very low freezing point makes it ideal for extreme cold!",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s03_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which statement about Anna Mani is FALSE?",
+          "options": [
+            "She only worked on space rockets and never studied weather",
+            "She designed and built weather instruments in India",
+            "She is known as the 'Weather Woman of India'",
+            "She contributed to solar and wind renewable energy research"
+          ],
+          "answer_index": 0,
+          "answer": "She only worked on space rockets and never studied weather",
+          "explanation": "Anna Mani was a pioneering meteorologist and physicist.",
+          "topic_tag": "anna_mani",
+          "id": "g6_ch07_qz_s03_q48",
+          "question_number": 48
+        },
+        {
+          "question": "If you touch an iron bench and a wooden bench outside on a hot 42 °C afternoon, the iron bench feels hotter. Why?",
+          "options": [
+            "Iron conducts heat into your cooler 37 °C hand much faster than wood, even though both benches are at the same air temperature",
+            "Iron makes its own fire",
+            "Touch always measures exact temperature",
+            "Wood is at 0 °C"
+          ],
+          "answer_index": 0,
+          "answer": "Iron conducts heat into your cooler 37 °C hand much faster than wood, even though both benches are at the same air temperature",
+          "explanation": "Again demonstrates why touch is unreliable compared to a thermometer.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s03_q49",
+          "question_number": 49
+        },
+        {
+          "question": "What is the golden rule for reading ANY liquid-in-glass laboratory thermometer accurately?",
+          "options": [
+            "Touch the bottom glass and hold the bulb",
+            "Guess using your hand first",
+            "Pull it out quickly and read from above",
+            "Keep it vertical, bulb fully immersed (not touching glass walls/bottom), wait until steady, and read at exact eye level while still immersed"
+          ],
+          "answer_index": 3,
+          "answer": "Keep it vertical, bulb fully immersed (not touching glass walls/bottom), wait until steady, and read at exact eye level while still immersed",
+          "explanation": "Summarizes all four core lab thermometer rules.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s03_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "level": 4,
+      "title": "Level 4: Proficient — Multi-Scale Math, Thermal Limits & Errors",
+      "difficulty": "Medium-Hard",
+      "recommended_time_minutes": 40,
+      "passing_score_percent": 75,
+      "questions": [
+        {
+          "question": "A laboratory thermometer has 5 equal divisions between 0 °C and 10 °C. A student dips it into cold salt-water, and the red alcohol stops 2 divisions BELOW 0 °C. What is the temperature in °C and in K?",
+          "options": [
+            "−8 °C and 265.15 K",
+            "−4 °C and 269.15 K",
+            "+4 °C and 277.15 K",
+            "−2 °C and 271.15 K"
+          ],
+          "answer_index": 1,
+          "answer": "−4 °C and 269.15 K",
+          "explanation": "Least count = 10 ÷ 5 = 2 °C. 2 divisions below 0 °C = −4 °C. In K: −4 + 273.15 = 269.15 K!",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s04_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Using the standard relationship between Celsius and Fahrenheit: °F = (9/5 × °C) + 32, what is 0 °C on the Fahrenheit scale?",
+          "options": [
+            "212 °F",
+            "0 °F",
+            "98.6 °F",
+            "32 °F"
+          ],
+          "answer_index": 3,
+          "answer": "32 °F",
+          "explanation": "(9/5 × 0) + 32 = 32 °F (freezing point of pure water in Fahrenheit).",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Using °F = (9/5 × °C) + 32, what is 100 °C (boiling point of water) on the Fahrenheit scale?",
+          "options": [
+            "180 °F",
+            "32 °F",
+            "212 °F",
+            "100 °F"
+          ],
+          "answer_index": 2,
+          "answer": "212 °F",
+          "explanation": "(9/5 × 100) + 32 = 180 + 32 = 212 °F.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Using °F = (9/5 × °C) + 32, convert 40 °C (high fever!) into degree Fahrenheit:",
+          "options": [
+            "100 °F",
+            "72 °F",
+            "104 °F",
+            "98.6 °F"
+          ],
+          "answer_index": 2,
+          "answer": "104 °F",
+          "explanation": "(9/5 × 40) + 32 = 72 + 32 = 104 °F.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Using °C = 5/9 × (°F − 32), convert 68 °F (a pleasant cool room) into degree Celsius:",
+          "options": [
+            "25 °C",
+            "36 °C",
+            "15 °C",
+            "20 °C"
+          ],
+          "answer_index": 3,
+          "answer": "20 °C",
+          "explanation": "5/9 × (68 − 32) = 5/9 × 36 = 20 °C!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q05",
+          "question_number": 5
+        },
+        {
+          "question": "How many Fahrenheit degrees lie between the freezing point (32 °F) and boiling point (212 °F) of water?",
+          "options": [
+            "180 °F",
+            "148 °F",
+            "100 °F",
+            "212 °F"
+          ],
+          "answer_index": 0,
+          "answer": "180 °F",
+          "explanation": "212 − 32 = 180 equal divisions on Fahrenheit vs. 100 on Celsius!",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s04_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Since 100 °C steps equal 180 °F steps, a temperature RISE of 10 °C equals a rise of how many °F?",
+          "options": [
+            "10 °F",
+            "18 °F",
+            "50 °F",
+            "42 °F"
+          ],
+          "answer_index": 1,
+          "answer": "18 °F",
+          "explanation": "Δ°F = (9/5) × Δ°C = (9/5) × 10 = 18 °F! (Notice you do NOT add 32 for a temperature DIFFERENCE!)",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q07",
+          "question_number": 7
+        },
+        {
+          "question": "A patient's temperature rises from 98.6 °F to 102.2 °F. By how many degrees CELSIUS did their body temperature rise?",
+          "options": [
+            "1.5 °C",
+            "3.6 °C",
+            "4.0 °C",
+            "2.0 °C"
+          ],
+          "answer_index": 3,
+          "answer": "2.0 °C",
+          "explanation": "Δ°F = 102.2 − 98.6 = 3.6 °F. Δ°C = (5/9) × 3.6 = 2.0 °C!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Four temperatures are recorded in different scales:\n• T₁ = 35 °C | T₂ = 300.15 K | T₃ = 104 °F | T₄ = 310.15 K\nArrange them from COLDEST to HOTTEST:",
+          "options": [
+            "T₂ < T₁ < T₄ < T₃",
+            "T₁ < T₂ < T₃ < T₄",
+            "T₂ < T₄ < T₁ < T₃",
+            "T₃ < T₄ < T₁ < T₂"
+          ],
+          "answer_index": 0,
+          "answer": "T₂ < T₁ < T₄ < T₃",
+          "explanation": "Convert all to °C: T₁ = 35 °C; T₂ = 27 °C; T₃ = 40 °C; T₄ = 37 °C. Order: 27 < 35 < 37 < 40 → T₂ < T₁ < T₄ < T₃!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q09",
+          "question_number": 9
+        },
+        {
+          "question": "A student places a mercury thermometer in boiling water (100 °C) and notices that in the very first 1 second, the mercury level dips TINY bit downward before rising rapidly to 100 °C! Why?",
+          "options": [
+            "Mercury contracts when heated",
+            "Boiling water is cold at first",
+            "The outer glass bulb heats up and expands slightly FIRST before heat conducts inside to expand the mercury!",
+            "Gravity pulls mercury down"
+          ],
+          "answer_index": 2,
+          "answer": "The outer glass bulb heats up and expands slightly FIRST before heat conducts inside to expand the mercury!",
+          "explanation": "Classic physics observation: glass expands before the liquid inside warms up!",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s04_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Why is mercury preferred over alcohol for measuring temperatures near 100 °C (like boiling water)?",
+          "options": [
+            "Alcohol is opaque",
+            "Mercury is cheaper than water",
+            "Mercury boils at 357 °C (stays liquid well past 100 °C), whereas pure alcohol boils at only 78 °C!",
+            "Alcohol freezes at 100 °C"
+          ],
+          "answer_index": 2,
+          "answer": "Mercury boils at 357 °C (stays liquid well past 100 °C), whereas pure alcohol boils at only 78 °C!",
+          "explanation": "Alcohol's low boiling point (78 °C) limits simple alcohol thermometers, though pressurized/special fluids are used in some lab models.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s04_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Why do doctors sometimes take a child's temperature twice—once right after running outside (37.5 °C) and again after resting quietly for 15 minutes (36.9 °C)?",
+          "options": [
+            "Thermometers need two tries to warm up",
+            "Resting cools the body to 25 °C",
+            "Running causes instant viral fever",
+            "Vigorous physical exercise temporarily raises body temperature slightly; resting reveals true baseline temperature"
+          ],
+          "answer_index": 3,
+          "answer": "Vigorous physical exercise temporarily raises body temperature slightly; resting reveals true baseline temperature",
+          "explanation": "Activity causes normal temporary elevation in body temperature.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s04_q12",
+          "question_number": 12
+        },
+        {
+          "question": "A student dips a laboratory thermometer into a beaker of hot water. Before it reaches 80 °C, they pull it out and notice it reads 60 °C, then quickly drops to 48 °C. What TWO mistakes did they make?",
+          "options": [
+            "1. They did not wait for the column to become steady; 2. They removed the thermometer before reading it",
+            "They used Celsius instead of Fahrenheit",
+            "They used a beaker instead of a cup",
+            "They read it at eye level"
+          ],
+          "answer_index": 0,
+          "answer": "1. They did not wait for the column to become steady; 2. They removed the thermometer before reading it",
+          "explanation": "Both premature reading and removal ruin lab thermometer accuracy.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s04_q13",
+          "question_number": 13
+        },
+        {
+          "question": "On a thermometer with 20 small divisions between 30 °C and 40 °C, a student reads 37.5 °C. How many small divisions ABOVE 30 °C is the liquid column?",
+          "options": [
+            "15 small divisions",
+            "75 small divisions",
+            "10 small divisions",
+            "7.5 small divisions"
+          ],
+          "answer_index": 0,
+          "answer": "15 small divisions",
+          "explanation": "Least count = 10 ÷ 20 = 0.5 °C. Rise = 37.5 − 30 = 7.5 °C → 7.5 ÷ 0.5 = 15 divisions!",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s04_q14",
+          "question_number": 14
+        },
+        {
+          "question": "A clinical thermometer's digital screen can switch between °C and °F. A student accidentally switches it to °F and sees '98.6'—they panic thinking they have a 98.6 °C fever! What should they check?",
+          "options": [
+            "Nothing—call an ambulance immediately",
+            "Dip it in ice water",
+            "Add 273.15 to 98.6",
+            "The unit symbol (°F vs. °C): 98.6 °F is completely normal body temperature (37.0 °C)!"
+          ],
+          "answer_index": 3,
+          "answer": "The unit symbol (°F vs. °C): 98.6 °F is completely normal body temperature (37.0 °C)!",
+          "explanation": "Always read BOTH the numerical value AND the unit symbol!",
+          "topic_tag": "si_rules",
+          "id": "g6_ch07_qz_s04_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Which temperature is the EXACT SAME numerical value on both the Celsius and Fahrenheit scales?",
+          "options": [
+            "100 °C = 100 °F",
+            "0 °C = 0 °F",
+            "−40 °C = −40 °F",
+            "32 °C = 32 °F"
+          ],
+          "answer_index": 2,
+          "answer": "−40 °C = −40 °F",
+          "explanation": "Check: (9/5 × −40) + 32 = −72 + 32 = −40 °F! Classic Olympiad favorite!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Can a temperature on the Kelvin scale ever be negative (below 0 K) in classical physics?",
+          "options": [
+            "Kelvin has no zero",
+            "Yes, −100 K is common in freezers",
+            "Yes, ice is at −273 K",
+            "No—0 K (−273.15 °C) is absolute zero, the lowest possible temperature"
+          ],
+          "answer_index": 3,
+          "answer": "No—0 K (−273.15 °C) is absolute zero, the lowest possible temperature",
+          "explanation": "Kelvin is an absolute temperature scale starting at 0 K (−273.15 °C).",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s04_q17",
+          "question_number": 17
+        },
+        {
+          "question": "A student records the temperature of a mixture of ice and water as 0 °C. After 5 minutes, half the ice has melted while the rest is still melting, and the student stirs and measures again. What will the thermometer read?",
+          "options": [
+            "20 °C",
+            "Still 0 °C (temperature stays constant at 0 °C while pure ice melts!)",
+            "50 °C",
+            "−5 °C"
+          ],
+          "answer_index": 1,
+          "answer": "Still 0 °C (temperature stays constant at 0 °C while pure ice melts!)",
+          "explanation": "During melting, absorbed heat changes state rather than raising temperature!",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s04_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Similarly, once pure water starts boiling vigorously in an open beaker at sea level (100 °C), if you keep heating it gently for 3 more minutes, what does the thermometer read?",
+          "options": [
+            "130 °C",
+            "110 °C",
+            "Still 100 °C (temperature stays constant at 100 °C while pure water boils!)",
+            "80 °C"
+          ],
+          "answer_index": 2,
+          "answer": "Still 100 °C (temperature stays constant at 100 °C while pure water boils!)",
+          "explanation": "Heat supplied during boiling converts liquid water into steam at a steady 100 °C.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s04_q19",
+          "question_number": 19
+        },
+        {
+          "question": "A student wants to compare how fast hot tea cools in a steel cup vs. a ceramic cup. What must they keep CONSTANT for a fair test?",
+          "options": [
+            "The cup material",
+            "Nothing",
+            "The final temperature",
+            "Same volume of tea, same starting temperature, same room conditions, and same reading intervals"
+          ],
+          "answer_index": 3,
+          "answer": "Same volume of tea, same starting temperature, same room conditions, and same reading intervals",
+          "explanation": "Controlling volume, starting temperature, and environment isolates cup material.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch07_qz_s04_q20",
+          "question_number": 20
+        },
+        {
+          "question": "In the cooling experiment above, the tea starts at 80 °C in both cups. After 10 minutes, the steel cup reads 55 °C and the ceramic cup reads 68 °C. Which cup cooled faster, and by how many °C more?",
+          "options": [
+            "The ceramic cup cooled faster",
+            "Steel cooled by 55 °C",
+            "Both cooled at the exact same rate",
+            "The steel cup cooled faster, dropping 13 °C more than the ceramic cup (25 °C drop vs. 12 °C drop)"
+          ],
+          "answer_index": 3,
+          "answer": "The steel cup cooled faster, dropping 13 °C more than the ceramic cup (25 °C drop vs. 12 °C drop)",
+          "explanation": "Steel drop = 80 − 55 = 25 °C; Ceramic drop = 80 − 68 = 12 °C; Difference = 13 °C.",
+          "topic_tag": "experimental_design",
+          "id": "g6_ch07_qz_s04_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Why do hospital digital thermometers and infrared forehead scanners give readings in just 1–30 seconds compared to 2–3 minutes for older glass mercury thermometers?",
+          "options": [
+            "Digital thermometers guess the number",
+            "Electronic thermal sensors and infrared detectors respond much faster than liquid mercury expanding through glass",
+            "Mercury cannot move in air",
+            "Infrared scanners heat the forehead"
+          ],
+          "answer_index": 1,
+          "answer": "Electronic thermal sensors and infrared detectors respond much faster than liquid mercury expanding through glass",
+          "explanation": "Faster sensor response improves clinical efficiency.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s04_q22",
+          "question_number": 22
+        },
+        {
+          "question": "A weather table shows a hill station's minimum temperature dropped from 4 °C on Monday to −2 °C on Tuesday. By how many degrees Celsius did the minimum temperature fall?",
+          "options": [
+            "−2 °C",
+            "6 °C",
+            "4 °C",
+            "2 °C"
+          ],
+          "answer_index": 1,
+          "answer": "6 °C",
+          "explanation": "From +4 °C down to 0 °C is 4 °C, plus 2 °C more down to −2 °C → 4 − (−2) = 6 °C!",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s04_q23",
+          "question_number": 23
+        },
+        {
+          "question": "A student looks at a vertical laboratory thermometer from ABOVE at an angle (parallax error) while reading 50 °C. Will their reading appear slightly HIGHER or slightly LOWER than 50 °C?",
+          "options": [
+            "Zero",
+            "Exact",
+            "Slightly LOWER (looking downward projects the meniscus onto a lower mark on the scale behind it)",
+            "Slightly HIGHER"
+          ],
+          "answer_index": 2,
+          "answer": "Slightly LOWER (looking downward projects the meniscus onto a lower mark on the scale behind it)",
+          "explanation": "Looking down from above shifts the apparent reading downward; looking up from below shifts it upward.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s04_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Why should a laboratory thermometer NOT be stored in direct sunlight or on top of a hot radiator?",
+          "options": [
+            "It makes the scale fade only",
+            "Glass melts at 40 °C",
+            "Excess heat can push the liquid beyond its 110 °C limit and burst the glass tube",
+            "Sunlight turns alcohol into mercury"
+          ],
+          "answer_index": 2,
+          "answer": "Excess heat can push the liquid beyond its 110 °C limit and burst the glass tube",
+          "explanation": "Protecting thermometers from extreme heat prevents breakage.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s04_q25",
+          "question_number": 25
+        },
+        {
+          "question": "If a healthy dog's normal body temperature is about 38.5 °C, what is that in Kelvin?",
+          "options": [
+            "311.65 K",
+            "310.15 K",
+            "338.5 K",
+            "234.65 K"
+          ],
+          "answer_index": 0,
+          "answer": "311.65 K",
+          "explanation": "38.5 + 273.15 = 311.65 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Which of the following is the BEST reason to record weather temperatures at the EXACT SAME time every day during a 10-day school project?",
+          "options": [
+            "To make the table shorter",
+            "Because air temperature varies throughout the day, keeping the observation time constant allows a fair day-to-day comparison",
+            "Thermometers only work at 9 AM",
+            "Sunlight never changes"
+          ],
+          "answer_index": 1,
+          "answer": "Because air temperature varies throughout the day, keeping the observation time constant allows a fair day-to-day comparison",
+          "explanation": "Time of day is a key controlled variable in weather tracking.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s04_q27",
+          "question_number": 27
+        },
+        {
+          "question": "What is the temperature difference between 310.15 K and 290.15 K expressed in degree Celsius?",
+          "options": [
+            "10 °C",
+            "20 °C",
+            "293.15 °C",
+            "−253.15 °C"
+          ],
+          "answer_index": 1,
+          "answer": "20 °C",
+          "explanation": "310.15 − 290.15 = 20 K = 20 °C difference!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q28",
+          "question_number": 28
+        },
+        {
+          "question": "A student has a thermometer whose scale is marked every 5 °C (0, 5, 10, 15...) with 5 equal spaces between each pair of numbers. What is its least count?",
+          "options": [
+            "2.5 °C",
+            "0.5 °C",
+            "1 °C",
+            "5 °C"
+          ],
+          "answer_index": 2,
+          "answer": "1 °C",
+          "explanation": "5 °C ÷ 5 spaces = 1 °C per small division.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s04_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Another thermometer is marked every 5 °C (0, 5, 10, 15...) with 10 equal spaces between 0 and 5. What is its least count?",
+          "options": [
+            "1 °C",
+            "2 °C",
+            "0.1 °C",
+            "0.5 °C"
+          ],
+          "answer_index": 3,
+          "answer": "0.5 °C",
+          "explanation": "5 °C ÷ 10 spaces = 0.5 °C per small division.",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s04_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Why is the glass bulb of a laboratory thermometer made with VERY THIN glass walls?",
+          "options": [
+            "To block heat",
+            "So heat conducts rapidly from the liquid being measured into the mercury/alcohol inside, giving a quick, accurate reading",
+            "To make it break easily",
+            "To make it lighter to carry"
+          ],
+          "answer_index": 1,
+          "answer": "So heat conducts rapidly from the liquid being measured into the mercury/alcohol inside, giving a quick, accurate reading",
+          "explanation": "Thin glass walls speed up thermal equilibrium.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s04_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why is the glass stem of a laboratory thermometer made with THICKER glass than the bulb?",
+          "options": [
+            "To magnify only the 0 °C mark",
+            "To make the long narrow tube strong enough to hold safely without snapping easily",
+            "To trap more mercury",
+            "To insulate the bulb"
+          ],
+          "answer_index": 1,
+          "answer": "To make the long narrow tube strong enough to hold safely without snapping easily",
+          "explanation": "Thick-walled stems provide durability while thin bulbs ensure fast heat transfer.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s04_q32",
+          "question_number": 32
+        },
+        {
+          "question": "A student tests two rooms with a digital thermometer: Room A = 77 °F, Room B = 25 °C. Which room is warmer?",
+          "options": [
+            "Both rooms are at the EXACT SAME temperature (77 °F = 5/9 × (77 − 32) = 25 °C!)",
+            "Cannot be compared",
+            "Room A is much warmer",
+            "Room B is warmer"
+          ],
+          "answer_index": 0,
+          "answer": "Both rooms are at the EXACT SAME temperature (77 °F = 5/9 × (77 − 32) = 25 °C!)",
+          "explanation": "5/9 × 45 = 25 °C!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of the following is a FALSE statement about the Kelvin scale?",
+          "options": [
+            "Kelvin temperatures are written with a degree sign like '300 °K'",
+            "100 °C equals 373.15 K",
+            "kelvin (K) is the SI unit of temperature",
+            "0 °C equals 273.15 K"
+          ],
+          "answer_index": 0,
+          "answer": "Kelvin temperatures are written with a degree sign like '300 °K'",
+          "explanation": "Never use a degree sign (°) with K!",
+          "topic_tag": "si_rules",
+          "id": "g6_ch07_qz_s04_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Why do meteorologists like Anna Mani emphasize calibrating thermometers regularly against fixed points like melting ice (0 °C) and boiling water (100 °C)?",
+          "options": [
+            "Calibration ensures every thermometer reads true, accurate temperatures without systematic drift",
+            "To change Celsius to Fahrenheit",
+            "Because ice changes melting point daily",
+            "To clean the outside glass"
+          ],
+          "answer_index": 0,
+          "answer": "Calibration ensures every thermometer reads true, accurate temperatures without systematic drift",
+          "explanation": "Calibration against fixed points guarantees measurement accuracy.",
+          "topic_tag": "anna_mani",
+          "id": "g6_ch07_qz_s04_q35",
+          "question_number": 35
+        },
+        {
+          "question": "A child's temperature is measured as 100.4 °F. Convert this to degree Celsius using °C = 5/9 × (°F − 32):",
+          "options": [
+            "38.0 °C (mild fever)",
+            "37.0 °C (normal)",
+            "40.0 °C",
+            "39.0 °C"
+          ],
+          "answer_index": 0,
+          "answer": "38.0 °C (mild fever)",
+          "explanation": "5/9 × (100.4 − 32) = 5/9 × 68.4 = 38.0 °C!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q36",
+          "question_number": 36
+        },
+        {
+          "question": "If you place a clinical digital thermometer (range 35–42 °C) into a glass of normal room-temperature tap water (24 °C), what will the display typically show?",
+          "options": [
+            "24.0 °C accurately",
+            "37.0 °C",
+            "100.0 °C",
+            "'Lo' (or an error message), because 24 °C is below its 35 °C minimum range"
+          ],
+          "answer_index": 3,
+          "answer": "'Lo' (or an error message), because 24 °C is below its 35 °C minimum range",
+          "explanation": "Digital clinical thermometers display 'Lo' below ~32–35 °C and 'Hi' above ~42–43 °C.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s04_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Why does a wet cloth placed on a feverish person's forehead help them feel cooler?",
+          "options": [
+            "Cloth blocks fever",
+            "As water evaporates from the cloth, it absorbs heat from the warm forehead, lowering surface temperature",
+            "Water freezes on the forehead",
+            "Wet cloth is at −10 °C"
+          ],
+          "answer_index": 1,
+          "answer": "As water evaporates from the cloth, it absorbs heat from the warm forehead, lowering surface temperature",
+          "explanation": "Connects evaporation (Chapter 8 preview!) to fever management.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s04_q38",
+          "question_number": 38
+        },
+        {
+          "question": "A thermometer reads 290 K in a science lab. Is the lab cool, comfortable, or hot?",
+          "options": [
+            "Extremely hot (45 °C)",
+            "Cool (290 − 273.15 = 16.85 °C)",
+            "Freezing below 0 °C",
+            "Boiling hot"
+          ],
+          "answer_index": 1,
+          "answer": "Cool (290 − 273.15 = 16.85 °C)",
+          "explanation": "16.85 °C is a crisp, cool indoor temperature.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Why is it important that a laboratory thermometer's capillary bore is UNIFORM (same width from bottom to top)?",
+          "options": [
+            "So equal rises in temperature produce equal lengths of liquid movement, making the scale evenly spaced and accurate",
+            "To make it heavier",
+            "So mercury moves faster at the top",
+            "So alcohol changes color"
+          ],
+          "answer_index": 0,
+          "answer": "So equal rises in temperature produce equal lengths of liquid movement, making the scale evenly spaced and accurate",
+          "explanation": "Uniform bore ensures linear calibration.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s04_q40",
+          "question_number": 40
+        },
+        {
+          "question": "A student records 4 daily temperatures in a desert town: 6 AM = 14 °C, 12 PM = 32 °C, 3 PM = 38 °C, 9 PM = 24 °C. How much did the temperature DROP between 3 PM and 9 PM?",
+          "options": [
+            "14 °C",
+            "24 °C",
+            "18 °C",
+            "10 °C"
+          ],
+          "answer_index": 0,
+          "answer": "14 °C",
+          "explanation": "38 − 24 = 14 °C drop.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s04_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Which of the following instruments would Anna Mani's meteorological workshop have built to measure daily air temperature extremes?",
+          "options": [
+            "Clinical mercury thermometer",
+            "Bar magnet",
+            "Maximum–minimum thermometer",
+            "Spring balance"
+          ],
+          "answer_index": 2,
+          "answer": "Maximum–minimum thermometer",
+          "explanation": "Weather stations rely on maximum–minimum thermometers.",
+          "topic_tag": "anna_mani",
+          "id": "g6_ch07_qz_s04_q42",
+          "question_number": 42
+        },
+        {
+          "question": "If a Celsius temperature increases from 15 °C to 35 °C, what is the corresponding increase in Kelvin?",
+          "options": [
+            "253.15 K",
+            "50 K",
+            "20 K",
+            "293.15 K"
+          ],
+          "answer_index": 2,
+          "answer": "20 K",
+          "explanation": "ΔK = Δ°C = 35 − 15 = 20 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s04_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Why should you NOT use a clinical thermometer right after washing its tip in VERY HOT water?",
+          "options": [
+            "Soap turns into mercury",
+            "Hot water freezes the tip",
+            "It converts K to °C",
+            "The hot water can overheat the sensor above 42 °C and damage it or leave a falsely high reading"
+          ],
+          "answer_index": 3,
+          "answer": "The hot water can overheat the sensor above 42 °C and damage it or leave a falsely high reading",
+          "explanation": "Always wash the tip in cool or lukewarm soapy water, never hot water.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s04_q44",
+          "question_number": 44
+        },
+        {
+          "question": "A beaker of water is at 30 °C. You add an equal amount of 70 °C water and stir well. Around what temperature will the mixture settle (ignoring minor heat loss)?",
+          "options": [
+            "30 °C",
+            "100 °C",
+            "About 50 °C (the midpoint between 30 °C and 70 °C)",
+            "70 °C"
+          ],
+          "answer_index": 2,
+          "answer": "About 50 °C (the midpoint between 30 °C and 70 °C)",
+          "explanation": "Equal masses of the same liquid mix to the average temperature: (30 + 70) ÷ 2 = 50 °C!",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s04_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of the following is an example of using an infrared thermometer outside of hospitals?",
+          "options": [
+            "Separating iron from sand",
+            "Measuring the length of a table",
+            "Checking the surface temperature of hot engine parts, cooking pans, or electrical panels safely from a distance",
+            "Weighing fruits"
+          ],
+          "answer_index": 2,
+          "answer": "Checking the surface temperature of hot engine parts, cooking pans, or electrical panels safely from a distance",
+          "explanation": "Non-contact infrared thermometers are widely used in industry and kitchens too.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s04_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Why do weather apps sometimes show temperatures like '28 °C' with a space, rather than '28°c'?",
+          "options": [
+            "Because 28 is a big number",
+            "By accident",
+            "Following official SI conventions (space + capital C) ensures clear, standardized scientific notation",
+            "Because lowercase c cannot be typed"
+          ],
+          "answer_index": 2,
+          "answer": "Following official SI conventions (space + capital C) ensures clear, standardized scientific notation",
+          "explanation": "Standardized SI notation.",
+          "topic_tag": "si_rules",
+          "id": "g6_ch07_qz_s04_q47",
+          "question_number": 47
+        },
+        {
+          "question": "A student tests two thermometers in melting pure ice (0 °C): Thermometer 1 reads 0.0 °C; Thermometer 2 reads +2.0 °C. What is wrong with Thermometer 2?",
+          "options": [
+            "It has a systematic calibration (zero) error of +2.0 °C",
+            "Thermometer 2 is in Kelvin",
+            "Thermometer 1 is broken",
+            "The ice is at 2 °C"
+          ],
+          "answer_index": 0,
+          "answer": "It has a systematic calibration (zero) error of +2.0 °C",
+          "explanation": "Reading +2 °C in 0 °C melting ice proves a +2 °C zero error.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s04_q48",
+          "question_number": 48
+        },
+        {
+          "question": "If Thermometer 2 (which reads +2.0 °C too high at every point) reads 32.0 °C in a beaker of warm water, what is the TRUE temperature of the water?",
+          "options": [
+            "28.0 °C",
+            "32.0 °C",
+            "34.0 °C",
+            "30.0 °C"
+          ],
+          "answer_index": 3,
+          "answer": "30.0 °C",
+          "explanation": "True temperature = 32.0 − 2.0 = 30.0 °C!",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s04_q49",
+          "question_number": 49
+        },
+        {
+          "question": "What is the biggest scientific advantage of the Kelvin scale over Celsius and Fahrenheit in advanced physics?",
+          "options": [
+            "Kelvin uses a degree sign",
+            "0 K is true absolute zero, so Kelvin has NO negative temperatures and directly reflects thermal energy",
+            "Kelvin uses smaller numbers than Celsius",
+            "Kelvin is only used for fevers"
+          ],
+          "answer_index": 1,
+          "answer": "0 K is true absolute zero, so Kelvin has NO negative temperatures and directly reflects thermal energy",
+          "explanation": "Absolute zero makes Kelvin essential for physics and chemistry equations.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s04_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "level": 5,
+      "title": "Level 5: Mastery — Assertion-Reason, Faulty Thermometers & HOTS",
+      "difficulty": "Hard",
+      "recommended_time_minutes": 45,
+      "passing_score_percent": 80,
+      "questions": [
+        {
+          "question": "Assertion (A): Our sense of touch cannot be trusted to determine the exact temperature of an object.\nReason (R): Touch is relative—the same bowl of tap water feels cool to a hand coming from warm water and warm to a hand coming from ice-cold water.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "The three-bowl experiment directly demonstrates why touch is subjective.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch07_qz_s05_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Assertion (A): A laboratory thermometer should NOT be used to measure human body temperature.\nReason (R): A laboratory thermometer has no kink/lock mechanism, so its liquid column drops immediately once removed from the mouth to be read.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Immediate drop upon removal makes lab thermometers unsuitable for oral fever checks.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch07_qz_s05_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Assertion (A): The SI unit of temperature is degree Celsius (°C).\nReason (R): On the Celsius scale, pure water freezes at 0 °C and boils at 100 °C.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is FALSE (the official SI unit of temperature is kelvin, K!); R is true.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch07_qz_s05_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Assertion (A): Digital clinical thermometers are preferred over glass mercury thermometers today.\nReason (R): Mercury is a toxic substance that is hazardous and hard to dispose of if a glass thermometer breaks.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Non-toxicity and easy digital readability drive the shift away from mercury.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch07_qz_s05_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Assertion (A): A clinical thermometer can safely measure the temperature of boiling water.\nReason (R): The range of a typical clinical thermometer is 35 °C to 42 °C.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is FALSE (100 °C boiling water will damage/burst a 35–42 °C clinical thermometer); R is true and proves why A is false!",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch07_qz_s05_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Statement I: When writing a temperature on the Kelvin scale, we write '300 K' with NO degree (°) sign.\nStatement II: When written in full inside a sentence, 'kelvin' starts with a lowercase letter while 'Celsius' and 'Fahrenheit' start with capital letters.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both follow official SI and NCERT Curiosity rules.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch07_qz_s05_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Statement I: A temperature rise of 15 °C is equal to a temperature rise of 15 K.\nStatement II: A temperature rise of 15 °C is also equal to a temperature rise of 15 °F.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 2,
+          "answer": "Statement I is true, but Statement II is false",
+          "explanation": "Statement I is true (ΔK = Δ°C); Statement II is FALSE (15 °C rise = 9/5 × 15 = 27 °F rise!).",
+          "topic_tag": "statement_based",
+          "id": "g6_ch07_qz_s05_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Statement I: The bulb of a laboratory thermometer should rest firmly on the bottom of a beaker being heated over a flame.\nStatement II: A laboratory thermometer must be read while its bulb is still immersed in the liquid.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 3,
+          "answer": "Statement I is false, but Statement II is true",
+          "explanation": "Statement I is false (never touch the bottom or walls!); Statement II is true.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch07_qz_s05_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Statement I: Daily maximum air temperature usually occurs in the afternoon, and minimum air temperature usually occurs in the early morning before sunrise.\nStatement II: Anna Mani ('Weather Woman of India') designed and built accurate weather instruments in India.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both statements are completely accurate.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch07_qz_s05_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Statement I: Every healthy human being has a body temperature of exactly 37.0 °C at every moment of the day.\nStatement II: Armpit temperature readings are typically about 0.5 °C to 1 °C lower than actual core body temperature.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 3,
+          "answer": "Statement I is false, but Statement II is true",
+          "explanation": "Statement I is false (normal body temperature varies slightly around 37.0 °C); Statement II is true.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch07_qz_s05_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Match Column I with Column II:\n(P) Clinical thermometer — (1) Range −10 °C to 110 °C; read while immersed\n(Q) Laboratory thermometer — (2) Non-contact fever screening from a distance\n(R) Infrared thermometer — (3) Range 35 °C to 42 °C; normal human = 37.0 °C\n(S) Maximum–minimum thermometer — (4) Records daily weather temperature extremes",
+          "options": [
+            "P-3, Q-1, R-2, S-4",
+            "P-3, Q-2, R-1, S-4",
+            "P-1, Q-3, R-2, S-4",
+            "P-4, Q-1, R-2, S-3"
+          ],
+          "answer_index": 0,
+          "answer": "P-3, Q-1, R-2, S-4",
+          "explanation": "Clinical (3), Laboratory (1), Infrared (2), Max–min (4).",
+          "topic_tag": "matching",
+          "id": "g6_ch07_qz_s05_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Match Column I (Temperature) with Column II (Equivalent Value / Significance):\n(P) 0 °C — (1) 310.15 K (Normal human body temperature)\n(Q) 37 °C — (2) 273.15 K (Freezing point of pure water)\n(R) 100 °C — (3) −40 °F (Where Celsius and Fahrenheit match)\n(S) −40 °C — (4) 373.15 K (Boiling point of pure water)",
+          "options": [
+            "P-3, Q-1, R-4, S-2",
+            "P-2, Q-4, R-1, S-3",
+            "P-1, Q-2, R-4, S-3",
+            "P-2, Q-1, R-4, S-3"
+          ],
+          "answer_index": 3,
+          "answer": "P-2, Q-1, R-4, S-3",
+          "explanation": "0 °C (2), 37 °C (1), 100 °C (4), −40 °C (3).",
+          "topic_tag": "matching",
+          "id": "g6_ch07_qz_s05_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a valid SI temperature symbol?",
+          "options": [
+            "°C",
+            "°K",
+            "K",
+            "°F"
+          ],
+          "answer_index": 1,
+          "answer": "°K",
+          "explanation": "°K is invalid—kelvin never uses a degree sign!",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch07_qz_s05_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on temperature measurement tools?",
+          "options": [
+            "Barometer",
+            "Clinical thermometer",
+            "Laboratory thermometer",
+            "Infrared thermometer"
+          ],
+          "answer_index": 0,
+          "answer": "Barometer",
+          "explanation": "A barometer measures atmospheric pressure, not temperature.",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch07_qz_s05_q14",
+          "question_number": 14
+        },
+        {
+          "question": "A faulty Celsius thermometer has its freezing point (in pure melting ice) marked at +2 °C and its boiling point (in pure boiling water) marked at 102 °C. If this faulty thermometer reads 42 °C in a beaker of warm water, what is the TRUE temperature of the water?",
+          "options": [
+            "40 °C",
+            "38 °C",
+            "44 °C",
+            "42 °C"
+          ],
+          "answer_index": 0,
+          "answer": "40 °C",
+          "explanation": "Span is still 102 − 2 = 100 divisions (1 div = 1 °C), just shifted +2 °C high! True T = 42 − 2 = 40 °C.",
+          "topic_tag": "faulty_thermometer",
+          "id": "g6_ch07_qz_s05_q15",
+          "question_number": 15
+        },
+        {
+          "question": "A faulty thermometer reads −4 °C in pure melting ice (0 °C) and 96 °C in pure boiling water (100 °C). If it reads 26 °C in a classroom, what is the TRUE temperature of the classroom?",
+          "options": [
+            "34 °C",
+            "26 °C",
+            "30 °C",
+            "22 °C"
+          ],
+          "answer_index": 2,
+          "answer": "30 °C",
+          "explanation": "Span = 96 − (−4) = 100 divisions, shifted 4 °C too low! True T = 26 + 4 = 30 °C.",
+          "topic_tag": "faulty_thermometer",
+          "id": "g6_ch07_qz_s05_q16",
+          "question_number": 16
+        },
+        {
+          "question": "A custom thermometer reads 10° in pure melting ice (0 °C) and 90° in pure boiling water (100 °C) with uniform divisions. What TRUE Celsius temperature corresponds to a reading of 50° on this thermometer?",
+          "options": [
+            "60 °C",
+            "40 °C",
+            "45 °C",
+            "50 °C"
+          ],
+          "answer_index": 3,
+          "answer": "50 °C",
+          "explanation": "50° is the exact midpoint between 10° and 90° → (50 − 10) ÷ (90 − 10) × 100 = 40/80 × 100 = 50 °C!",
+          "topic_tag": "faulty_thermometer",
+          "id": "g6_ch07_qz_s05_q17",
+          "question_number": 17
+        },
+        {
+          "question": "On that same custom thermometer (0 °C = 10°, 100 °C = 90°), what will it read when placed in warm water at 25 °C?",
+          "options": [
+            "25°",
+            "30°",
+            "20°",
+            "35°"
+          ],
+          "answer_index": 1,
+          "answer": "30°",
+          "explanation": "25 °C is 1/4 of 100 °C → 10 + (0.25 × 80) = 10 + 20 = 30°!",
+          "topic_tag": "faulty_thermometer",
+          "id": "g6_ch07_qz_s05_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Convert 50 °C into BOTH Fahrenheit and Kelvin:",
+          "options": [
+            "122 °F and 323.15 K",
+            "100 °F and 323.15 K",
+            "90 °F and 323.15 K",
+            "122 °F and 223.15 K"
+          ],
+          "answer_index": 0,
+          "answer": "122 °F and 323.15 K",
+          "explanation": "°F = (9/5 × 50) + 32 = 90 + 32 = 122 °F. K = 50 + 273.15 = 323.15 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s05_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Convert 113 °F into BOTH Celsius and Kelvin:",
+          "options": [
+            "35 °C and 308.15 K",
+            "40 °C and 313.15 K",
+            "50 °C and 323.15 K",
+            "45 °C and 318.15 K"
+          ],
+          "answer_index": 3,
+          "answer": "45 °C and 318.15 K",
+          "explanation": "°C = 5/9 × (113 − 32) = 5/9 × 81 = 45 °C. K = 45 + 273.15 = 318.15 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s05_q20",
+          "question_number": 20
+        },
+        {
+          "question": "At what temperature on the Celsius scale is the Fahrenheit reading EXACTLY TWICE the Celsius reading (°F = 2 × °C)?",
+          "options": [
+            "80 °C",
+            "100 °C",
+            "40 °C",
+            "160 °C (since 160 °C = 320 °F!)"
+          ],
+          "answer_index": 3,
+          "answer": "160 °C (since 160 °C = 320 °F!)",
+          "explanation": "Check: (9/5 × 160) + 32 = 288 + 32 = 320 °F = 2 × 160! Classic IIT/NSO Foundation gem!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s05_q21",
+          "question_number": 21
+        },
+        {
+          "question": "A student has a thermometer with 5 equal small divisions between −10 °C and 0 °C. The alcohol meniscus stands 3 small divisions ABOVE −10 °C. What is the temperature in °C?",
+          "options": [
+            "−4 °C",
+            "−6 °C",
+            "−7 °C",
+            "−16 °C"
+          ],
+          "answer_index": 0,
+          "answer": "−4 °C",
+          "explanation": "Least count = 10 ÷ 5 = 2 °C. Moving UP 3 divisions from −10 °C: −10 + (3 × 2) = −10 + 6 = −4 °C!",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s05_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Why does a clinical thermometer NOT need a range from −10 °C to 110 °C, and what advantage does its narrow 35–42 °C range give?",
+          "options": [
+            "Mercury cannot expand past 42 °C",
+            "It makes the thermometer cheaper to boil",
+            "It saves glass only",
+            "Living human bodies stay within 35–42 °C, and a narrow range lets the scale spread out into fine 0.1 °C divisions for high medical accuracy"
+          ],
+          "answer_index": 3,
+          "answer": "Living human bodies stay within 35–42 °C, and a narrow range lets the scale spread out into fine 0.1 °C divisions for high medical accuracy",
+          "explanation": "Narrower range = higher resolution (finer least count) over the same tube length.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s05_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Two identical beakers contain equal amounts of water: Beaker A at 20 °C (293.15 K) and Beaker B at 80 °C (353.15 K). If you mix them completely in an insulated flask, what is the final temperature in KELVIN?",
+          "options": [
+            "323.15 K (50 °C)",
+            "646.30 K",
+            "333.15 K",
+            "303.15 K"
+          ],
+          "answer_index": 0,
+          "answer": "323.15 K (50 °C)",
+          "explanation": "Average temperature = (20 + 80) ÷ 2 = 50 °C = 50 + 273.15 = 323.15 K.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch07_qz_s05_q24",
+          "question_number": 24
+        },
+        {
+          "question": "A glass laboratory thermometer is placed in a beaker of hot water (75 °C) and gives a steady reading. Then the student moves ONLY their head upward by 15 cm and reads the scale again from above. The reading looks like 73.5 °C. Why?",
+          "options": [
+            "The water cooled 1.5 °C in 0.1 seconds",
+            "Gravity pulled the alcohol down",
+            "The thermometer broke",
+            "Parallax error from looking downward at an angle projects the meniscus onto a lower mark on the scale behind it"
+          ],
+          "answer_index": 3,
+          "answer": "Parallax error from looking downward at an angle projects the meniscus onto a lower mark on the scale behind it",
+          "explanation": "Oblique downward viewing causes a negative parallax shift on a vertical thermometer.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s05_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Why do astronauts' spacesuits and space stations use Kelvin and Celsius rather than mercury glass thermometers?",
+          "options": [
+            "Celsius does not work in space",
+            "Space has no temperature",
+            "Mercury is toxic (extremely dangerous in a sealed spacecraft cabin!) and glass can shatter in microgravity—electronic/infrared sensors are safe and work at extreme space temperatures",
+            "Mercury disappears in space"
+          ],
+          "answer_index": 2,
+          "answer": "Mercury is toxic (extremely dangerous in a sealed spacecraft cabin!) and glass can shatter in microgravity—electronic/infrared sensors are safe and work at extreme space temperatures",
+          "explanation": "Safety and wide temperature extremes dictate electronic/infrared sensing in space.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch07_qz_s05_q26",
+          "question_number": 26
+        },
+        {
+          "question": "A city records the following temperatures over 3 days:\n• Day 1: Max 32 °C, Min 20 °C\n• Day 2: Max 34 °C, Min 22 °C\n• Day 3: Max 29 °C, Min 19 °C\nWhat is the AVERAGE maximum temperature over these 3 days in °C?",
+          "options": [
+            "20.33 °C",
+            "32.0 °C",
+            "30.0 °C",
+            "31.67 °C (approx. 31.7 °C)"
+          ],
+          "answer_index": 3,
+          "answer": "31.67 °C (approx. 31.7 °C)",
+          "explanation": "(32 + 34 + 29) ÷ 3 = 95 ÷ 3 ≈ 31.67 °C.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s05_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Why is it scientifically incorrect to say '40 °C is twice as hot as 20 °C'?",
+          "options": [
+            "Actually, 40 °C IS exactly twice as hot",
+            "Because 40 is not twice 20",
+            "Because 0 °C is NOT true zero heat energy—in Kelvin, 20 °C is 293.15 K and 40 °C is 313.15 K (only about 7% higher in absolute temperature!)",
+            "Because Celsius has no numbers above 37"
+          ],
+          "answer_index": 2,
+          "answer": "Because 0 °C is NOT true zero heat energy—in Kelvin, 20 °C is 293.15 K and 40 °C is 313.15 K (only about 7% higher in absolute temperature!)",
+          "explanation": "Only ratios on the absolute Kelvin scale represent true multiples of thermal energy!",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s05_q28",
+          "question_number": 28
+        },
+        {
+          "question": "A student dips a dry glass thermometer into room air (28 °C), then wraps a wet cotton cloth around the bulb and blows air over it with a fan. Surprisingly, the temperature drops to 22 °C! Why?",
+          "options": [
+            "Evaporation of water from the wet cloth absorbs heat from the thermometer bulb, cooling it below air temperature",
+            "Cotton is colder than air",
+            "Water was at 0 °C",
+            "Fans freeze alcohol"
+          ],
+          "answer_index": 0,
+          "answer": "Evaporation of water from the wet cloth absorbs heat from the thermometer bulb, cooling it below air temperature",
+          "explanation": "This is the principle of a wet-bulb thermometer used in meteorology (humidity measurement)!",
+          "topic_tag": "hots_application",
+          "id": "g6_ch07_qz_s05_q29",
+          "question_number": 29
+        },
+        {
+          "question": "A doctor uses a non-contact infrared thermometer on a student who just walked in from a freezing −5 °C snowstorm. The forehead skin reads 34.5 °C even though the student feels fine. Why?",
+          "options": [
+            "Humans have a 34.5 °C normal temperature",
+            "Infrared thermometers only work in summer",
+            "The student is frozen solid",
+            "Cold outdoor wind temporarily chilled the outer forehead skin below internal core temperature; waiting indoors for a few minutes gives an accurate reading"
+          ],
+          "answer_index": 3,
+          "answer": "Cold outdoor wind temporarily chilled the outer forehead skin below internal core temperature; waiting indoors for a few minutes gives an accurate reading",
+          "explanation": "Surface skin temperature is briefly affected by extreme outdoor air.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s05_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which of the following is the BEST explanation of why a thin-walled glass bulb is joined to a narrow capillary stem in a laboratory thermometer?",
+          "options": [
+            "Thin bulb walls transfer heat quickly into the liquid, while the narrow capillary stem turns tiny volume expansions into a clearly visible rise",
+            "Wide stems are more sensitive",
+            "It makes the thermometer float",
+            "Thick bulbs work faster"
+          ],
+          "answer_index": 0,
+          "answer": "Thin bulb walls transfer heat quickly into the liquid, while the narrow capillary stem turns tiny volume expansions into a clearly visible rise",
+          "explanation": "Combines fast thermal response with high sensitivity.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s05_q31",
+          "question_number": 31
+        },
+        {
+          "question": "A liquid-in-glass thermometer uses a liquid that freezes at −114 °C and boils at 78 °C. Which of these temperatures can it SAFELY measure?",
+          "options": [
+            "−50 °C (polar winter air) and 37 °C (warm water), but NOT 100 °C (boiling water)",
+            "100 °C and 120 °C",
+            "−150 °C only",
+            "All temperatures from −200 °C to 200 °C"
+          ],
+          "answer_index": 0,
+          "answer": "−50 °C (polar winter air) and 37 °C (warm water), but NOT 100 °C (boiling water)",
+          "explanation": "A liquid thermometer only operates between its liquid's freezing point (−114 °C) and boiling point (78 °C).",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s05_q32",
+          "question_number": 32
+        },
+        {
+          "question": "If a mercury thermometer (freezing point −39 °C, boiling point 357 °C) is taken to an Antarctic weather station at −55 °C, what happens?",
+          "options": [
+            "It converts to Fahrenheit",
+            "The mercury freezes solid inside the bulb, making the thermometer useless at −55 °C!",
+            "The mercury boils",
+            "It reads −55 °C accurately"
+          ],
+          "answer_index": 1,
+          "answer": "The mercury freezes solid inside the bulb, making the thermometer useless at −55 °C!",
+          "explanation": "At −55 °C (< −39 °C), mercury freezes—which is why polar stations use alcohol or electronic thermometers!",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s05_q33",
+          "question_number": 33
+        },
+        {
+          "question": "A thermometer shows 100 °C at boiling water and 0 °C at melting ice. The distance between the 0 °C and 100 °C marks on the glass stem is 20 cm. How many millimetres does the mercury rise for every 1 °C increase?",
+          "options": [
+            "2 mm per °C",
+            "0.5 mm per °C",
+            "1 mm per °C",
+            "5 mm per °C"
+          ],
+          "answer_index": 0,
+          "answer": "2 mm per °C",
+          "explanation": "20 cm = 200 mm over 100 °C → 200 mm ÷ 100 °C = 2 mm per °C!",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s05_q34",
+          "question_number": 34
+        },
+        {
+          "question": "On that same thermometer (2 mm per °C, starting at 0 °C), how high above the 0 °C mark will the mercury stand at normal human body temperature (37 °C)?",
+          "options": [
+            "7.4 cm (74 mm)",
+            "3.7 cm",
+            "14.8 cm",
+            "74 cm"
+          ],
+          "answer_index": 0,
+          "answer": "7.4 cm (74 mm)",
+          "explanation": "37 °C × 2 mm/°C = 74 mm = 7.4 cm!",
+          "topic_tag": "least_count",
+          "id": "g6_ch07_qz_s05_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Which of the following is TRUE about the 'Weather Woman of India', Anna Mani?",
+          "options": [
+            "She standardized nearly 100 indigenous weather instruments at the India Meteorological Department (IMD) and mapped India's solar and wind energy potential",
+            "She only studied marine biology",
+            "She lived in the 18th century",
+            "She invented the Fahrenheit scale in Germany"
+          ],
+          "answer_index": 0,
+          "answer": "She standardized nearly 100 indigenous weather instruments at the India Meteorological Department (IMD) and mapped India's solar and wind energy potential",
+          "explanation": "Honors her real scientific legacy highlighted in NCERT Curiosity.",
+          "topic_tag": "anna_mani",
+          "id": "g6_ch07_qz_s05_q36",
+          "question_number": 36
+        },
+        {
+          "question": "A student pours 100 mL of boiling water (100 °C) into a heavy room-temperature ceramic mug (25 °C) and immediately measures the water as 91 °C. Why wasn't it 100 °C?",
+          "options": [
+            "Ceramic produces coldness",
+            "Water boils at 91 °C in mugs",
+            "The thermometer had a 9 °C error",
+            "Heat immediately flowed from the hot water into the cooler ceramic mug (and surrounding air), lowering the water's temperature to 91 °C"
+          ],
+          "answer_index": 3,
+          "answer": "Heat immediately flowed from the hot water into the cooler ceramic mug (and surrounding air), lowering the water's temperature to 91 °C",
+          "explanation": "Thermal equilibration with a cooler container lowers water temperature immediately.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s05_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Why is '273.15' added to Celsius to get Kelvin?",
+          "options": [
+            "Because 273.15 is normal body temperature",
+            "Because water boils at 273.15 °C",
+            "Because absolute zero (0 K) sits at −273.15 °C, so shifting Celsius upward by 273.15 places 0 °C at 273.15 K",
+            "It was chosen randomly"
+          ],
+          "answer_index": 2,
+          "answer": "Because absolute zero (0 K) sits at −273.15 °C, so shifting Celsius upward by 273.15 places 0 °C at 273.15 K",
+          "explanation": "Aligns the Kelvin zero point with absolute zero.",
+          "topic_tag": "scales",
+          "id": "g6_ch07_qz_s05_q38",
+          "question_number": 38
+        },
+        {
+          "question": "A patient's fever rises from 37.5 °C to 39.5 °C. What is this rise in (i) K and (ii) °F?",
+          "options": [
+            "(i) 3.6 K, (ii) 2.0 °F",
+            "(i) 2.0 K, (ii) 3.6 °F",
+            "(i) 2.0 K, (ii) 2.0 °F",
+            "(i) 275.15 K, (ii) 35.6 °F"
+          ],
+          "answer_index": 1,
+          "answer": "(i) 2.0 K, (ii) 3.6 °F",
+          "explanation": "Δ°C = 2.0 °C → ΔK = 2.0 K; Δ°F = 9/5 × 2.0 = 3.6 °F!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s05_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Why do high-altitude hill stations like Shimla or Leh have water boiling slightly BELOW 100 °C (around 90–93 °C)?",
+          "options": [
+            "Gravity reverses on hills",
+            "Lower atmospheric air pressure at high altitudes allows water to boil at a lower temperature than at sea level",
+            "Thermometers shrink on mountains",
+            "Mountain water has no hydrogen"
+          ],
+          "answer_index": 1,
+          "answer": "Lower atmospheric air pressure at high altitudes allows water to boil at a lower temperature than at sea level",
+          "explanation": "Boiling point depends on surrounding atmospheric pressure!",
+          "topic_tag": "hots_application",
+          "id": "g6_ch07_qz_s05_q40",
+          "question_number": 40
+        },
+        {
+          "question": "A student has three unlabeled thermometers: T1 (range 35–42 °C, digital), T2 (range −10 to 110 °C, glass red alcohol), T3 (range −20 to 50 °C, wall-mounted). Match them to their primary uses:",
+          "options": [
+            "T1 = Human fever; T2 = Lab boiling/freezing; T3 = Room/outdoor air temperature",
+            "All three are identical",
+            "T1 = Boiling water; T2 = Fever; T3 = Oven",
+            "T1 = Room air; T2 = Fever; T3 = Boiling water"
+          ],
+          "answer_index": 0,
+          "answer": "T1 = Human fever; T2 = Lab boiling/freezing; T3 = Room/outdoor air temperature",
+          "explanation": "Range and form factor uniquely identify each thermometer's role.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s05_q41",
+          "question_number": 41
+        },
+        {
+          "question": "If you dip your hand in 37 °C water (exact body temperature), how does it feel?",
+          "options": [
+            "Like boiling oil",
+            "Neither hot nor cold (neutral/lukewarm), because almost no heat flows between your hand and the water",
+            "Freezing cold",
+            "Scalding hot"
+          ],
+          "answer_index": 1,
+          "answer": "Neither hot nor cold (neutral/lukewarm), because almost no heat flows between your hand and the water",
+          "explanation": "Thermal sensation depends on net heat flow—zero temperature difference means minimal heat flow.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s05_q42",
+          "question_number": 42
+        },
+        {
+          "question": "A student writes in their lab report: 'The boiling point of water was measured as 100 °C, which equals 373.15 K and 212 °F.' How many errors are in this sentence?",
+          "options": [
+            "3 errors",
+            "1 error",
+            "0 errors—every number, unit, space, and capitalization is 100% correct!",
+            "2 errors"
+          ],
+          "answer_index": 2,
+          "answer": "0 errors—every number, unit, space, and capitalization is 100% correct!",
+          "explanation": "100 °C = 373.15 K = 212 °F, all formatted strictly per SI rules!",
+          "topic_tag": "si_rules",
+          "id": "g6_ch07_qz_s05_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Why is a metal clinical thermometer tip used on a digital thermometer instead of a thick wooden tip?",
+          "options": [
+            "Metal conducts body heat quickly to the internal electronic sensor so the reading finishes fast and accurately",
+            "Wood dissolves in the mouth",
+            "Metal is magnetic",
+            "Wood is too shiny"
+          ],
+          "answer_index": 0,
+          "answer": "Metal conducts body heat quickly to the internal electronic sensor so the reading finishes fast and accurately",
+          "explanation": "Fast heat conduction minimizes wait time for the beep.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s05_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Two identical thermometers are placed outdoors at noon: one in a white ventilated shade box (reads 33 °C), and one lying directly on hot black asphalt in direct sun (reads 52 °C). Which reading is the official 'air temperature' of the city?",
+          "options": [
+            "52 °C",
+            "33 °C (measured in ventilated shade, avoiding direct solar radiation and hot ground contact)",
+            "The average (42.5 °C)",
+            "Neither"
+          ],
+          "answer_index": 1,
+          "answer": "33 °C (measured in ventilated shade, avoiding direct solar radiation and hot ground contact)",
+          "explanation": "Official meteorological air temperature is always shade air temperature.",
+          "topic_tag": "weather",
+          "id": "g6_ch07_qz_s05_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Convert −273.15 °C into Kelvin:",
+          "options": [
+            "−546.30 K",
+            "0 K (Absolute Zero)",
+            "100 K",
+            "273.15 K"
+          ],
+          "answer_index": 1,
+          "answer": "0 K (Absolute Zero)",
+          "explanation": "−273.15 + 273.15 = 0 K.",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s05_q46",
+          "question_number": 46
+        },
+        {
+          "question": "A nurse measures a baby's armpit temperature as 36.4 °C. Knowing armpit readings run about 0.5 °C to 1.0 °C lower than core body temperature, what is the baby's approximate core temperature?",
+          "options": [
+            "39.0 °C (high fever)",
+            "30.0 °C",
+            "Around 36.9 °C to 37.4 °C (completely normal!)",
+            "35.4 °C (dangerously cold)"
+          ],
+          "answer_index": 2,
+          "answer": "Around 36.9 °C to 37.4 °C (completely normal!)",
+          "explanation": "Adding ~0.5–1.0 °C places the baby right in the normal 37.0 °C range.",
+          "topic_tag": "clinical",
+          "id": "g6_ch07_qz_s05_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Why is it important NOT to touch the bulb of a laboratory thermometer to an ice cube directly if you want the temperature of a mixed ice-water bath?",
+          "options": [
+            "Wait—in a well-stirred pure ice-water bath both are 0 °C, EXCEPT if the ice came straight from a −18 °C freezer, touching the solid ice directly can read below 0 °C instead of the liquid water!",
+            "Alcohol freezes at 0 °C",
+            "Ice melts glass",
+            "Ice has no temperature"
+          ],
+          "answer_index": 0,
+          "answer": "Wait—in a well-stirred pure ice-water bath both are 0 °C, EXCEPT if the ice came straight from a −18 °C freezer, touching the solid ice directly can read below 0 °C instead of the liquid water!",
+          "explanation": "Suspending the bulb in the stirred liquid ensures uniform equilibrium measurement.",
+          "topic_tag": "laboratory",
+          "id": "g6_ch07_qz_s05_q48",
+          "question_number": 48
+        },
+        {
+          "question": "A student records temperatures of 4 liquids: L1 = 278.15 K, L2 = 12 °C, L3 = 50 °F, L4 = 290.15 K. Which liquid is the COLDEST?",
+          "options": [
+            "L3 (50 °F = 10 °C)",
+            "L2 (12 °C)",
+            "L4 (290.15 K = 17 °C)",
+            "L1 (278.15 K = 5 °C)"
+          ],
+          "answer_index": 3,
+          "answer": "L1 (278.15 K = 5 °C)",
+          "explanation": "L1 = 5 °C < L3 = 10 °C < L2 = 12 °C < L4 = 17 °C!",
+          "topic_tag": "conversions",
+          "id": "g6_ch07_qz_s05_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Reflecting on all of Chapter 7, which statement BEST unifies its core message?",
+          "options": [
+            "Because human touch is unreliable, we use specialized thermometers (clinical, infrared, laboratory, weather) on standard scales (°C, °F, SI unit K) with strict reading precautions to measure temperature accurately in health, labs, and meteorology",
+            "Touch is better than thermometers for measuring fever and boiling water",
+            "Kelvin always requires a degree sign",
+            "Clinical and laboratory thermometers are interchangeable"
+          ],
+          "answer_index": 0,
+          "answer": "Because human touch is unreliable, we use specialized thermometers (clinical, infrared, laboratory, weather) on standard scales (°C, °F, SI unit K) with strict reading precautions to measure temperature accurately in health, labs, and meteorology",
+          "explanation": "Captures every key theme of Chapter 7.",
+          "topic_tag": "hot_cold",
+          "id": "g6_ch07_qz_s05_q50",
+          "question_number": 50
+        }
+      ]
+    }
+  ]
+}
