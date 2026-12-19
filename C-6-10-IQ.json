@@ -1,0 +1,3816 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 10,
+    "chapter_title": "Living Creatures: Exploring their Characteristics",
+    "section": "interactive_quizzes",
+    "file_code": "C-6-10-IQ",
+    "total_sets": 5,
+    "questions_per_set": 50,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "quizzes": [
+    {
+      "set_number": 1,
+      "level": 1,
+      "title": "Level 1: Foundational — Characteristics of Life & Basic Life Cycles",
+      "difficulty": "Beginner",
+      "recommended_time_minutes": 25,
+      "passing_score_percent": 60,
+      "questions": [
+        {
+          "question": "Which of the following is a LIVING being?",
+          "options": [
+            "A moving car",
+            "A plastic bottle",
+            "A mango tree",
+            "A wooden table"
+          ],
+          "answer_index": 2,
+          "answer": "A mango tree",
+          "explanation": "A mango tree grows, respires, makes food, responds to stimuli, and reproduces.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s01_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Which of the following is a NON-LIVING thing?",
+          "options": [
+            "A frog",
+            "An earthworm",
+            "A bicycle",
+            "A mushroom"
+          ],
+          "answer_index": 2,
+          "answer": "A bicycle",
+          "explanation": "A bicycle cannot grow, respire, or reproduce on its own.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s01_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Why is movement ALONE not enough to decide if something is alive?",
+          "options": [
+            "Living beings never move",
+            "A car moves yet is non-living, while a tree stays rooted in one spot yet is living",
+            "All non-living things reproduce",
+            "Trees walk at night"
+          ],
+          "answer_index": 1,
+          "answer": "A car moves yet is non-living, while a tree stays rooted in one spot yet is living",
+          "explanation": "Scientists check a complete set of life processes, not just movement.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s01_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Which of the following is an essential characteristic of ALL living beings?",
+          "options": [
+            "Rusting and melting",
+            "Magnetism and lustre",
+            "Growth, respiration, nutrition, excretion, response to stimuli, and reproduction",
+            "Evaporation and freezing"
+          ],
+          "answer_index": 2,
+          "answer": "Growth, respiration, nutrition, excretion, response to stimuli, and reproduction",
+          "explanation": "All living organisms share these core life processes.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s01_q04",
+          "question_number": 4
+        },
+        {
+          "question": "What is the life process by which living beings take in air (oxygen) to release energy from food called?",
+          "options": [
+            "Respiration",
+            "Condensation",
+            "Germination",
+            "Excretion"
+          ],
+          "answer_index": 0,
+          "answer": "Respiration",
+          "explanation": "Respiration releases energy from food inside living cells.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s01_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Through which tiny microscopic pores on their leaves do plants exchange gases (air)?",
+          "options": [
+            "Thorns",
+            "Roots",
+            "Petals",
+            "Stomata"
+          ],
+          "answer_index": 3,
+          "answer": "Stomata",
+          "explanation": "Stomata are tiny pores on leaf surfaces for gas exchange.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s01_q06",
+          "question_number": 6
+        },
+        {
+          "question": "What is the process of removing waste products from the body of a living organism called?",
+          "options": [
+            "Reproduction",
+            "Nutrition",
+            "Excretion",
+            "Respiration"
+          ],
+          "answer_index": 2,
+          "answer": "Excretion",
+          "explanation": "Excretion removes harmful metabolic wastes from the body.",
+          "topic_tag": "excretion",
+          "id": "g6_ch10_qz_s01_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Which of the following is a liquid waste excreted by humans?",
+          "options": [
+            "Oxygen",
+            "Urine and sweat",
+            "Sunlight",
+            "Food"
+          ],
+          "answer_index": 1,
+          "answer": "Urine and sweat",
+          "explanation": "Humans excrete liquid wastes as urine and sweat.",
+          "topic_tag": "excretion",
+          "id": "g6_ch10_qz_s01_q08",
+          "question_number": 8
+        },
+        {
+          "question": "What is anything or any event in the surroundings that prompts a living being to respond called?",
+          "options": [
+            "Sediment",
+            "Spawn",
+            "Stomata",
+            "Stimulus"
+          ],
+          "answer_index": 3,
+          "answer": "Stimulus",
+          "explanation": "Touch, light, heat, and sound are examples of stimuli.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s01_q09",
+          "question_number": 9
+        },
+        {
+          "question": "What happens when you gently touch the leaves of a touch-me-not plant (Mimosa / chhui-mui)?",
+          "options": [
+            "It walks away",
+            "Its leaflets quickly fold inward and droop down",
+            "It turns into ice",
+            "Nothing happens"
+          ],
+          "answer_index": 1,
+          "answer": "Its leaflets quickly fold inward and droop down",
+          "explanation": "Mimosa shows a rapid response to the stimulus of touch.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s01_q10",
+          "question_number": 10
+        },
+        {
+          "question": "What happens to the leaves of an Amla (Indian gooseberry) plant after sunset?",
+          "options": [
+            "They fall off every night",
+            "They turn blue",
+            "They glow in the dark",
+            "They fold up in the evening and open again in morning sunlight"
+          ],
+          "answer_index": 3,
+          "answer": "They fold up in the evening and open again in morning sunlight",
+          "explanation": "Amla leaves respond to the stimulus of light/darkness.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s01_q11",
+          "question_number": 11
+        },
+        {
+          "question": "What is the process by which living beings produce new individuals of their own kind called?",
+          "options": [
+            "Excretion",
+            "Respiration",
+            "Germination",
+            "Reproduction"
+          ],
+          "answer_index": 3,
+          "answer": "Reproduction",
+          "explanation": "Reproduction ensures the continuity of a species.",
+          "topic_tag": "reproduction",
+          "id": "g6_ch10_qz_s01_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Which of the following animals reproduces by LAYING EGGS?",
+          "options": [
+            "Hen and frog",
+            "Goat and lion",
+            "Cow and dog",
+            "Human and cat"
+          ],
+          "answer_index": 0,
+          "answer": "Hen and frog",
+          "explanation": "Birds, frogs, and insects lay eggs.",
+          "topic_tag": "reproduction",
+          "id": "g6_ch10_qz_s01_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which of the following animals reproduces by GIVING BIRTH to young ones?",
+          "options": [
+            "Frog and mosquito",
+            "Butterfly and lizard",
+            "Cow and dog",
+            "Hen and sparrow"
+          ],
+          "answer_index": 2,
+          "answer": "Cow and dog",
+          "explanation": "Mammals give birth to live young ones.",
+          "topic_tag": "reproduction",
+          "id": "g6_ch10_qz_s01_q14",
+          "question_number": 14
+        },
+        {
+          "question": "How do most flowering plants like bean, mango, and wheat reproduce?",
+          "options": [
+            "By laying bird eggs",
+            "They cannot reproduce",
+            "By churning",
+            "Through seeds"
+          ],
+          "answer_index": 3,
+          "answer": "Through seeds",
+          "explanation": "Seeds grow into new plants of the same kind.",
+          "topic_tag": "reproduction",
+          "id": "g6_ch10_qz_s01_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Which insectivorous plant mentioned in Chapter 10 traps insects using moving sticky hair-like projections?",
+          "options": [
+            "Banyan tree",
+            "Mango tree",
+            "Drosera (sundew)",
+            "Wheat plant"
+          ],
+          "answer_index": 2,
+          "answer": "Drosera (sundew)",
+          "explanation": "Drosera folds its sticky leaf hairs inward to trap insects.",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s01_q16",
+          "question_number": 16
+        },
+        {
+          "question": "What is the process by which a seed sprouts and begins to grow into a baby plant called?",
+          "options": [
+            "Respiration",
+            "Condensation",
+            "Excretion",
+            "Germination"
+          ],
+          "answer_index": 3,
+          "answer": "Germination",
+          "explanation": "Germination transforms a dormant seed into a growing seedling.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s01_q17",
+          "question_number": 17
+        },
+        {
+          "question": "What is the young baby plant that first emerges from a germinating seed called?",
+          "options": [
+            "Tadpole",
+            "Pupa",
+            "Larva",
+            "Seedling"
+          ],
+          "answer_index": 3,
+          "answer": "Seedling",
+          "explanation": "A germinating seed grows into a young seedling.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s01_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Which two conditions are essential for a bean seed to germinate (along with suitable warmth)?",
+          "options": [
+            "Air (oxygen) and the right amount of water (moisture)",
+            "Excess flooding and ice",
+            "Dry soil and darkness",
+            "Salt and oil"
+          ],
+          "answer_index": 0,
+          "answer": "Air (oxygen) and the right amount of water (moisture)",
+          "explanation": "Air + moisture + warmth trigger seed germination.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s01_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Is SUNLIGHT strictly required for a bean seed to germinate in moist soil?",
+          "options": [
+            "Yes, only at 100 °C",
+            "No, plants never need sunlight at all",
+            "Yes, seeds never sprout in the dark",
+            "No—seeds can germinate in moist dark soil, though sunlight is needed later for the green seedling"
+          ],
+          "answer_index": 3,
+          "answer": "No—seeds can germinate in moist dark soil, though sunlight is needed later for the green seedling",
+          "explanation": "The four-pot experiment proves sunlight is not needed for germination itself.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s01_q20",
+          "question_number": 20
+        },
+        {
+          "question": "When a bean seed germinates, in which direction does its ROOT grow?",
+          "options": [
+            "Downward into the soil",
+            "In a circle",
+            "Sideways only",
+            "Upward into the air"
+          ],
+          "answer_index": 0,
+          "answer": "Downward into the soil",
+          "explanation": "Roots always grow downward toward gravity.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s01_q21",
+          "question_number": 21
+        },
+        {
+          "question": "When a bean seed germinates, in which direction does its SHOOT grow?",
+          "options": [
+            "Downward into rocks",
+            "Sideways only",
+            "Upward toward sunlight",
+            "Underground forever"
+          ],
+          "answer_index": 2,
+          "answer": "Upward toward sunlight",
+          "explanation": "Shoots grow upward and bend toward sunlight.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s01_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Who invented the sensitive instrument called the 'crescograph' to measure tiny plant growth?",
+          "options": [
+            "C. V. Raman",
+            "Isaac Newton",
+            "Jagadish Chandra Bose",
+            "Anna Mani"
+          ],
+          "answer_index": 2,
+          "answer": "Jagadish Chandra Bose",
+          "explanation": "Jagadish Chandra Bose (1858–1937) proved plants respond to stimuli.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s01_q23",
+          "question_number": 23
+        },
+        {
+          "question": "What is the complete sequence of changes an organism goes through from birth/seed to adulthood, reproduction, and death called?",
+          "options": [
+            "Rock cycle",
+            "Water cycle",
+            "Life cycle",
+            "Magnet cycle"
+          ],
+          "answer_index": 2,
+          "answer": "Life cycle",
+          "explanation": "Every living species follows a characteristic life cycle.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s01_q24",
+          "question_number": 24
+        },
+        {
+          "question": "In a bean plant's life cycle, which part develops into the FRUIT (pod) containing new seeds?",
+          "options": [
+            "The soil",
+            "The flower",
+            "The bark",
+            "The root"
+          ],
+          "answer_index": 1,
+          "answer": "The flower",
+          "explanation": "Flowers develop into seed-bearing fruits/pods.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s01_q25",
+          "question_number": 25
+        },
+        {
+          "question": "What are the FOUR stages in the life cycle of a mosquito in the correct order?",
+          "options": [
+            "Egg → Tadpole → Froglet → Adult",
+            "Adult → Pupa → Egg → Larva",
+            "Egg → Larva → Pupa → Adult mosquito",
+            "Larva → Egg → Pupa → Adult"
+          ],
+          "answer_index": 2,
+          "answer": "Egg → Larva → Pupa → Adult mosquito",
+          "explanation": "Mosquitoes pass through Egg → Larva → Pupa → Adult.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s01_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Where do female mosquitoes lay their eggs?",
+          "options": [
+            "In dry desert sand",
+            "Inside solid rocks",
+            "In or on stagnant (standing) water",
+            "On hot iron pans"
+          ],
+          "answer_index": 2,
+          "answer": "In or on stagnant (standing) water",
+          "explanation": "Stagnant water in coolers, tyres, and puddles is where mosquitoes breed.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s01_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Which diseases are spread by mosquitoes?",
+          "options": [
+            "Goitre and anaemia",
+            "Scurvy and rickets",
+            "Tooth decay",
+            "Malaria, dengue, and chikungunya"
+          ],
+          "answer_index": 3,
+          "answer": "Malaria, dengue, and chikungunya",
+          "explanation": "Anopheles spreads malaria; Aedes spreads dengue and chikungunya.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s01_q28",
+          "question_number": 28
+        },
+        {
+          "question": "What are the FOUR main stages in the life cycle of a frog in the correct order?",
+          "options": [
+            "Egg (spawn) → Tadpole → Froglet → Adult frog",
+            "Tadpole → Egg → Froglet → Adult",
+            "Seed → Tadpole → Froglet → Adult",
+            "Egg → Larva → Pupa → Adult frog"
+          ],
+          "answer_index": 0,
+          "answer": "Egg (spawn) → Tadpole → Froglet → Adult frog",
+          "explanation": "Frogs develop through Egg → Tadpole → Froglet → Adult frog.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s01_q29",
+          "question_number": 29
+        },
+        {
+          "question": "What is the jelly-like cluster of eggs laid by a frog in pond water called?",
+          "options": [
+            "Stomata",
+            "Pupa",
+            "Spawn",
+            "Residue"
+          ],
+          "answer_index": 2,
+          "answer": "Spawn",
+          "explanation": "Frog eggs coated in protective jelly are called spawn.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s01_q30",
+          "question_number": 30
+        },
+        {
+          "question": "What does a newly hatched TADPOLE look like?",
+          "options": [
+            "A four-legged hopping frog",
+            "A winged insect",
+            "A hard-shelled snail",
+            "A tiny fish-like creature with a tail and no legs"
+          ],
+          "answer_index": 3,
+          "answer": "A tiny fish-like creature with a tail and no legs",
+          "explanation": "Early tadpoles are aquatic with tails and no legs.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s01_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Which stage of a frog's life cycle has BOTH developing legs AND a shrinking tail?",
+          "options": [
+            "Pupa",
+            "Egg",
+            "Froglet",
+            "Spawn"
+          ],
+          "answer_index": 2,
+          "answer": "Froglet",
+          "explanation": "A froglet is the transitional stage between tadpole and adult frog.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s01_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which body part disappears completely by the time a froglet becomes an ADULT FROG?",
+          "options": [
+            "Its mouth",
+            "Its eyes",
+            "Its hind legs",
+            "Its tail"
+          ],
+          "answer_index": 3,
+          "answer": "Its tail",
+          "explanation": "Adult frogs have strong legs and no tail.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s01_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Why is an adult frog called an AMPHIBIAN?",
+          "options": [
+            "Because it lives only in trees",
+            "Because it can live both in water and on land",
+            "Because it flies in the sky",
+            "Because it lives only in deserts"
+          ],
+          "answer_index": 1,
+          "answer": "Because it can live both in water and on land",
+          "explanation": "Amphibians live in both aquatic and terrestrial habitats.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s01_q34",
+          "question_number": 34
+        },
+        {
+          "question": "When we inhale (breathe in), what happens to our chest?",
+          "options": [
+            "It shrinks inward",
+            "It freezes",
+            "Nothing happens",
+            "It expands outward"
+          ],
+          "answer_index": 3,
+          "answer": "It expands outward",
+          "explanation": "Inhaling draws air into the lungs, expanding the chest.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s01_q35",
+          "question_number": 35
+        },
+        {
+          "question": "How do green plants get their food (nutrition)?",
+          "options": [
+            "They prepare their own food using sunlight, water, and air",
+            "They hunt insects only",
+            "They do not need food",
+            "They eat rocks"
+          ],
+          "answer_index": 0,
+          "answer": "They prepare their own food using sunlight, water, and air",
+          "explanation": "Green plants make their own food by photosynthesis.",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s01_q36",
+          "question_number": 36
+        },
+        {
+          "question": "When all life processes in a living organism stop permanently, it is:",
+          "options": [
+            "Reproducing",
+            "Respiring",
+            "Dead (non-living)",
+            "Germinating"
+          ],
+          "answer_index": 2,
+          "answer": "Dead (non-living)",
+          "explanation": "Death is the permanent end of all life processes.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s01_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which of the following is an example of MOVEMENT in plants?",
+          "options": [
+            "A leaf flying like a bird",
+            "A tree walking to a river",
+            "Climbers winding around a support stick",
+            "A root jumping out of soil"
+          ],
+          "answer_index": 2,
+          "answer": "Climbers winding around a support stick",
+          "explanation": "Climbers show clear twining movement around supports.",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s01_q38",
+          "question_number": 38
+        },
+        {
+          "question": "A dry wooden chair was once part of a living tree. Today, the chair is:",
+          "options": [
+            "Respiring",
+            "Living",
+            "Non-living (dead)",
+            "Growing"
+          ],
+          "answer_index": 2,
+          "answer": "Non-living (dead)",
+          "explanation": "Once cut and dried, wood has no life processes and is non-living.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s01_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Which stage of the mosquito life cycle looks like a tiny wriggling worm in stagnant water?",
+          "options": [
+            "Seedling",
+            "Adult mosquito",
+            "Egg",
+            "Larva"
+          ],
+          "answer_index": 3,
+          "answer": "Larva",
+          "explanation": "Mosquito larvae (wrigglers) swim and feed in stagnant water.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s01_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which stage of the mosquito life cycle transforms into the winged adult mosquito?",
+          "options": [
+            "Egg",
+            "Tadpole",
+            "Pupa",
+            "Seed"
+          ],
+          "answer_index": 2,
+          "answer": "Pupa",
+          "explanation": "The comma-shaped pupa transforms into the flying adult.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s01_q41",
+          "question_number": 41
+        },
+        {
+          "question": "What happens if you spray a thin layer of kerosene oil on stagnant water where mosquitoes breed?",
+          "options": [
+            "It turns water into ice",
+            "It makes mosquitoes fly faster",
+            "It feeds the larvae",
+            "It blocks air at the surface, suffocating mosquito larvae and pupae"
+          ],
+          "answer_index": 3,
+          "answer": "It blocks air at the surface, suffocating mosquito larvae and pupae",
+          "explanation": "Floating oil stops aquatic larvae and pupae from breathing at the surface.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s01_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which of the following is a living being that does NOT walk from place to place?",
+          "options": [
+            "A rabbit",
+            "A sparrow",
+            "A rose plant",
+            "A lizard"
+          ],
+          "answer_index": 2,
+          "answer": "A rose plant",
+          "explanation": "Plants remain rooted yet are living beings.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s01_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Pulling your hand back immediately after touching a hot iron is an example of:",
+          "options": [
+            "Response to a stimulus",
+            "Germination",
+            "Excretion",
+            "Reproduction"
+          ],
+          "answer_index": 0,
+          "answer": "Response to a stimulus",
+          "explanation": "Heat is the stimulus; pulling back is the response.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s01_q44",
+          "question_number": 44
+        },
+        {
+          "question": "A tiny human baby growing into a tall adult is an example of:",
+          "options": [
+            "Growth",
+            "Excretion",
+            "Condensation",
+            "Evaporation"
+          ],
+          "answer_index": 0,
+          "answer": "Growth",
+          "explanation": "Permanent increase in size and development is growth.",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s01_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which group contains ONLY living organisms?",
+          "options": [
+            "Cloud, river, fish, bird",
+            "Ant, lotus, frog, mushroom",
+            "Pencil, book, cat, rose",
+            "Car, dog, rock, tree"
+          ],
+          "answer_index": 1,
+          "answer": "Ant, lotus, frog, mushroom",
+          "explanation": "Ant, lotus, frog, and mushroom are all living.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s01_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Why do plants excrete excess water and minerals as tiny droplets on leaf edges (like grass or rose)?",
+          "options": [
+            "To attract magnets",
+            "To stop sunlight",
+            "To remove excess water and waste minerals from their body (excretion)",
+            "To freeze the leaf"
+          ],
+          "answer_index": 2,
+          "answer": "To remove excess water and waste minerals from their body (excretion)",
+          "explanation": "Plants also perform excretion.",
+          "topic_tag": "excretion",
+          "id": "g6_ch10_qz_s01_q47",
+          "question_number": 47
+        },
+        {
+          "question": "What does the crescograph invented by Jagadish Chandra Bose measure?",
+          "options": [
+            "Mass of rocks",
+            "Air temperature",
+            "Wind speed",
+            "Tiny growth and responses of plants"
+          ],
+          "answer_index": 3,
+          "answer": "Tiny growth and responses of plants",
+          "explanation": "The crescograph magnified tiny plant growth movements.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s01_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Which of the following is the BEST way to prevent mosquito breeding at home?",
+          "options": [
+            "Never clean drains",
+            "Leave buckets of rainwater uncovered",
+            "Do not allow stagnant water to collect in coolers, pots, or old tyres",
+            "Store water in open dishes"
+          ],
+          "answer_index": 2,
+          "answer": "Do not allow stagnant water to collect in coolers, pots, or old tyres",
+          "explanation": "Removing stagnant water breaks the mosquito life cycle.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s01_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Why is reproduction important for living beings?",
+          "options": [
+            "It stops respiration",
+            "It ensures the continuity of each species on Earth",
+            "It makes animals stop eating",
+            "It helps rocks grow"
+          ],
+          "answer_index": 1,
+          "answer": "It ensures the continuity of each species on Earth",
+          "explanation": "Reproduction replaces older individuals that die.",
+          "topic_tag": "reproduction",
+          "id": "g6_ch10_qz_s01_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "level": 2,
+      "title": "Level 2: Developing — Germination, Stomata, Stimuli & Metamorphosis",
+      "difficulty": "Easy-Medium",
+      "recommended_time_minutes": 30,
+      "passing_score_percent": 65,
+      "questions": [
+        {
+          "question": "Why is a moving car NOT considered a living being even though it takes in fuel and releases exhaust smoke?",
+          "options": [
+            "It moves too fast",
+            "It uses petrol instead of water",
+            "It is made of metal",
+            "It cannot grow, reproduce baby cars, repair itself, or respond to stimuli on its own"
+          ],
+          "answer_index": 3,
+          "answer": "It cannot grow, reproduce baby cars, repair itself, or respond to stimuli on its own",
+          "explanation": "Living beings must show all core life processes independently.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s02_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Why is a rubber balloon getting bigger when blown up NOT an example of living growth?",
+          "options": [
+            "Balloons are too light",
+            "It expands only temporarily from outside air pressure rather than growing permanently from within using food",
+            "Air is non-living",
+            "Balloons are colorful"
+          ],
+          "answer_index": 1,
+          "answer": "It expands only temporarily from outside air pressure rather than growing permanently from within using food",
+          "explanation": "Biological growth is permanent and driven internally by nutrition.",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s02_q02",
+          "question_number": 2
+        },
+        {
+          "question": "How do plants respire, and WHEN do they respire?",
+          "options": [
+            "Through flowers only, only during daytime",
+            "Through stomata on leaves, continuously both day AND night",
+            "Plants never respire",
+            "Through roots only, only at night"
+          ],
+          "answer_index": 1,
+          "answer": "Through stomata on leaves, continuously both day AND night",
+          "explanation": "All living cells in plants respire 24 hours a day to release energy.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s02_q03",
+          "question_number": 3
+        },
+        {
+          "question": "How can you observe stomata on a plant leaf in a school laboratory?",
+          "options": [
+            "Place a thin peel from the underside of a leaf under a microscope",
+            "Dip the leaf in oil",
+            "Weigh the leaf on a balance",
+            "Look at the leaf from 5 metres away"
+          ],
+          "answer_index": 0,
+          "answer": "Place a thin peel from the underside of a leaf under a microscope",
+          "explanation": "Stomata are microscopic pores visible under a microscope.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s02_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Why do white powdery stains sometimes appear on dark shirts after sweating heavily in summer?",
+          "options": [
+            "Air turns into white powder",
+            "Sunlight bleaches only sweat spots",
+            "Shirts produce salt",
+            "Sweat excreted from skin contains water and dissolved waste salts; when water evaporates, the white salts stay behind"
+          ],
+          "answer_index": 3,
+          "answer": "Sweat excreted from skin contains water and dissolved waste salts; when water evaporates, the white salts stay behind",
+          "explanation": "Connects excretion (Ch 10) with evaporation (Ch 8)!",
+          "topic_tag": "excretion",
+          "id": "g6_ch10_qz_s02_q05",
+          "question_number": 5
+        },
+        {
+          "question": "When you walk from a dark room into bright noon sunlight and squint your eyes, identify the STIMULUS and the RESPONSE:",
+          "options": [
+            "Neither is a stimulus",
+            "Stimulus = squinting; Response = bright sunlight",
+            "Stimulus = dark room; Response = walking",
+            "Stimulus = bright sunlight; Response = squinting eyes"
+          ],
+          "answer_index": 3,
+          "answer": "Stimulus = bright sunlight; Response = squinting eyes",
+          "explanation": "Bright light triggers the protective squinting response.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s02_q06",
+          "question_number": 6
+        },
+        {
+          "question": "When you smell delicious hot samosas and your mouth starts watering, identify the STIMULUS and the RESPONSE:",
+          "options": [
+            "Stimulus = watering of mouth; Response = smell",
+            "Stimulus = hunger only; Response = eating",
+            "Neither is a response",
+            "Stimulus = smell of hot samosas; Response = watering of mouth"
+          ],
+          "answer_index": 3,
+          "answer": "Stimulus = smell of hot samosas; Response = watering of mouth",
+          "explanation": "The aroma is the stimulus that triggers salivation.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s02_q07",
+          "question_number": 7
+        },
+        {
+          "question": "In the NCERT four-pot bean seed experiment, why did seeds in Pot A (dry soil, no water) FAIL to germinate?",
+          "options": [
+            "Seeds hate soil",
+            "Pot A had too much sunlight",
+            "Dry soil has no air",
+            "Water is needed to soften the hard seed coat and activate the baby plant inside"
+          ],
+          "answer_index": 3,
+          "answer": "Water is needed to soften the hard seed coat and activate the baby plant inside",
+          "explanation": "Without moisture, the seed remains dormant.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s02_q08",
+          "question_number": 8
+        },
+        {
+          "question": "In the four-pot experiment, why did seeds in Pot B (soil flooded with excess water) FAIL to germinate?",
+          "options": [
+            "Sunlight boiled the water",
+            "Seeds cannot touch water",
+            "Water poisoned the seeds",
+            "Excess water filled all soil air spaces, cutting off the AIR (oxygen) needed for seed respiration"
+          ],
+          "answer_index": 3,
+          "answer": "Excess water filled all soil air spaces, cutting off the AIR (oxygen) needed for seed respiration",
+          "explanation": "Waterlogging suffocates seeds by blocking oxygen.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s02_q09",
+          "question_number": 9
+        },
+        {
+          "question": "In the four-pot experiment, why did seeds in Pot C (moist soil kept in the DARK) germinate successfully?",
+          "options": [
+            "Because seeds only grow in the dark",
+            "Because Pot C had excess water",
+            "Because sunlight is NOT essential for germination—the seed has air, moisture, and stored food inside",
+            "Because dark pots make their own sunlight"
+          ],
+          "answer_index": 2,
+          "answer": "Because sunlight is NOT essential for germination—the seed has air, moisture, and stored food inside",
+          "explanation": "Germination requires air, moisture, and warmth, not sunlight.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s02_q10",
+          "question_number": 10
+        },
+        {
+          "question": "What will happen if the newly sprouted seedling in Pot C (moist soil in the dark) is kept in TOTAL DARKNESS for 3 more weeks?",
+          "options": [
+            "It will grow into a giant healthy tree",
+            "It will produce bright red flowers",
+            "It will turn pale, weak, and eventually die because green leaves need sunlight to make food once stored seed food runs out",
+            "It will turn back into a dry seed"
+          ],
+          "answer_index": 2,
+          "answer": "It will turn pale, weak, and eventually die because green leaves need sunlight to make food once stored seed food runs out",
+          "explanation": "Sunlight becomes essential AFTER germination for photosynthesis.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s02_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Why do farmers plough (loosen) soil before sowing crop seeds?",
+          "options": [
+            "To remove all air from soil",
+            "To stop seeds from getting water",
+            "Loosening creates air pockets for seed respiration and prevents waterlogging",
+            "To make soil hard like brick"
+          ],
+          "answer_index": 2,
+          "answer": "Loosening creates air pockets for seed respiration and prevents waterlogging",
+          "explanation": "Loose, aerated soil balances moisture and oxygen.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s02_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Why do dry moong or chana seeds in a kitchen jar stay unsprouted for months, yet sprout in 2 days when soaked and tied in a damp cloth?",
+          "options": [
+            "Soaking softens the seed coat and the damp cloth provides BOTH moisture AND plenty of air for germination",
+            "Cloth turns dry seeds into insects",
+            "Jars have no gravity",
+            "The cloth adds sunlight"
+          ],
+          "answer_index": 0,
+          "answer": "Soaking softens the seed coat and the damp cloth provides BOTH moisture AND plenty of air for germination",
+          "explanation": "Everyday Indian kitchen sprouting applies germination science!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s02_q13",
+          "question_number": 13
+        },
+        {
+          "question": "If you turn a freshly sprouted bean seedling UPSIDE DOWN in a moist glass jar, what happens over the next few days?",
+          "options": [
+            "The shoot keeps growing straight down",
+            "Both stop growing",
+            "The root keeps growing straight up",
+            "The root curves back DOWNWARD (toward gravity) and the shoot curves back UPWARD (toward light)"
+          ],
+          "answer_index": 3,
+          "answer": "The root curves back DOWNWARD (toward gravity) and the shoot curves back UPWARD (toward light)",
+          "explanation": "Directional plant growth responses automatically correct orientation.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s02_q14",
+          "question_number": 14
+        },
+        {
+          "question": "If you place a potted seedling inside a closed cardboard box with a small hole on ONLY the LEFT side, which way will the stem bend?",
+          "options": [
+            "Straight downward",
+            "Toward the right side away from light",
+            "Toward the LEFT side where sunlight enters through the hole",
+            "It will not bend at all"
+          ],
+          "answer_index": 2,
+          "answer": "Toward the LEFT side where sunlight enters through the hole",
+          "explanation": "Shoots grow toward the direction of incoming light.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s02_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Why is it vital for plants that roots ALWAYS grow downward and shoots ALWAYS grow upward?",
+          "options": [
+            "To avoid wind",
+            "Roots need sunlight and shoots need soil",
+            "To make plants look symmetrical only",
+            "Roots anchor the plant and absorb water/minerals from soil, while shoots lift green leaves up to capture sunlight"
+          ],
+          "answer_index": 3,
+          "answer": "Roots anchor the plant and absorb water/minerals from soil, while shoots lift green leaves up to capture sunlight",
+          "explanation": "Directional growth maximizes survival in soil and air.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s02_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Which Indian scientist proved experimentally using the crescograph that plants respond to light, heat, and touch?",
+          "options": [
+            "A. P. J. Abdul Kalam",
+            "Jagadish Chandra Bose",
+            "Homi Bhabha",
+            "Vikram Sarabhai"
+          ],
+          "answer_index": 1,
+          "answer": "Jagadish Chandra Bose",
+          "explanation": "Jagadish Chandra Bose pioneered plant response research.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s02_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Where does a germinating bean seed get its food BEFORE its first green leaves open to sunlight?",
+          "options": [
+            "From sunlight directly through the root",
+            "From insects",
+            "From the stored food packed inside the seed itself (cotyledons)",
+            "From rocks"
+          ],
+          "answer_index": 2,
+          "answer": "From the stored food packed inside the seed itself (cotyledons)",
+          "explanation": "Stored seed food fuels early sprouting.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s02_q18",
+          "question_number": 18
+        },
+        {
+          "question": "In a bean plant's life cycle, which part emerges FIRST from the germinating seed?",
+          "options": [
+            "The tiny baby root grows downward first, followed by the shoot upward",
+            "The dry pod emerges first",
+            "The flower emerges first",
+            "The woody bark emerges first"
+          ],
+          "answer_index": 0,
+          "answer": "The tiny baby root grows downward first, followed by the shoot upward",
+          "explanation": "Anchoring and absorbing water first supports the emerging shoot.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s02_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Which stage comes IMMEDIATELY BEFORE 'Fruit (pod) with new seeds' in a bean plant's life cycle?",
+          "options": [
+            "Flowering on the mature plant",
+            "Germination",
+            "Seed dormancy",
+            "Death"
+          ],
+          "answer_index": 0,
+          "answer": "Flowering on the mature plant",
+          "explanation": "Flowers develop into fruits containing seeds.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s02_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which TWO stages of the mosquito's life cycle live in stagnant water and come to the surface to breathe air?",
+          "options": [
+            "None of them",
+            "Larva and pupa",
+            "Egg and adult",
+            "Adult only"
+          ],
+          "answer_index": 1,
+          "answer": "Larva and pupa",
+          "explanation": "Both larvae and pupae are aquatic air-breathers.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s02_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Which mosquito transmits MALARIA, and which transmits DENGUE and CHIKUNGUNYA?",
+          "options": [
+            "Female Anopheles transmits malaria; Aedes transmits dengue and chikungunya",
+            "Aedes transmits malaria; Anopheles transmits dengue",
+            "Butterflies transmit both",
+            "Frogs transmit both"
+          ],
+          "answer_index": 0,
+          "answer": "Female Anopheles transmits malaria; Aedes transmits dengue and chikungunya",
+          "explanation": "Key public-health knowledge in Chapter 10.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s02_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Why is breaking the mosquito life cycle at the stagnant-water stage easier than chasing adult mosquitoes?",
+          "options": [
+            "Adults cannot be killed",
+            "Hundreds of eggs, larvae, and pupae are trapped together in small puddles, so draining or oiling the water eliminates an entire generation at once",
+            "Stagnant water is magnetic",
+            "Larvae are larger than birds"
+          ],
+          "answer_index": 1,
+          "answer": "Hundreds of eggs, larvae, and pupae are trapped together in small puddles, so draining or oiling the water eliminates an entire generation at once",
+          "explanation": "Targeting aquatic breeding sites stops mosquitoes before they can fly and bite.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s02_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why does a jelly-like substance coat frog eggs (spawn) laid in a pond?",
+          "options": [
+            "It freezes the pond",
+            "It protects the delicate eggs and keeps them clustered safely in water",
+            "It turns into wings",
+            "It makes them sink into solid rock"
+          ],
+          "answer_index": 1,
+          "answer": "It protects the delicate eggs and keeps them clustered safely in water",
+          "explanation": "Protective jelly cushions developing frog embryos.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s02_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Compare how a TADPOLE breathes vs. how an ADULT FROG breathes:",
+          "options": [
+            "Neither breathes oxygen",
+            "Adult frogs have only gills",
+            "A tadpole breathes underwater using gills, while an adult frog breathes air on land using lungs (and moist skin underwater)",
+            "Tadpoles use lungs on land"
+          ],
+          "answer_index": 2,
+          "answer": "A tadpole breathes underwater using gills, while an adult frog breathes air on land using lungs (and moist skin underwater)",
+          "explanation": "Metamorphosis transforms breathing organs for land life.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s02_q25",
+          "question_number": 25
+        },
+        {
+          "question": "During a tadpole's transformation into a froglet, which pair of legs appears FIRST?",
+          "options": [
+            "Hind legs (back legs) grow first, followed by front legs",
+            "Six legs appear at once",
+            "Front legs grow first",
+            "Wings appear first"
+          ],
+          "answer_index": 0,
+          "answer": "Hind legs (back legs) grow first, followed by front legs",
+          "explanation": "Hind legs emerge first, then front legs, while the tail shrinks.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s02_q26",
+          "question_number": 26
+        },
+        {
+          "question": "What is one key SIMILARITY between the life cycles of a mosquito and a frog?",
+          "options": [
+            "Both lay their eggs in water and have aquatic immature stages",
+            "Both have tadpoles",
+            "Both have a pupa stage",
+            "Both become flying insects"
+          ],
+          "answer_index": 0,
+          "answer": "Both lay their eggs in water and have aquatic immature stages",
+          "explanation": "Both begin their life cycles in water.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s02_q27",
+          "question_number": 27
+        },
+        {
+          "question": "What is one key DIFFERENCE between the life cycles of a mosquito and a frog?",
+          "options": [
+            "Frogs lay eggs in dry sand",
+            "Frogs have wings",
+            "A mosquito has a pupa stage and becomes a flying insect, whereas a frog has tadpole/froglet stages (no pupa) and becomes an amphibian",
+            "Mosquitoes have tadpoles"
+          ],
+          "answer_index": 2,
+          "answer": "A mosquito has a pupa stage and becomes a flying insect, whereas a frog has tadpole/froglet stages (no pupa) and becomes an amphibian",
+          "explanation": "Distinguishes insect metamorphosis from amphibian metamorphosis.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s02_q28",
+          "question_number": 28
+        },
+        {
+          "question": "During which season in India are frog spawn and tadpoles most commonly seen in ponds and puddles?",
+          "options": [
+            "Freezing snowfall",
+            "Peak dry desert summer",
+            "Only in dry concrete",
+            "Rainy monsoon season"
+          ],
+          "answer_index": 3,
+          "answer": "Rainy monsoon season",
+          "explanation": "Monsoon rains fill ponds needed for frog breeding.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s02_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Why can a newly hatched tadpole NOT survive on dry land, whereas an adult frog can?",
+          "options": [
+            "Adult frogs do not need oxygen",
+            "A tadpole has no legs for land movement and breathes underwater via gills, whereas an adult frog has legs and lungs",
+            "Tadpoles are non-living",
+            "Tadpoles are afraid of sunlight"
+          ],
+          "answer_index": 1,
+          "answer": "A tadpole has no legs for land movement and breathes underwater via gills, whereas an adult frog has legs and lungs",
+          "explanation": "Anatomy matches habitat at each stage.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s02_q30",
+          "question_number": 30
+        },
+        {
+          "question": "How does the insectivorous plant Drosera catch an insect?",
+          "options": [
+            "It uses a magnet",
+            "It shoots water",
+            "Its saucer-shaped leaves have sticky hair-like projections that move inward to trap the insect",
+            "It runs after the insect"
+          ],
+          "answer_index": 2,
+          "answer": "Its saucer-shaped leaves have sticky hair-like projections that move inward to trap the insect",
+          "explanation": "Shows visible plant movement and response to touch.",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s02_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being living vs. non-living?",
+          "options": [
+            "Mushroom",
+            "Earthworm",
+            "Drifting cloud",
+            "Rose plant"
+          ],
+          "answer_index": 2,
+          "answer": "Drifting cloud",
+          "explanation": "A cloud is non-living; the other three are living organisms.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s02_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on how animals reproduce?",
+          "options": [
+            "Hen",
+            "Dog",
+            "Mosquito",
+            "Frog"
+          ],
+          "answer_index": 1,
+          "answer": "Dog",
+          "explanation": "A dog gives birth to live young ones; hen, frog, and mosquito lay eggs.",
+          "topic_tag": "reproduction",
+          "id": "g6_ch10_qz_s02_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on stages in a frog's life cycle?",
+          "options": [
+            "Tadpole",
+            "Pupa",
+            "Froglet",
+            "Spawn (egg)"
+          ],
+          "answer_index": 1,
+          "answer": "Pupa",
+          "explanation": "Pupa belongs to a mosquito's (insect's) life cycle, NOT a frog's!",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s02_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on stages in a mosquito's life cycle?",
+          "options": [
+            "Egg",
+            "Larva",
+            "Pupa",
+            "Tadpole"
+          ],
+          "answer_index": 3,
+          "answer": "Tadpole",
+          "explanation": "Tadpole belongs to a frog's life cycle, NOT a mosquito's!",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s02_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Why is excretion important for all living beings?",
+          "options": [
+            "If metabolic waste products accumulate inside the body, they become toxic and harmful",
+            "To prevent breathing",
+            "To make the body heavier",
+            "To stop growth"
+          ],
+          "answer_index": 0,
+          "answer": "If metabolic waste products accumulate inside the body, they become toxic and harmful",
+          "explanation": "Excretion maintains internal health.",
+          "topic_tag": "excretion",
+          "id": "g6_ch10_qz_s02_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Is a dry bean seed stored in a jar living or non-living?",
+          "options": [
+            "Dead forever",
+            "Completely non-living like a pebble",
+            "Living (in a dormant resting state), because it holds a living embryo that sprouts when given air, moisture, and warmth",
+            "A type of mineral"
+          ],
+          "answer_index": 2,
+          "answer": "Living (in a dormant resting state), because it holds a living embryo that sprouts when given air, moisture, and warmth",
+          "explanation": "Dormant seeds are alive and resume active growth under right conditions.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s02_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Why is it important that farmers scatter seeds into loose moist soil without worrying about which way each seed lands?",
+          "options": [
+            "Because shoots grow underground",
+            "Because seeds only land upright",
+            "Because gravity and light automatically guide every root downward and every shoot upward!",
+            "Because roots can grow in air"
+          ],
+          "answer_index": 2,
+          "answer": "Because gravity and light automatically guide every root downward and every shoot upward!",
+          "explanation": "Directional growth responses guarantee proper orientation.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s02_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Which life process is shown when a sunflower turns its face toward the Sun?",
+          "options": [
+            "Reproduction",
+            "Movement and response to a stimulus (sunlight)",
+            "Excretion",
+            "Freezing"
+          ],
+          "answer_index": 1,
+          "answer": "Movement and response to a stimulus (sunlight)",
+          "explanation": "Responding to light with directional movement.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s02_q39",
+          "question_number": 39
+        },
+        {
+          "question": "What happens to the mass and size of a living organism during GROWTH?",
+          "options": [
+            "Nothing changes",
+            "Both size and mass increase permanently as new living material is built from food",
+            "Only air inside increases temporarily",
+            "Both decrease to zero"
+          ],
+          "answer_index": 1,
+          "answer": "Both size and mass increase permanently as new living material is built from food",
+          "explanation": "True biological growth builds new living tissue.",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s02_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of the following is an example of plant EXCRETION?",
+          "options": [
+            "Flowers blooming",
+            "Roots growing downward",
+            "Seeds germinating",
+            "Tiny droplets of excess water/minerals on grass leaf edges, or gums and resins"
+          ],
+          "answer_index": 3,
+          "answer": "Tiny droplets of excess water/minerals on grass leaf edges, or gums and resins",
+          "explanation": "Plants remove excess water and waste gums/resins.",
+          "topic_tag": "excretion",
+          "id": "g6_ch10_qz_s02_q41",
+          "question_number": 41
+        },
+        {
+          "question": "What is the purpose of covering overhead water tanks tightly with lids at home?",
+          "options": [
+            "To keep water at 100 °C",
+            "To stop water from being liquid",
+            "To help tadpoles grow",
+            "To prevent female mosquitoes from laying eggs in the standing water"
+          ],
+          "answer_index": 3,
+          "answer": "To prevent female mosquitoes from laying eggs in the standing water",
+          "explanation": "Blocks mosquito access to standing water.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s02_q42",
+          "question_number": 42
+        },
+        {
+          "question": "In a bean plant's life cycle, what happens right after the mature plant produces dry pods full of mature seeds?",
+          "options": [
+            "The seeds disappear",
+            "The parent bean plant eventually turns yellow, dries up, and dies, while its seeds start the next generation",
+            "The parent plant turns into a frog",
+            "The plant lives forever"
+          ],
+          "answer_index": 1,
+          "answer": "The parent bean plant eventually turns yellow, dries up, and dies, while its seeds start the next generation",
+          "explanation": "Completes the individual life cycle while continuing the species.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s02_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Why do we say that breathing is only PART of respiration?",
+          "options": [
+            "Respiration does not use oxygen",
+            "Breathing happens only in plants",
+            "They are unrelated",
+            "Breathing moves air in and out of the body, while respiration also includes using that oxygen inside cells to release energy from food"
+          ],
+          "answer_index": 3,
+          "answer": "Breathing moves air in and out of the body, while respiration also includes using that oxygen inside cells to release energy from food",
+          "explanation": "Clarifies the distinction between breathing and cellular respiration.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s02_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Which of the following stimuli causes Amla leaves to fold up in the evening?",
+          "options": [
+            "Loud sound",
+            "Touch by a finger",
+            "Decrease in light (darkness after sunset)",
+            "Magnetism"
+          ],
+          "answer_index": 2,
+          "answer": "Decrease in light (darkness after sunset)",
+          "explanation": "Amla leaves respond to daily light/dark cycles.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s02_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of the following stimuli causes Mimosa (chhui-mui) leaflets to fold up rapidly?",
+          "options": [
+            "Cold ice only",
+            "Touch (mechanical contact)",
+            "Magnetism",
+            "Music"
+          ],
+          "answer_index": 1,
+          "answer": "Touch (mechanical contact)",
+          "explanation": "Mimosa is famous for its rapid touch response.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s02_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Why do desert air coolers need to be emptied and dried once a week during summer?",
+          "options": [
+            "To make the fan magnetic",
+            "Because water turns into oil",
+            "Because coolers freeze in summer",
+            "To prevent stagnant cooler water from becoming a breeding ground for dengue-spreading Aedes mosquitoes"
+          ],
+          "answer_index": 3,
+          "answer": "To prevent stagnant cooler water from becoming a breeding ground for dengue-spreading Aedes mosquitoes",
+          "explanation": "Aedes mosquitoes love clean stagnant water in coolers!",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s02_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which of the following living organisms does NOT reproduce by laying eggs?",
+          "options": [
+            "Pigeon",
+            "Cat",
+            "Mosquito",
+            "Frog"
+          ],
+          "answer_index": 1,
+          "answer": "Cat",
+          "explanation": "Cats are mammals that give birth to live kittens.",
+          "topic_tag": "reproduction",
+          "id": "g6_ch10_qz_s02_q48",
+          "question_number": 48
+        },
+        {
+          "question": "What do ALL living beings—from bacteria and bean plants to mosquitoes, frogs, and humans—eventually experience at the end of their lifespan?",
+          "options": [
+            "Flying",
+            "Turning into a seed",
+            "Death",
+            "Metamorphosis into a frog"
+          ],
+          "answer_index": 2,
+          "answer": "Death",
+          "explanation": "Every living organism has a finite lifespan ending in death.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s02_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Which Indian scientist's work proved that plants are not passive objects, but sensitive living organisms?",
+          "options": [
+            "Bhaskara",
+            "Jagadish Chandra Bose",
+            "Srinivasa Ramanujan",
+            "Aryabhata"
+          ],
+          "answer_index": 1,
+          "answer": "Jagadish Chandra Bose",
+          "explanation": "Bose's crescograph experiments revolutionized plant physiology.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s02_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "level": 3,
+      "title": "Level 3: Intermediate — Four-Pot Lab, Tropisms & Disease Control",
+      "difficulty": "Medium",
+      "recommended_time_minutes": 35,
+      "passing_score_percent": 70,
+      "questions": [
+        {
+          "question": "A student sets up 4 pots with 10 bean seeds each:\n• Pot 1: Dry soil, sunlight\n• Pot 2: Moist soil, sunlight\n• Pot 3: Moist soil, dark cupboard\n• Pot 4: Flooded soil (submerged in 5 cm water), sunlight\nIn which TWO pots will seeds germinate, and what does comparing Pot 2 and Pot 3 prove?",
+          "options": [
+            "Pots 1 and 2 germinate; proves water is not needed",
+            "Only Pot 2 germinates; proves sunlight is mandatory",
+            "Pots 2 and 3 germinate; comparing them proves SUNLIGHT is NOT essential for germination!",
+            "Pots 2 and 4 germinate; proves air is not needed"
+          ],
+          "answer_index": 2,
+          "answer": "Pots 2 and 3 germinate; comparing them proves SUNLIGHT is NOT essential for germination!",
+          "explanation": "Pot 2 and Pot 3 differ ONLY in sunlight, and both germinate!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s03_q01",
+          "question_number": 1
+        },
+        {
+          "question": "In the 4-pot experiment above, comparing Pot 2 (moist soil, sunlight) and Pot 4 (flooded soil, sunlight) proves that:",
+          "options": [
+            "Sunlight stops germination",
+            "Soil is not needed",
+            "Water is not needed",
+            "AIR (oxygen) is essential for seed germination—excess water drives out soil air and stops sprouting"
+          ],
+          "answer_index": 3,
+          "answer": "AIR (oxygen) is essential for seed germination—excess water drives out soil air and stops sprouting",
+          "explanation": "Both have sunlight and water, but Pot 4 lacks air!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s03_q02",
+          "question_number": 2
+        },
+        {
+          "question": "In the 4-pot experiment above, comparing Pot 1 (dry soil, sunlight) and Pot 2 (moist soil, sunlight) proves that:",
+          "options": [
+            "Air is not needed",
+            "Sunlight is not needed",
+            "Darkness stops germination",
+            "WATER (moisture) is essential for seed germination"
+          ],
+          "answer_index": 3,
+          "answer": "WATER (moisture) is essential for seed germination",
+          "explanation": "Both have sunlight and air, but Pot 1 lacks water!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s03_q03",
+          "question_number": 3
+        },
+        {
+          "question": "A student places 10 soaked bean seeds on damp cotton inside a refrigerator (4 °C) and 10 identical soaked bean seeds on damp cotton on a warm kitchen counter (28 °C). Only the kitchen seeds germinate in 3 days! What additional condition for germination does this prove?",
+          "options": [
+            "Refrigerators have no air",
+            "Cotton stops working at 4 °C",
+            "Seeds need boiling water",
+            "Suitable WARMTH (temperature) is also essential for seed germination"
+          ],
+          "answer_index": 3,
+          "answer": "Suitable WARMTH (temperature) is also essential for seed germination",
+          "explanation": "Along with air and water, suitable warmth is required for germination enzymes to work!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s03_q04",
+          "question_number": 4
+        },
+        {
+          "question": "A student places a freshly sprouted bean seedling horizontally on damp blotting paper inside a dark box (no light at all!). After 3 days, the root still curves DOWNWARD and the shoot still curves UPWARD! What stimulus guided them in total darkness?",
+          "options": [
+            "Sunlight",
+            "Wind",
+            "Sound",
+            "Gravity (roots grow toward gravity, shoots grow away from gravity!)"
+          ],
+          "answer_index": 3,
+          "answer": "Gravity (roots grow toward gravity, shoots grow away from gravity!)",
+          "explanation": "Even in total darkness, gravity guides roots downward and shoots upward!",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s03_q05",
+          "question_number": 5
+        },
+        {
+          "question": "A student places a small potted plant inside a dark box with a tiny hole on the right wall. After 5 days, the stem bends sharply toward the right hole. Then the student turns the pot 180° so the bent stem now points left (away from the hole). What happens over the next 5 days?",
+          "options": [
+            "The growing tip of the stem bends back toward the right hole again, forming an S-shaped curve!",
+            "The plant dies immediately",
+            "The stem stays pointing left forever",
+            "The roots grow out of the hole"
+          ],
+          "answer_index": 0,
+          "answer": "The growing tip of the stem bends back toward the right hole again, forming an S-shaped curve!",
+          "explanation": "Active growing shoot tips continuously reorient toward light!",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s03_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Why does a bean seedling grown completely in a dark cupboard look tall, thin, and pale yellow instead of sturdy and dark green?",
+          "options": [
+            "It is turning into a root",
+            "Without sunlight, its leaves cannot make green chlorophyll or perform photosynthesis, so it stretches weakly searching for light",
+            "It has too much water",
+            "Darkness paints leaves yellow"
+          ],
+          "answer_index": 1,
+          "answer": "Without sunlight, its leaves cannot make green chlorophyll or perform photosynthesis, so it stretches weakly searching for light",
+          "explanation": "Demonstrates why sunlight is essential AFTER germination.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s03_q07",
+          "question_number": 7
+        },
+        {
+          "question": "A student notices tiny water droplets along the margins of grass blades on a cool, humid morning. Which TWO processes from Chapters 8 and 10 could explain droplets on leaves?",
+          "options": [
+            "Respiration and reproduction",
+            "Threshing and winnowing",
+            "Evaporation and freezing",
+            "Plant excretion of excess water (guttation) AND condensation of morning dew from cool air"
+          ],
+          "answer_index": 3,
+          "answer": "Plant excretion of excess water (guttation) AND condensation of morning dew from cool air",
+          "explanation": "Both plant excretion and atmospheric condensation produce morning leaf droplets!",
+          "topic_tag": "excretion",
+          "id": "g6_ch10_qz_s03_q08",
+          "question_number": 8
+        },
+        {
+          "question": "If you coat the entire underside of a plant's leaves with thick petroleum jelly (Vaseline), why does the plant become unhealthy after a few days?",
+          "options": [
+            "The leaf becomes too heavy",
+            "Vaseline makes the leaf too shiny",
+            "Vaseline freezes the leaf",
+            "The jelly blocks the microscopic STOMATA, preventing the plant from exchanging gases (air) for respiration and food-making!"
+          ],
+          "answer_index": 3,
+          "answer": "The jelly blocks the microscopic STOMATA, preventing the plant from exchanging gases (air) for respiration and food-making!",
+          "explanation": "Proves stomata are vital for plant gas exchange!",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s03_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Why does a small pond with stagnant water develop hundreds of mosquito larvae within a week, while a nearby fast-flowing stream has almost none?",
+          "options": [
+            "Streams have no oxygen",
+            "Mosquitoes dislike clean water",
+            "Streams are too cold",
+            "Female mosquitoes need calm, stagnant water to lay eggs and allow aquatic larvae/pupae to breathe quietly at the surface; fast currents sweep them away"
+          ],
+          "answer_index": 3,
+          "answer": "Female mosquitoes need calm, stagnant water to lay eggs and allow aquatic larvae/pupae to breathe quietly at the surface; fast currents sweep them away",
+          "explanation": "Stagnant water is essential for the aquatic stages of the mosquito life cycle.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s03_q10",
+          "question_number": 10
+        },
+        {
+          "question": "In a school health drive, students pour a spoonful of kerosene oil into a stagnant puddle containing mosquito larvae and pupae. After 2 hours, all larvae and pupae stop moving and die. Why?",
+          "options": [
+            "Oil floats on top of water and cuts off air at the surface, suffocating the larvae and pupae when they try to breathe",
+            "Oil dissolves the larvae",
+            "Larvae eat oil and turn into frogs",
+            "Oil freezes the puddle"
+          ],
+          "answer_index": 0,
+          "answer": "Oil floats on top of water and cuts off air at the surface, suffocating the larvae and pupae when they try to breathe",
+          "explanation": "Floating oil blocks surface air exchange.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s03_q11",
+          "question_number": 11
+        },
+        {
+          "question": "A biology class observes a pond over 8 weeks during monsoon:\n• Week 1: Jelly-like egg clusters (spawn)\n• Week 3: Swimming fish-like creatures with long tails and no legs\n• Week 6: Creatures with 4 legs and a short shrinking tail\n• Week 8: Tailless creatures hopping onto the muddy bank\nIdentify the stages at Week 3 and Week 6:",
+          "options": [
+            "Week 3 = Larva; Week 6 = Pupa",
+            "Week 3 = Tadpole; Week 6 = Froglet",
+            "Week 3 = Spawn; Week 6 = Adult",
+            "Week 3 = Froglet; Week 6 = Tadpole"
+          ],
+          "answer_index": 1,
+          "answer": "Week 3 = Tadpole; Week 6 = Froglet",
+          "explanation": "Tracks the exact timeline of frog metamorphosis!",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s03_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Why is it important for a frog to lay HUNDREDS of eggs (spawn) at one time in a pond?",
+          "options": [
+            "Because many eggs and tiny tadpoles get eaten by fish, birds, and insects—laying hundreds ensures enough survive to become adult frogs!",
+            "Because adult frogs eat all their own eggs",
+            "Because ponds need jelly",
+            "Because each egg grows into 10 frogs"
+          ],
+          "answer_index": 0,
+          "answer": "Because many eggs and tiny tadpoles get eaten by fish, birds, and insects—laying hundreds ensures enough survive to become adult frogs!",
+          "explanation": "High egg numbers compensate for high aquatic predation.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s03_q13",
+          "question_number": 13
+        },
+        {
+          "question": "A student compares a MOSQUITO PUPA and a FROGLET. Which statement is TRUE?",
+          "options": [
+            "A mosquito pupa has four legs",
+            "A froglet has wings",
+            "Both are identical",
+            "A mosquito pupa is a non-feeding transforming stage in water, whereas a froglet is an active, legged transitional stage preparing to move onto land"
+          ],
+          "answer_index": 3,
+          "answer": "A mosquito pupa is a non-feeding transforming stage in water, whereas a froglet is an active, legged transitional stage preparing to move onto land",
+          "explanation": "Compares transitional stages of insect vs. amphibian.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s03_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Why does a dry gram seed swell up to nearly double its size after being soaked in water overnight?",
+          "options": [
+            "Air inflates it like a balloon",
+            "The seed is growing into a rock",
+            "Water enters through the tiny pore and softens/swells the seed coat and internal stored food, preparing the embryo for germination",
+            "It is rotting"
+          ],
+          "answer_index": 2,
+          "answer": "Water enters through the tiny pore and softens/swells the seed coat and internal stored food, preparing the embryo for germination",
+          "explanation": "Water absorption (imbibition) is the first visible step of germination.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s03_q15",
+          "question_number": 15
+        },
+        {
+          "question": "A student boils 10 bean seeds in 100 °C water for 10 minutes, cools them, and places them on damp cotton in warm air. After 10 days, ZERO seeds germinate. Why?",
+          "options": [
+            "Boiling made the seed coat too hard",
+            "Boiling at 100 °C killed the living baby plant (embryo) inside the seeds—dead seeds cannot germinate!",
+            "Cotton was too warm",
+            "Boiling removed all water"
+          ],
+          "answer_index": 1,
+          "answer": "Boiling at 100 °C killed the living baby plant (embryo) inside the seeds—dead seeds cannot germinate!",
+          "explanation": "Proves germination requires a LIVING embryo inside the seed!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s03_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Which statement accurately compares growth in a CRYSTAL OF SALT vs. growth in a BEAN SEEDLING?",
+          "options": [
+            "A salt crystal grows externally by adding identical salt layers from outside (non-living); a bean seedling grows internally from food, respires, responds to stimuli, and reproduces (living)",
+            "A bean seedling grows by adding salt",
+            "Both are living growth",
+            "Neither is real growth"
+          ],
+          "answer_index": 0,
+          "answer": "A salt crystal grows externally by adding identical salt layers from outside (non-living); a bean seedling grows internally from food, respires, responds to stimuli, and reproduces (living)",
+          "explanation": "Distinguishes non-living accretion from living biological growth.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s03_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Why do farmers add fish like Gambusia (mosquitofish) to village ponds and water tanks?",
+          "options": [
+            "These small fish eat mosquito larvae and pupae in the water, naturally controlling malaria and dengue without using oil or chemicals!",
+            "Fish turn into mosquitoes",
+            "Fish block sunlight",
+            "Fish drink all the stagnant water"
+          ],
+          "answer_index": 0,
+          "answer": "These small fish eat mosquito larvae and pupae in the water, naturally controlling malaria and dengue without using oil or chemicals!",
+          "explanation": "Eco-friendly biological control of the mosquito life cycle!",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s03_q18",
+          "question_number": 18
+        },
+        {
+          "question": "If you touch a Mimosa (chhui-mui) leaf, it folds in 1 second. After 15–20 minutes of being left undisturbed, what happens to the leaf?",
+          "options": [
+            "It falls off permanently",
+            "It turns into a flower",
+            "It stays folded forever",
+            "It slowly opens back up to its normal spread-out position!"
+          ],
+          "answer_index": 3,
+          "answer": "It slowly opens back up to its normal spread-out position!",
+          "explanation": "The touch response is temporary and reversible.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s03_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Why might folding its leaves quickly when touched help a Mimosa plant survive in nature?",
+          "options": [
+            "It makes the plant taller",
+            "It traps birds",
+            "Sudden drooping makes the plant look wilted/unappealing and startles grazing animals or insects away!",
+            "It helps the plant walk"
+          ],
+          "answer_index": 2,
+          "answer": "Sudden drooping makes the plant look wilted/unappealing and startles grazing animals or insects away!",
+          "explanation": "Adaptive survival value of rapid touch response.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s03_q20",
+          "question_number": 20
+        },
+        {
+          "question": "A student places a live potted plant and a burning candle under separate glass jars. Which gas does the plant take in for RESPIRATION (especially at night)?",
+          "options": [
+            "Helium",
+            "Oxygen (and it gives out carbon dioxide during respiration, just like animals!)",
+            "Argon",
+            "Nitrogen"
+          ],
+          "answer_index": 1,
+          "answer": "Oxygen (and it gives out carbon dioxide during respiration, just like animals!)",
+          "explanation": "Respiration in both plants and animals consumes oxygen and releases carbon dioxide.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s03_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Why do elders sometimes advise NOT sleeping directly under a huge dense tree at night?",
+          "options": [
+            "At night, photosynthesis stops while respiration continues, so trees take in oxygen and release carbon dioxide (though in open air it disperses quickly)",
+            "Trees eat people at night",
+            "Trees freeze the air",
+            "Stomata disappear at night"
+          ],
+          "answer_index": 0,
+          "answer": "At night, photosynthesis stops while respiration continues, so trees take in oxygen and release carbon dioxide (though in open air it disperses quickly)",
+          "explanation": "Connects 24-hour plant respiration to daytime-only photosynthesis.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s03_q22",
+          "question_number": 22
+        },
+        {
+          "question": "What is the correct order of life-cycle stages for a flowering plant?",
+          "options": [
+            "Fruit → Seed → Death → Germination",
+            "Seed → Flowering → Germination → Fruit",
+            "Seed → Germination → Seedling → Mature plant → Flowering → Fruit with seeds → Death",
+            "Seedling → Seed → Fruit → Flowering"
+          ],
+          "answer_index": 2,
+          "answer": "Seed → Germination → Seedling → Mature plant → Flowering → Fruit with seeds → Death",
+          "explanation": "Follows natural biological progression.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s03_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Which of the following is an example of a living being showing EXCRETION?",
+          "options": [
+            "A cloud dropping rain",
+            "A car releasing exhaust smoke",
+            "A kettle releasing steam",
+            "A dog urinating, a runner sweating, and a rubber tree oozing latex/gum"
+          ],
+          "answer_index": 3,
+          "answer": "A dog urinating, a runner sweating, and a rubber tree oozing latex/gum",
+          "explanation": "Excretion applies specifically to living organisms removing metabolic wastes.",
+          "topic_tag": "excretion",
+          "id": "g6_ch10_qz_s03_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Why did Jagadish Chandra Bose need to invent the CRESCOGRAPH instead of just using an ordinary 15 cm school ruler to study plant growth?",
+          "options": [
+            "Rulers cannot touch plants",
+            "Plants grow so slowly (micrometres per minute) that an ordinary 1 mm ruler cannot detect instant growth or rapid microscopic responses to stimuli!",
+            "Rulers are magnetic",
+            "Plants only grow in metres"
+          ],
+          "answer_index": 1,
+          "answer": "Plants grow so slowly (micrometres per minute) that an ordinary 1 mm ruler cannot detect instant growth or rapid microscopic responses to stimuli!",
+          "explanation": "The crescograph magnified microscopic plant growth up to 10,000 times!",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s03_q25",
+          "question_number": 25
+        },
+        {
+          "question": "A student observes that a potted plant's roots have grown out through the bottom drainage hole of the pot, pointing straight down. Why?",
+          "options": [
+            "Sunlight is under the pot",
+            "Roots are running away from soil",
+            "The pot pushed them magnetically",
+            "Roots naturally grow downward in response to gravity and in search of moisture"
+          ],
+          "answer_index": 3,
+          "answer": "Roots naturally grow downward in response to gravity and in search of moisture",
+          "explanation": "Downward root growth continues even beyond the pot.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s03_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Which pair of animals BOTH lay eggs in water and have aquatic young stages?",
+          "options": [
+            "Cow and butterfly",
+            "Frog and mosquito",
+            "Hen and dog",
+            "Sparrow and cat"
+          ],
+          "answer_index": 1,
+          "answer": "Frog and mosquito",
+          "explanation": "Both frogs (spawn/tadpole) and mosquitoes (egg/larva/pupa) breed in water.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s03_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Which stage of a mosquito's life cycle is the ONLY stage that bites humans and spreads diseases like dengue or malaria?",
+          "options": [
+            "Egg",
+            "Pupa",
+            "Larva",
+            "Adult female mosquito"
+          ],
+          "answer_index": 3,
+          "answer": "Adult female mosquito",
+          "explanation": "Eggs, larvae, and pupae stay in water; only the flying adult female bites.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s03_q28",
+          "question_number": 28
+        },
+        {
+          "question": "A tadpole's diet is mostly algae and tiny water plants, whereas an adult frog catches insects with its sticky tongue. What does this show about a frog's life cycle?",
+          "options": [
+            "Adult frogs eat only algae",
+            "Tadpoles are adult fish",
+            "Frogs do not need food",
+            "Not only do its body shape, legs, tail, and breathing organs change during metamorphosis—even its habitat and diet transform completely!"
+          ],
+          "answer_index": 3,
+          "answer": "Not only do its body shape, legs, tail, and breathing organs change during metamorphosis—even its habitat and diet transform completely!",
+          "explanation": "Complete ecological transformation from aquatic herbivore to amphibious carnivore!",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s03_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Why does a seed kept in a tightly sealed, completely air-free vacuum jar with damp cotton FAIL to germinate?",
+          "options": [
+            "Vacuum freezes cotton",
+            "Seeds need carbon dioxide only",
+            "Without air (oxygen), the seed cannot respire to release energy for germination",
+            "Without sunlight it dies"
+          ],
+          "answer_index": 2,
+          "answer": "Without air (oxygen), the seed cannot respire to release energy for germination",
+          "explanation": "Oxygen from air is strictly required for germination.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s03_q30",
+          "question_number": 30
+        },
+        {
+          "question": "A student puts 5 bean seeds in moist sand, 5 in moist garden soil, and 5 on damp cotton—all at 28 °C with plenty of air. Seeds germinate in ALL THREE! What does this prove?",
+          "options": [
+            "Sand is living",
+            "Seeds hate garden soil",
+            "Cotton is made of soil",
+            "Soil itself is NOT strictly required for germination—only air, moisture, and warmth are needed (soil is needed later for anchorage and minerals!)"
+          ],
+          "answer_index": 3,
+          "answer": "Soil itself is NOT strictly required for germination—only air, moisture, and warmth are needed (soil is needed later for anchorage and minerals!)",
+          "explanation": "Separates germination requirements from long-term plant growth requirements.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s03_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Which of the following is a living thing that grows throughout its ENTIRE life, unlike humans who stop growing taller after adulthood?",
+          "options": [
+            "A dog",
+            "A sparrow",
+            "A human being",
+            "A tree (such as a banyan or mango tree)"
+          ],
+          "answer_index": 3,
+          "answer": "A tree (such as a banyan or mango tree)",
+          "explanation": "Most plants continue growing new branches, roots, and girth throughout their lives.",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s03_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Why is a freshly plucked green leaf still considered part of a living organism for a short while, whereas a dry brown fallen leaf is dead?",
+          "options": [
+            "Dry leaves reproduce",
+            "A dry fallen leaf has permanently ceased all life processes (respiration, food-making, response), making it dead/non-living",
+            "Green leaves walk",
+            "Brown leaves are made of plastic"
+          ],
+          "answer_index": 1,
+          "answer": "A dry fallen leaf has permanently ceased all life processes (respiration, food-making, response), making it dead/non-living",
+          "explanation": "Permanent cessation of life processes defines death.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s03_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of the following correctly pairs an organism with its respiratory structure?",
+          "options": [
+            "Plant leaf → Lungs | Tadpole → Stomata | Human → Gills",
+            "Plant leaf → Stomata | Tadpole → Gills | Human → Lungs",
+            "Plant leaf → Gills | Tadpole → Lungs | Human → Stomata",
+            "All three use stomata"
+          ],
+          "answer_index": 1,
+          "answer": "Plant leaf → Stomata | Tadpole → Gills | Human → Lungs",
+          "explanation": "Matches each organism to its gas-exchange organ.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s03_q34",
+          "question_number": 34
+        },
+        {
+          "question": "A student touches a hot pan and pulls their hand back in 0.2 seconds. Why is responding quickly to stimuli vital for survival?",
+          "options": [
+            "It stops respiration",
+            "It causes germination",
+            "Rapid responses protect living beings from injury, predators, and harsh conditions",
+            "It makes the pan cooler"
+          ],
+          "answer_index": 2,
+          "answer": "Rapid responses protect living beings from injury, predators, and harsh conditions",
+          "explanation": "Sensitivity to stimuli is a key survival mechanism.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s03_q35",
+          "question_number": 35
+        },
+        {
+          "question": "If you put a small dish of water next to a potted plant in a dry room, the water evaporates. If you water the plant, it grows. Which one is a living process?",
+          "options": [
+            "Neither is living",
+            "Water evaporating is living",
+            "The plant growing (living); water evaporating is a non-living physical change",
+            "Both are living processes"
+          ],
+          "answer_index": 2,
+          "answer": "The plant growing (living); water evaporating is a non-living physical change",
+          "explanation": "Distinguishes biological growth from physical phase change.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s03_q36",
+          "question_number": 36
+        },
+        {
+          "question": "In a bean plant's life cycle, what is inside a mature green bean pod?",
+          "options": [
+            "Tadpoles",
+            "Larvae",
+            "Stomata only",
+            "Seeds (which can germinate into new bean plants)"
+          ],
+          "answer_index": 3,
+          "answer": "Seeds (which can germinate into new bean plants)",
+          "explanation": "Pods are fruits protecting the seeds.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s03_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Why do municipal health workers inspect rooftop water tanks, construction puddles, and flower-pot trays after heavy monsoon rains?",
+          "options": [
+            "To check soil germination",
+            "To eliminate stagnant rainwater where Aedes and Anopheles mosquitoes lay eggs and breed",
+            "To count frogs",
+            "To measure temperature"
+          ],
+          "answer_index": 1,
+          "answer": "To eliminate stagnant rainwater where Aedes and Anopheles mosquitoes lay eggs and breed",
+          "explanation": "Post-rain stagnant water causes surges in dengue and malaria.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s03_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Which of the following is a TRUE statement about ALL living beings?",
+          "options": [
+            "They all lay eggs in water",
+            "They are made of living cells/tissues, need nutrition, respire, grow, excrete, respond to stimuli, reproduce, and eventually die",
+            "They all make their own food by photosynthesis",
+            "They all have legs"
+          ],
+          "answer_index": 1,
+          "answer": "They are made of living cells/tissues, need nutrition, respire, grow, excrete, respond to stimuli, reproduce, and eventually die",
+          "explanation": "Universal criteria of life.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s03_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Why does a climbing plant like a money plant or bitter gourd coil around a bamboo pole when its tendril touches the pole?",
+          "options": [
+            "The tendril is non-living",
+            "Wind ties it in knots",
+            "The tendril senses the stimulus of touch (contact) and grows/coils around the pole for support",
+            "The pole is magnetic"
+          ],
+          "answer_index": 2,
+          "answer": "The tendril senses the stimulus of touch (contact) and grows/coils around the pole for support",
+          "explanation": "Demonstrates plant response to touch stimulus.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s03_q40",
+          "question_number": 40
+        },
+        {
+          "question": "A student observes a mosquito larva in a glass jar of pond water. Every few seconds it wriggles up to the top surface and pokes its tail-end breathing tube into the air. Why?",
+          "options": [
+            "To turn into a frog",
+            "To eat dry dust",
+            "To breathe atmospheric oxygen from the air above the water",
+            "To catch sunlight"
+          ],
+          "answer_index": 2,
+          "answer": "To breathe atmospheric oxygen from the air above the water",
+          "explanation": "Mosquito larvae use a breathing siphon at the water surface.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s03_q41",
+          "question_number": 41
+        },
+        {
+          "question": "What happens to a tadpole's tail as it transforms into an adult frog?",
+          "options": [
+            "It turns into a third leg",
+            "It grows twice as long",
+            "It falls off like a dry leaf",
+            "It is gradually absorbed/shrunk by the body until it disappears completely"
+          ],
+          "answer_index": 3,
+          "answer": "It is gradually absorbed/shrunk by the body until it disappears completely",
+          "explanation": "Tail resorption is a hallmark of frog metamorphosis.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s03_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which of the following is an example of a plant showing movement WITHOUT growing taller?",
+          "options": [
+            "A tree trunk getting thicker over 10 years",
+            "A dead branch falling in wind",
+            "Mimosa (chhui-mui) folding its leaves on touch, or Drosera folding its sticky hairs around an insect",
+            "A seed sitting dry in a jar"
+          ],
+          "answer_index": 2,
+          "answer": "Mimosa (chhui-mui) folding its leaves on touch, or Drosera folding its sticky hairs around an insect",
+          "explanation": "Rapid reversible plant movements occur without growth.",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s03_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Why is a wooden boat floating on a river NON-LIVING even though it is made from a tree and moves along the water?",
+          "options": [
+            "Boats are too heavy to be alive",
+            "The wood is dead (no life processes) and the boat moves only because of water currents or oars, not on its own",
+            "Rivers are non-living",
+            "Wood never came from a living thing"
+          ],
+          "answer_index": 1,
+          "answer": "The wood is dead (no life processes) and the boat moves only because of water currents or oars, not on its own",
+          "explanation": "Clearly separates dead biological material from living organisms.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s03_q44",
+          "question_number": 44
+        },
+        {
+          "question": "A student plants a bean seed 30 cm deep in heavy, compacted wet clay soil. Why might it fail to emerge even if it sprouts?",
+          "options": [
+            "Too little air deep in compacted clay, and the tiny stored food inside the seed runs out before the shoot can reach sunlight!",
+            "Bean seeds hate soil",
+            "Clay is too bright",
+            "Roots cannot grow downward"
+          ],
+          "answer_index": 0,
+          "answer": "Too little air deep in compacted clay, and the tiny stored food inside the seed runs out before the shoot can reach sunlight!",
+          "explanation": "Proper shallow sowing depth ensures air and timely emergence into sunlight.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s03_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of the following is NOT a characteristic of a froglet?",
+          "options": [
+            "Having developing legs",
+            "Having a shrinking tail",
+            "Transitioning from water to land",
+            "Having wings for flying"
+          ],
+          "answer_index": 3,
+          "answer": "Having wings for flying",
+          "explanation": "Froglets have legs and a shrinking tail, never wings.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s03_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Why do we say that a seed is the link between two generations of a plant?",
+          "options": [
+            "Seeds never die",
+            "The parent plant produces seeds before dying, and each seed carries a living embryo that grows into the next generation of plants",
+            "Seeds are made of soil",
+            "Seeds turn into animals"
+          ],
+          "answer_index": 1,
+          "answer": "The parent plant produces seeds before dying, and each seed carries a living embryo that grows into the next generation of plants",
+          "explanation": "Seeds bridge one generation to the next in the plant life cycle.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s03_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which pair of plants BOTH show visible leaf-folding responses to external stimuli?",
+          "options": [
+            "Mango and banyan",
+            "Mimosa (chhui-mui, responds to touch) and Amla (responds to darkness after sunset)",
+            "Cactus and pine",
+            "Wheat and rice"
+          ],
+          "answer_index": 1,
+          "answer": "Mimosa (chhui-mui, responds to touch) and Amla (responds to darkness after sunset)",
+          "explanation": "Both are explicitly highlighted in NCERT Curiosity Chapter 10.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s03_q48",
+          "question_number": 48
+        },
+        {
+          "question": "What is the main difference between the life cycle of a human and the life cycle of a frog?",
+          "options": [
+            "Humans have a pupa stage",
+            "A human baby looks like a small version of an adult (no metamorphosis), whereas a frog hatches as a fish-like aquatic tadpole and undergoes dramatic metamorphosis into a tailless amphibian",
+            "Humans lay eggs in ponds",
+            "Frogs do not grow"
+          ],
+          "answer_index": 1,
+          "answer": "A human baby looks like a small version of an adult (no metamorphosis), whereas a frog hatches as a fish-like aquatic tadpole and undergoes dramatic metamorphosis into a tailless amphibian",
+          "explanation": "Distinguishes direct development from metamorphosis.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s03_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Which scientific attitude does studying life cycles of plants, mosquitoes, and frogs teach us?",
+          "options": [
+            "Careful observation over time reveals how living organisms grow, adapt, reproduce, and interact with their environment—helping us grow crops and prevent diseases",
+            "Insects have no life cycles",
+            "Plants are non-living",
+            "Only large animals are important"
+          ],
+          "answer_index": 0,
+          "answer": "Careful observation over time reveals how living organisms grow, adapt, reproduce, and interact with their environment—helping us grow crops and prevent diseases",
+          "explanation": "Connects observation to real-world agriculture and health.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s03_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "level": 4,
+      "title": "Level 4: Proficient — Respiration vs Photosynthesis, Tropisms & Ecology",
+      "difficulty": "Medium-Hard",
+      "recommended_time_minutes": 40,
+      "passing_score_percent": 75,
+      "questions": [
+        {
+          "question": "In a lab experiment, a student tests bean seed germination under 4 conditions:\n• Jar A: Damp cotton, 28 °C, open to air, dark\n• Jar B: Damp cotton, 28 °C, sealed vacuum (no air), light\n• Jar C: Dry cotton, 28 °C, open to air, light\n• Jar D: Damp cotton, 2 °C (fridge), open to air, dark\nIn WHICH jar will the bean seeds germinate?",
+          "options": [
+            "Jar B only",
+            "Jar A only (has moisture, air, and suitable warmth—darkness does not stop germination!)",
+            "Jar C and Jar D",
+            "Jar A and Jar D"
+          ],
+          "answer_index": 1,
+          "answer": "Jar A only (has moisture, air, and suitable warmth—darkness does not stop germination!)",
+          "explanation": "Jar A has all three essentials (water + air + warmth); B lacks air, C lacks water, D lacks warmth!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s04_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Why do seeds soaked in BOILED and COOLED water inside a sealed bottle with a layer of oil on top FAIL to germinate?",
+          "options": [
+            "Oil made the seeds too warm",
+            "Boiling drove out dissolved oxygen from the water and the oil layer blocked fresh air from entering, starving the seeds of oxygen for respiration!",
+            "Seeds need salt",
+            "Boiled water has no moisture"
+          ],
+          "answer_index": 1,
+          "answer": "Boiling drove out dissolved oxygen from the water and the oil layer blocked fresh air from entering, starving the seeds of oxygen for respiration!",
+          "explanation": "Classic Olympiad germination setup proving oxygen is strictly required!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s04_q02",
+          "question_number": 2
+        },
+        {
+          "question": "A student places a germinating bean seedling sideways (horizontal) in a moist jar in a dark room. After 4 days, what shape do the root and shoot form?",
+          "options": [
+            "Both keep growing straight horizontally",
+            "Both stop growing",
+            "The root bends 90° DOWNWARD (positive geotropism) and the shoot bends 90° UPWARD (negative geotropism)!",
+            "The root bends upward and the shoot bends downward"
+          ],
+          "answer_index": 2,
+          "answer": "The root bends 90° DOWNWARD (positive geotropism) and the shoot bends 90° UPWARD (negative geotropism)!",
+          "explanation": "Gravity causes opposite directional growth in roots vs. shoots!",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s04_q03",
+          "question_number": 3
+        },
+        {
+          "question": "What is the scientific term (used in Foundation Biology) for a plant shoot bending toward sunlight?",
+          "options": [
+            "Geotropism",
+            "Metamorphosis",
+            "Phototropism (positive phototropism)",
+            "Evaporation"
+          ],
+          "answer_index": 2,
+          "answer": "Phototropism (positive phototropism)",
+          "explanation": "Photo = light; tropism = directional growth movement!",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s04_q04",
+          "question_number": 4
+        },
+        {
+          "question": "What is the scientific term for a plant root growing downward toward Earth's gravity?",
+          "options": [
+            "Condensation",
+            "Geotropism (positive geotropism)",
+            "Transpiration",
+            "Phototropism"
+          ],
+          "answer_index": 1,
+          "answer": "Geotropism (positive geotropism)",
+          "explanation": "Geo = Earth/gravity; roots show positive geotropism.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s04_q05",
+          "question_number": 5
+        },
+        {
+          "question": "What is the scientific term for the dramatic transformation of a tadpole into an adult frog, or a mosquito larva/pupa into a winged adult?",
+          "options": [
+            "Germination",
+            "Excretion",
+            "Metamorphosis",
+            "Respiration"
+          ],
+          "answer_index": 2,
+          "answer": "Metamorphosis",
+          "explanation": "Metamorphosis is the biological transformation across distinct body forms.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s04_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Why does a mosquito undergo COMPLETE metamorphosis (4 stages: Egg → Larva → Pupa → Adult), whereas a frog has NO pupa stage?",
+          "options": [
+            "Neither undergoes metamorphosis",
+            "Frogs are insects",
+            "Mosquitoes are amphibians",
+            "Insects like mosquitoes and butterflies rebuild their entire adult winged body inside a resting pupa, whereas amphibians like frogs gradually reshape their body (growing legs, absorbing tail) while staying active as tadpoles and froglets!"
+          ],
+          "answer_index": 3,
+          "answer": "Insects like mosquitoes and butterflies rebuild their entire adult winged body inside a resting pupa, whereas amphibians like frogs gradually reshape their body (growing legs, absorbing tail) while staying active as tadpoles and froglets!",
+          "explanation": "Contrasts insect complete metamorphosis with amphibian metamorphosis.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s04_q07",
+          "question_number": 7
+        },
+        {
+          "question": "A student counts the breathing rate (breaths per minute) of a classmate sitting quietly (16/min) and right after running 200 m (34/min). Why did the breathing rate more than double?",
+          "options": [
+            "The classmate stopped respiring",
+            "Running shrank the lungs",
+            "Running muscles needed much more energy, so cells respired faster—requiring more oxygen intake and faster carbon dioxide removal!",
+            "Running cooled the body to 0 °C"
+          ],
+          "answer_index": 2,
+          "answer": "Running muscles needed much more energy, so cells respired faster—requiring more oxygen intake and faster carbon dioxide removal!",
+          "explanation": "Links physical activity directly to respiration rate!",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s04_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Why do germinating seeds inside a closed thermos flask cause a thermometer placed among them to rise by 2–3 °C?",
+          "options": [
+            "Seeds perform photosynthesis in the dark",
+            "Actively germinating seeds RESPIRE rapidly to release energy for growth, and part of that respiration energy is released as heat!",
+            "Thermos flasks generate fire",
+            "Water freezes inside the flask"
+          ],
+          "answer_index": 1,
+          "answer": "Actively germinating seeds RESPIRE rapidly to release energy for growth, and part of that respiration energy is released as heat!",
+          "explanation": "Classic biology proof that germinating seeds respire and release heat!",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s04_q09",
+          "question_number": 9
+        },
+        {
+          "question": "A student seals a potted green plant inside a clear jar in bright sunlight vs. in a dark closet. During the NIGHT (in the dark closet), which gas does the plant take in and which gas does it release?",
+          "options": [
+            "Takes in carbon dioxide and releases oxygen",
+            "Exchanges zero gases",
+            "Takes in OXYGEN and releases CARBON DIOXIDE (respiration only, since photosynthesis stops in the dark!)",
+            "Releases nitrogen"
+          ],
+          "answer_index": 2,
+          "answer": "Takes in OXYGEN and releases CARBON DIOXIDE (respiration only, since photosynthesis stops in the dark!)",
+          "explanation": "Respiration runs 24/7; photosynthesis runs only in light!",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s04_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Why do aquatic plants like Hydrilla or pondweed NOT drown underwater, whereas a potted rose plant dies if its soil stays flooded for 2 weeks?",
+          "options": [
+            "Aquatic plants are adapted to absorb dissolved gases from water, whereas terrestrial rose roots need air pockets in soil and suffocate when waterlogged!",
+            "Rose plants do not need water",
+            "Rose roots have gills",
+            "Hydrilla is non-living"
+          ],
+          "answer_index": 0,
+          "answer": "Aquatic plants are adapted to absorb dissolved gases from water, whereas terrestrial rose roots need air pockets in soil and suffocate when waterlogged!",
+          "explanation": "Connects habitat adaptation (Ch 2) with root respiration (Ch 10)!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s04_q11",
+          "question_number": 11
+        },
+        {
+          "question": "A frog is placed in a dry, hot desert vs. near a shady pond. Why must adult frogs stay near moist habitats even though they have lungs to breathe air?",
+          "options": [
+            "Frogs are made of ice",
+            "Adult frogs have thin, moist skin used for supplemental breathing (and lose water fast by evaporation in dry air), AND they need pond water to lay their jelly-coated eggs (spawn)!",
+            "Frogs cannot hop on sand",
+            "Frogs have no lungs"
+          ],
+          "answer_index": 1,
+          "answer": "Adult frogs have thin, moist skin used for supplemental breathing (and lose water fast by evaporation in dry air), AND they need pond water to lay their jelly-coated eggs (spawn)!",
+          "explanation": "Explains why amphibians remain tied to water/moisture.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s04_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Why does a layer of kerosene oil on a stagnant pond kill mosquito larvae, yet does NOT kill a frog swimming in a large pond (though pollution still harms frogs)?",
+          "options": [
+            "Mosquito larvae are tiny and trapped right under the surface oil film unable to poke their breathing siphon through, whereas frogs can hop out onto land!",
+            "Frogs have no lungs",
+            "Oil is food for frogs",
+            "Larvae are magnetic"
+          ],
+          "answer_index": 0,
+          "answer": "Mosquito larvae are tiny and trapped right under the surface oil film unable to poke their breathing siphon through, whereas frogs can hop out onto land!",
+          "explanation": "Highlights the specific vulnerability of aquatic mosquito larvae/pupae.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s04_q13",
+          "question_number": 13
+        },
+        {
+          "question": "In Jagadish Chandra Bose's famous crescograph experiments, what did he observe when a plant was exposed to extreme heat, poison, or electrical shock?",
+          "options": [
+            "The plant walked out of the lab",
+            "The crescograph recorded sharp drops in growth/activity and electrical-like impulse responses, proving plants experience stress and respond to stimuli just like animals!",
+            "The plant turned into a rock",
+            "Nothing was recorded"
+          ],
+          "answer_index": 1,
+          "answer": "The crescograph recorded sharp drops in growth/activity and electrical-like impulse responses, proving plants experience stress and respond to stimuli just like animals!",
+          "explanation": "Highlights Bose's groundbreaking plant biophysics discoveries.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s04_q14",
+          "question_number": 14
+        },
+        {
+          "question": "A student observes that a sunflower bud tracks the Sun from East to West during the day, while a Mimosa leaf folds in 1 second when touched. How do these two plant responses differ?",
+          "options": [
+            "Mimosa's folding is a rapid, non-growth response to touch (turgor water shift), whereas sunflower tracking and stem bending toward a window are slower directional responses to light!",
+            "Both are caused by wind",
+            "Mimosa only moves at night",
+            "Sunflower is non-living"
+          ],
+          "answer_index": 0,
+          "answer": "Mimosa's folding is a rapid, non-growth response to touch (turgor water shift), whereas sunflower tracking and stem bending toward a window are slower directional responses to light!",
+          "explanation": "Distinguishes rapid nastic movement (Mimosa) from tropic light response.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s04_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Which of the following is an example of EXCRETION in plants that is ALSO useful to humans?",
+          "options": [
+            "Gum (from acacia/babool), natural rubber latex (from rubber trees), and resin (from pine trees)",
+            "Oxygen only",
+            "Stones in soil",
+            "Rainwater"
+          ],
+          "answer_index": 0,
+          "answer": "Gum (from acacia/babool), natural rubber latex (from rubber trees), and resin (from pine trees)",
+          "explanation": "Many plant excretory/secretory products are valuable human materials!",
+          "topic_tag": "excretion",
+          "id": "g6_ch10_qz_s04_q16",
+          "question_number": 16
+        },
+        {
+          "question": "A gardener takes a small stem cutting from a rose bush, plants it in moist soil, and it grows roots and becomes a new rose bush! Which characteristic of living beings is this?",
+          "options": [
+            "Excretion",
+            "Death",
+            "Reproduction (vegetative reproduction without seeds!)",
+            "Respiration"
+          ],
+          "answer_index": 2,
+          "answer": "Reproduction (vegetative reproduction without seeds!)",
+          "explanation": "Plants can reproduce both via seeds AND via vegetative parts like stem cuttings!",
+          "topic_tag": "reproduction",
+          "id": "g6_ch10_qz_s04_q17",
+          "question_number": 17
+        },
+        {
+          "question": "A student compares two seeds: Seed X is a dry bean seed (mass 0.5 g); Seed Y is a small brown pebble (mass 0.5 g). After 5 days on damp cotton in warm air, Seed X weighs 1.2 g and has a 3 cm root, while Seed Y still weighs 0.5 g with no change. Which TWO life characteristics did Seed X demonstrate?",
+          "options": [
+            "Only magnetism",
+            "Growth and response to environmental conditions (germination), powered by water uptake and respiration!",
+            "Only evaporation",
+            "Neither is living"
+          ],
+          "answer_index": 1,
+          "answer": "Growth and response to environmental conditions (germination), powered by water uptake and respiration!",
+          "explanation": "Direct experimental proof distinguishing dormant life from non-living rock.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s04_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Why do stored grains (wheat, rice, dal) in godowns need to be kept COMPLETELY DRY?",
+          "options": [
+            "Dry grains are heavier",
+            "Grains evaporate if wet",
+            "If moisture gets in, the grains can either start germinating or grow mold/fungi, spoiling the stored food!",
+            "Moisture makes grains magnetic"
+          ],
+          "answer_index": 2,
+          "answer": "If moisture gets in, the grains can either start germinating or grow mold/fungi, spoiling the stored food!",
+          "explanation": "Applying germination science to food storage!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s04_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Which stage of a mosquito's life cycle does NOT eat at all?",
+          "options": [
+            "Only the larva",
+            "All four stages eat nonstop",
+            "Both the EGG stage and the PUPA stage (only the larva and adult feed!)",
+            "Only the adult"
+          ],
+          "answer_index": 2,
+          "answer": "Both the EGG stage and the PUPA stage (only the larva and adult feed!)",
+          "explanation": "The pupa is a non-feeding transforming stage (though it still surfaces to breathe!).",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s04_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Why does a freshly hatched tadpole have a long flat tail and NO legs, while an adult frog has long muscular hind legs and NO tail?",
+          "options": [
+            "Legs are used for breathing",
+            "Tadpoles don't swim",
+            "Adult frogs cannot swim",
+            "A flat tail is ideal for swimming in water like a fish, whereas muscular hind legs are ideal for hopping on land and powerful swimming!"
+          ],
+          "answer_index": 3,
+          "answer": "A flat tail is ideal for swimming in water like a fish, whereas muscular hind legs are ideal for hopping on land and powerful swimming!",
+          "explanation": "Form matches function at every life-cycle stage!",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s04_q21",
+          "question_number": 21
+        },
+        {
+          "question": "A student notices that potted plants kept indoors near a window ALWAYS lean toward the window. How can the student keep the plant growing straight upright?",
+          "options": [
+            "Flood the pot with excess water",
+            "Tie a magnet to the stem",
+            "Put the plant in a dark closet",
+            "Rotate the pot by 180° every few days so all sides of the shoot receive equal sunlight!"
+          ],
+          "answer_index": 3,
+          "answer": "Rotate the pot by 180° every few days so all sides of the shoot receive equal sunlight!",
+          "explanation": "Practical gardening trick based on phototropism!",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s04_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Which of the following statements about RESPIRATION and PHOTOSYNTHESIS in green plants is TRUE?",
+          "options": [
+            "Respiration happens 24 hours a day (day and night) in all living plant cells; photosynthesis happens only in green parts in the presence of light",
+            "Plants only do photosynthesis and never respire",
+            "Both happen only at night",
+            "Photosynthesis happens at night and respiration only in daytime"
+          ],
+          "answer_index": 0,
+          "answer": "Respiration happens 24 hours a day (day and night) in all living plant cells; photosynthesis happens only in green parts in the presence of light",
+          "explanation": "Clears up one of the biggest misconceptions in school biology!",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s04_q23",
+          "question_number": 23
+        },
+        {
+          "question": "If a species of frog lays 500 eggs in a pond, and 10% survive to become tadpoles, and 20% of those tadpoles survive to become adult frogs, how many adult frogs are produced from that spawn?",
+          "options": [
+            "10 adult frogs (10% of 500 = 50 tadpoles; 20% of 50 = 10 adult frogs!)",
+            "100 adult frogs",
+            "50 adult frogs",
+            "5 adult frogs"
+          ],
+          "answer_index": 0,
+          "answer": "10 adult frogs (10% of 500 = 50 tadpoles; 20% of 50 = 10 adult frogs!)",
+          "explanation": "500 × 0.10 = 50 tadpoles; 50 × 0.20 = 10 adult frogs!",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s04_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Why is a virus (or a dry seed) often discussed carefully by biologists—specifically, why is a dry seed DEFINITELY classified as living?",
+          "options": [
+            "A dry seed is made of living plant cells (an embryo) that respire very slowly in dormancy and immediately resume active growth when given water, air, and warmth",
+            "Seeds never die",
+            "Seeds walk when nobody looks",
+            "Seeds are made of glass"
+          ],
+          "answer_index": 0,
+          "answer": "A dry seed is made of living plant cells (an embryo) that respire very slowly in dormancy and immediately resume active growth when given water, air, and warmth",
+          "explanation": "Dormancy is a living survival strategy, not non-living matter.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s04_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Which of the following is an example of a plant responding to GRAVITY?",
+          "options": [
+            "Drosera trapping an insect",
+            "Mimosa folding on touch",
+            "A bean root curving downward into soil even when the seed is placed upside down",
+            "Amla folding after sunset"
+          ],
+          "answer_index": 2,
+          "answer": "A bean root curving downward into soil even when the seed is placed upside down",
+          "explanation": "Downward root growth is a direct response to gravity.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s04_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Why does a plant's root tip grow downward while its shoot tip grows upward—even though BOTH are part of the exact same baby plant?",
+          "options": [
+            "Roots and shoots respond in OPPOSITE directions to gravity (roots positively downward, shoots negatively upward) so each reaches its needed resource!",
+            "Roots are non-living",
+            "Roots are heavier than iron",
+            "Shoots are filled with helium"
+          ],
+          "answer_index": 0,
+          "answer": "Roots and shoots respond in OPPOSITE directions to gravity (roots positively downward, shoots negatively upward) so each reaches its needed resource!",
+          "explanation": "Opposite tropisms ensure optimal placement of roots and leaves.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s04_q27",
+          "question_number": 27
+        },
+        {
+          "question": "In a neighborhood, dengue cases spike every October right after the monsoon rains end. Which stage of the Aedes mosquito's life cycle was booming in September's stagnant rainwater puddles?",
+          "options": [
+            "Adult frogs",
+            "Bean seedlings",
+            "Eggs, larvae, and pupae developing in stagnant rainwater, which emerged as biting adult Aedes mosquitoes!",
+            "Tadpoles"
+          ],
+          "answer_index": 2,
+          "answer": "Eggs, larvae, and pupae developing in stagnant rainwater, which emerged as biting adult Aedes mosquitoes!",
+          "explanation": "Connects seasonal rainfall to mosquito life-cycle timing.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s04_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Why does a butterfly's life cycle (Egg → Caterpillar/Larva → Pupa/Chrysalis → Adult) resemble a mosquito's life cycle more closely than a frog's life cycle?",
+          "options": [
+            "Frogs are insects",
+            "Butterflies live underwater",
+            "Both butterflies and mosquitoes are insects that undergo 4-stage complete metamorphosis including a non-feeding PUPA stage!",
+            "Mosquitoes have tadpoles"
+          ],
+          "answer_index": 2,
+          "answer": "Both butterflies and mosquitoes are insects that undergo 4-stage complete metamorphosis including a non-feeding PUPA stage!",
+          "explanation": "Highlights shared insect life-cycle architecture.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s04_q29",
+          "question_number": 29
+        },
+        {
+          "question": "A student places a healthy green plant in a completely airtight glass jar with NO fresh air exchange and keeps it in the DARK for 5 days. Why does the plant suffer?",
+          "options": [
+            "Plants do not need air",
+            "In the dark it cannot produce oxygen by photosynthesis, so continuous respiration uses up the trapped oxygen!",
+            "Darkness turns soil into rock",
+            "Glass freezes the plant"
+          ],
+          "answer_index": 1,
+          "answer": "In the dark it cannot produce oxygen by photosynthesis, so continuous respiration uses up the trapped oxygen!",
+          "explanation": "Reinforces that plants need oxygen for respiration in the dark.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s04_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which of the following pairs of life processes are BOTH directly involved in keeping a single individual alive day-to-day (whereas reproduction keeps the SPECIES alive)?",
+          "options": [
+            "Only death",
+            "Nutrition and respiration (plus excretion and response to stimuli)",
+            "Only reproduction",
+            "Reproduction and death"
+          ],
+          "answer_index": 1,
+          "answer": "Nutrition and respiration (plus excretion and response to stimuli)",
+          "explanation": "Distinguishes individual survival processes from species-continuity processes.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s04_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why do tiny droplets of water sometimes appear on the tips of tomato or grass leaves early in the morning even when the air is NOT cold enough for dew?",
+          "options": [
+            "Root pressure pushes excess water out through tiny leaf-edge pores—an example of plant excretion of excess water!",
+            "Leaves melted",
+            "Rain fell only on leaf tips",
+            "Insects sprayed water"
+          ],
+          "answer_index": 0,
+          "answer": "Root pressure pushes excess water out through tiny leaf-edge pores—an example of plant excretion of excess water!",
+          "explanation": "Guttation is active plant removal of excess water.",
+          "topic_tag": "excretion",
+          "id": "g6_ch10_qz_s04_q32",
+          "question_number": 32
+        },
+        {
+          "question": "A farmer notices that seeds sown in a waterlogged low-lying corner of a field failed to sprout, while seeds sown on slightly raised beds sprouted beautifully. What is the scientific reason?",
+          "options": [
+            "Waterlogged seeds turn into stones",
+            "Raised beds allow excess rainwater to drain away, keeping soil moist AND aerated so seeds get oxygen to germinate!",
+            "Raised beds are closer to the Sun by 10 cm",
+            "Low corners have no soil"
+          ],
+          "answer_index": 1,
+          "answer": "Raised beds allow excess rainwater to drain away, keeping soil moist AND aerated so seeds get oxygen to germinate!",
+          "explanation": "Real-world agricultural application of the 4-pot germination experiment!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s04_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of the following shows the CORRECT order of events in a bean plant's life cycle?",
+          "options": [
+            "Flowers bloom → Dry seed absorbs water → Pods form → Root emerges",
+            "Baby shoot emerges → Pods form → Seed absorbs water",
+            "Dry seed absorbs water → Seed coat softens → Baby root emerges downward → Baby shoot emerges upward → Green leaves make food → Flowers bloom → Pods form with new seeds",
+            "Pods form → Flowers bloom → Germination"
+          ],
+          "answer_index": 2,
+          "answer": "Dry seed absorbs water → Seed coat softens → Baby root emerges downward → Baby shoot emerges upward → Green leaves make food → Flowers bloom → Pods form with new seeds",
+          "explanation": "Exact chronological sequence of plant development.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s04_q34",
+          "question_number": 34
+        },
+        {
+          "question": "If you place a frog's spawn (eggs) in a completely dry glass bowl, what happens?",
+          "options": [
+            "They germinate like bean seeds",
+            "They turn into mosquito larvae",
+            "They hatch into adult frogs immediately",
+            "The eggs dry out and die because frog eggs lack a hard waterproof shell and MUST stay in water to develop into tadpoles!"
+          ],
+          "answer_index": 3,
+          "answer": "The eggs dry out and die because frog eggs lack a hard waterproof shell and MUST stay in water to develop into tadpoles!",
+          "explanation": "Explains why amphibians depend on water for reproduction.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s04_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Why does an insectivorous plant like Drosera trap insects even though it has green leaves that can make food from sunlight?",
+          "options": [
+            "Drosera grows in nutrient-poor marshy soils lacking nitrogen, so digesting trapped insects supplies extra minerals/nutrients!",
+            "Drosera has no roots at all",
+            "Drosera is an animal",
+            "Drosera cannot respire"
+          ],
+          "answer_index": 0,
+          "answer": "Drosera grows in nutrient-poor marshy soils lacking nitrogen, so digesting trapped insects supplies extra minerals/nutrients!",
+          "explanation": "Fascinating ecological reason behind carnivorous plants!",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s04_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which of the following is a FALSE statement about Jagadish Chandra Bose?",
+          "options": [
+            "He invented the clinical mercury thermometer",
+            "He was a pioneering Indian scientist (1858–1937)",
+            "He proved experimentally that plants respond to external stimuli",
+            "He invented the crescograph to measure tiny plant growth"
+          ],
+          "answer_index": 0,
+          "answer": "He invented the clinical mercury thermometer",
+          "explanation": "Bose invented the crescograph, not the clinical thermometer.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s04_q37",
+          "question_number": 37
+        },
+        {
+          "question": "A student tests two groups of 20 bean seeds: Group 1 is soaked in plain tap water; Group 2 is soaked in very salty seawater. Group 1 sprouts 19 seeds; Group 2 sprouts 0 seeds. What does this show?",
+          "options": [
+            "Bean seeds need oil",
+            "Tap water has no oxygen",
+            "High salt concentration prevents seeds from absorbing water properly and stops germination—freshwater is needed!",
+            "Seawater has no water"
+          ],
+          "answer_index": 2,
+          "answer": "High salt concentration prevents seeds from absorbing water properly and stops germination—freshwater is needed!",
+          "explanation": "Connects freshwater conservation (Ch 8) with seed germination (Ch 10)!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s04_q38",
+          "question_number": 38
+        },
+        {
+          "question": "When a froglet's tail shrinks and disappears, where does the material of the tail go?",
+          "options": [
+            "It evaporates into air",
+            "It turns into a wing",
+            "It is gradually broken down and absorbed by the growing frog's own body as nourishment during metamorphosis!",
+            "It snaps off and swims away as a worm"
+          ],
+          "answer_index": 2,
+          "answer": "It is gradually broken down and absorbed by the growing frog's own body as nourishment during metamorphosis!",
+          "explanation": "Internal resorption recycles tail tissue into growing legs and organs!",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s04_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Why is a robot that walks, talks, and turns toward a flashlight STILL classified as NON-LIVING?",
+          "options": [
+            "Because it moves on wheels",
+            "Because it is too smart",
+            "Actually, robots are living",
+            "It is made of metal/circuits (not living cells), does not grow from food, does not respire or excrete, and cannot naturally reproduce living offspring!"
+          ],
+          "answer_index": 3,
+          "answer": "It is made of metal/circuits (not living cells), does not grow from food, does not respire or excrete, and cannot naturally reproduce living offspring!",
+          "explanation": "Modern critical-thinking test of the characteristics of life!",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s04_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which two stages in the life cycle of a mosquito are completely IMMOBILE (or barely move compared to the swimming larva and flying adult)?",
+          "options": [
+            "Larva and adult",
+            "None",
+            "Adult only",
+            "Egg (floats on water) and Pupa (though pupae can tumble if disturbed, they do not feed or swim like larvae)"
+          ],
+          "answer_index": 3,
+          "answer": "Egg (floats on water) and Pupa (though pupae can tumble if disturbed, they do not feed or swim like larvae)",
+          "explanation": "Eggs are stationary; larvae actively wriggle and feed; pupae transform; adults fly.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s04_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Why does a potted plant kept in a dark room for 1 day NOT die immediately, even though it cannot perform photosynthesis?",
+          "options": [
+            "Plants do not need food for 1 year",
+            "Darkness pauses life completely",
+            "It uses stored food (starch) made earlier during sunny days and continues respiring to stay alive!",
+            "Plants eat soil rocks in the dark"
+          ],
+          "answer_index": 2,
+          "answer": "It uses stored food (starch) made earlier during sunny days and continues respiring to stay alive!",
+          "explanation": "Stored food reserves sustain plants overnight and during cloudy days.",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s04_q42",
+          "question_number": 42
+        },
+        {
+          "question": "What happens to the breathing movement of a frog when it dives underwater at the bottom of a pond?",
+          "options": [
+            "It breathes through its legs",
+            "It grows gills back instantly",
+            "It closes its nostrils and absorbs dissolved oxygen from water directly through its thin, moist skin!",
+            "It stops needing oxygen"
+          ],
+          "answer_index": 2,
+          "answer": "It closes its nostrils and absorbs dissolved oxygen from water directly through its thin, moist skin!",
+          "explanation": "Dual breathing (lungs on land + moist skin underwater) makes adult frogs true amphibians!",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s04_q43",
+          "question_number": 43
+        },
+        {
+          "question": "A student notices that earthworms come out onto the wet ground surface after heavy rain. Why?",
+          "options": [
+            "Earthworms are trying to fly",
+            "Rainwater floods the underground soil burrows, driving out air, so earthworms surface to breathe oxygen!",
+            "Earthworms love sunlight",
+            "Rain turns soil into salt"
+          ],
+          "answer_index": 1,
+          "answer": "Rainwater floods the underground soil burrows, driving out air, so earthworms surface to breathe oxygen!",
+          "explanation": "Just like flooded seeds in Pot B, flooded soil lacks oxygen for earthworms too!",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s04_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Which of the following is an example of a stimulus that is INTERNAL (inside the body) rather than external?",
+          "options": [
+            "Feeling hungry or thirsty (prompting you to eat or drink)",
+            "Bright sunlight",
+            "Stepping on a thorn",
+            "Loud thunder"
+          ],
+          "answer_index": 0,
+          "answer": "Feeling hungry or thirsty (prompting you to eat or drink)",
+          "explanation": "Living beings respond to both external and internal stimuli.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s04_q45",
+          "question_number": 45
+        },
+        {
+          "question": "If you place a small pebble and a bean seed in moist soil, why does ONLY the bean seed turn into a green plant?",
+          "options": [
+            "Only the bean seed is a living organism containing a living embryo capable of germination, growth, and nutrition",
+            "Pebbles need more sunlight",
+            "Pebbles only grow in winter",
+            "Soil dislikes pebbles"
+          ],
+          "answer_index": 0,
+          "answer": "Only the bean seed is a living organism containing a living embryo capable of germination, growth, and nutrition",
+          "explanation": "Fundamental living vs. non-living distinction.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s04_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Why do health authorities recommend covering water storage drums AND changing birdbath water every 3–4 days?",
+          "options": [
+            "Drums rust in 4 days",
+            "Mosquito eggs hatch and develop into larvae/pupae in about a week, so emptying water every 3–4 days breaks the cycle before any adult can emerge!",
+            "Birds dislike old water only",
+            "Water evaporates in 3 days"
+          ],
+          "answer_index": 1,
+          "answer": "Mosquito eggs hatch and develop into larvae/pupae in about a week, so emptying water every 3–4 days breaks the cycle before any adult can emerge!",
+          "explanation": "Timing water changes shorter than the mosquito development cycle prevents adult emergence.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s04_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which of the following is a TRUE statement about all life cycles?",
+          "options": [
+            "Life cycles end forever when one adult dies",
+            "Every life cycle is a repeating loop—reproduction by adults produces new seeds or eggs that start the cycle all over again",
+            "Only plants have life cycles",
+            "Only animals have life cycles"
+          ],
+          "answer_index": 1,
+          "answer": "Every life cycle is a repeating loop—reproduction by adults produces new seeds or eggs that start the cycle all over again",
+          "explanation": "Life cycles are continuous loops across generations.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s04_q48",
+          "question_number": 48
+        },
+        {
+          "question": "A student records the height of a bean seedling every 2 days: Day 2 = 2 cm, Day 4 = 5 cm, Day 6 = 9 cm, Day 8 = 14 cm. Between which two days did it grow the FASTEST?",
+          "options": [
+            "Between Day 2 and Day 4 (3 cm)",
+            "It grew at the exact same speed",
+            "Between Day 6 and Day 8 (grew 5 cm in 2 days!)",
+            "Between Day 4 and Day 6 (4 cm)"
+          ],
+          "answer_index": 2,
+          "answer": "Between Day 6 and Day 8 (grew 5 cm in 2 days!)",
+          "explanation": "Growth increments: 3 cm, 4 cm, 5 cm → fastest between Day 6 and Day 8!",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s04_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Which statement BEST explains why Chapter 10 studies characteristics of life, germination, plant responses, and animal life cycles together?",
+          "options": [
+            "Plants are not living creatures",
+            "All four show how living organisms actively interact with air, water, light, and gravity to grow, survive, and reproduce across generations",
+            "They are completely unrelated topics",
+            "Only frogs and mosquitoes are living"
+          ],
+          "answer_index": 1,
+          "answer": "All four show how living organisms actively interact with air, water, light, and gravity to grow, survive, and reproduce across generations",
+          "explanation": "Synthesizes the entire chapter's biological narrative.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s04_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "level": 5,
+      "title": "Level 5: Mastery — Assertion-Reason, Experimental Analysis & HOTS",
+      "difficulty": "Hard",
+      "recommended_time_minutes": 45,
+      "passing_score_percent": 80,
+      "questions": [
+        {
+          "question": "Assertion (A): A moving car is classified as a non-living thing even though it moves from place to place.\nReason (R): Living beings must exhibit a complete set of life processes—such as growth, respiration, excretion, response to stimuli, and reproduction—not just movement.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Movement alone does not define life; a car lacks biological life processes.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch10_qz_s05_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Assertion (A): Bean seeds submerged completely under excess water in a pot fail to germinate.\nReason (R): Excess water fills the air spaces in the soil, cutting off the supply of air (oxygen) needed by the seeds to respire and sprout.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Waterlogging suffocates germinating seeds by blocking oxygen.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch10_qz_s05_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Assertion (A): Bean seeds cannot germinate in a dark room even if given moist soil, air, and warmth.\nReason (R): Germinating seeds use stored food inside the seed and require air, moisture, and warmth rather than sunlight to sprout.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is FALSE (bean seeds DO germinate in moist dark soil, as proved in Pot C!); R is true and explains why A is false!",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch10_qz_s05_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Assertion (A): Spraying a thin layer of kerosene oil on stagnant water helps control malaria and dengue.\nReason (R): The floating oil layer blocks air at the water surface, preventing aquatic mosquito larvae and pupae from breathing.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Blocking surface air kills larvae and pupae before they become disease-spreading adults.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch10_qz_s05_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Assertion (A): A frog's life cycle includes a non-feeding pupa stage just like a mosquito.\nReason (R): Both frogs and mosquitoes lay their eggs in water.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is FALSE (frogs have tadpole and froglet stages, NO pupa stage!); R is true.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch10_qz_s05_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Statement I: Plants respire continuously (both day and night) through tiny leaf pores called stomata.\nStatement II: Jagadish Chandra Bose invented the crescograph to measure tiny plant growth and prove that plants respond to stimuli.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both statements are completely accurate.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch10_qz_s05_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Statement I: If a germinating bean seedling is turned upside down, its root curves back downward and its shoot curves back upward.\nStatement II: Drosera is an insectivorous plant that shows movement by folding its sticky hair-like projections inward to trap insects.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both demonstrate active plant movement and response to stimuli.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch10_qz_s05_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Statement I: Amla leaves fold up after sunset in response to darkness, while Mimosa (chhui-mui) leaves fold rapidly in response to touch.\nStatement II: Plants never perform excretion because they do not produce any waste substances.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 2,
+          "answer": "Statement I is true, but Statement II is false",
+          "explanation": "Statement I is true; Statement II is FALSE (plants excrete excess water/minerals as droplets, gums, and resins!).",
+          "topic_tag": "statement_based",
+          "id": "g6_ch10_qz_s05_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Statement I: The correct sequence of a mosquito's life cycle is Egg → Larva → Pupa → Adult.\nStatement II: The correct sequence of a frog's life cycle is Egg (spawn) → Froglet → Tadpole → Adult.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 2,
+          "answer": "Statement I is true, but Statement II is false",
+          "explanation": "Statement I is true; Statement II is FALSE (Tadpole comes BEFORE Froglet!).",
+          "topic_tag": "statement_based",
+          "id": "g6_ch10_qz_s05_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Statement I: Boiling bean seeds for 10 minutes before planting kills the living embryo inside, so they will not germinate.\nStatement II: A dry bean seed stored in a jar is completely non-living like a pebble.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 2,
+          "answer": "Statement I is true, but Statement II is false",
+          "explanation": "Statement I is true; Statement II is FALSE (a dry seed is dormant LIVING matter, not non-living like a pebble!).",
+          "topic_tag": "statement_based",
+          "id": "g6_ch10_qz_s05_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Match Column I (Organism / Plant) with Column II (Notable Feature in Chapter 10):\n(P) Drosera — (1) Folds leaves after sunset (light/dark response)\n(Q) Mimosa (chhui-mui) — (2) Traps insects with sticky moving leaf hairs\n(R) Amla — (3) Lays jelly-like spawn that hatches into tadpoles\n(S) Frog — (4) Folds leaflets rapidly when touched",
+          "options": [
+            "P-2, Q-4, R-1, S-3",
+            "P-1, Q-4, R-2, S-3",
+            "P-2, Q-4, R-3, S-1",
+            "P-4, Q-2, R-1, S-3"
+          ],
+          "answer_index": 0,
+          "answer": "P-2, Q-4, R-1, S-3",
+          "explanation": "Drosera (2), Mimosa (4), Amla (1), Frog (3).",
+          "topic_tag": "matching",
+          "id": "g6_ch10_qz_s05_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Match Column I (Life Process / Term) with Column II (Example / Instrument):\n(P) Plant gas exchange — (1) Crescograph (Jagadish Chandra Bose)\n(Q) Measuring tiny plant growth — (2) Stomata on leaf surfaces\n(R) Mosquito breeding control — (3) Kerosene oil film on stagnant water\n(S) Bean plant reproduction — (4) Flowers → Pods with new seeds",
+          "options": [
+            "P-2, Q-1, R-4, S-3",
+            "P-3, Q-1, R-2, S-4",
+            "P-2, Q-1, R-3, S-4",
+            "P-1, Q-2, R-3, S-4"
+          ],
+          "answer_index": 2,
+          "answer": "P-2, Q-1, R-3, S-4",
+          "explanation": "Gas exchange (2), Plant growth (1), Mosquito control (3), Bean reproduction (4).",
+          "topic_tag": "matching",
+          "id": "g6_ch10_qz_s05_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a living organism?",
+          "options": [
+            "Salt crystal",
+            "Mushroom",
+            "Bean seed",
+            "Earthworm"
+          ],
+          "answer_index": 0,
+          "answer": "Salt crystal",
+          "explanation": "A salt crystal is non-living; bean seed, earthworm, and mushroom are living.",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch10_qz_s05_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on plant stimuli responses?",
+          "options": [
+            "Root growing downward into soil",
+            "Mimosa folding its leaves on touch",
+            "Shoot bending toward a sunny window",
+            "Evaporation from a puddle"
+          ],
+          "answer_index": 3,
+          "answer": "Evaporation from a puddle",
+          "explanation": "Evaporation is a non-living physical change; the other three are living plant responses.",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch10_qz_s05_q14",
+          "question_number": 14
+        },
+        {
+          "question": "A student runs a germination experiment with 4 sealed jars:\n• Jar 1: Moist cotton + air + 28 °C + dark\n• Jar 2: Moist cotton + boiled water + oil layer on top + 28 °C + light\n• Jar 3: Dry cotton + air + 28 °C + light\n• Jar 4: Moist cotton + air + 2 °C (fridge) + light\nWhich jar is the ONLY one where seeds will germinate?",
+          "options": [
+            "Jar 2 only",
+            "Jar 1 only",
+            "Jar 2 and Jar 3",
+            "Jar 1 and Jar 4"
+          ],
+          "answer_index": 1,
+          "answer": "Jar 1 only",
+          "explanation": "Jar 1 has moisture + air + warmth (darkness is fine); Jar 2 lacks oxygen; Jar 3 lacks water; Jar 4 is too cold!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s05_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Why do seeds in Jar 2 above (boiled cooled water + oil layer) fail to germinate even though they are completely wet and at 28 °C?",
+          "options": [
+            "Light stopped germination",
+            "Boiling removed dissolved oxygen from the water and the floating oil layer prevented fresh oxygen from entering—starving the seeds of oxygen for respiration!",
+            "Boiled water has no hydrogen",
+            "Oil made the seeds freeze"
+          ],
+          "answer_index": 1,
+          "answer": "Boiling removed dissolved oxygen from the water and the floating oil layer prevented fresh oxygen from entering—starving the seeds of oxygen for respiration!",
+          "explanation": "Classic Olympiad proof of oxygen requirement for seed respiration.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s05_q16",
+          "question_number": 16
+        },
+        {
+          "question": "A student places a potted bean seedling on its side (horizontal) inside a completely dark box. After 3 days, the root bends downward and the shoot bends upward. Which TWO scientific terms describe these movements?",
+          "options": [
+            "Both = Positive phototropism",
+            "Both = Excretion",
+            "Root = Positive geotropism (toward gravity); Shoot = Negative geotropism (away from gravity)",
+            "Root = Negative geotropism; Shoot = Positive geotropism"
+          ],
+          "answer_index": 2,
+          "answer": "Root = Positive geotropism (toward gravity); Shoot = Negative geotropism (away from gravity)",
+          "explanation": "Gravity alone drives opposite directional growth in total darkness!",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s05_q17",
+          "question_number": 17
+        },
+        {
+          "question": "A student coats the lower surface of all leaves on Plant A with Vaseline (petroleum jelly) and leaves Plant B uncoated. Both are watered equally in sunlight. After 5 days, Plant A wilts and turns unhealthy while Plant B thrives. Why?",
+          "options": [
+            "Stomata are concentrated on the lower surface of leaves; Vaseline blocked them, halting gas exchange (respiration and photosynthesis) and transpiration!",
+            "Vaseline poisoned the roots",
+            "Vaseline attracted mosquitoes",
+            "Plant A got too much sunlight"
+          ],
+          "answer_index": 0,
+          "answer": "Stomata are concentrated on the lower surface of leaves; Vaseline blocked them, halting gas exchange (respiration and photosynthesis) and transpiration!",
+          "explanation": "Proves stomata are essential for plant survival.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s05_q18",
+          "question_number": 18
+        },
+        {
+          "question": "A biology student observes two aquatic organisms in a pond:\n• Organism X: Wriggles to the surface every 10 seconds to poke a breathing tube into the air; later turns into a comma-shaped pupa.\n• Organism Y: Swims with a long flat tail, breathes dissolved oxygen underwater via gills, and later grows hind legs.\nIdentify X and Y:",
+          "options": [
+            "X = Mosquito larva; Y = Frog tadpole",
+            "X = Adult frog; Y = Mosquito pupa",
+            "X = Frog tadpole; Y = Mosquito larva",
+            "X = Bean seedling; Y = Froglet"
+          ],
+          "answer_index": 0,
+          "answer": "X = Mosquito larva; Y = Frog tadpole",
+          "explanation": "Cleanly distinguishes mosquito larva from frog tadpole!",
+          "topic_tag": "identification_puzzle",
+          "id": "g6_ch10_qz_s05_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Why does a mosquito larva die when a thin film of kerosene covers a pond, while a frog tadpole (breathing dissolved oxygen via gills) is less immediately suffocated by the surface film—though oil pollution still harms it?",
+          "options": [
+            "Mosquito larvae MUST pierce the surface to breathe atmospheric air, whereas tadpoles breathe dissolved oxygen underwater through gills!",
+            "Tadpoles eat kerosene",
+            "Tadpoles do not need oxygen",
+            "Mosquito larvae have lungs like humans"
+          ],
+          "answer_index": 0,
+          "answer": "Mosquito larvae MUST pierce the surface to breathe atmospheric air, whereas tadpoles breathe dissolved oxygen underwater through gills!",
+          "explanation": "Contrasts surface-air breathing (larva) with underwater gill breathing (tadpole)!",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s05_q20",
+          "question_number": 20
+        },
+        {
+          "question": "A student weighs 20 dry bean seeds (10 g), soaks them overnight, and places them on damp cotton in a warm dark room. After 4 days, they have sprouted roots and shoots. If the student dries them completely in an oven to measure DRY biomass (removing all water), will the dry mass be slightly LESS than 10 g or MORE than 10 g?",
+          "options": [
+            "Much more than 10 g",
+            "Zero",
+            "Slightly LESS than 10 g—because in the dark, the sprouting seeds used up some of their stored food via respiration (releasing CO₂) without making new food by photosynthesis!",
+            "Exactly 100 g"
+          ],
+          "answer_index": 2,
+          "answer": "Slightly LESS than 10 g—because in the dark, the sprouting seeds used up some of their stored food via respiration (releasing CO₂) without making new food by photosynthesis!",
+          "explanation": "Brilliant Foundation insight: respiration consumes stored dry mass until green leaves start photosynthesis!",
+          "topic_tag": "hots_application",
+          "id": "g6_ch10_qz_s05_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Once that seedling is moved into bright sunlight and grows green leaves for 2 weeks, what happens to its DRY biomass?",
+          "options": [
+            "It turns into salt",
+            "It keeps decreasing to zero",
+            "Its dry biomass INCREASES steadily because green leaves perform photosynthesis, building new plant tissue from CO₂ and water using sunlight!",
+            "It stays frozen"
+          ],
+          "answer_index": 2,
+          "answer": "Its dry biomass INCREASES steadily because green leaves perform photosynthesis, building new plant tissue from CO₂ and water using sunlight!",
+          "explanation": "Photosynthesis builds new dry biomass once green leaves reach sunlight!",
+          "topic_tag": "hots_application",
+          "id": "g6_ch10_qz_s05_q22",
+          "question_number": 22
+        },
+        {
+          "question": "A student places a thermometer inside a thermos flask filled with actively germinating moist bean seeds (Flask A) and another thermometer inside a thermos flask filled with boiled, dead moist bean seeds (Flask B). After 12 hours, Flask A is 3 °C warmer than Flask B! What does this prove?",
+          "options": [
+            "Thermos flasks create heat",
+            "Living germinating seeds perform RESPIRATION, which releases heat energy!",
+            "Water warms up only in Flask A",
+            "Dead seeds absorb heat"
+          ],
+          "answer_index": 1,
+          "answer": "Living germinating seeds perform RESPIRATION, which releases heat energy!",
+          "explanation": "Classic biology lab proof of heat release during seed respiration!",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s05_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why do farmers NOT sow seeds tightly packed on top of each other, instead spacing them evenly in loose soil?",
+          "options": [
+            "Spacing ensures every germinating seedling gets adequate air, moisture, soil minerals, and sunlight without overcrowding!",
+            "Seeds repel each other magnetically",
+            "To make the field look empty",
+            "Tightly packed seeds freeze"
+          ],
+          "answer_index": 0,
+          "answer": "Spacing ensures every germinating seedling gets adequate air, moisture, soil minerals, and sunlight without overcrowding!",
+          "explanation": "Applies plant survival needs to real agriculture.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s05_q24",
+          "question_number": 24
+        },
+        {
+          "question": "In a city park, 400 frog eggs (spawn) hatch in a monsoon pond. If 25% survive to the tadpole stage, and 10% of those tadpoles survive to become adult frogs, how many adult frogs emerge?",
+          "options": [
+            "25 adult frogs",
+            "40 adult frogs",
+            "10 adult frogs (25% of 400 = 100 tadpoles; 10% of 100 = 10 adult frogs)",
+            "100 adult frogs"
+          ],
+          "answer_index": 2,
+          "answer": "10 adult frogs (25% of 400 = 100 tadpoles; 10% of 100 = 10 adult frogs)",
+          "explanation": "400 × 0.25 = 100 tadpoles; 100 × 0.10 = 10 adult frogs!",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s05_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Why does an adult frog have webbed hind feet, strong muscular legs, lungs, AND moist skin?",
+          "options": [
+            "To help it fly",
+            "To help it germinate",
+            "Webbed feet and moist skin help it swim and breathe underwater, while muscular legs and lungs let it hop and breathe air on land—perfect for an amphibian!",
+            "To help it dig like an earthworm"
+          ],
+          "answer_index": 2,
+          "answer": "Webbed feet and moist skin help it swim and breathe underwater, while muscular legs and lungs let it hop and breathe air on land—perfect for an amphibian!",
+          "explanation": "Integrates amphibian structure with dual aquatic–terrestrial function.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s05_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Why is a wooden log floating down a river NOT living, while a green lotus plant floating on a pond IS living?",
+          "options": [
+            "Both are living",
+            "The lotus plant grows, makes food, respires, excretes, responds to light, and reproduces; the wooden log is dead timber moved only by river currents",
+            "Both are non-living",
+            "Lotus plants do not respire"
+          ],
+          "answer_index": 1,
+          "answer": "The lotus plant grows, makes food, respires, excretes, responds to light, and reproduces; the wooden log is dead timber moved only by river currents",
+          "explanation": "Contrasts living aquatic plants with dead floating wood.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s05_q27",
+          "question_number": 27
+        },
+        {
+          "question": "A student notices that earthworms crawl out of garden soil onto the pavement during heavy monsoon downpours. Which life process explains this behavior?",
+          "options": [
+            "Photosynthesis",
+            "Respiration—rainwater floods soil air spaces, so earthworms surface to breathe oxygen!",
+            "Germination",
+            "Reproduction"
+          ],
+          "answer_index": 1,
+          "answer": "Respiration—rainwater floods soil air spaces, so earthworms surface to breathe oxygen!",
+          "explanation": "Same oxygen-depletion principle as flooded Pot B in the seed experiment!",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s05_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Why does a desert cactus open its stomata mainly at NIGHT rather than during the scorching hot afternoon?",
+          "options": [
+            "Cacti do not have stomata",
+            "Opening stomata at night lets it exchange gases while minimizing water loss by evaporation in hot daytime air!",
+            "Cacti freeze at night",
+            "Sunlight closes all plant stomata"
+          ],
+          "answer_index": 1,
+          "answer": "Opening stomata at night lets it exchange gases while minimizing water loss by evaporation in hot daytime air!",
+          "explanation": "Connects Chapter 2 (desert adaptation), Chapter 8 (evaporation), and Chapter 10 (stomata)!",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s05_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which of the following is a TRUE difference between a mosquito's life cycle and a human's life cycle?",
+          "options": [
+            "A mosquito undergoes 4-stage complete metamorphosis (Egg → Larva → Pupa → Adult) with aquatic immature stages, whereas humans undergo direct development (live birth → baby → child → adult)",
+            "Humans have a pupa stage",
+            "Humans lay eggs in water",
+            "Mosquitoes give birth to live babies"
+          ],
+          "answer_index": 0,
+          "answer": "A mosquito undergoes 4-stage complete metamorphosis (Egg → Larva → Pupa → Adult) with aquatic immature stages, whereas humans undergo direct development (live birth → baby → child → adult)",
+          "explanation": "Contrasts insect metamorphosis with mammalian direct development.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s05_q30",
+          "question_number": 30
+        },
+        {
+          "question": "In Jagadish Chandra Bose's crescograph, a tiny plant growth of just 0.001 mm was magnified 10,000 times on a smoked-glass plate. How large did that 0.001 mm growth appear on the plate?",
+          "options": [
+            "10 mm (1 cm)!",
+            "1000 mm",
+            "0.01 mm",
+            "0.1 mm"
+          ],
+          "answer_index": 0,
+          "answer": "10 mm (1 cm)!",
+          "explanation": "0.001 mm × 10,000 = 10 mm = 1 cm—making invisible microscopic plant growth clearly measurable!",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s05_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why do plants like Drosera and Venus flytrap live in marshy, nitrogen-poor soils?",
+          "options": [
+            "They cannot make food by photosynthesis",
+            "Their ability to move and trap insects gives them extra nitrogen/nutrients that ordinary plants cannot get from poor marsh soil!",
+            "They are animals",
+            "They hate sunlight"
+          ],
+          "answer_index": 1,
+          "answer": "Their ability to move and trap insects gives them extra nitrogen/nutrients that ordinary plants cannot get from poor marsh soil!",
+          "explanation": "Adaptive link between plant movement and mineral nutrition.",
+          "topic_tag": "movement_nutrition",
+          "id": "g6_ch10_qz_s05_q32",
+          "question_number": 32
+        },
+        {
+          "question": "If a healthy froglet loses its tail naturally during metamorphosis, is that an injury or a normal part of its life cycle?",
+          "options": [
+            "A serious injury",
+            "A sign of disease",
+            "Caused by mosquitoes",
+            "A completely normal, programmed part of frog metamorphosis as it transitions to a tailless land-and-water adult!"
+          ],
+          "answer_index": 3,
+          "answer": "A completely normal, programmed part of frog metamorphosis as it transitions to a tailless land-and-water adult!",
+          "explanation": "Normal developmental transformation.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s05_q33",
+          "question_number": 33
+        },
+        {
+          "question": "A student places a potted plant in a dark room with a single lamp shining from the left. Which side of the stem grows slightly FASTER so that the stem bends toward the left lamp?",
+          "options": [
+            "The left side grows faster",
+            "The roots bend toward the lamp",
+            "Neither side grows",
+            "The RIGHT (shaded) side of the stem grows slightly faster/longer than the left side, pushing the stem to bend toward the left light!"
+          ],
+          "answer_index": 3,
+          "answer": "The RIGHT (shaded) side of the stem grows slightly faster/longer than the left side, pushing the stem to bend toward the left light!",
+          "explanation": "Classic Foundation plant-hormone (auxin) insight behind phototropism!",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s05_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Which of the following correctly lists THREE ways plants show response to stimuli?",
+          "options": [
+            "Plants cannot respond to stimuli",
+            "1. Shoots bending toward light; 2. Roots growing downward toward gravity; 3. Mimosa folding on touch / Amla folding at sunset",
+            "1. Rusting; 2. Melting; 3. Freezing",
+            "1. Walking; 2. Flying; 3. Swimming"
+          ],
+          "answer_index": 1,
+          "answer": "1. Shoots bending toward light; 2. Roots growing downward toward gravity; 3. Mimosa folding on touch / Amla folding at sunset",
+          "explanation": "Summarizes major plant stimulus–response behaviors.",
+          "topic_tag": "stimuli",
+          "id": "g6_ch10_qz_s05_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Why does a seed coat split open during germination?",
+          "options": [
+            "A magnet pulls it open",
+            "Sunlight melts it",
+            "Insects cut it open",
+            "Water absorbed by the seed softens the coat and swells the internal embryo/cotyledons until the emerging root pushes through!"
+          ],
+          "answer_index": 3,
+          "answer": "Water absorbed by the seed softens the coat and swells the internal embryo/cotyledons until the emerging root pushes through!",
+          "explanation": "Mechanical + biological start of germination.",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s05_q36",
+          "question_number": 36
+        },
+        {
+          "question": "If all mosquitoes in a town are prevented from finding stagnant water for 2 months, what happens to the local mosquito population?",
+          "options": [
+            "It drops drastically because adult mosquitoes cannot lay eggs in water to complete their life cycle!",
+            "Nothing changes",
+            "Mosquitoes turn into frogs",
+            "Mosquitoes start laying eggs in dry sand"
+          ],
+          "answer_index": 0,
+          "answer": "It drops drastically because adult mosquitoes cannot lay eggs in water to complete their life cycle!",
+          "explanation": "Breaking the breeding stage collapses the population.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s05_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which of the following is an example of a living organism showing ALL of these: growth, respiration, excretion, response to stimuli, and reproduction?",
+          "options": [
+            "A robotic dog",
+            "A bean plant, a frog, and a mosquito (all living organisms!)",
+            "A rain cloud",
+            "A salt crystal"
+          ],
+          "answer_index": 1,
+          "answer": "A bean plant, a frog, and a mosquito (all living organisms!)",
+          "explanation": "Every true living organism exhibits the full suite of life processes.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s05_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Why do we say that death is also a natural part of every living being's life cycle?",
+          "options": [
+            "Every living organism has a finite lifespan; when it dies, its nutrients return to the soil while its offspring (produced by reproduction) continue the species!",
+            "Death stops all life on Earth",
+            "Only animals die; plants never die",
+            "Death happens before birth"
+          ],
+          "answer_index": 0,
+          "answer": "Every living organism has a finite lifespan; when it dies, its nutrients return to the soil while its offspring (produced by reproduction) continue the species!",
+          "explanation": "Connects individual mortality to ecological recycling and species continuity.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s05_q39",
+          "question_number": 39
+        },
+        {
+          "question": "A student compares two ponds: Pond 1 has stagnant water with NO fish; Pond 2 has stagnant water with small Gambusia fish. Which pond will have FAR fewer adult mosquitoes emerging, and why?",
+          "options": [
+            "Neither can hold mosquitoes",
+            "Pond 2, because Gambusia fish eat mosquito larvae and pupae before they can transform into adult mosquitoes!",
+            "Pond 1, because fish attract mosquitoes",
+            "Both will be identical"
+          ],
+          "answer_index": 1,
+          "answer": "Pond 2, because Gambusia fish eat mosquito larvae and pupae before they can transform into adult mosquitoes!",
+          "explanation": "Biological vector control in action.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s05_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Why does a germinating bean seedling NOT need soil minerals on Day 1, yet NEED soil minerals by Week 3?",
+          "options": [
+            "Seeds eat rocks on Day 1",
+            "On Day 1 it lives on stored food inside the seed; by Week 3 stored food is used up, so roots must absorb water and minerals from soil!",
+            "Roots only appear in Week 3",
+            "Soil has no minerals on Day 1"
+          ],
+          "answer_index": 1,
+          "answer": "On Day 1 it lives on stored food inside the seed; by Week 3 stored food is used up, so roots must absorb water and minerals from soil!",
+          "explanation": "Tracks nutritional transition from stored seed food to independent soil + sunlight nutrition.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s05_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Which of the following pairs are BOTH non-living, even though one moves and the other grows in size?",
+          "options": [
+            "A moving bicycle AND a growing salt crystal",
+            "A flying mosquito AND a swimming tadpole",
+            "A Mimosa plant AND a frog",
+            "A running dog AND a growing bean plant"
+          ],
+          "answer_index": 0,
+          "answer": "A moving bicycle AND a growing salt crystal",
+          "explanation": "Tests deep mastery of living vs. non-living edge cases!",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s05_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Why do frog tadpoles have gills while mosquito larvae have a surface breathing tube, even though BOTH live in the same pond?",
+          "options": [
+            "Tadpoles extract dissolved oxygen directly from water using gills, whereas mosquito larvae breathe atmospheric air at the water surface!",
+            "Neither needs oxygen",
+            "Mosquito larvae have gills",
+            "Tadpoles breathe only at the surface"
+          ],
+          "answer_index": 0,
+          "answer": "Tadpoles extract dissolved oxygen directly from water using gills, whereas mosquito larvae breathe atmospheric air at the water surface!",
+          "explanation": "Compares two distinct aquatic breathing adaptations.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s05_q43",
+          "question_number": 43
+        },
+        {
+          "question": "A student leaves a wet cloth on a table and a potted plant next to it. Both lose water to the air. What is the difference?",
+          "options": [
+            "Plants cannot lose water",
+            "The wet cloth loses water by simple non-living evaporation, while the living plant actively regulates water vapour loss through microscopic leaf stomata!",
+            "Both are non-living",
+            "Both are living"
+          ],
+          "answer_index": 1,
+          "answer": "The wet cloth loses water by simple non-living evaporation, while the living plant actively regulates water vapour loss through microscopic leaf stomata!",
+          "explanation": "Distinguishes passive evaporation from regulated biological transpiration.",
+          "topic_tag": "respiration",
+          "id": "g6_ch10_qz_s05_q44",
+          "question_number": 44
+        },
+        {
+          "question": "In a bean plant's life cycle, if a pest eats ALL the flowers before they can form pods, what happens to that plant's reproduction?",
+          "options": [
+            "Nothing changes",
+            "Seeds grow on the roots instead",
+            "No fruits (pods) or new seeds can form, preventing that plant from producing the next generation!",
+            "Leaves turn into pods"
+          ],
+          "answer_index": 2,
+          "answer": "No fruits (pods) or new seeds can form, preventing that plant from producing the next generation!",
+          "explanation": "Flowers are the essential reproductive organs of flowering plants.",
+          "topic_tag": "plant_lifecycle",
+          "id": "g6_ch10_qz_s05_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of the following is a FALSE statement about seed germination?",
+          "options": [
+            "Water softens the hard seed coat",
+            "Bean seeds can germinate in moist dark soil",
+            "Air (oxygen) is needed for seed respiration",
+            "Seeds germinate fastest when completely submerged deep underwater with no air"
+          ],
+          "answer_index": 3,
+          "answer": "Seeds germinate fastest when completely submerged deep underwater with no air",
+          "explanation": "Submerging seeds blocks air and stops germination!",
+          "topic_tag": "germination",
+          "id": "g6_ch10_qz_s05_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Why does a newly emerged adult mosquito rest briefly on the water surface before flying away?",
+          "options": [
+            "To grow legs",
+            "To eat pond mud",
+            "To let its soft, newly unfolded wings dry and harden in the air!",
+            "To turn back into a pupa"
+          ],
+          "answer_index": 2,
+          "answer": "To let its soft, newly unfolded wings dry and harden in the air!",
+          "explanation": "Final step of insect emergence from the aquatic pupa.",
+          "topic_tag": "mosquito_lifecycle",
+          "id": "g6_ch10_qz_s05_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which of the following shows the exact order of a frog's metamorphosis?",
+          "options": [
+            "Jelly-coated egg (spawn) → Legless tailed tadpole → Legged tadpole/froglet with shrinking tail → Tailless adult frog",
+            "Spawn → Pupa → Froglet → Adult",
+            "Spawn → Froglet → Tadpole → Adult",
+            "Adult frog → Froglet → Tadpole → Spawn"
+          ],
+          "answer_index": 0,
+          "answer": "Jelly-coated egg (spawn) → Legless tailed tadpole → Legged tadpole/froglet with shrinking tail → Tailless adult frog",
+          "explanation": "Complete frog metamorphosis sequence.",
+          "topic_tag": "frog_lifecycle",
+          "id": "g6_ch10_qz_s05_q48",
+          "question_number": 48
+        },
+        {
+          "question": "How did Jagadish Chandra Bose's crescograph bridge physics and biology?",
+          "options": [
+            "He invented rain gauges",
+            "He used precision physical engineering (magnifying levers/optics) to measure subtle biological growth and stimulus responses in living plants!",
+            "He studied only rocks",
+            "He built cars for plants"
+          ],
+          "answer_index": 1,
+          "answer": "He used precision physical engineering (magnifying levers/optics) to measure subtle biological growth and stimulus responses in living plants!",
+          "explanation": "Celebrates interdisciplinary Indian science.",
+          "topic_tag": "plant_responses",
+          "id": "g6_ch10_qz_s05_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Reflecting on all of Chapter 10, what is the most accurate way to tell if an unknown object is a living creature?",
+          "options": [
+            "Check only if it is big",
+            "Check only if it is green",
+            "Check only if it moves",
+            "Check whether it exhibits the full set of life characteristics—nutrition, growth from within, respiration, excretion, response to stimuli, reproduction, and a finite life cycle!"
+          ],
+          "answer_index": 3,
+          "answer": "Check whether it exhibits the full set of life characteristics—nutrition, growth from within, respiration, excretion, response to stimuli, reproduction, and a finite life cycle!",
+          "explanation": "Unites the entire chapter into one clear scientific criterion.",
+          "topic_tag": "living_nonliving",
+          "id": "g6_ch10_qz_s05_q50",
+          "question_number": 50
+        }
+      ]
+    }
+  ]
+}

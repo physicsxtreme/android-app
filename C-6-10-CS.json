@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 10,
+    "chapter_title": "Living Creatures: Exploring their Characteristics",
+    "section": "chapter_summary",
+    "file_code": "C-6-10-CS",
+    "version": "1.0"
+  },
+  "overview": "This chapter explores what makes living beings distinct from non-living things by examining the essential characteristics of life—movement, nutrition, growth, respiration, excretion, response to stimuli, reproduction, and death. Students investigate the conditions required for seed germination, discover how plant shoots and roots respond to sunlight and gravity, learn about Jagadish Chandra Bose's crescograph, and trace the complete life cycles of plants, mosquitoes, and frogs.",
+  "subtopics": [
+    {
+      "id": "sub_10_1",
+      "title": "What Sets Living Beings Apart from Non-Living Things?",
+      "content": "Our surroundings contain both living beings (plants, animals, birds, insects, humans) and non-living things (rocks, pencils, cars, clouds). A single feature like movement is not enough to decide if something is alive—a car moves on roads yet is non-living, while a tree stays rooted in one place yet is very much alive! Scientists identify living beings by a set of shared essential characteristics: they move (internally or externally), need food (nutrition), grow, respire, excrete wastes, respond to stimuli, reproduce their own kind, and eventually die.",
+      "key_takeaways": [
+        "A single feature like movement cannot alone distinguish living from non-living things.",
+        "Essential characteristics of living beings: movement, nutrition, growth, respiration, excretion, response to stimuli, reproduction, and death.",
+        "Non-living things do not show all of these life processes."
+      ]
+    },
+    {
+      "id": "sub_10_2",
+      "title": "Movement, Nutrition & Growth",
+      "content": "Animals move from one place to another in search of food, shelter, or safety. Although plants cannot walk, they still show clear movements—flowers open and close, climbers wind around supports, and insectivorous plants like Drosera trap insects with moving sticky hairs. All living beings need food (nutrition) to obtain energy and grow: plants make their own food, while animals depend on plants or other animals. Living beings also grow in size and develop over time—for example, a tiny seedling grows into a tall tree and a human baby grows into an adult.",
+      "key_takeaways": [
+        "Animals move from place to place; plants show movements such as flower opening, climbing, and insect trapping (Drosera).",
+        "All living beings require food (nutrition) for growth, repair, and energy.",
+        "Growth is a permanent increase in size and development seen in all living organisms."
+      ]
+    },
+    {
+      "id": "sub_10_3",
+      "title": "Respiration, Excretion & Response to Stimuli",
+      "content": "Every living being respires—breathing is part of respiration, through which living organisms take in air (oxygen) to release energy from food. Plants also respire through tiny microscopic pores called stomata on the surface of their leaves. All living beings remove waste products from their bodies through excretion: animals excrete waste as sweat, urine, and exhaled air, while plants excrete excess water and minerals as tiny droplets on leaf edges (like grass or rose leaves) or as gums and resins. Furthermore, living beings respond to stimuli—any change or event in the surroundings that triggers a response. Examples include pulling your hand back from a hot object or thorn, touch-me-not (Mimosa / chhui-mui) folding its leaves when touched, and Amla leaves folding after sunset.",
+      "key_takeaways": [
+        "Respiration releases energy from food; plants exchange gases through tiny leaf pores called stomata.",
+        "Excretion is the removal of waste products from the body (sweat, urine in animals; droplets/gums in plants).",
+        "A stimulus is any trigger that causes a living being to respond (e.g., Mimosa folding leaves on touch)."
+      ]
+    },
+    {
+      "id": "sub_10_4",
+      "title": "Reproduction & Death",
+      "content": "All living beings reproduce—they produce new individuals of their own kind, ensuring the continuity of life on Earth. Plants reproduce mainly through seeds (or cuttings/spores), while animals reproduce by laying eggs or giving birth to young ones. Finally, every living being has a definite lifespan and eventually dies—when all life processes permanently stop, a living organism becomes dead (non-living).",
+      "key_takeaways": [
+        "Reproduction is the production of new individuals of the same kind, ensuring continuity of life.",
+        "Animals reproduce by laying eggs or giving birth; most plants reproduce through seeds.",
+        "All living beings eventually die, completing their life cycle."
+      ]
+    },
+    {
+      "id": "sub_10_5",
+      "title": "Essential Conditions for Seed Germination",
+      "content": "A dry bean seed looks inactive, yet it holds a living baby plant (embryo) inside. Through a four-pot germination experiment (Pot A: dry soil, no water; Pot B: soil flooded with excess water; Pot C: moist soil kept in the dark; Pot D: moist soil kept in sunlight), we discover that seeds germinate in BOTH Pot C and Pot D, but NOT in Pot A (no water) or Pot B (excess water blocks air). Therefore, air and the right amount of water (moisture)—along with suitable warmth—are essential for seed germination. Water softens the hard seed coat so the baby plant can emerge, while air provides oxygen for respiration. Sunlight is NOT essential for germination itself, though it becomes essential later for the growing seedling to make food.",
+      "key_takeaways": [
+        "Air (oxygen) and the right amount of water (moisture) are essential for seed germination.",
+        "Too much water (waterlogging) cuts off air supply and stops seeds from germinating.",
+        "Sunlight is not required for germination, but is essential later for the growing green seedling."
+      ]
+    },
+    {
+      "id": "sub_10_6",
+      "title": "Plant Growth Responses & Jagadish Chandra Bose",
+      "content": "Even if a germinating bean seedling is turned upside down or placed in a box with light entering from only one side, its shoot ALWAYS grows upward and bends toward sunlight, while its root ALWAYS grows downward into the soil! These directional growth movements help roots anchor the plant and absorb water/minerals, while shoots reach sunlight to make food. This chapter also celebrates renowned Indian scientist Jagadish Chandra Bose (1858–1937), who invented a sensitive instrument called the crescograph to measure tiny plant growth and proved experimentally that plants respond to external stimuli like light, heat, and touch.",
+      "key_takeaways": [
+        "Plant shoots grow upward and bend toward sunlight; roots always grow downward into the soil.",
+        "Jagadish Chandra Bose invented the crescograph to measure plant growth.",
+        "Bose proved experimentally that plants are sensitive and respond to stimuli."
+      ]
+    },
+    {
+      "id": "sub_10_7",
+      "title": "Life Cycles of Plants, Mosquitoes & Frogs",
+      "content": "A life cycle is the complete sequence of changes an organism goes through from birth/seed to adulthood, reproduction, and death. A bean plant's life cycle progresses from Seed → Germination → Seedling → Mature plant with flowers → Fruits with new seeds → Death. Animals also have fascinating life cycles. A mosquito has four distinct stages: Egg → Larva → Pupa → Adult mosquito. Mosquitoes breed in stagnant water (where larvae and pupae come to the surface to breathe); preventing stagnant water or spraying kerosene/oil stops them from breathing and helps prevent diseases like malaria (Anopheles) and dengue/chikungunya (Aedes). A frog (an amphibian) also goes through four main stages: Egg (jelly-like spawn in water) → Tadpole (hatches with a tail and gills, later grows legs) → Froglet (tail shrinks, lungs develop) → Adult frog (lives both in water and on land).",
+      "key_takeaways": [
+        "Plant life cycle: Seed → Germination → Seedling → Flowering plant → Fruit with seeds.",
+        "Mosquito life cycle (4 stages): Egg → Larva → Pupa → Adult (breeds in stagnant water).",
+        "Frog life cycle (4 stages): Egg (spawn) → Tadpole → Froglet → Adult frog."
+      ]
+    }
+  ],
+  "chapter_glossary": [
+    {
+      "term": "Stimulus",
+      "definition": "Anything or any event in the surroundings that prompts a living being to respond (e.g., touch, light, heat)."
+    },
+    {
+      "term": "Respiration",
+      "definition": "The life process by which living beings take in air (oxygen) to release energy from food."
+    },
+    {
+      "term": "Stomata",
+      "definition": "Tiny microscopic pores on the surface of plant leaves through which plants take in and give out air (gases)."
+    },
+    {
+      "term": "Excretion",
+      "definition": "The process of removing waste products from the body of a living organism."
+    },
+    {
+      "term": "Reproduction",
+      "definition": "The process by which living beings produce new individuals of their own kind to ensure continuity of life."
+    },
+    {
+      "term": "Germination",
+      "definition": "The process by which a seed begins to sprout and grow into a baby plant (seedling) when given air, water, and suitable warmth."
+    },
+    {
+      "term": "Crescograph",
+      "definition": "A sensitive scientific instrument invented by Jagadish Chandra Bose to measure the growth of plants and their response to stimuli."
+    },
+    {
+      "term": "Life Cycle",
+      "definition": "The entire sequence of developmental stages a living organism passes through from birth/seed to maturity, reproduction, and death."
+    },
+    {
+      "term": "Larva & Pupa",
+      "definition": "The immature aquatic stages of a mosquito's life cycle (Egg → Larva → Pupa → Adult) that live in stagnant water and surface to breathe."
+    },
+    {
+      "term": "Tadpole & Froglet",
+      "definition": "The aquatic larval stage (tadpole, with tail) and transitional stage (froglet, with legs and shrinking tail) in the life cycle of a frog."
+    }
+  ]
+}

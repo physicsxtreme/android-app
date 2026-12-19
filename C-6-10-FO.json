@@ -1,0 +1,953 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 10,
+    "chapter_title": "Living Creatures: Exploring their Characteristics",
+    "section": "foundation_olympiad",
+    "file_code": "C-6-10-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c10_01",
+      "title": "Cellular Organization, Metabolism & True Criteria of Life",
+      "summary": "Beyond simple checklists, biologists distinguish living creatures from tricky non-living lookalikes (crystals, fire, clouds, robots) using cellular organization, internal growth, and metabolism.",
+      "detailed_notes": [
+        {
+          "term": "Internal Growth vs. External Accretion",
+          "explanation": "Living organisms grow from WITHIN by cell division and building new living tissue from food (intrinsic growth). Non-living things like salt crystals or snowballs grow only by adding identical layers onto their outside (extrinsic accretion)."
+        },
+        {
+          "term": "Dormant Life vs. Non-Living Matter",
+          "explanation": "A dry bean seed looks inactive like a pebble, yet it contains a living multicellular embryo respiring at a tiny basal rate. Given moisture, air, and warmth, it resumes active growth—whereas boiling kills the embryo permanently."
+        },
+        {
+          "term": "Breathing vs. Cellular Respiration",
+          "explanation": "Breathing is the physical intake and release of air; cellular respiration is the biochemical breakdown of food using oxygen inside cells to release energy (and heat) for all life processes."
+        }
+      ],
+      "olympiad_key_point": "A single feature like movement (car/river) or size increase (balloon/crystal) NEVER proves life—only the complete suite of cellular life processes does!"
+    },
+    {
+      "id": "fo_c10_02",
+      "title": "Seed Anatomy, Imbibition & Physiology of Germination",
+      "summary": "Inside every viable seed lies a miniature plant (embryo) and stored food; germination is a tightly sequenced physiological awakening driven by water, oxygen, and warmth.",
+      "detailed_notes": [
+        {
+          "term": "Parts of a Bean Seed",
+          "explanation": "Seed coat (protective outer skin), Cotyledons (two fleshy seed halves storing food), Radicle (baby root that emerges FIRST downward), and Plumule (baby shoot that grows upward into stem and leaves)."
+        },
+        {
+          "term": "Imbibition & Oxygen Requirement",
+          "explanation": "Water enters through a tiny pore (micropyle), swelling the seed and softening the coat (imbibition). Oxygen from soil air pores drives rapid respiration in the embryo—which is why flooded soil or boiled, oil-sealed water prevents germination."
+        },
+        {
+          "term": "Dry Biomass Trend During Germination",
+          "explanation": "While germinating in the dark, a seedling's DRY mass actually DECREASES slightly because respiration burns stored cotyledon food into CO₂. Once green leaves open in sunlight, photosynthesis starts and dry mass increases steadily!"
+        }
+      ],
+      "olympiad_key_point": "Seeds need Air + Moisture + Warmth (NOT sunlight, NOT soil) to germinate; sunlight and soil minerals become essential AFTER green leaves emerge!"
+    },
+    {
+      "id": "fo_c10_03",
+      "title": "Plant Tropisms, Nastic Movements & Jagadish Chandra Bose",
+      "summary": "Plants sense light, gravity, and touch with remarkable precision—either through directional growth (tropisms) or rapid turgor-driven folding (nastic movements).",
+      "detailed_notes": [
+        {
+          "term": "Phototropism & Geotropism",
+          "explanation": "Tropisms are directional growth responses. Shoots show POSITIVE phototropism (bend toward light) and NEGATIVE geotropism (grow upward away from gravity). Roots show POSITIVE geotropism (grow downward toward gravity)."
+        },
+        {
+          "term": "How a Stem Bends Toward Light (Auxin Preview)",
+          "explanation": "When light shines from one side, the plant growth hormone auxin collects more on the SHADED side of the stem, making shaded-side cells elongate faster and pushing the stem smoothly toward the light!"
+        },
+        {
+          "term": "Rapid Nastic Movements (Mimosa & Drosera)",
+          "explanation": "Unlike slow growth tropisms, Mimosa (chhui-mui) folds its leaflets within 1 second via sudden water-pressure (turgor) loss at leaflet bases, and Drosera folds sticky hairs inward to capture nitrogen-rich insect prey."
+        },
+        {
+          "term": "Jagadish Chandra Bose & The Crescograph",
+          "explanation": "Bose (1858–1937) invented the crescograph, magnifying microscopic plant growth up to 10,000 times to prove plants respond measurably to light, heat, touch, and chemical stimuli."
+        }
+      ],
+      "olympiad_key_point": "A stem bends toward a window because the SHADED side grows faster than the sunlit side! And roots curve downward even in total darkness due to positive geotropism."
+    },
+    {
+      "id": "fo_c10_04",
+      "title": "Respiration vs. Photosynthesis, Stomata & Plant Excretion",
+      "summary": "Understanding how plants manage gas exchange through stomata—and how plant respiration differs from photosynthesis—clears up major Olympiad biology traps.",
+      "detailed_notes": [
+        {
+          "term": "24-Hour Respiration vs. Daytime Photosynthesis",
+          "explanation": "Every living plant cell respires 24 hours a day (taking in O₂, releasing CO₂ + energy). Photosynthesis happens ONLY in green parts in sunlight (taking in CO₂, releasing O₂ + making food)."
+        },
+        {
+          "term": "Stomata & Guard Cells",
+          "explanation": "Stomata are microscopic leaf pores (mostly on the lower leaf surface) bordered by two bean-shaped guard cells that open and close to balance gas exchange against water loss. Desert cacti open stomata at night to save water."
+        },
+        {
+          "term": "Plant Excretion & Guttation",
+          "explanation": "Plants remove excess water and minerals as droplets along leaf edges (guttation in grass/tomato), shed wastes in falling old leaves, and secrete useful products like acacia gum, rubber latex, and pine resin."
+        }
+      ],
+      "olympiad_key_point": "Classic NSO Trap: Plants do NOT 'breathe CO₂ and exhale O₂' during respiration—plant RESPIRATION uses O₂ and releases CO₂ day and night, just like animals!"
+    },
+    {
+      "id": "fo_c10_05",
+      "title": "Metamorphosis: Complete Insect vs. Amphibian Life Cycles",
+      "summary": "Comparing the four-stage life cycles of mosquitoes and frogs reveals two distinct evolutionary strategies for transforming aquatic young into terrestrial or aerial adults.",
+      "detailed_notes": [
+        {
+          "term": "Complete Metamorphosis in Mosquitoes (Insects)",
+          "explanation": "Egg → Larva (active feeding 'wriggler' with surface breathing siphon) → Pupa (comma-shaped, non-feeding transforming stage that still surfaces to breathe) → Winged Adult. Butterflies and houseflies also follow this 4-stage pattern."
+        },
+        {
+          "term": "Amphibian Metamorphosis in Frogs",
+          "explanation": "Spawn (jelly-coated eggs in water) → Tadpole (fish-like aquatic herbivore with gills, long tail, no legs) → Froglet (hind legs first, then front legs, lungs develop, tail shrinks by internal resorption) → Tailless Adult Frog (carnivorous amphibian using lungs on land + moist skin underwater)."
+        },
+        {
+          "term": "Direct Development vs. Metamorphosis",
+          "explanation": "Mammals (humans, dogs) and birds (hens) show direct development where babies resemble miniature adults; mosquitoes and frogs undergo dramatic metamorphosis across completely different habitats and diets."
+        }
+      ],
+      "olympiad_key_point": "Mosquitoes have a non-feeding PUPA stage; frogs have NO pupa stage (they pass through active tadpole and froglet stages)!"
+    },
+    {
+      "id": "fo_c10_06",
+      "title": "Vector-Borne Disease Ecology & Eco-Friendly Control",
+      "summary": "Knowing the exact aquatic biology of mosquitoes lets communities break malaria and dengue transmission safely and effectively.",
+      "detailed_notes": [
+        {
+          "term": "Key Mosquito Vectors",
+          "explanation": "Female Anopheles transmits malaria; Aedes aegypti (which breeds readily in clean stagnant water inside desert coolers, flower pots, and tyres) transmits dengue and chikungunya. Only adult females bite humans (needing blood protein to develop eggs)."
+        },
+        {
+          "term": "Physical Control: Source Reduction & Oil Films",
+          "explanation": "Emptying stagnant containers every 3–4 days interrupts the ~7–10 day aquatic development cycle before adults emerge. Spraying a thin kerosene/oil film floats on water and blocks the surface breathing siphons of larvae and pupae."
+        },
+        {
+          "term": "Biological Control (Gambusia Fish)",
+          "explanation": "Introducing larvivorous fish like Gambusia (mosquitofish) into ponds and water tanks eliminates mosquito larvae and pupae naturally without chemical pollution."
+        }
+      ],
+      "olympiad_key_point": "Mosquito larvae breathe atmospheric air through a surface siphon (killed by floating oil); frog tadpoles breathe dissolved oxygen underwater through gills!"
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g6_ch10_fo_hots_01",
+      "question_number": 1,
+      "topic": "Experimental Proof of Oxygen Requirement in Germination",
+      "difficulty": "High",
+      "question": "A student sets up two identical bottles at 28 °C in a bright room:\n• Bottle A: 10 bean seeds resting on damp cotton in open air.\n• Bottle B: 10 bean seeds submerged in water that was previously boiled and cooled, topped with a 5 mm layer of cooking oil.\n(a) Predict the germination result in Bottle A and Bottle B after 5 days. (b) Explain the EXACT purpose of (i) boiling the water and (ii) pouring the oil layer on top in Bottle B.",
+      "hint": "Recall how temperature affects dissolved oxygen in water (Chapter 6) and how oil behaves on water.",
+      "model_answer": "(a) Seeds in Bottle A germinate normally (having moisture, air, and warmth); seeds in Bottle B fail to germinate. (b) (i) Boiling the water drives out dissolved oxygen gas (and cooling ensures heat doesn't kill the seeds). (ii) The immiscible oil floats as an airtight seal on top, preventing fresh oxygen from the room air from dissolving back into the water—proving conclusively that oxygen (air) is essential for seed germination."
+    },
+    {
+      "id": "g6_ch10_fo_hots_02",
+      "question_number": 2,
+      "topic": "Dry Biomass Changes: Dark Germination vs. Sunlit Seedling",
+      "difficulty": "High",
+      "question": "A biology club weighs 20 dry bean seeds (total dry mass = 12.0 g) and germinates them on damp cotton inside a warm dark cupboard for 5 days. Even though the sprouted seedlings look much bigger and heavier when wet, when dried completely in an oven their dry mass is only 10.6 g! (a) Why did the dry mass DECREASE by 1.4 g during dark germination? (b) What happens to the dry mass if a second identical batch of sprouted seedlings is moved into bright sunlight for 2 weeks?",
+      "hint": "Compare respiration (consumes stored food) vs. photosynthesis (builds new food).",
+      "model_answer": "(a) In the dark, the sprouting embryos could not perform photosynthesis, so they relied entirely on stored food in their cotyledons—burning 1.4 g of stored food via cellular respiration (releasing CO₂ and water) to power root and shoot growth. (b) Once placed in sunlight, green leaves perform photosynthesis, fixing CO₂ and water into new sugars and plant tissues, so the seedlings' dry biomass increases well above 12.0 g."
+    },
+    {
+      "id": "g6_ch10_fo_hots_03",
+      "question_number": 3,
+      "topic": "Thermos Flask Proof of Seed Respiration",
+      "difficulty": "Medium-High",
+      "question": "A student fills Thermos Flask 1 with moist germinating gram seeds and Thermos Flask 2 with identical gram seeds that were boiled for 10 minutes (and cooled) before being moistened. Both flasks start at 26.0 °C with a laboratory thermometer inserted into each. After 16 hours, Flask 1 reads 29.5 °C while Flask 2 stays at 26.0 °C. Explain why Flask 1 warmed up by 3.5 °C and why Flask 2 was included in the experiment.",
+      "hint": "Think about what living embryos do inside Flask 1, and what a 'control' setup proves.",
+      "model_answer": "In Flask 1, the living germinating seeds carried out rapid cellular respiration to release energy for growth, and part of that energy was released as heat trapped by the insulated thermos—raising the temperature by 3.5 °C. Flask 2 (boiled, dead seeds) served as a scientific CONTROL proving that the heat came specifically from living respiration, not from wet cotton, the thermos, or room air."
+    },
+    {
+      "id": "g6_ch10_fo_hots_04",
+      "question_number": 4,
+      "topic": "Phototropism, Geotropism & Rotating Potted Plants",
+      "difficulty": "High",
+      "question": "A student places a young potted bean plant horizontally on its side inside a completely dark box for 4 days. (a) Draw/describe the resulting curvature of both the root and the shoot, naming the tropism shown by each. (b) Next, the student stands the pot upright next to a sunny window on the left—which side of the stem (left sunlit side or right shaded side) grows slightly faster to make the shoot bend toward the window?",
+      "hint": "Roots show positive geotropism; shoots bend toward light when the opposite side elongates more.",
+      "model_answer": "(a) Even in total darkness, the root bends 90° DOWNWARD (positive geotropism—growing toward gravity) while the shoot bends 90° UPWARD (negative geotropism—growing away from gravity). (b) When light enters from the left window, the RIGHT (shaded) side of the stem grows slightly faster/longer (due to higher auxin hormone concentration on the shaded side), pushing the shoot smoothly toward the left light (positive phototropism)."
+    },
+    {
+      "id": "g6_ch10_fo_hots_05",
+      "question_number": 5,
+      "topic": "Crescograph Magnification & Bose's Plant Physiology",
+      "difficulty": "Medium-High",
+      "question": "Jagadish Chandra Bose's crescograph could magnify tiny plant growth movements by 10,000 times. (a) If a plant shoot actually grew by just 0.002 mm in one minute, how many millimetres (and centimetres) did the pointer move on the crescograph's recording plate? (b) Why was this huge magnification essential to prove experimentally that plants respond to heat, light, and touch?",
+      "hint": "Multiply actual growth (0.002 mm) by the magnification factor (10,000).",
+      "model_answer": "(a) Magnified movement = 0.002 mm × 10,000 = 20 mm = 2.0 cm! (b) Most plant growth and physiological responses occur at microscopic scales (a few micrometres per minute) invisible to the naked eye or an ordinary millimetre ruler. Magnifying them 10,000× made subtle immediate slowdowns or speedups in response to heat, light, or touch clearly measurable on a graph."
+    },
+    {
+      "id": "g6_ch10_fo_hots_06",
+      "question_number": 6,
+      "topic": "Stomata Blocking Experiment (Vaseline Leaf Test)",
+      "difficulty": "Medium-High",
+      "question": "A student takes three identical healthy leaves on a potted plant: Leaf 1 has petroleum jelly (Vaseline) coated ONLY on its upper surface; Leaf 2 has Vaseline coated ONLY on its lower surface; Leaf 3 is left uncoated. After 6 days in sunlight, Leaf 2 turns pale and wilts severely while Leaf 1 and Leaf 3 remain mostly healthy. What does this reveal about the distribution and function of stomata?",
+      "hint": "Where are most stomata located on typical dicot/land-plant leaves?",
+      "model_answer": "This reveals two key facts: (1) On most terrestrial plant leaves, stomata are heavily concentrated on the LOWER surface (shielded from direct sun to reduce water loss), so coating the lower surface (Leaf 2) blocked almost all stomata. (2) Blocking stomata halts essential gas exchange (CO₂ intake for photosynthesis, O₂ intake for respiration) and transpiration, causing the leaf to wilt and turn unhealthy."
+    },
+    {
+      "id": "g6_ch10_fo_hots_07",
+      "question_number": 7,
+      "topic": "Comparing Aquatic Breathing: Mosquito Larva vs. Frog Tadpole",
+      "difficulty": "High",
+      "question": "Both a mosquito larva and a newly hatched frog tadpole live in the exact same stagnant monsoon pond. Yet spraying a thin film of kerosene oil across the pond kills the mosquito larvae rapidly while affecting tadpoles differently. Compare the breathing organs and methods of a mosquito larva, a frog tadpole, and an adult frog—and suggest a greener, non-polluting alternative to kerosene for controlling mosquito larvae in ponds.",
+      "hint": "Compare surface breathing siphon vs. underwater gills vs. lungs/skin, and recall Gambusia fish.",
+      "model_answer": "Breathing comparison: (1) Mosquito larva has a breathing siphon at its tail end and MUST pierce the water surface to breathe atmospheric air—so a floating oil film immediately suffocates it. (2) Frog tadpole breathes dissolved oxygen underwater via gills (does not need to pierce the surface). (3) Adult frog breathes air on land via lungs and absorbs dissolved oxygen underwater through moist skin. Eco-friendly alternative: Introduce larvivorous fish like Gambusia (mosquitofish) into the pond to eat mosquito larvae naturally without polluting water for frogs and aquatic life."
+    },
+    {
+      "id": "g6_ch10_fo_hots_08",
+      "question_number": 8,
+      "topic": "Amphibian Population & Survival Math",
+      "difficulty": "Medium-High",
+      "question": "A female frog lays a spawn cluster of 800 eggs in a monsoon pond. Due to predators and weather, 60% of the eggs hatch into tadpoles, 25% of those tadpoles survive to become froglets, and 20% of those froglets reach adulthood. (a) Calculate the number of tadpoles, froglets, and adult frogs surviving from this single spawn. (b) Explain why frogs lay hundreds of jelly-coated eggs at once, whereas mammals like cows or humans typically have only 1–2 babies at a time.",
+      "hint": "Calculate step-by-step: 60% of 800 → 25% of that → 20% of that.",
+      "model_answer": "(a) Tadpoles = 60% of 800 = 480 tadpoles. Froglets = 25% of 480 = 120 froglets. Adult frogs = 20% of 120 = 24 adult frogs. (b) Frogs provide no parental care after laying eggs in open ponds where fish, birds, and insects eat most eggs and tadpoles—laying hundreds ensures enough survive. Mammals protect and nourish their babies internally and care for them after birth, so survival per baby is very high."
+    },
+    {
+      "id": "g6_ch10_fo_hots_09",
+      "question_number": 9,
+      "topic": "Critical Evaluation: Living vs. Non-Living Edge Cases",
+      "difficulty": "Medium-High",
+      "question": "A smart AI humanoid robot can walk on two legs, turn its head toward a loud clap (stimulus), plug itself into a wall charger when its battery is low ('nutrition'), and assemble a copy of itself in a factory. Using strict biological criteria from Chapter 10, give THREE clear scientific reasons why this advanced robot is STILL classified as NON-LIVING.",
+      "hint": "Check cellular organization, true internal growth from food, cellular respiration/excretion, and biological reproduction/death.",
+      "model_answer": "1. No cellular organization or cellular respiration: It runs on electricity and metal/silicon circuits, not living cells breaking down food with oxygen. 2. No internal biological growth or self-healing: It cannot grow from a tiny baby robot into an adult by building living tissue from nutrients. 3. No biological excretion or natural reproduction/life cycle: Assembling external factory parts is manufacturing, not biological reproduction passing genetic life from parent to offspring."
+    },
+    {
+      "id": "g6_ch10_fo_hots_10",
+      "question_number": 10,
+      "topic": "Designing a Monsoon Dengue-Prevention Audit",
+      "difficulty": "Medium-High",
+      "question": "A residential apartment complex had 15 dengue cases last October. Knowing that Aedes mosquitoes complete their aquatic cycle (Egg → Larva → Pupa → Adult) in about 7–10 days in clean stagnant water, design a 4-point weekly prevention protocol for the apartment complex explaining WHICH stage of the mosquito life cycle each step targets.",
+      "hint": "Target egg laying, larval/pupal development, and adult biting.",
+      "model_answer": "1. Empty, scrub, and dry desert coolers, flower-pot trays, and birdbaths every 3–4 days (shorter than the 7–10 day cycle, destroying eggs and larvae before pupae/adults can form). 2. Cover overhead water tanks tightly with fitted lids and fine mesh (blocks adult females from laying eggs). 3. Clear clogged roof gutters and discard old tyres/broken buckets (eliminates stagnant rainwater breeding sites). 4. Introduce Gambusia fish in decorative garden ponds or apply safe larvicide to unavoidable stagnant drains (eliminates aquatic larvae and pupae)."
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "Seed Anatomy",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "During the germination of a bean seed, which embryonic part emerges FIRST to grow downward into the soil, and which part grows upward into the stem and leaves?",
+      "options": [
+        "Plumule emerges first downward; Radicle grows upward",
+        "Cotyledon grows downward; Seed coat grows upward",
+        "Radicle (baby root) emerges first downward; Plumule (baby shoot) grows upward",
+        "Flower emerges first; Root emerges last"
+      ],
+      "answer_index": 2,
+      "answer": "Radicle (baby root) emerges first downward; Plumule (baby shoot) grows upward",
+      "explanation": "Radicle → root (downward); Plumule → shoot (upward).",
+      "id": "g6_ch10_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Germination Physiology",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Bean seeds are placed in a sealed bottle containing water that was boiled and cooled, with a 5 mm layer of cooking oil poured on top. Why do ZERO seeds germinate?",
+      "options": [
+        "Oil froze the seeds",
+        "Seeds need salt to germinate",
+        "Boiling expelled dissolved oxygen and the oil layer blocked fresh air from entering, preventing seed respiration",
+        "Boiled water has no moisture"
+      ],
+      "answer_index": 2,
+      "answer": "Boiling expelled dissolved oxygen and the oil layer blocked fresh air from entering, preventing seed respiration",
+      "explanation": "Classic Olympiad proof that oxygen (air) is strictly required for germination.",
+      "id": "g6_ch10_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "Germination Biomass",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "20 dry bean seeds (dry mass = 10 g) are germinated on damp cotton in total darkness for 4 days until roots and shoots appear. If dried completely in an oven, what happens to their DRY mass compared to 10 g?",
+      "options": [
+        "It becomes 0 g",
+        "It stays 10.000 g identically",
+        "It is slightly LESS than 10 g (because respiration burned stored food without photosynthesis replacing it in the dark!)",
+        "It doubles to 20 g"
+      ],
+      "answer_index": 2,
+      "answer": "It is slightly LESS than 10 g (because respiration burned stored food without photosynthesis replacing it in the dark!)",
+      "explanation": "Respiration consumes stored cotyledon food until green leaves reach sunlight and perform photosynthesis!",
+      "id": "g6_ch10_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Plant Tropisms",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "A potted bean seedling is laid horizontally on its side inside a dark cupboard for 4 days. The root bends 90° downward and the shoot bends 90° upward. What are these two responses called?",
+      "options": [
+        "Root: Positive geotropism | Shoot: Negative geotropism",
+        "Root: Positive phototropism | Shoot: Negative phototropism",
+        "Root: Negative geotropism | Shoot: Positive geotropism",
+        "Both: Positive geotropism"
+      ],
+      "answer_index": 0,
+      "answer": "Root: Positive geotropism | Shoot: Negative geotropism",
+      "explanation": "Gravity alone drives downward root growth (+ geotropism) and upward shoot growth (− geotropism).",
+      "id": "g6_ch10_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Phototropism Mechanism",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "When sunlight shines on a young bean stem from ONLY the right side, the stem bends toward the right. Which side of the stem actually grew slightly FASTER/LONGER to cause this bend?",
+      "options": [
+        "The right (sunlit) side grew faster",
+        "Neither side grew",
+        "Both sides grew at the exact same speed",
+        "The LEFT (shaded) side grew faster (due to higher growth hormone auxin on the shaded side)"
+      ],
+      "answer_index": 3,
+      "answer": "The LEFT (shaded) side grew faster (due to higher growth hormone auxin on the shaded side)",
+      "explanation": "Faster cell elongation on the shaded side pushes the stem tip toward the light!",
+      "id": "g6_ch10_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Crescograph",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Jagadish Chandra Bose's crescograph magnified microscopic plant growth 10,000 times. If a shoot actually grew by 0.003 mm in 1 minute, how far did the recording pointer move?",
+      "options": [
+        "300 mm",
+        "3.0 mm",
+        "0.3 mm",
+        "30 mm (3.0 cm)"
+      ],
+      "answer_index": 3,
+      "answer": "30 mm (3.0 cm)",
+      "explanation": "0.003 mm × 10,000 = 30 mm = 3.0 cm!",
+      "id": "g6_ch10_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Nastic Movement",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "How does the folding of Mimosa (chhui-mui) leaflets when touched differ from a bean stem bending toward a window?",
+      "options": [
+        "Mimosa folding is permanent and irreversible",
+        "Both are caused by wind",
+        "Mimosa folding is a rapid, reversible non-growth movement (turgor water shift), whereas stem bending toward light is a slower directional growth movement (phototropism)",
+        "Stem bending happens in 1 second"
+      ],
+      "answer_index": 2,
+      "answer": "Mimosa folding is a rapid, reversible non-growth movement (turgor water shift), whereas stem bending toward light is a slower directional growth movement (phototropism)",
+      "explanation": "Distinguishes rapid nastic movement from directional growth tropism.",
+      "id": "g6_ch10_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Respiration vs Photosynthesis",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Which statement about gas exchange in a healthy green plant is 100% TRUE?",
+      "options": [
+        "Plants never respire",
+        "Respiration occurs 24 hours a day (day and night) taking in O₂ and releasing CO₂; photosynthesis occurs only in light taking in CO₂ and releasing O₂",
+        "Plants take in CO₂ and release O₂ during respiration",
+        "Plants respire only at night and photosynthesize only in the day"
+      ],
+      "answer_index": 1,
+      "answer": "Respiration occurs 24 hours a day (day and night) taking in O₂ and releasing CO₂; photosynthesis occurs only in light taking in CO₂ and releasing O₂",
+      "explanation": "All living cells respire continuously 24/7; photosynthesis runs only in light.",
+      "id": "g6_ch10_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Stomata Experiment",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A student coats ONLY the lower surface of a potted plant's leaves with thick Vaseline (petroleum jelly). Why does the plant become pale and unhealthy within a few days?",
+      "options": [
+        "Vaseline turned soil acidic",
+        "The upper surface froze",
+        "Vaseline dissolved the roots",
+        "Stomata are concentrated on the lower leaf surface; Vaseline blocked them, halting gas exchange (respiration/photosynthesis) and transpiration"
+      ],
+      "answer_index": 3,
+      "answer": "Stomata are concentrated on the lower leaf surface; Vaseline blocked them, halting gas exchange (respiration/photosynthesis) and transpiration",
+      "explanation": "Demonstrates both location and essential gas-exchange function of stomata.",
+      "id": "g6_ch10_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Germinating moist bean seeds inside an insulated thermos flask cause a thermometer inside to rise by 2–3 °C.\nReason (R): Living germinating seeds carry out rapid cellular respiration, releasing energy—part of which is given off as heat.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Respiration in living germinating seeds releases measurable heat.",
+      "id": "g6_ch10_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A salt crystal growing larger in a saturated salt solution is classified as a living organism.\nReason (R): Living growth occurs internally from food via cell division and is accompanied by respiration, excretion, response to stimuli, and reproduction.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (crystal growth is non-living external accretion); R is true and explains why A is false!",
+      "id": "g6_ch10_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Introducing Gambusia (mosquitofish) into a village pond helps reduce malaria and dengue without polluting the water.\nReason (R): Gambusia fish feed on aquatic mosquito larvae and pupae, breaking the mosquito life cycle before biting adults emerge.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Biological vector control breaks the aquatic stages cleanly.",
+      "id": "g6_ch10_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Frogs must stay near water or moist habitats even though adult frogs have lungs to breathe air.\nReason (R): Adult frogs also breathe through thin moist skin and must lay their shell-less, jelly-coated eggs (spawn) in water.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Both cutaneous respiration and aquatic spawning tie amphibians to water.",
+      "id": "g6_ch10_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: A mosquito undergoes complete metamorphosis (Egg → Larva → Pupa → Adult) with a non-feeding pupa stage.\nStatement II: A frog's life cycle (Spawn → Tadpole → Froglet → Adult) has NO pupa stage.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both accurately contrast insect vs. amphibian metamorphosis.",
+      "id": "g6_ch10_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Drosera traps insects with moving sticky leaf hairs because it grows in nutrient-poor marshy soils lacking nitrogen.\nStatement II: Desert cacti keep their stomata tightly closed during scorching afternoons and open them at night to minimize water loss.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both are remarkable plant ecological adaptations.",
+      "id": "g6_ch10_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Term) with Column II (Meaning / Example):\n(P) Phototropism — (1) Root growing downward toward gravity\n(Q) Geotropism — (2) Excess water droplets pushed out at leaf margins\n(R) Guttation — (3) Shoot bending toward sunlight\n(S) Metamorphosis — (4) Tadpole transforming into a tailless adult frog",
+      "options": [
+        "P-3, Q-2, R-1, S-4",
+        "P-3, Q-1, R-2, S-4",
+        "P-4, Q-1, R-2, S-3",
+        "P-1, Q-3, R-2, S-4"
+      ],
+      "answer_index": 1,
+      "answer": "P-3, Q-1, R-2, S-4",
+      "explanation": "Phototropism (3), Geotropism (1), Guttation (2), Metamorphosis (4).",
+      "id": "g6_ch10_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Organism / Stage) with Column II (Primary Breathing Structure):\n(P) Mosquito larva — (1) Gills (dissolved O₂ underwater)\n(Q) Frog tadpole — (2) Stomata (leaf pores)\n(R) Adult frog on land — (3) Surface breathing siphon (atmospheric air)\n(S) Bean plant leaf — (4) Lungs (plus moist skin underwater)",
+      "options": [
+        "P-3, Q-1, R-2, S-4",
+        "P-4, Q-1, R-3, S-2",
+        "P-3, Q-1, R-4, S-2",
+        "P-1, Q-3, R-4, S-2"
+      ],
+      "answer_index": 2,
+      "answer": "P-3, Q-1, R-4, S-2",
+      "explanation": "Mosquito larva (3), Tadpole (1), Adult frog (4), Bean leaf (2).",
+      "id": "g6_ch10_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Metamorphosis Comparison",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Which of the following changes occurs when a frog tadpole transforms into an adult frog?",
+      "options": [
+        "It stops respiring",
+        "Its legs disappear and its tail doubles in length",
+        "It grows wings and a pupa case",
+        "Gills are replaced by lungs, hind and front legs grow, the tail is absorbed, and its diet shifts from aquatic plants to insects"
+      ],
+      "answer_index": 3,
+      "answer": "Gills are replaced by lungs, hind and front legs grow, the tail is absorbed, and its diet shifts from aquatic plants to insects",
+      "explanation": "Comprehensive anatomical and ecological transformation.",
+      "id": "g6_ch10_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Disease Vectors",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which mosquito spreads MALARIA, and which mosquito spreads DENGUE and CHIKUNGUNYA?",
+      "options": [
+        "Male Anopheles → Malaria | Frog → Dengue",
+        "Aedes → Malaria | Anopheles → Dengue",
+        "Housefly → Both",
+        "Female Anopheles → Malaria | Aedes → Dengue & Chikungunya"
+      ],
+      "answer_index": 3,
+      "answer": "Female Anopheles → Malaria | Aedes → Dengue & Chikungunya",
+      "explanation": "Standard Olympiad vector-disease mapping.",
+      "id": "g6_ch10_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Mosquito Biology",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why do ONLY female mosquitoes bite humans and animals, while male mosquitoes feed purely on plant nectar and juices?",
+      "options": [
+        "Male mosquitoes live underwater forever",
+        "Female mosquitoes need extra protein from blood to develop and mature their eggs",
+        "Male mosquitoes have no mouthparts at all",
+        "Female mosquitoes cannot fly without blood"
+      ],
+      "answer_index": 1,
+      "answer": "Female mosquitoes need extra protein from blood to develop and mature their eggs",
+      "explanation": "Blood protein fuels egg development in female mosquitoes.",
+      "id": "g6_ch10_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Plant Excretion",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which of the following plant waste/secretory products are useful to humans in everyday life?",
+      "options": [
+        "Only carbon dioxide",
+        "Natural rubber latex, acacia gum, and pine resin",
+        "Rainwater",
+        "Soil pebbles"
+      ],
+      "answer_index": 1,
+      "answer": "Natural rubber latex, acacia gum, and pine resin",
+      "explanation": "Plants store or excrete useful gums, resins, and latex.",
+      "id": "g6_ch10_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Germination Math",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A farmer tests seed quality before sowing by placing 50 bean seeds on damp cloth at 28 °C. After 4 days, 42 seeds germinate. What is the percentage germination rate of this seed batch?",
+      "options": [
+        "92%",
+        "42%",
+        "76%",
+        "84% (42 ÷ 50 × 100)"
+      ],
+      "answer_index": 3,
+      "answer": "84% (42 ÷ 50 × 100)",
+      "explanation": "(42 ÷ 50) × 100 = 84% germination rate!",
+      "id": "g6_ch10_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Survival Math",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A frog lays 600 eggs (spawn). If 50% hatch into tadpoles, 20% of the tadpoles become froglets, and 25% of the froglets survive to become adult frogs, how many adult frogs survive?",
+      "options": [
+        "60 adult frogs",
+        "15 adult frogs",
+        "120 adult frogs",
+        "30 adult frogs"
+      ],
+      "answer_index": 1,
+      "answer": "15 adult frogs",
+      "explanation": "600 × 0.50 = 300 tadpoles → 300 × 0.20 = 60 froglets → 60 × 0.25 = 15 adult frogs!",
+      "id": "g6_ch10_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "Soil & Respiration",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why do earthworms crawl out of garden soil onto roads during heavy monsoon rain?",
+      "options": [
+        "Rainwater fills the soil's air spaces, forcing earthworms to the surface so they can breathe oxygen through their moist skin",
+        "Earthworms love bright sunlight",
+        "Earthworms are trying to germinate",
+        "Rain turns soil into ice"
+      ],
+      "answer_index": 0,
+      "answer": "Rainwater fills the soil's air spaces, forcing earthworms to the surface so they can breathe oxygen through their moist skin",
+      "explanation": "Same oxygen-depletion physics as waterlogged seeds in Pot B!",
+      "id": "g6_ch10_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "Vegetative Reproduction",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Besides seeds, how can plants like rose, hibiscus, and sugarcane reproduce to form new plants of the same kind?",
+      "options": [
+        "Through pupae",
+        "By laying eggs in water",
+        "Through stem cuttings (vegetative reproduction)",
+        "They cannot reproduce without seeds"
+      ],
+      "answer_index": 2,
+      "answer": "Through stem cuttings (vegetative reproduction)",
+      "explanation": "Many plants reproduce vegetatively from stems, roots, or leaves.",
+      "id": "g6_ch10_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Living vs Non-Living",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which of the following is a LIVING organism that is currently in a DORMANT state?",
+      "options": [
+        "A dry, unboiled bean seed stored in a kitchen jar",
+        "A dry wooden chair",
+        "A salt crystal",
+        "A boiled bean seed"
+      ],
+      "answer_index": 0,
+      "answer": "A dry, unboiled bean seed stored in a kitchen jar",
+      "explanation": "Dry unboiled seeds contain a live dormant embryo; boiling kills it.",
+      "id": "g6_ch10_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "Plant Nutrition",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why does a freshly sprouted bean seedling kept in total darkness turn tall, spindly, and pale yellow instead of green?",
+      "options": [
+        "Without sunlight, it cannot synthesize green chlorophyll or perform photosynthesis, stretching weakly in search of light",
+        "It has too much oxygen",
+        "It is turning into a mosquito",
+        "Darkness paints stems yellow"
+      ],
+      "answer_index": 0,
+      "answer": "Without sunlight, it cannot synthesize green chlorophyll or perform photosynthesis, stretching weakly in search of light",
+      "explanation": "Etiolation shows why light is essential after germination.",
+      "id": "g6_ch10_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "Breathing Rate",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "After a 400 m sprint, an athlete's breathing rate jumps from 16 breaths/min to 36 breaths/min. Which life process directly drives this faster breathing?",
+      "options": [
+        "Increased excretion of sweat only",
+        "Increased cellular respiration in muscles requiring more oxygen and faster CO₂ removal",
+        "Germination",
+        "Photosynthesis"
+      ],
+      "answer_index": 1,
+      "answer": "Increased cellular respiration in muscles requiring more oxygen and faster CO₂ removal",
+      "explanation": "Higher energy demand accelerates cellular respiration.",
+      "id": "g6_ch10_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "Life Cycle Comparison",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Which of the following organisms has a life cycle with a PUPA stage?",
+      "options": [
+        "Mosquito and butterfly (insects)",
+        "Dog and sparrow",
+        "Bean plant and mango tree",
+        "Frog and toad (amphibians)"
+      ],
+      "answer_index": 0,
+      "answer": "Mosquito and butterfly (insects)",
+      "explanation": "Insects with complete metamorphosis have a pupa stage; frogs do not.",
+      "id": "g6_ch10_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A student places a live sprouted bean plant in a sealed glass bell jar with a tiny dish of limewater (which turns milky in the presence of CO₂) and keeps the ENTIRE setup in a DARK cupboard for 24 hours. What happens to the limewater, and why?",
+      "options": [
+        "The limewater turns milky because the living plant respired continuously in the dark, releasing carbon dioxide (CO₂)!",
+        "The limewater stays completely clear because plants never release CO₂",
+        "The plant freezes",
+        "The limewater turns green because of photosynthesis in the dark"
+      ],
+      "answer_index": 0,
+      "answer": "The limewater turns milky because the living plant respired continuously in the dark, releasing carbon dioxide (CO₂)!",
+      "explanation": "Proves plants release CO₂ via respiration in the dark (when photosynthesis is off)!",
+      "id": "g6_ch10_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g6_ch10_fo_cs_01",
+      "title": "Case Study 1: The Five-Jar Seed Germination & Biomass Investigation",
+      "scenario": "A Grade 6 Olympiad team placed 20 healthy bean seeds (initial dry mass = 10.0 g per jar) into five jars for 6 days:\n\n• Jar 1: Moist cotton, open to air, 28 °C, bright sunlight → 19 seeds germinated; green leaves opened.\n• Jar 2: Moist cotton, open to air, 28 °C, dark cupboard → 18 seeds germinated; tall pale-yellow shoots.\n• Jar 3: Boiled cooled water + 5 mm oil layer on top, 28 °C, bright sunlight → 0 seeds germinated.\n• Jar 4: Moist cotton, open to air, 3 °C (refrigerator), dark → 0 seeds germinated.\n• Jar 5: Dry cotton, open to air, 28 °C, bright sunlight → 0 seeds germinated.",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which TWO jars prove that SUNLIGHT is NOT essential for germination, yet IS essential for developing green leaves afterward?",
+          "options": [
+            "Jar 1 and Jar 2 (both germinated ~90–95%, but Jar 2's seedlings turned pale yellow in the dark!)",
+            "Jar 3 and Jar 5",
+            "Jar 1 and Jar 3",
+            "Jar 4 and Jar 5"
+          ],
+          "answer_index": 0,
+          "answer": "Jar 1 and Jar 2 (both germinated ~90–95%, but Jar 2's seedlings turned pale yellow in the dark!)",
+          "explanation": "Jar 1 (sunlight) and Jar 2 (dark) both germinated, proving light is not needed for sprouting, only for green leaf food-making!",
+          "id": "g6_ch10_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What essential germination condition was missing in Jar 3 and Jar 4 respectively?",
+          "options": [
+            "Jar 3 lacked AIR (oxygen); Jar 4 lacked suitable WARMTH (temperature)",
+            "Jar 3 lacked water; Jar 4 lacked air",
+            "Both lacked soil",
+            "Jar 3 lacked sunlight; Jar 4 lacked water"
+          ],
+          "answer_index": 0,
+          "answer": "Jar 3 lacked AIR (oxygen); Jar 4 lacked suitable WARMTH (temperature)",
+          "explanation": "Boiled water + oil blocked oxygen in Jar 3; 3 °C fridge lacked warmth in Jar 4.",
+          "id": "g6_ch10_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "If the team oven-dried the 18 sprouted pale-yellow seedlings from Jar 2 (dark) on Day 6 to measure their dry biomass, how would it compare to the starting 10.0 g?",
+          "options": [
+            "Slightly LESS than 10.0 g (respiration burned stored seed food in the dark without photosynthesis replacing it)",
+            "More than 15.0 g",
+            "Exactly 20.0 g",
+            "0 g"
+          ],
+          "answer_index": 0,
+          "answer": "Slightly LESS than 10.0 g (respiration burned stored seed food in the dark without photosynthesis replacing it)",
+          "explanation": "Dark germination consumes stored food via respiration, slightly lowering dry biomass until photosynthesis starts!",
+          "id": "g6_ch10_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch10_fo_cs_02",
+      "title": "Case Study 2: Monsoon Pond Ecology — Mosquitoes vs. Frogs",
+      "scenario": "After heavy July rains, a school nature club monitored two nearby stagnant rainwater ponds for 6 weeks:\n\n• Pond A (untreated stagnant water, no fish): By Week 2, hundreds of wriggling worm-like larvae and comma-shaped pupae surfaced every few seconds to breathe air; by Week 3, clouds of adult mosquitoes emerged.\n• Pond B (same rainwater, but stocked with 20 small Gambusia fish and containing frog spawn): Frog spawn hatched into tailed gill-breathing tadpoles, which grew legs into froglets by Week 5—and almost ZERO adult mosquitoes emerged from Pond B!",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why did Pond B produce almost ZERO adult mosquitoes even though both ponds had stagnant rainwater?",
+          "options": [
+            "The Gambusia fish ate the mosquito larvae and pupae in Pond B, breaking the mosquito life cycle naturally (biological control)!",
+            "Pond B had no air",
+            "Tadpoles froze Pond B",
+            "Mosquitoes cannot lay eggs in Pond B"
+          ],
+          "answer_index": 0,
+          "answer": "The Gambusia fish ate the mosquito larvae and pupae in Pond B, breaking the mosquito life cycle naturally (biological control)!",
+          "explanation": "Gambusia fish are effective biological predators of mosquito larvae and pupae.",
+          "id": "g6_ch10_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Compare how the mosquito larvae in Pond A breathed versus how the frog tadpoles in Pond B breathed:",
+          "options": [
+            "Neither needed oxygen",
+            "Both used lungs on land",
+            "Tadpoles used a surface siphon; mosquito larvae used gills",
+            "Mosquito larvae poked a breathing siphon through the surface to breathe atmospheric air; frog tadpoles breathed dissolved oxygen underwater via gills"
+          ],
+          "answer_index": 3,
+          "answer": "Mosquito larvae poked a breathing siphon through the surface to breathe atmospheric air; frog tadpoles breathed dissolved oxygen underwater via gills",
+          "explanation": "Distinct aquatic respiratory adaptations!",
+          "id": "g6_ch10_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "If Pond A had been treated with a thin floating layer of kerosene oil in Week 2 instead of Gambusia fish, why would the mosquito larvae and pupae have died?",
+          "options": [
+            "Kerosene dissolves the pond bottom",
+            "Kerosene turns larvae into tadpoles",
+            "The floating kerosene film blocks air at the water surface, suffocating the larvae and pupae when they surface to breathe",
+            "Kerosene freezes the pond"
+          ],
+          "answer_index": 2,
+          "answer": "The floating kerosene film blocks air at the water surface, suffocating the larvae and pupae when they surface to breathe",
+          "explanation": "Immiscible oil cuts off atmospheric air at the surface.",
+          "id": "g6_ch10_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g6_ch10_fo_cs_03",
+      "title": "Case Study 3: Testing Plant Sensitivity — Bose's Legacy in the Classroom",
+      "scenario": "Inspired by Jagadish Chandra Bose's crescograph experiments, a class ran three plant-response tests:\n• Test 1: A potted bean seedling was placed inside a dark box with a small window cut on the right wall. After 5 days, the shoot bent sharply toward the right window.\n• Test 2: A freshly sprouted bean seed was pinned upside down inside a moist dark glass jar. After 4 days, its root curved 180° downward and its shoot curved 180° upward.\n• Test 3: A student gently touched a Mimosa (chhui-mui) leaf—its leaflets folded in 1 second, then reopened 20 minutes later.",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Identify the exact stimulus tested in Test 1, Test 2, and Test 3 respectively:",
+          "options": [
+            "All three tested magnetism",
+            "Test 1 = Gravity; Test 2 = Touch; Test 3 = Light",
+            "Test 1 = Light; Test 2 = Gravity; Test 3 = Touch",
+            "Test 1 = Sound; Test 2 = Light; Test 3 = Water"
+          ],
+          "answer_index": 2,
+          "answer": "Test 1 = Light; Test 2 = Gravity; Test 3 = Touch",
+          "explanation": "Light (phototropism), Gravity (geotropism), and Touch (rapid nastic response).",
+          "id": "g6_ch10_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "In Test 1 (window on the right), which side of the bean stem elongated slightly faster to push the shoot toward the right window?",
+          "options": [
+            "The LEFT (shaded) side elongated faster than the right sunlit side",
+            "Only the root elongated",
+            "The right (sunlit) side elongated faster",
+            "Both sides elongated identically"
+          ],
+          "answer_index": 0,
+          "answer": "The LEFT (shaded) side elongated faster than the right sunlit side",
+          "explanation": "Higher auxin on the shaded left side drives faster cell elongation, bending the stem right toward light!",
+          "id": "g6_ch10_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "How does the plant movement in Test 3 (Mimosa) differ from Test 1 and Test 2?",
+          "options": [
+            "Test 3 is permanent and kills the leaf",
+            "Test 3 is a rapid, reversible non-growth movement triggered by touch, whereas Tests 1 and 2 are slower directional growth movements (tropisms)",
+            "There is no difference",
+            "Tests 1 and 2 happen in 1 second"
+          ],
+          "answer_index": 1,
+          "answer": "Test 3 is a rapid, reversible non-growth movement triggered by touch, whereas Tests 1 and 2 are slower directional growth movements (tropisms)",
+          "explanation": "Cleanly distinguishes rapid nastic folding from directional growth tropisms.",
+          "id": "g6_ch10_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Thinking Bean Seeds Need Sunlight (or Soil) to Germinate",
+      "how_to_avoid": "Germination needs ONLY Air (O₂) + Moisture + Warmth! Seeds germinate fine in moist dark cotton—sunlight and soil minerals are needed AFTER green leaves emerge."
+    },
+    {
+      "trap": "Thinking Plants Only Respire at Night (or Take in CO₂ During Respiration)",
+      "how_to_avoid": "Plant RESPIRATION runs 24 hours a day (day AND night) taking in O₂ and releasing CO₂, just like animals! Only PHOTOSYNTHESIS runs in sunlight taking in CO₂ and releasing O₂."
+    },
+    {
+      "trap": "Adding a 'Pupa' Stage to a Frog's Life Cycle",
+      "how_to_avoid": "Mosquitoes/butterflies (insects) have a PUPA stage: Egg → Larva → Pupa → Adult. Frogs (amphibians) have NO pupa: Spawn (Egg) → Tadpole → Froglet → Adult!"
+    },
+    {
+      "trap": "Thinking Dry Seeds Are Non-Living Like Pebbles",
+      "how_to_avoid": "Unboiled dry seeds are DORMANT LIVING organisms containing a live embryo—only boiled/cooked seeds are dead!"
+    },
+    {
+      "trap": "Confusing Which Side of a Stem Grows Faster During Phototropism",
+      "how_to_avoid": "To bend TOWARD the light, the SHADED (opposite) side must grow LONGER/FASTER—pushing the tip toward the sunlit side!"
+    }
+  ]
+}
