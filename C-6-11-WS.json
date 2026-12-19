@@ -1,0 +1,2786 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 11,
+    "chapter_title": "Nature's Treasures",
+    "section": "worksheets",
+    "file_code": "C-6-11-WS",
+    "total_sets": 10,
+    "questions_per_set": 25,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "worksheets": [
+    {
+      "set_number": 1,
+      "title": "Air: Composition, Importance & Wind",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the approximate percentage of NITROGEN in the air around us?",
+          "options": [
+            "21%",
+            "78%",
+            "50%",
+            "1%"
+          ],
+          "answer_index": 1,
+          "answer": "78%",
+          "explanation": "Air consists of about 78% nitrogen, 21% oxygen, and 1% other gases.",
+          "id": "g6_ch11_ws_s01_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What is the approximate percentage of OXYGEN in the air around us?",
+          "options": [
+            "78%",
+            "21%",
+            "99%",
+            "1%"
+          ],
+          "answer_index": 1,
+          "answer": "21%",
+          "explanation": "Oxygen makes up roughly 21% of Earth's atmosphere.",
+          "id": "g6_ch11_ws_s01_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which gas in the air is ESSENTIAL for humans and animals to breathe and survive?",
+          "options": [
+            "Helium",
+            "Argon",
+            "Oxygen",
+            "Neon"
+          ],
+          "answer_index": 2,
+          "answer": "Oxygen",
+          "explanation": "Living beings cannot survive even a few minutes without oxygen.",
+          "id": "g6_ch11_ws_s01_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "What is moving air called?",
+          "options": [
+            "Soil",
+            "Dew",
+            "Wind",
+            "Humidity"
+          ],
+          "answer_index": 2,
+          "answer": "Wind",
+          "explanation": "Air in motion is called wind.",
+          "id": "g6_ch11_ws_s01_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Besides nitrogen (78%) and oxygen (21%), the remaining 1% of air consists of:",
+          "options": [
+            "Only solid dust",
+            "Only pure liquid water",
+            "Only iron particles",
+            "Argon, carbon dioxide, water vapour, and other gases"
+          ],
+          "answer_index": 3,
+          "answer": "Argon, carbon dioxide, water vapour, and other gases",
+          "explanation": "Argon, carbon dioxide, water vapour, and trace gases make up about 1% of air.",
+          "id": "g6_ch11_ws_s01_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "How can you feel the presence of invisible air around you?",
+          "options": [
+            "By looking at a brick wall",
+            "By weighing a stone",
+            "You can never feel air",
+            "By waving your hand, watching leaves rustle, or spinning a paper pinwheel (firki)"
+          ],
+          "answer_index": 3,
+          "answer": "By waving your hand, watching leaves rustle, or spinning a paper pinwheel (firki)",
+          "explanation": "Moving air produces noticeable force on leaves, skin, and pinwheels.",
+          "id": "g6_ch11_ws_s01_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What happens to a paper pinwheel (firki) when you hold it in front of a breeze or run with it?",
+          "options": [
+            "It becomes magnetic",
+            "Its blades spin rapidly because moving air (wind) pushes against them",
+            "It melts",
+            "It stops moving completely"
+          ],
+          "answer_index": 1,
+          "answer": "Its blades spin rapidly because moving air (wind) pushes against them",
+          "explanation": "Wind energy rotates the blades of a firki, just like a giant windmill.",
+          "id": "g6_ch11_ws_s01_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which gas in air is used by green plants during photosynthesis to prepare food?",
+          "options": [
+            "Argon",
+            "Helium",
+            "Neon",
+            "Carbon dioxide"
+          ],
+          "answer_index": 3,
+          "answer": "Carbon dioxide",
+          "explanation": "Plants absorb carbon dioxide from the air to make food in sunlight.",
+          "id": "g6_ch11_ws_s01_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following everyday activities is helped by WIND?",
+          "options": [
+            "Melting iron",
+            "Freezing water into ice",
+            "Magnetizing steel",
+            "Drying wet clothes, dispersing plant seeds, and moving rain clouds"
+          ],
+          "answer_index": 3,
+          "answer": "Drying wet clothes, dispersing plant seeds, and moving rain clouds",
+          "explanation": "Wind plays many natural and practical roles.",
+          "id": "g6_ch11_ws_s01_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Is air a single pure gas or a mixture of several gases?",
+          "options": [
+            "A solid mineral",
+            "A single pure gas",
+            "A liquid fuel",
+            "A mixture of several gases"
+          ],
+          "answer_index": 3,
+          "answer": "A mixture of several gases",
+          "explanation": "Air is a natural mixture of nitrogen, oxygen, argon, carbon dioxide, and water vapour.",
+          "id": "g6_ch11_ws_s01_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Air is a mixture of gases containing about 78% ______ and 21% oxygen.",
+          "answer": "nitrogen",
+          "explanation": "Nitrogen is the most abundant gas in air.",
+          "id": "g6_ch11_ws_s01_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Moving air is called ______.",
+          "answer": "wind",
+          "explanation": "Core NCERT definition.",
+          "id": "g6_ch11_ws_s01_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Living beings need ______ gas from the air to breathe and survive.",
+          "answer": "oxygen",
+          "explanation": "Makes up about 21% of air.",
+          "id": "g6_ch11_ws_s01_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A paper ______ (firki) spins when held in moving air.",
+          "answer": "pinwheel",
+          "explanation": "Demonstrates wind power simply.",
+          "id": "g6_ch11_ws_s01_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Argon, carbon dioxide, and water vapour together make up about ______% of air.",
+          "answer": "1",
+          "explanation": "78% + 21% + 1% = 100%.",
+          "id": "g6_ch11_ws_s01_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Oxygen makes up 78% of the air around us.",
+          "answer": false,
+          "explanation": "Nitrogen is 78%; oxygen is 21%.",
+          "id": "g6_ch11_ws_s01_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Moving air is called wind.",
+          "answer": true,
+          "explanation": "Basic definition of wind.",
+          "id": "g6_ch11_ws_s01_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Humans can survive easily for several hours without breathing air.",
+          "answer": false,
+          "explanation": "We cannot survive even a few minutes without oxygen.",
+          "id": "g6_ch11_ws_s01_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Air is a natural resource essential for all living beings on Earth.",
+          "answer": true,
+          "explanation": "One of nature's most vital treasures.",
+          "id": "g6_ch11_ws_s01_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Wind helps disperse seeds and dry wet clothes faster.",
+          "answer": true,
+          "explanation": "Key everyday effects of wind.",
+          "id": "g6_ch11_ws_s01_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "State the composition of air by percentage.",
+          "model_answer": "Air is a mixture of gases containing approximately 78% nitrogen, 21% oxygen, and 1% other gases (including argon, carbon dioxide, and water vapour).",
+          "explanation": "Exact NCERT Curiosity values.",
+          "id": "g6_ch11_ws_s01_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What is wind? Give two ways wind is useful in nature or daily life.",
+          "model_answer": "Moving air is called wind. Uses: (1) It moves rain clouds and disperses plant seeds; (2) It dries wet clothes and turns windmills to generate electricity.",
+          "explanation": "Clear definition + examples.",
+          "id": "g6_ch11_ws_s01_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is air considered one of 'nature's treasures'?",
+          "model_answer": "Because air provides oxygen for respiration in all living beings, carbon dioxide for plants to make food, and wind energy for weather and electricity—life on Earth cannot exist without it.",
+          "explanation": "Explains air's vital importance.",
+          "id": "g6_ch11_ws_s01_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How does a simple paper pinwheel (firki) demonstrate the power of wind?",
+          "model_answer": "When held in moving air or while running, wind pushes against the angled paper blades, causing the pinwheel to rotate—showing that moving air carries energy.",
+          "explanation": "Direct NCERT Curiosity activity.",
+          "id": "g6_ch11_ws_s01_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should we keep the air clean and free from smoke?",
+          "model_answer": "Because we breathe air continuously every minute; polluted air filled with smoke and dust harms our lungs and causes breathing diseases.",
+          "explanation": "Connects air quality to health.",
+          "id": "g6_ch11_ws_s01_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "title": "Wind Energy & Indian Windmill Farms",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which machine uses the energy of moving air (wind) to rotate large blades and do useful work?",
+          "options": [
+            "Windmill (wind turbine)",
+            "Solar cooker",
+            "Bar magnet",
+            "Stepwell"
+          ],
+          "answer_index": 0,
+          "answer": "Windmill (wind turbine)",
+          "explanation": "Windmills harness kinetic energy of wind.",
+          "id": "g6_ch11_ws_s02_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following tasks can a windmill perform?",
+          "options": [
+            "Making plastic bottles",
+            "Grinding grain into flour, pumping groundwater, and generating electricity",
+            "Freezing seawater",
+            "Mining coal directly"
+          ],
+          "answer_index": 1,
+          "answer": "Grinding grain into flour, pumping groundwater, and generating electricity",
+          "explanation": "Traditional windmills ground flour and pumped water; modern wind turbines generate electricity.",
+          "id": "g6_ch11_ws_s02_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What is a large area with many windmills installed together to generate electricity called?",
+          "options": [
+            "Salt pan",
+            "Greenhouse",
+            "Windmill farm (wind farm)",
+            "Stepwell"
+          ],
+          "answer_index": 2,
+          "answer": "Windmill farm (wind farm)",
+          "explanation": "Windmill farms produce large-scale clean electricity.",
+          "id": "g6_ch11_ws_s02_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "In which Indian state is the famous Muppandal Wind Farm located?",
+          "options": [
+            "Assam",
+            "Tamil Nadu",
+            "Punjab",
+            "Bihar"
+          ],
+          "answer_index": 1,
+          "answer": "Tamil Nadu",
+          "explanation": "Muppandal in Tamil Nadu is one of India's largest wind farms.",
+          "id": "g6_ch11_ws_s02_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "In which Indian state is the famous Jaisalmer Wind Park located?",
+          "options": [
+            "Goa",
+            "Sikkim",
+            "Rajasthan",
+            "Kerala"
+          ],
+          "answer_index": 2,
+          "answer": "Rajasthan",
+          "explanation": "Jaisalmer in Rajasthan harnesses strong desert winds.",
+          "id": "g6_ch11_ws_s02_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "In which Indian state is the Brahmanvel Wind Farm (mentioned in NCERT Curiosity) located?",
+          "options": [
+            "Himachal Pradesh",
+            "Maharashtra",
+            "Jharkhand",
+            "Odisha"
+          ],
+          "answer_index": 1,
+          "answer": "Maharashtra",
+          "explanation": "NCERT Curiosity highlights Muppandal (Tamil Nadu), Jaisalmer (Rajasthan), and Brahmanvel (Maharashtra).",
+          "id": "g6_ch11_ws_s02_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why is wind energy considered a CLEAN source of electricity?",
+          "options": [
+            "Because wind only blows indoors",
+            "Because windmills wash the sky",
+            "Because wind burns coal cleanly",
+            "Because generating electricity from wind produces zero smoke and zero air pollution"
+          ],
+          "answer_index": 3,
+          "answer": "Because generating electricity from wind produces zero smoke and zero air pollution",
+          "explanation": "Wind turbines generate electricity without burning fossil fuels.",
+          "id": "g6_ch11_ws_s02_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Where are windmill farms usually built?",
+          "options": [
+            "In open plains, coastal regions, or hilltops where strong, steady winds blow regularly",
+            "Deep underground",
+            "In dense narrow alleys",
+            "Inside closed basements"
+          ],
+          "answer_index": 0,
+          "answer": "In open plains, coastal regions, or hilltops where strong, steady winds blow regularly",
+          "explanation": "Consistent strong wind is essential for efficient wind power.",
+          "id": "g6_ch11_ws_s02_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Is wind energy a renewable or non-renewable natural resource?",
+          "options": [
+            "Mineral ore",
+            "Non-renewable resource",
+            "Human-made fossil fuel",
+            "Renewable resource"
+          ],
+          "answer_index": 3,
+          "answer": "Renewable resource",
+          "explanation": "Wind is naturally and continuously replenished by solar heating of Earth's atmosphere.",
+          "id": "g6_ch11_ws_s02_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "How is a giant modern wind turbine similar to a child's paper pinwheel (firki)?",
+          "options": [
+            "Both have angled blades that spin when pushed by moving air (wind)",
+            "Both are made of paper",
+            "Both are used for cooking",
+            "Both run on petrol"
+          ],
+          "answer_index": 0,
+          "answer": "Both have angled blades that spin when pushed by moving air (wind)",
+          "explanation": "Same aerodynamic principle scaled up to generate megawatts of power!",
+          "id": "g6_ch11_ws_s02_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ uses wind energy to grind flour, pump water, or generate electricity.",
+          "answer": "windmill",
+          "explanation": "Also acceptable: wind turbine.",
+          "id": "g6_ch11_ws_s02_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A large area with many windmills set up to generate electricity is called a windmill ______.",
+          "answer": "farm",
+          "explanation": "Produces clean electricity for towns and cities.",
+          "id": "g6_ch11_ws_s02_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Muppandal Wind Farm is located in the state of ______.",
+          "answer": "Tamil Nadu",
+          "explanation": "Featured in NCERT Curiosity Chapter 11.",
+          "id": "g6_ch11_ws_s02_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Jaisalmer Wind Park is located in the state of ______.",
+          "answer": "Rajasthan",
+          "explanation": "Featured in NCERT Curiosity Chapter 11.",
+          "id": "g6_ch11_ws_s02_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Brahmanvel Wind Farm is located in the state of ______.",
+          "answer": "Maharashtra",
+          "explanation": "Featured in NCERT Curiosity Chapter 11.",
+          "id": "g6_ch11_ws_s02_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Windmills burn coal and diesel to spin their giant blades.",
+          "answer": false,
+          "explanation": "Windmills are spun purely by moving air (wind).",
+          "id": "g6_ch11_ws_s02_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Muppandal, Jaisalmer, and Brahmanvel are famous windmill farms in India.",
+          "answer": true,
+          "explanation": "All three are highlighted in NCERT Curiosity.",
+          "id": "g6_ch11_ws_s02_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Wind energy is a clean, renewable natural resource.",
+          "answer": true,
+          "explanation": "It produces zero smoke and does not run out.",
+          "id": "g6_ch11_ws_s02_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Windmills can only be used to generate electricity and were never used to grind flour or pump water.",
+          "answer": false,
+          "explanation": "Traditionally, windmills were widely used to run flour mills and pull water from wells.",
+          "id": "g6_ch11_ws_s02_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A windmill farm works best in a calm, windless closed room.",
+          "answer": false,
+          "explanation": "Wind farms require open areas with strong, steady winds.",
+          "id": "g6_ch11_ws_s02_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is a windmill farm? Name three famous windmill farms in India.",
+          "model_answer": "A windmill farm is a large area with many windmills installed together to generate electricity. Three famous Indian windmill farms are: (1) Muppandal (Tamil Nadu), (2) Jaisalmer (Rajasthan), and (3) Brahmanvel (Maharashtra).",
+          "explanation": "Exact textbook examples.",
+          "id": "g6_ch11_ws_s02_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "State three uses of wind energy through windmills.",
+          "model_answer": "1. Generating clean electricity. 2. Running flour mills to grind grains. 3. Pulling/pumping water from underground wells.",
+          "explanation": "Covers traditional and modern uses.",
+          "id": "g6_ch11_ws_s02_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is generating electricity at a windmill farm better for the environment than burning coal?",
+          "model_answer": "Wind energy is renewable and produces no smoke, ash, or carbon dioxide pollution, whereas burning coal depletes a finite fossil fuel and pollutes the air.",
+          "explanation": "Clear environmental comparison.",
+          "id": "g6_ch11_ws_s02_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are wind farms commonly placed in open coastal areas or desert plains like Jaisalmer?",
+          "model_answer": "Because open coasts and flat desert plains have very few obstacles, allowing strong, steady winds to blow continuously and turn the turbine blades efficiently.",
+          "explanation": "Connects geography to wind power.",
+          "id": "g6_ch11_ws_s02_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "State one limitation of depending ONLY on wind energy for electricity.",
+          "model_answer": "Wind does not blow at the exact same speed every hour of the day—on calm days, wind turbines generate little or no electricity, so other energy sources or storage are also needed.",
+          "explanation": "Encourages balanced critical thinking.",
+          "id": "g6_ch11_ws_s02_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "title": "Water: Freshwater Scarcity, Conservation & Pollution",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Roughly how much of Earth's surface is covered with water?",
+          "options": [
+            "Zero percent",
+            "Only 5%",
+            "About two-thirds (over 70%)",
+            "Only 10%"
+          ],
+          "answer_index": 2,
+          "answer": "About two-thirds (over 70%)",
+          "explanation": "Earth is called the Blue Planet because most of its surface is water.",
+          "id": "g6_ch11_ws_s03_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Why can we NOT drink ocean water or use it directly for farming?",
+          "options": [
+            "Because ocean water has no hydrogen",
+            "Because ocean water is opaque mud",
+            "Because ocean water is frozen solid",
+            "Because ocean water is very salty (saline)"
+          ],
+          "answer_index": 3,
+          "answer": "Because ocean water is very salty (saline)",
+          "explanation": "High dissolved salt makes seawater unfit for drinking and most crops.",
+          "id": "g6_ch11_ws_s03_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Where is Earth's usable FRESHWATER found?",
+          "options": [
+            "Only in petrol tanks",
+            "Only in oceans",
+            "In rivers, lakes, ponds, wells, and underground aquifers (plus ice caps/glaciers)",
+            "Only in rocks"
+          ],
+          "answer_index": 2,
+          "answer": "In rivers, lakes, ponds, wells, and underground aquifers (plus ice caps/glaciers)",
+          "explanation": "Freshwater is stored in surface water bodies, groundwater, and glaciers.",
+          "id": "g6_ch11_ws_s03_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following human activities causes WATER POLLUTION?",
+          "options": [
+            "Dumping household trash, untreated sewage, and factory chemical waste into rivers and lakes",
+            "Fixing leaking taps",
+            "Harvesting rainwater",
+            "Planting trees"
+          ],
+          "answer_index": 0,
+          "answer": "Dumping household trash, untreated sewage, and factory chemical waste into rivers and lakes",
+          "explanation": "Waste dumping contaminates limited freshwater supplies.",
+          "id": "g6_ch11_ws_s03_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an effective daily habit to CONSERVE water at home?",
+          "options": [
+            "Throwing leftover drinking water into drains",
+            "Turning off the tap while brushing teeth and using a bucket instead of a hose to wash vehicles",
+            "Leaving taps dripping overnight",
+            "Taking 45-minute showers"
+          ],
+          "answer_index": 1,
+          "answer": "Turning off the tap while brushing teeth and using a bucket instead of a hose to wash vehicles",
+          "explanation": "Simple daily choices save thousands of litres of freshwater.",
+          "id": "g6_ch11_ws_s03_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why do we need water in AGRICULTURE?",
+          "options": [
+            "Only to wash roads",
+            "To rust tractors",
+            "To dry out soil",
+            "For irrigating crops so plants can grow and produce food"
+          ],
+          "answer_index": 3,
+          "answer": "For irrigating crops so plants can grow and produce food",
+          "explanation": "Agriculture is one of the largest users of freshwater.",
+          "id": "g6_ch11_ws_s03_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What happens when freshwater in a river becomes heavily polluted with plastic and factory chemicals?",
+          "options": [
+            "Salt disappears",
+            "Aquatic animals like fish die, and the water becomes unsafe for human drinking and farming",
+            "More fish grow",
+            "The river becomes cleaner"
+          ],
+          "answer_index": 1,
+          "answer": "Aquatic animals like fish die, and the water becomes unsafe for human drinking and farming",
+          "explanation": "Water pollution harms both ecosystems and human health.",
+          "id": "g6_ch11_ws_s03_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a smart way to REUSE water at home?",
+          "options": [
+            "Pouring clean water on concrete",
+            "Throwing vegetable-wash water down the gutter",
+            "Using water left after washing vegetables or rice to water potted garden plants",
+            "Leaving the tap open while rinsing"
+          ],
+          "answer_index": 2,
+          "answer": "Using water left after washing vegetables or rice to water potted garden plants",
+          "explanation": "Reusing greywater reduces total freshwater demand.",
+          "id": "g6_ch11_ws_s03_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Even though water is a renewable resource recycled by the water cycle, why do many cities face water shortages in summer?",
+          "options": [
+            "Because water is non-renewable",
+            "Because usable freshwater is only a tiny fraction of Earth's water, and overuse, waste, and pollution outpace local replenishment",
+            "Because water stops evaporating",
+            "Because oceans dry up every summer"
+          ],
+          "answer_index": 1,
+          "answer": "Because usable freshwater is only a tiny fraction of Earth's water, and overuse, waste, and pollution outpace local replenishment",
+          "explanation": "Local scarcity happens when demand and pollution exceed clean supply.",
+          "id": "g6_ch11_ws_s03_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "When is World Water Day celebrated globally to spread awareness about conserving freshwater?",
+          "options": [
+            "15 August",
+            "26 January",
+            "22 March",
+            "2 October"
+          ],
+          "answer_index": 2,
+          "answer": "22 March",
+          "explanation": "World Water Day is observed every year on 22 March.",
+          "id": "g6_ch11_ws_s03_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "About ______-thirds of Earth's surface is covered with water, mostly in oceans and seas.",
+          "answer": "two",
+          "explanation": "Most of it is salty.",
+          "id": "g6_ch11_ws_s03_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Ocean water is unfit for drinking and farming because it is ______.",
+          "answer": "salty",
+          "explanation": "Also acceptable: saline.",
+          "id": "g6_ch11_ws_s03_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Usable ______ is found in rivers, lakes, ponds, and underground water.",
+          "answer": "freshwater",
+          "explanation": "Only a tiny fraction of Earth's total water.",
+          "id": "g6_ch11_ws_s03_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Dumping garbage and factory waste into rivers causes water ______.",
+          "answer": "pollution",
+          "explanation": "Makes clean freshwater unsafe.",
+          "id": "g6_ch11_ws_s03_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Fixing ______ taps promptly saves thousands of litres of water every year.",
+          "answer": "leaking",
+          "explanation": "Also acceptable: dripping.",
+          "id": "g6_ch11_ws_s03_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Most of the water on Earth is freshwater suitable for drinking directly.",
+          "answer": false,
+          "explanation": "Most of Earth's water is salty ocean water.",
+          "id": "g6_ch11_ws_s03_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Polluted river water is safe for fish and humans to drink without treatment.",
+          "answer": false,
+          "explanation": "Pollution harms aquatic life and causes waterborne diseases.",
+          "id": "g6_ch11_ws_s03_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Turning off the tap while soaping hands or brushing teeth helps conserve water.",
+          "answer": true,
+          "explanation": "Effective daily water-saving habit.",
+          "id": "g6_ch11_ws_s03_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Water left over after washing fruits and vegetables can be reused to water garden plants.",
+          "answer": true,
+          "explanation": "Smart household water reuse.",
+          "id": "g6_ch11_ws_s03_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Water is needed for drinking, cooking, cleaning, agriculture, and industry.",
+          "answer": true,
+          "explanation": "Essential across all aspects of life.",
+          "id": "g6_ch11_ws_s03_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is usable freshwater scarce on Earth even though two-thirds of Earth's surface is covered with water?",
+          "model_answer": "Because the vast majority of Earth's water is salty ocean water unfit for drinking or farming, and much of the remaining freshwater is locked in glaciers and ice caps—leaving only a tiny fraction accessible in rivers, lakes, and groundwater.",
+          "explanation": "Core water-scarcity explanation.",
+          "id": "g6_ch11_ws_s03_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "List three causes of water pollution in rivers and lakes.",
+          "model_answer": "1. Dumping plastic and household garbage into water bodies. 2. Releasing untreated factory chemical waste. 3. Letting untreated sewage flow into rivers and ponds.",
+          "explanation": "Clear causes of pollution.",
+          "id": "g6_ch11_ws_s03_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Suggest four practical ways students and families can reduce water wastage every day.",
+          "model_answer": "1. Turn off taps while brushing teeth. 2. Fix leaking taps and pipes immediately. 3. Use a bucket and mug instead of a running hose to wash cars/scooters. 4. Reuse water from washing vegetables to water plants.",
+          "explanation": "Actionable conservation habits.",
+          "id": "g6_ch11_ws_s03_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is clean water essential for both humans and aquatic animals?",
+          "model_answer": "Humans need clean water for drinking, digestion, hygiene, and growing food; aquatic animals like fish live in water and breathe oxygen dissolved in it, so dirty polluted water threatens their survival.",
+          "explanation": "Connects human and ecological needs.",
+          "id": "g6_ch11_ws_s03_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "What does the slogan 'Every drop counts' mean in the context of water conservation?",
+          "model_answer": "It reminds us that even small amounts of water saved daily—like fixing a dripping tap or closing a tap while brushing—add up to huge freshwater savings for everyone.",
+          "explanation": "Reinforces conservation mindset.",
+          "id": "g6_ch11_ws_s03_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "title": "Rainwater Harvesting & Traditional Indian Stepwells",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the practice of collecting and storing rainwater from rooftops or open grounds for future use called?",
+          "options": [
+            "Mining",
+            "Deforestation",
+            "Rainwater harvesting",
+            "Winnowing"
+          ],
+          "answer_index": 2,
+          "answer": "Rainwater harvesting",
+          "explanation": "Rainwater harvesting captures monsoon rain instead of letting it run off into drains.",
+          "id": "g6_ch11_ws_s04_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What are traditional Indian underground water-storage structures with steps leading down to the water called?",
+          "options": [
+            "Crescographs",
+            "Stepwells (Bawadi / Vav)",
+            "Salt pans",
+            "Wind farms"
+          ],
+          "answer_index": 1,
+          "answer": "Stepwells (Bawadi / Vav)",
+          "explanation": "Stepwells are historic Indian rainwater-harvesting marvels.",
+          "id": "g6_ch11_ws_s04_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What are traditional stepwells called in RAJASTHAN?",
+          "options": [
+            "Vav",
+            "Bawadi",
+            "Mathani",
+            "Soop"
+          ],
+          "answer_index": 1,
+          "answer": "Bawadi",
+          "explanation": "In Rajasthan, traditional stepwells are called Bawadis (or Baoris).",
+          "id": "g6_ch11_ws_s04_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "What are traditional stepwells called in GUJARAT?",
+          "options": [
+            "Vav",
+            "Matka",
+            "Firki",
+            "Bawadi"
+          ],
+          "answer_index": 0,
+          "answer": "Vav",
+          "explanation": "In Gujarat, traditional stepwells are called Vavs (such as Rani ki Vav).",
+          "id": "g6_ch11_ws_s04_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "How does rooftop rainwater harvesting work in a modern house or school?",
+          "options": [
+            "Rainwater is poured into the street",
+            "Rainwater is boiled on the roof",
+            "Rainwater falling on the roof is guided through pipes and a filter into an underground storage tank or groundwater recharge pit",
+            "Rainwater is frozen into blocks"
+          ],
+          "answer_index": 2,
+          "answer": "Rainwater falling on the roof is guided through pipes and a filter into an underground storage tank or groundwater recharge pit",
+          "explanation": "Simple pipes + filter + storage/recharge tank capture clean rain.",
+          "id": "g6_ch11_ws_s04_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why were Bawadis and Vavs built deeply into the ground in dry regions like Rajasthan and Gujarat?",
+          "options": [
+            "To collect and store scarce monsoon rainwater plus seeping groundwater, keeping it cool and reducing evaporation for use during dry months!",
+            "To trap wind",
+            "To grow rice underwater",
+            "To mine coal"
+          ],
+          "answer_index": 0,
+          "answer": "To collect and store scarce monsoon rainwater plus seeping groundwater, keeping it cool and reducing evaporation for use during dry months!",
+          "explanation": "Deep shaded reservoirs minimized summer evaporation in arid states.",
+          "id": "g6_ch11_ws_s04_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "How does rainwater harvesting help GROUNDWATER levels?",
+          "options": [
+            "It pumps groundwater out",
+            "It turns groundwater salty",
+            "Directing rainwater into recharge pits allows water to seep down into soil and replenish underground aquifers",
+            "It stops rain from touching soil"
+          ],
+          "answer_index": 2,
+          "answer": "Directing rainwater into recharge pits allows water to seep down into soil and replenish underground aquifers",
+          "explanation": "Recharging groundwater prevents borewells from drying up in summer.",
+          "id": "g6_ch11_ws_s04_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why does rainwater run off quickly into drains in modern concrete cities instead of soaking into the ground?",
+          "options": [
+            "Because concrete roads and paved courtyards are waterproof and block rainwater from seeping into the soil",
+            "Because soil disappears in cities",
+            "Because cities have no gravity",
+            "Because city rain is heavier"
+          ],
+          "answer_index": 0,
+          "answer": "Because concrete roads and paved courtyards are waterproof and block rainwater from seeping into the soil",
+          "explanation": "Urban paving reduces natural groundwater recharge, making rainwater harvesting crucial.",
+          "id": "g6_ch11_ws_s04_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Before storing rooftop rainwater in an underground tank, why is it passed through a simple sand-and-gravel filter?",
+          "options": [
+            "To freeze the rainwater",
+            "To add salt to the rainwater",
+            "To make it muddy",
+            "To remove dust, dry leaves, and bird droppings washed off the roof"
+          ],
+          "answer_index": 3,
+          "answer": "To remove dust, dry leaves, and bird droppings washed off the roof",
+          "explanation": "Connects Chapter 9 filtration with Chapter 11 rainwater harvesting!",
+          "id": "g6_ch11_ws_s04_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a major benefit of reviving old stepwells and lakes in India?",
+          "options": [
+            "It destroys forests",
+            "It wastes electricity",
+            "It stores local rainwater, recharges neighborhood groundwater, and prevents summer water shortages",
+            "It increases air pollution"
+          ],
+          "answer_index": 2,
+          "answer": "It stores local rainwater, recharges neighborhood groundwater, and prevents summer water shortages",
+          "explanation": "Traditional water bodies remain valuable community water-conservation assets.",
+          "id": "g6_ch11_ws_s04_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Collecting and storing rainwater for future use and groundwater recharge is called rainwater ______.",
+          "answer": "harvesting",
+          "explanation": "Key water-conservation practice.",
+          "id": "g6_ch11_ws_s04_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Traditional Indian stepwells are called ______ in Rajasthan.",
+          "answer": "Bawadi",
+          "explanation": "Also spelled Baori.",
+          "id": "g6_ch11_ws_s04_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Traditional Indian stepwells are called ______ in Gujarat.",
+          "answer": "Vav",
+          "explanation": "Famous historic water structures.",
+          "id": "g6_ch11_ws_s04_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Rooftop rainwater harvesting directs rain through pipes into a storage tank or groundwater ______ pit.",
+          "answer": "recharge",
+          "explanation": "Replenishes underground water tables.",
+          "id": "g6_ch11_ws_s04_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Stepwells have stone ______ leading all the way down to the stored water.",
+          "answer": "steps",
+          "explanation": "Allows people to reach water even when levels drop in summer.",
+          "id": "g6_ch11_ws_s04_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Rainwater harvesting wastes clean rainwater by sending it straight into city sewers.",
+          "answer": false,
+          "explanation": "It collects and stores rainwater for use and groundwater recharge.",
+          "id": "g6_ch11_ws_s04_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Bawadi (Rajasthan) and Vav (Gujarat) are traditional Indian stepwells.",
+          "answer": true,
+          "explanation": "Highlighted in NCERT Curiosity Chapter 11.",
+          "id": "g6_ch11_ws_s04_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Covering all open soil in a city with concrete helps rainwater seep easily into the ground.",
+          "answer": false,
+          "explanation": "Concrete blocks seepage; permeable soil and recharge pits are needed.",
+          "id": "g6_ch11_ws_s04_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Rainwater harvested from rooftops can be filtered and used for gardening, cleaning, and recharging borewells.",
+          "answer": true,
+          "explanation": "Practical everyday use of harvested rain.",
+          "id": "g6_ch11_ws_s04_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "India has a centuries-old tradition of rainwater harvesting in arid regions.",
+          "answer": true,
+          "explanation": "Stepwells, tanks, and johads are historic Indian examples.",
+          "id": "g6_ch11_ws_s04_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is rainwater harvesting? State two of its major benefits.",
+          "model_answer": "Rainwater harvesting is the method of collecting and storing rainwater from rooftops or open areas instead of letting it drain away. Benefits: (1) Provides clean water for gardening, cleaning, and daily needs; (2) Recharges underground groundwater levels so wells do not dry up in summer.",
+          "explanation": "Clear definition + benefits.",
+          "id": "g6_ch11_ws_s04_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What are Bawadis and Vavs? In which Indian states are they traditionally found?",
+          "model_answer": "Bawadis (in Rajasthan) and Vavs (in Gujarat) are traditional Indian underground stepwells built with steps leading down to stored rainwater and groundwater, providing water year-round in dry regions.",
+          "explanation": "Direct NCERT Curiosity heritage topic.",
+          "id": "g6_ch11_ws_s04_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain briefly how a school building can set up rooftop rainwater harvesting.",
+          "model_answer": "Attach gutter pipes along the roof edges to collect falling rainwater, pass the water through a simple sand-and-gravel filter to remove leaves and dust, and direct the clean water into a storage tank or underground recharge pit.",
+          "explanation": "Practical step-by-step system.",
+          "id": "g6_ch11_ws_s04_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why did building deep shaded stepwells in Rajasthan help conserve water better than shallow open ponds?",
+          "model_answer": "Deep shaded stepwells had a smaller exposed surface area and stayed shaded from scorching desert sun and wind, greatly reducing water loss by evaporation (connecting Chapter 8 and Chapter 11!).",
+          "explanation": "Cross-chapter synthesis.",
+          "id": "g6_ch11_ws_s04_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is rainwater harvesting especially important in fast-growing cities like Bengaluru or Delhi?",
+          "model_answer": "Because paved roads and buildings prevent rainwater from soaking naturally into the ground, while growing populations pump huge amounts of groundwater—rainwater harvesting restores the balance.",
+          "explanation": "Relatable urban relevance.",
+          "id": "g6_ch11_ws_s04_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "title": "Energy from the Sun: Solar Panels, Cookers & Water Heaters",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the PRIMARY (ultimate) source of heat and light energy on Earth?",
+          "options": [
+            "The Moon",
+            "Coal",
+            "The Sun",
+            "Electric batteries"
+          ],
+          "answer_index": 2,
+          "answer": "The Sun",
+          "explanation": "Almost all energy on Earth—food, wind, water cycle, and solar power—traces back to the Sun.",
+          "id": "g6_ch11_ws_s05_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which device captures sunlight and converts solar energy directly into clean electricity?",
+          "options": [
+            "Solar panel",
+            "Windmill",
+            "Thermometer",
+            "Stepwell"
+          ],
+          "answer_index": 0,
+          "answer": "Solar panel",
+          "explanation": "Solar panels (photovoltaic cells) turn sunlight directly into electricity.",
+          "id": "g6_ch11_ws_s05_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which solar device uses sunlight to cook rice, dal, or vegetables without burning any wood, gas, or electricity?",
+          "options": [
+            "Solar streetlamp",
+            "Solar cooker",
+            "Wind turbine",
+            "Pressure pump"
+          ],
+          "answer_index": 1,
+          "answer": "Solar cooker",
+          "explanation": "Solar cookers trap solar heat inside an insulated box with a mirror.",
+          "id": "g6_ch11_ws_s05_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which solar device is commonly mounted on house and hostel rooftops to provide hot water for bathing using sunlight?",
+          "options": [
+            "Solar water heater",
+            "Solar fan",
+            "Windmill",
+            "Filter paper"
+          ],
+          "answer_index": 0,
+          "answer": "Solar water heater",
+          "explanation": "Solar water heaters warm water cleanly without electricity or gas.",
+          "id": "g6_ch11_ws_s05_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "How does the Sun provide energy to animals and humans even though we cannot perform photosynthesis?",
+          "options": [
+            "Green plants use sunlight to make food, and animals/humans eat plants (or plant-eating animals)—so all our food energy comes from the Sun!",
+            "Sunlight turns into soil",
+            "Humans eat coal",
+            "Animals absorb electricity from sunlight"
+          ],
+          "answer_index": 0,
+          "answer": "Green plants use sunlight to make food, and animals/humans eat plants (or plant-eating animals)—so all our food energy comes from the Sun!",
+          "explanation": "The Sun powers the base of every food chain on Earth!",
+          "id": "g6_ch11_ws_s05_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Where are solar panels commonly seen in modern cities and villages?",
+          "options": [
+            "On rooftops, streetlamps, traffic signals, calculators, and space satellites",
+            "Deep inside coal mines",
+            "Under ocean floors",
+            "Inside closed dark cupboards"
+          ],
+          "answer_index": 0,
+          "answer": "On rooftops, streetlamps, traffic signals, calculators, and space satellites",
+          "explanation": "Solar panels power both everyday devices and space technology.",
+          "id": "g6_ch11_ws_s05_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why is solar energy considered a CLEAN, RENEWABLE resource?",
+          "options": [
+            "Sunlight is dug out of mines",
+            "Sunlight is naturally replenished every day and generating solar electricity produces zero smoke or air pollution",
+            "Solar panels burn petrol",
+            "Sunlight runs out in 5 years"
+          ],
+          "answer_index": 1,
+          "answer": "Sunlight is naturally replenished every day and generating solar electricity produces zero smoke or air pollution",
+          "explanation": "Solar power is abundant, renewable, and non-polluting.",
+          "id": "g6_ch11_ws_s05_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which everyday household chore uses direct solar heat energy?",
+          "options": [
+            "Drying wet clothes, papads, pickles, and harvested grains in the Sun",
+            "Using a bar magnet",
+            "Freezing ice cubes",
+            "Churning curd"
+          ],
+          "answer_index": 0,
+          "answer": "Drying wet clothes, papads, pickles, and harvested grains in the Sun",
+          "explanation": "Traditional solar drying uses direct sunlight.",
+          "id": "g6_ch11_ws_s05_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "How does the Sun power Earth's WATER CYCLE?",
+          "options": [
+            "The Sun freezes oceans",
+            "The Sun pulls raindrops down",
+            "The Sun has no role in the water cycle",
+            "Solar heat evaporates water from oceans, rivers, and lakes into water vapour, starting cloud formation and rain"
+          ],
+          "answer_index": 3,
+          "answer": "Solar heat evaporates water from oceans, rivers, and lakes into water vapour, starting cloud formation and rain",
+          "explanation": "Connects Chapter 8 and Chapter 11!",
+          "id": "g6_ch11_ws_s05_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "What is one practical limitation of a solar cooker or solar panel?",
+          "options": [
+            "It only works in winter",
+            "It pollutes the air heavily",
+            "It uses up coal",
+            "It cannot generate energy directly at night or during very heavy cloudy weather (so solar electricity needs batteries for nighttime use)"
+          ],
+          "answer_index": 3,
+          "answer": "It cannot generate energy directly at night or during very heavy cloudy weather (so solar electricity needs batteries for nighttime use)",
+          "explanation": "Storage batteries solve nighttime solar electricity needs.",
+          "id": "g6_ch11_ws_s05_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The ______ is the main source of heat and light energy on Earth.",
+          "answer": "Sun",
+          "explanation": "Ultimate source of energy for life.",
+          "id": "g6_ch11_ws_s05_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ panel converts sunlight directly into electricity.",
+          "answer": "solar",
+          "explanation": "Used on rooftops, streetlamps, and satellites.",
+          "id": "g6_ch11_ws_s05_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A solar ______ uses sunlight to cook food without burning wood or LPG.",
+          "answer": "cooker",
+          "explanation": "Eco-friendly cooking device.",
+          "id": "g6_ch11_ws_s05_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Green plants use ______ to prepare food, which directly or indirectly feeds all living beings.",
+          "answer": "sunlight",
+          "explanation": "Powers every food chain.",
+          "id": "g6_ch11_ws_s05_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Solar energy is a clean and ______ natural resource.",
+          "answer": "renewable",
+          "explanation": "Replenished continuously by the Sun.",
+          "id": "g6_ch11_ws_s05_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "The Moon is the primary source of heat and light energy on Earth.",
+          "answer": false,
+          "explanation": "The Sun is Earth's primary energy source.",
+          "id": "g6_ch11_ws_s05_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Solar panels convert sunlight directly into electricity without producing smoke.",
+          "answer": true,
+          "explanation": "Clean renewable electricity.",
+          "id": "g6_ch11_ws_s05_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Solar water heaters burn kerosene inside rooftop tanks to heat water.",
+          "answer": false,
+          "explanation": "They absorb direct solar heat from sunlight.",
+          "id": "g6_ch11_ws_s05_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Without the Sun, green plants could not make food and life on Earth could not survive.",
+          "answer": true,
+          "explanation": "Sunlight sustains photosynthesis and Earth's warmth.",
+          "id": "g6_ch11_ws_s05_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Solar panels are also used to power satellites orbiting in space.",
+          "answer": true,
+          "explanation": "Sunlight in space powers spacecraft solar arrays.",
+          "id": "g6_ch11_ws_s05_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why the Sun is called the main (ultimate) source of energy on Earth.",
+          "model_answer": "The Sun provides heat and light that keep Earth warm, enables green plants to make food (which feeds all animals and humans), drives evaporation in the water cycle, creates winds, and can be harnessed directly for solar electricity and heating.",
+          "explanation": "Comprehensive explanation.",
+          "id": "g6_ch11_ws_s05_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Name three devices that directly harness solar energy and state the use of each.",
+          "model_answer": "1. Solar panel: converts sunlight into electricity (for homes, streetlamps, traffic signals). 2. Solar cooker: cooks food using solar heat without fuel. 3. Solar water heater: heats water for bathing/washing using sunlight.",
+          "explanation": "Three core textbook devices.",
+          "id": "g6_ch11_ws_s05_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "How does using a solar water heater or solar panels at home help protect fossil fuels?",
+          "model_answer": "Because electricity and heating normally rely on burning coal, LPG, or natural gas—switching to solar energy reduces fossil-fuel consumption and cuts air pollution.",
+          "explanation": "Connects solar energy to conservation.",
+          "id": "g6_ch11_ws_s05_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain how a solar streetlamp still lights up the road at night when there is no sunlight.",
+          "model_answer": "During the daytime, the streetlamp's solar panel converts sunlight into electricity and stores it inside a rechargeable battery; at night, the stored battery energy powers the LED lamp.",
+          "explanation": "Practical engineering understanding.",
+          "id": "g6_ch11_ws_s05_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are solar cookers painted black on the inside?",
+          "model_answer": "Black surfaces absorb maximum heat from sunlight (reflecting very little), helping the solar cooker reach high cooking temperatures faster.",
+          "explanation": "Nice physics connection.",
+          "id": "g6_ch11_ws_s05_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 6,
+      "title": "Forests: Habitats, Soil Protection, Chipko & Van Mahotsav",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Why are forests called 'green lungs' and vital natural habitats?",
+          "options": [
+            "They stop rain from falling",
+            "They are made of concrete",
+            "They shelter and feed diverse wildlife, purify air, enrich soil, and prevent soil erosion",
+            "They burn fossil fuels"
+          ],
+          "answer_index": 2,
+          "answer": "They shelter and feed diverse wildlife, purify air, enrich soil, and prevent soil erosion",
+          "explanation": "Forests sustain biodiversity, clean air, and healthy soil.",
+          "id": "g6_ch11_ws_s06_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "How do forest trees help PREVENT SOIL EROSION during heavy monsoon rains?",
+          "options": [
+            "Trees drink 100% of all rainwater",
+            "Their deep, spreading roots bind soil particles firmly together so wind and rushing rainwater cannot wash the fertile topsoil away",
+            "Trees stop gravity",
+            "Tree leaves turn soil into rock"
+          ],
+          "answer_index": 1,
+          "answer": "Their deep, spreading roots bind soil particles firmly together so wind and rushing rainwater cannot wash the fertile topsoil away",
+          "explanation": "Root networks anchor soil securely.",
+          "id": "g6_ch11_ws_s06_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "How do fallen leaves and branches in a forest naturally enrich the soil?",
+          "options": [
+            "They evaporate into air",
+            "They turn into iron",
+            "They decay (decompose) over time into dark, nutrient-rich humus that makes forest soil fertile",
+            "They turn into plastic"
+          ],
+          "answer_index": 2,
+          "answer": "They decay (decompose) over time into dark, nutrient-rich humus that makes forest soil fertile",
+          "explanation": "Natural nutrient recycling keeps forest soil fertile without chemical fertilizers.",
+          "id": "g6_ch11_ws_s06_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "What is the large-scale cutting down of forests by humans called?",
+          "options": [
+            "Deforestation",
+            "Germination",
+            "Harvesting",
+            "Afforestation"
+          ],
+          "answer_index": 0,
+          "answer": "Deforestation",
+          "explanation": "Deforestation destroys wildlife habitats and accelerates soil erosion.",
+          "id": "g6_ch11_ws_s06_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "When is VAN MAHOTSAV (the annual week-long tree-planting festival) celebrated across India?",
+          "options": [
+            "During mid-December",
+            "On 1 January",
+            "During the first week of July (monsoon season)",
+            "During dry May"
+          ],
+          "answer_index": 2,
+          "answer": "During the first week of July (monsoon season)",
+          "explanation": "July monsoon rains give newly planted saplings plenty of water to survive and grow!",
+          "id": "g6_ch11_ws_s06_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What was the famous CHIPKO MOVEMENT in India (started in Uttarakhand in the 1970s)?",
+          "options": [
+            "A forest conservation movement in which local villagers (especially women) hugged trees to stop them from being cut down by loggers",
+            "A salt-making march",
+            "A windmill building festival",
+            "A river-dam project"
+          ],
+          "answer_index": 0,
+          "answer": "A forest conservation movement in which local villagers (especially women) hugged trees to stop them from being cut down by loggers",
+          "explanation": "Chipko literally means 'to hug/cling'—a landmark Indian conservation movement.",
+          "id": "g6_ch11_ws_s06_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which useful products do humans obtain from forests?",
+          "options": [
+            "Plastic bags",
+            "Timber (wood), medicinal plants, fruits, honey, gum, and paper pulp",
+            "Iron ore",
+            "Petrol and diesel"
+          ],
+          "answer_index": 1,
+          "answer": "Timber (wood), medicinal plants, fruits, honey, gum, and paper pulp",
+          "explanation": "Forests provide numerous renewable natural products.",
+          "id": "g6_ch11_ws_s06_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why does it take MANY YEARS to restore a forest once it is cut down?",
+          "options": [
+            "Because seeds cannot grow in forests",
+            "Because soil disappears instantly",
+            "Because trees grow slowly over decades to form a mature multi-layered forest ecosystem with wildlife",
+            "Because rain stops in forests"
+          ],
+          "answer_index": 2,
+          "answer": "Because trees grow slowly over decades to form a mature multi-layered forest ecosystem with wildlife",
+          "explanation": "Forests are renewable ONLY if protected and replanted responsibly over time.",
+          "id": "g6_ch11_ws_s06_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "What happens to wild animals like deer, monkeys, and birds when a forest is cleared for roads or factories?",
+          "options": [
+            "They build concrete houses",
+            "They turn into aquatic fish",
+            "They lose their natural food and shelter (habitat), forcing them to wander into towns or decline in number",
+            "Nothing changes for them"
+          ],
+          "answer_index": 2,
+          "answer": "They lose their natural food and shelter (habitat), forcing them to wander into towns or decline in number",
+          "explanation": "Habitat loss is the greatest threat to wildlife.",
+          "id": "g6_ch11_ws_s06_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why is Van Mahotsav celebrated specifically in JULY rather than in hot, dry May?",
+          "options": [
+            "May has no soil",
+            "Trees cannot be touched in May",
+            "July brings monsoon rains that provide natural moisture for newly planted saplings to take root and survive",
+            "July has no sunlight"
+          ],
+          "answer_index": 2,
+          "answer": "July brings monsoon rains that provide natural moisture for newly planted saplings to take root and survive",
+          "explanation": "Aligning tree planting with monsoon rain boosts sapling survival.",
+          "id": "g6_ch11_ws_s06_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Tree ______ bind soil particles tightly together and prevent soil erosion.",
+          "answer": "roots",
+          "explanation": "Crucial soil-protection role of forests.",
+          "id": "g6_ch11_ws_s06_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Fallen leaves decay in a forest to enrich the soil with nutrients (______).",
+          "answer": "humus",
+          "explanation": "Natural forest fertilizer.",
+          "id": "g6_ch11_ws_s06_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The large-scale cutting down of forests is called ______.",
+          "answer": "deforestation",
+          "explanation": "Harms wildlife and soil.",
+          "id": "g6_ch11_ws_s06_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "______ Mahotsav is celebrated across India in July to encourage planting trees.",
+          "answer": "Van",
+          "explanation": "Annual week-long forest festival.",
+          "id": "g6_ch11_ws_s06_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In the ______ Movement, local villagers hugged trees to protect forests from being cut down.",
+          "answer": "Chipko",
+          "explanation": "Iconic Indian forest conservation movement.",
+          "id": "g6_ch11_ws_s06_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Forests provide food and shelter to many wild animals, birds, and insects.",
+          "answer": true,
+          "explanation": "Forests are rich biodiversity habitats.",
+          "id": "g6_ch11_ws_s06_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Cutting down trees helps prevent soil erosion.",
+          "answer": false,
+          "explanation": "Cutting down trees CAUSES soil erosion because roots no longer hold the soil.",
+          "id": "g6_ch11_ws_s06_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Van Mahotsav is a festival of cutting down old forests.",
+          "answer": false,
+          "explanation": "Van Mahotsav is a tree-planting festival to increase green cover.",
+          "id": "g6_ch11_ws_s06_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Fallen leaves decaying on the forest floor naturally enrich soil nutrients.",
+          "answer": true,
+          "explanation": "Natural recycling of organic matter.",
+          "id": "g6_ch11_ws_s06_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A forest cut down in one week can grow back completely into a mature forest in one month.",
+          "answer": false,
+          "explanation": "Mature forests take decades to regrow.",
+          "id": "g6_ch11_ws_s06_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "State three important ways forests are valuable to nature and humans.",
+          "model_answer": "1. They provide food and shelter (habitats) to wild animals, birds, and insects. 2. Their roots hold soil firmly, preventing soil erosion, while decaying leaves enrich soil. 3. They purify air and provide wood, medicines, fruits, and honey.",
+          "explanation": "Complete ecological + human value.",
+          "id": "g6_ch11_ws_s06_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What is Van Mahotsav, and why is it celebrated in July in India?",
+          "model_answer": "Van Mahotsav is a week-long annual tree-planting festival celebrated across India during the first week of July to promote afforestation and awareness. It is held in July because monsoon rains provide plenty of moisture for newly planted saplings to survive.",
+          "explanation": "Connects festival timing to monsoon.",
+          "id": "g6_ch11_ws_s06_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Briefly describe the Chipko Movement and what it teaches us.",
+          "model_answer": "Started in the 1970s in Uttarakhand, the Chipko Movement saw local villagers—especially women—hug trees to prevent commercial loggers from cutting down their forests. It teaches us that community action can protect nature's treasures.",
+          "explanation": "Indian conservation heritage.",
+          "id": "g6_ch11_ws_s06_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How does deforestation lead to soil erosion and loss of wildlife?",
+          "model_answer": "Without tree roots to bind the soil, heavy rain and wind wash away fertile topsoil (soil erosion). Without trees for food and shelter, wild animals lose their habitats and decline.",
+          "explanation": "Clear cause-and-effect link.",
+          "id": "g6_ch11_ws_s06_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How do plants and animals in a forest depend on each other?",
+          "model_answer": "Animals depend on forest plants for food, oxygen, and shelter; plants depend on animals for seed dispersal, pollination, and nutrient-rich manure/decay that enriches soil.",
+          "explanation": "Highlights forest interdependence.",
+          "id": "g6_ch11_ws_s06_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "title": "Soil Formation, Weathering & Earthworms",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "How is SOIL formed naturally on Earth?",
+          "options": [
+            "By the slow breaking down (weathering) of rocks over thousands of years by the Sun, water, wind, and living organisms, mixed with decayed plant/animal matter",
+            "By factories grinding plastic",
+            "In a single rainy afternoon",
+            "By freezing seawater"
+          ],
+          "answer_index": 0,
+          "answer": "By the slow breaking down (weathering) of rocks over thousands of years by the Sun, water, wind, and living organisms, mixed with decayed plant/animal matter",
+          "explanation": "Soil formation is an extremely slow natural process taking thousands of years.",
+          "id": "g6_ch11_ws_s07_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which natural agents break down huge rocks into tiny soil particles over thousands of years?",
+          "options": [
+            "Only bar magnets",
+            "Heat of the Sun, flowing water, blowing wind, and plant roots/living organisms",
+            "Only moonlight",
+            "Only human hammers"
+          ],
+          "answer_index": 1,
+          "answer": "Heat of the Sun, flowing water, blowing wind, and plant roots/living organisms",
+          "explanation": "Repeated heating/cooling, water, wind, and roots weather rocks into soil.",
+          "id": "g6_ch11_ws_s07_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Why are EARTHWORMS called 'farmers' friends'?",
+          "options": [
+            "They stop rain from entering soil",
+            "They turn soil into solid rocks",
+            "They burrow through soil—loosening and aerating it—and enrich it with nutrient-rich castings, helping plant roots grow healthy!",
+            "They eat all the crop grains"
+          ],
+          "answer_index": 2,
+          "answer": "They burrow through soil—loosening and aerating it—and enrich it with nutrient-rich castings, helping plant roots grow healthy!",
+          "explanation": "Earthworms improve soil aeration, drainage, and fertility.",
+          "id": "g6_ch11_ws_s07_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "If you collect soil samples from a garden, a riverbank, and a field, what will you observe when inspecting them with a magnifying glass?",
+          "options": [
+            "Soils differ in color, texture (sandy vs. clayey), and contain tiny rock particles, sand, dry leaves, and tiny organisms",
+            "All soils everywhere look 100% identical",
+            "Soil is pure liquid",
+            "Soil contains no rock particles at all"
+          ],
+          "answer_index": 0,
+          "answer": "Soils differ in color, texture (sandy vs. clayey), and contain tiny rock particles, sand, dry leaves, and tiny organisms",
+          "explanation": "Direct NCERT Curiosity soil-observation activity.",
+          "id": "g6_ch11_ws_s07_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What is the dark, nutrient-rich decayed plant and animal matter mixed into fertile topsoil called?",
+          "options": [
+            "Humus",
+            "Granite",
+            "Argon",
+            "Kerosene"
+          ],
+          "answer_index": 0,
+          "answer": "Humus",
+          "explanation": "Humus boosts soil fertility and water-holding capacity.",
+          "id": "g6_ch11_ws_s07_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why is fertile TOPSOIL considered a precious treasure that must be protected from erosion?",
+          "options": [
+            "Because plants grow fine on bare concrete",
+            "Because topsoil is made of gold",
+            "Because new topsoil forms in 2 days",
+            "Because it takes thousands of years to form just a few centimetres of fertile soil, yet heavy rain or deforestation can wash it away quickly!"
+          ],
+          "answer_index": 3,
+          "answer": "Because it takes thousands of years to form just a few centimetres of fertile soil, yet heavy rain or deforestation can wash it away quickly!",
+          "explanation": "Slow formation makes soil conservation urgent.",
+          "id": "g6_ch11_ws_s07_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What happens when you mix a handful of garden soil in a tall glass of water, stir well, and let it settle undisturbed?",
+          "options": [
+            "Soil turns into clear air",
+            "Pebbles float on top",
+            "Heavier gravel/sand settles at the bottom, finer silt/clay settles above it, and light decayed organic bits (humus) float near the top!",
+            "Everything dissolves completely like salt"
+          ],
+          "answer_index": 2,
+          "answer": "Heavier gravel/sand settles at the bottom, finer silt/clay settles above it, and light decayed organic bits (humus) float near the top!",
+          "explanation": "Demonstrates the layered components of soil!",
+          "id": "g6_ch11_ws_s07_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which property of soil helps plant roots breathe oxygen underground?",
+          "options": [
+            "Excess stagnant flooding",
+            "Tiny air spaces (pores) between soil particles",
+            "Solid waterproof rock layers",
+            "Plastic sheets buried in soil"
+          ],
+          "answer_index": 1,
+          "answer": "Tiny air spaces (pores) between soil particles",
+          "explanation": "Connects Chapter 10 (seed/root respiration) with Chapter 11 (soil)!",
+          "id": "g6_ch11_ws_s07_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which human activity harms soil health and pollutes soil?",
+          "options": [
+            "Dumping non-biodegradable plastic waste and excessive chemical pesticides into soil",
+            "Protecting earthworms",
+            "Adding compost made from kitchen vegetable peels",
+            "Planting trees"
+          ],
+          "answer_index": 0,
+          "answer": "Dumping non-biodegradable plastic waste and excessive chemical pesticides into soil",
+          "explanation": "Plastic waste and excess chemicals degrade fertile soil.",
+          "id": "g6_ch11_ws_s07_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why do farmers add natural compost or cow-dung manure to fields?",
+          "options": [
+            "To replenish organic nutrients (humus) and support earthworms and microbes that keep soil fertile",
+            "To make soil waterproof",
+            "To turn soil into granite",
+            "To kill earthworms"
+          ],
+          "answer_index": 0,
+          "answer": "To replenish organic nutrients (humus) and support earthworms and microbes that keep soil fertile",
+          "explanation": "Organic matter keeps agricultural soil productive and sustainable.",
+          "id": "g6_ch11_ws_s07_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Soil is formed over thousands of years by the breaking down (weathering) of ______.",
+          "answer": "rocks",
+          "explanation": "Slow natural geological process.",
+          "id": "g6_ch11_ws_s07_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "______ are called 'farmers' friends' because they loosen, aerate, and enrich the soil.",
+          "answer": "Earthworms",
+          "explanation": "Highlighted in NCERT Curiosity Chapter 11.",
+          "id": "g6_ch11_ws_s07_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Decayed plant and animal matter that makes soil dark and fertile is called ______.",
+          "answer": "humus",
+          "explanation": "Enriches topsoil nutrients.",
+          "id": "g6_ch11_ws_s07_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Sun, water, ______, and living organisms help break rocks down into soil.",
+          "answer": "wind",
+          "explanation": "Key natural weathering agents.",
+          "id": "g6_ch11_ws_s07_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Soil supports plant growth by anchoring roots and supplying water, air, and ______.",
+          "answer": "minerals",
+          "explanation": "Also acceptable: nutrients.",
+          "id": "g6_ch11_ws_s07_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A thick layer of fertile soil forms naturally in just one or two weeks.",
+          "answer": false,
+          "explanation": "Soil takes thousands of years to form from weathered rocks.",
+          "id": "g6_ch11_ws_s07_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Earthworms help loosen soil and turn organic matter into fertile nutrients.",
+          "answer": true,
+          "explanation": "Vital soil organisms.",
+          "id": "g6_ch11_ws_s07_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "All soil samples from different places have the exact same color and particle size.",
+          "answer": false,
+          "explanation": "Soils vary widely in color, sand/clay ratio, and humus content.",
+          "id": "g6_ch11_ws_s07_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Soil contains tiny rock particles, decayed leaves, air spaces, moisture, and tiny living organisms.",
+          "answer": true,
+          "explanation": "Soil is a rich living ecosystem.",
+          "id": "g6_ch11_ws_s07_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Planting trees helps protect fertile topsoil from being washed away by rain.",
+          "answer": true,
+          "explanation": "Tree roots bind soil firmly.",
+          "id": "g6_ch11_ws_s07_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain how soil is formed naturally.",
+          "model_answer": "Over thousands of years, large rocks are slowly broken down into smaller and smaller particles by the heat of the Sun, flowing water, blowing wind, and living organisms (weathering). These fine rock particles mix with decayed plant and animal matter (humus) to form fertile soil.",
+          "explanation": "Clear step-by-step summary.",
+          "id": "g6_ch11_ws_s07_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are earthworms considered helpful for farmers and gardens?",
+          "model_answer": "Earthworms burrow through the soil, creating tiny tunnels that loosen and aerate the soil so air and water reach plant roots easily; they also digest dead plant matter and enrich the soil with nutrient-rich castings.",
+          "explanation": "Explains earthworms' dual benefit.",
+          "id": "g6_ch11_ws_s07_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe what you observe when you stir garden soil in a jar of water and let it stand for 30 minutes.",
+          "model_answer": "The mixture settles into distinct layers: heavy pebbles and coarse sand at the bottom, finer sand and clay above them, slightly cloudy water in the middle, and light bits of decayed leaves/humus floating on top.",
+          "explanation": "Classic soil-composition activity.",
+          "id": "g6_ch11_ws_s07_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it important to protect topsoil from erosion?",
+          "model_answer": "Because nature takes thousands of years to produce just a few centimetres of fertile topsoil—if washed away by rain or blown away by wind due to deforestation, land becomes barren and crops cannot grow.",
+          "explanation": "Explains urgency of soil conservation.",
+          "id": "g6_ch11_ws_s07_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Name two human actions that pollute or damage soil and two actions that keep soil healthy.",
+          "model_answer": "Damage: (1) Dumping plastic waste, (2) Overusing harsh chemical pesticides. Keep healthy: (1) Planting trees to prevent erosion, (2) Adding natural compost/manure.",
+          "explanation": "Balanced practical awareness.",
+          "id": "g6_ch11_ws_s07_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "title": "Rocks & Minerals in Daily Life",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What are rocks naturally made up of?",
+          "options": [
+            "Minerals",
+            "Paper",
+            "Plastic",
+            "Pure water"
+          ],
+          "answer_index": 0,
+          "answer": "Minerals",
+          "explanation": "Rocks are natural aggregates of one or more minerals.",
+          "id": "g6_ch11_ws_s08_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following are common ROCKS used in construction, flooring, and roofs?",
+          "options": [
+            "Oxygen, nitrogen, and argon",
+            "Cotton, jute, and silk",
+            "Granite, sandstone, marble, and slate",
+            "Petrol, diesel, and CNG"
+          ],
+          "answer_index": 2,
+          "answer": "Granite, sandstone, marble, and slate",
+          "explanation": "Granite, marble, sandstone, and slate are classic building rocks.",
+          "id": "g6_ch11_ws_s08_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which hard, polished rock is famously used for kitchen countertops, temple carvings, and strong roadways?",
+          "options": [
+            "Humus",
+            "Granite",
+            "Butter paper",
+            "Chalk"
+          ],
+          "answer_index": 1,
+          "answer": "Granite",
+          "explanation": "Granite is extremely hard and durable.",
+          "id": "g6_ch11_ws_s08_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which smooth, lustrous white rock was used to build the famous Taj Mahal in Agra?",
+          "options": [
+            "Slate",
+            "Clay",
+            "Coal",
+            "Marble"
+          ],
+          "answer_index": 3,
+          "answer": "Marble",
+          "explanation": "White marble is prized for monuments and flooring.",
+          "id": "g6_ch11_ws_s08_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which layered rock splits into thin flat sheets and is traditionally used for roof tiles and writing slates?",
+          "options": [
+            "Slate",
+            "Granite",
+            "Petroleum",
+            "Pumice"
+          ],
+          "answer_index": 0,
+          "answer": "Slate",
+          "explanation": "Slate's flat cleavage makes it ideal for roofing and slates.",
+          "id": "g6_ch11_ws_s08_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which important metals are extracted from MINERALS found inside rocks?",
+          "options": [
+            "Iron, aluminum, copper, and gold",
+            "Oxygen and nitrogen",
+            "Sugar and salt only",
+            "Wood and cotton"
+          ],
+          "answer_index": 0,
+          "answer": "Iron, aluminum, copper, and gold",
+          "explanation": "Metals come from mineral ores mined from Earth's crust.",
+          "id": "g6_ch11_ws_s08_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which everyday modern devices rely heavily on metals extracted from minerals?",
+          "options": [
+            "Only rainwater",
+            "Smartphones, computers, bicycles, airplanes, bridges, and electrical wires",
+            "Only wooden spoons",
+            "Only cotton shirts"
+          ],
+          "answer_index": 1,
+          "answer": "Smartphones, computers, bicycles, airplanes, bridges, and electrical wires",
+          "explanation": "Modern technology and infrastructure depend deeply on mineral resources.",
+          "id": "g6_ch11_ws_s08_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "How did early humans thousands of years ago use rocks before metals were discovered?",
+          "options": [
+            "To refine petrol",
+            "To build smartphones",
+            "To generate solar electricity",
+            "To make sharp stone tools like hand axes, spearheads, and hammers for hunting and cutting"
+          ],
+          "answer_index": 3,
+          "answer": "To make sharp stone tools like hand axes, spearheads, and hammers for hunting and cutting",
+          "explanation": "Stone-Age humans shaped hard rocks into essential survival tools.",
+          "id": "g6_ch11_ws_s08_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Are rocks and minerals RENEWABLE or NON-RENEWABLE natural resources?",
+          "options": [
+            "Non-renewable (they take millions of years to form and exist in limited quantities)",
+            "Human-made plastics",
+            "Renewable within 1 week",
+            "Infinite"
+          ],
+          "answer_index": 0,
+          "answer": "Non-renewable (they take millions of years to form and exist in limited quantities)",
+          "explanation": "Mineral ores are finite and cannot be replaced in human lifetimes.",
+          "id": "g6_ch11_ws_s08_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "How can we conserve Earth's limited mineral and metal resources?",
+          "options": [
+            "By recycling old iron, aluminum, copper, and electronic waste (e-waste) instead of throwing them away",
+            "By throwing broken phones in rivers",
+            "By mining twice as fast",
+            "By burning metals"
+          ],
+          "answer_index": 0,
+          "answer": "By recycling old iron, aluminum, copper, and electronic waste (e-waste) instead of throwing them away",
+          "explanation": "Recycling metals dramatically reduces the need for new mining!",
+          "id": "g6_ch11_ws_s08_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Rocks are naturally made up of substances called ______.",
+          "answer": "minerals",
+          "explanation": "Building blocks of rocks.",
+          "id": "g6_ch11_ws_s08_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Important metals like iron, copper, ______, and gold are extracted from minerals.",
+          "answer": "aluminum",
+          "explanation": "Also acceptable: silver or zinc.",
+          "id": "g6_ch11_ws_s08_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Granite, sandstone, ______, and slate are common rocks used in construction.",
+          "answer": "marble",
+          "explanation": "Classic building stones.",
+          "id": "g6_ch11_ws_s08_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "______ is a rock that splits into flat sheets used for roofing and writing slates.",
+          "answer": "Slate",
+          "explanation": "Highlighted in NCERT Curiosity Chapter 11.",
+          "id": "g6_ch11_ws_s08_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Rocks and minerals are ______-renewable resources because they take millions of years to form.",
+          "answer": "non",
+          "explanation": "Must be conserved and recycled.",
+          "id": "g6_ch11_ws_s08_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Rocks are made up of minerals.",
+          "answer": true,
+          "explanation": "Core geological fact.",
+          "id": "g6_ch11_ws_s08_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Metals like copper and iron grow on forest trees.",
+          "answer": false,
+          "explanation": "Metals are extracted from mineral ores mined from rocks.",
+          "id": "g6_ch11_ws_s08_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Early humans used hard rocks to make tools like hand axes and arrowheads.",
+          "answer": true,
+          "explanation": "Stone tools were humanity's earliest rock uses.",
+          "id": "g6_ch11_ws_s08_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Minerals are renewable resources that form again in just 2–3 years.",
+          "answer": false,
+          "explanation": "Rocks and minerals take millions of years to form (non-renewable).",
+          "id": "g6_ch11_ws_s08_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Recycling scrap iron, aluminum cans, and old electronics helps conserve mineral resources.",
+          "answer": true,
+          "explanation": "Reduces mining and saves energy.",
+          "id": "g6_ch11_ws_s08_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is the relationship between rocks, minerals, and metals? Give two examples of metals.",
+          "model_answer": "Rocks are made up of naturally occurring substances called minerals. Important metals—such as iron, aluminum, copper, and gold—are extracted from these minerals.",
+          "explanation": "Clear three-level connection.",
+          "id": "g6_ch11_ws_s08_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Name four rocks used by humans and state one use for each.",
+          "model_answer": "1. Granite: kitchen countertops and construction. 2. Marble: monuments (like Taj Mahal) and flooring. 3. Sandstone: buildings and forts (like Red Fort). 4. Slate: roof tiles and writing slates.",
+          "explanation": "Concrete everyday examples.",
+          "id": "g6_ch11_ws_s08_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Give three examples of everyday objects around you that depend on minerals.",
+          "model_answer": "1. Copper electrical wires inside walls. 2. Iron/steel bicycle frames and bridges. 3. Aluminum utensils or metals inside smartphones and computers.",
+          "explanation": "Links minerals to daily life.",
+          "id": "g6_ch11_ws_s08_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are rocks and minerals classified as non-renewable resources?",
+          "model_answer": "Because they are formed by geological processes over millions of years and exist in limited amounts in Earth's crust—once mined and used up, they cannot be replenished in human lifetimes.",
+          "explanation": "Clear classification reasoning.",
+          "id": "g6_ch11_ws_s08_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does recycling scrap metal (as seen in Chapter 9's magnetic cranes) help protect Chapter 11's mineral treasures?",
+          "model_answer": "Recycling iron, steel, aluminum, and copper from scrap lets factories reuse existing metals instead of mining new mineral ores from the Earth, conserving non-renewable resources.",
+          "explanation": "Cross-chapter link (Ch 9 + Ch 11)!",
+          "id": "g6_ch11_ws_s08_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "title": "Fossil Fuels: Coal, Petroleum & Natural Gas",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which three fuels are classified as FOSSIL FUELS?",
+          "options": [
+            "Wood, sunlight, and wind",
+            "Water, soil, and air",
+            "Paper, plastic, and glass",
+            "Coal, petroleum (crude oil), and natural gas"
+          ],
+          "answer_index": 3,
+          "answer": "Coal, petroleum (crude oil), and natural gas",
+          "explanation": "Coal, petroleum, and natural gas are Earth's three major fossil fuels.",
+          "id": "g6_ch11_ws_s09_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "How were fossil fuels formed deep inside the Earth?",
+          "options": [
+            "From the buried remains of ancient plants and animals subjected to intense heat and pressure over millions of years",
+            "By burning modern garbage",
+            "By windmills spinning",
+            "From rainwater freezing overnight"
+          ],
+          "answer_index": 0,
+          "answer": "From the buried remains of ancient plants and animals subjected to intense heat and pressure over millions of years",
+          "explanation": "Millions of years of heat and pressure transformed ancient organic remains into fossil fuels.",
+          "id": "g6_ch11_ws_s09_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which useful transport and household fuels are obtained by refining PETROLEUM (crude oil)?",
+          "options": [
+            "Coal and wood",
+            "Solar electricity and wind",
+            "Petrol, diesel, and kerosene",
+            "Oxygen and nitrogen"
+          ],
+          "answer_index": 2,
+          "answer": "Petrol, diesel, and kerosene",
+          "explanation": "Petroleum is refined into petrol, diesel, kerosene, aviation fuel, and more.",
+          "id": "g6_ch11_ws_s09_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which fossil fuel is widely burned in thermal power plants to generate electricity?",
+          "options": [
+            "Kerosene",
+            "Coal",
+            "Marble",
+            "Water"
+          ],
+          "answer_index": 1,
+          "answer": "Coal",
+          "explanation": "Coal-fired power stations still supply a large share of electricity.",
+          "id": "g6_ch11_ws_s09_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What does CNG stand for, and why is it preferred over diesel or petrol in city buses and auto-rickshaws?",
+          "options": [
+            "Cold Nitrogen Gas",
+            "Clean Nuclear Gas",
+            "Compressed Natural Gas—it burns much more cleanly and produces far less smoke and air pollution than petrol or diesel",
+            "Carbon Natural Grain"
+          ],
+          "answer_index": 2,
+          "answer": "Compressed Natural Gas—it burns much more cleanly and produces far less smoke and air pollution than petrol or diesel",
+          "explanation": "CNG is a cleaner-burning fossil fuel used widely in Indian cities.",
+          "id": "g6_ch11_ws_s09_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What does LPG stand for, and where is it commonly used?",
+          "options": [
+            "Low Pressure Gas",
+            "Liquid Pure Gas",
+            "Liquefied Petroleum Gas—used as a clean cooking fuel in household kitchen cylinders",
+            "Light Petrol Grain"
+          ],
+          "answer_index": 2,
+          "answer": "Liquefied Petroleum Gas—used as a clean cooking fuel in household kitchen cylinders",
+          "explanation": "LPG cylinders provide smokeless kitchen cooking compared to burning wood or coal.",
+          "id": "g6_ch11_ws_s09_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What are TWO major problems caused by overusing fossil fuels?",
+          "options": [
+            "1. Their underground reserves are limited and will eventually run out; 2. Burning them releases smoke and carbon dioxide, causing air pollution and climate change",
+            "They make air too clean",
+            "They are infinitely renewable",
+            "They create too many forests"
+          ],
+          "answer_index": 0,
+          "answer": "1. Their underground reserves are limited and will eventually run out; 2. Burning them releases smoke and carbon dioxide, causing air pollution and climate change",
+          "explanation": "Both scarcity and air pollution make conserving fossil fuels urgent.",
+          "id": "g6_ch11_ws_s09_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why are fossil fuels classified as NON-RENEWABLE natural resources?",
+          "options": [
+            "Because they form in 1 year",
+            "Because they grow on trees",
+            "Because they take millions of years to form naturally, so we are using them up far faster than nature can ever replace them",
+            "Because they come from the Sun daily"
+          ],
+          "answer_index": 2,
+          "answer": "Because they take millions of years to form naturally, so we are using them up far faster than nature can ever replace them",
+          "explanation": "Formation time (millions of years) vs. rapid human consumption makes them non-renewable.",
+          "id": "g6_ch11_ws_s09_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which everyday transport choice helps CONSERVE petrol and diesel AND reduces air pollution?",
+          "options": [
+            "Driving alone in a huge car for 200 metres",
+            "Leaving car engines idling at long red lights",
+            "Burning extra coal",
+            "Walking or cycling for short distances, using public transport (buses/metro), or carpooling"
+          ],
+          "answer_index": 3,
+          "answer": "Walking or cycling for short distances, using public transport (buses/metro), or carpooling",
+          "explanation": "Smart transport habits cut fossil fuel waste.",
+          "id": "g6_ch11_ws_s09_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why did people shift from burning wood and coal in home kitchens to using LPG, PNG, or solar/induction cooking?",
+          "options": [
+            "Burning wood and coal indoors creates heavy smoke that harms lungs and destroys forests, whereas LPG/PNG/solar are much cleaner",
+            "Coal cannot burn",
+            "Wood is more expensive than gold",
+            "LPG creates more smoke than wood"
+          ],
+          "answer_index": 0,
+          "answer": "Burning wood and coal indoors creates heavy smoke that harms lungs and destroys forests, whereas LPG/PNG/solar are much cleaner",
+          "explanation": "Cleaner fuels protect indoor air quality and forests.",
+          "id": "g6_ch11_ws_s09_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Coal, petroleum, and natural gas are called ______ fuels.",
+          "answer": "fossil",
+          "explanation": "Formed from ancient buried organisms.",
+          "id": "g6_ch11_ws_s09_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Petrol, diesel, and kerosene are obtained by refining ______ (crude oil).",
+          "answer": "petroleum",
+          "explanation": "Essential liquid fossil fuel.",
+          "id": "g6_ch11_ws_s09_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "______ (Compressed Natural Gas) is a cleaner fuel used in city buses and auto-rickshaws.",
+          "answer": "CNG",
+          "explanation": "Produces less smoke than petrol/diesel.",
+          "id": "g6_ch11_ws_s09_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Fossil fuels took ______ of years to form deep underground.",
+          "answer": "millions",
+          "explanation": "Why they are non-renewable.",
+          "id": "g6_ch11_ws_s09_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Burning fossil fuels releases smoke and ______ dioxide, causing air pollution.",
+          "answer": "carbon",
+          "explanation": "Major environmental concern.",
+          "id": "g6_ch11_ws_s09_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Coal, petroleum, and natural gas are renewable resources that form again in 10 years.",
+          "answer": false,
+          "explanation": "They are non-renewable fossil fuels taking millions of years to form.",
+          "id": "g6_ch11_ws_s09_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Petrol, diesel, and kerosene are obtained from petroleum.",
+          "answer": true,
+          "explanation": "Refined products of crude oil.",
+          "id": "g6_ch11_ws_s09_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "CNG burns more cleanly and causes less air pollution than coal or diesel.",
+          "answer": true,
+          "explanation": "Why CNG is promoted for urban public transport.",
+          "id": "g6_ch11_ws_s09_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Switching off a car engine at long red traffic lights saves petrol and reduces pollution.",
+          "answer": true,
+          "explanation": "Simple fuel-saving habit.",
+          "id": "g6_ch11_ws_s09_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Burning fossil fuels produces zero smoke and zero air pollution.",
+          "answer": false,
+          "explanation": "Burning fossil fuels is a major source of smoke and air pollution.",
+          "id": "g6_ch11_ws_s09_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What are fossil fuels? Name the three main fossil fuels and explain how they were formed.",
+          "model_answer": "Fossil fuels are fuels formed from the buried remains of ancient plants and animals subjected to intense heat and pressure deep underground over millions of years. The three main fossil fuels are coal, petroleum, and natural gas.",
+          "explanation": "Core definition + formation.",
+          "id": "g6_ch11_ws_s09_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Name three fuels obtained from petroleum and state one use for each.",
+          "model_answer": "1. Petrol: fuel for cars and scooters. 2. Diesel: fuel for buses, trucks, and trains. 3. Kerosene: fuel for stoves, lamps, and jet engines.",
+          "explanation": "Clear petroleum products.",
+          "id": "g6_ch11_ws_s09_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is CNG considered a better vehicle fuel than petrol or diesel?",
+          "model_answer": "Because CNG (Compressed Natural Gas) burns more completely and cleanly, releasing far less harmful smoke and particulate air pollution into city air.",
+          "explanation": "Explains clean-fuel transition.",
+          "id": "g6_ch11_ws_s09_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "State two major reasons why we must use fossil fuels very carefully and shift toward solar and wind energy.",
+          "model_answer": "1. Fossil fuel reserves are limited (non-renewable) and will run out if overused. 2. Burning fossil fuels causes severe air pollution and releases carbon dioxide, whereas solar and wind energy are clean and renewable.",
+          "explanation": "Connects scarcity + pollution.",
+          "id": "g6_ch11_ws_s09_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "List three practical steps your family can take to save fossil fuels (petrol, diesel, LPG, and coal-based electricity).",
+          "model_answer": "1. Walk, cycle, or use public transport/carpool whenever possible. 2. Turn off vehicle engines at long red lights. 3. Switch off lights and fans when leaving a room, and use solar water heaters or pressure cookers to save electricity and LPG.",
+          "explanation": "Actionable daily steps.",
+          "id": "g6_ch11_ws_s09_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "title": "Renewable vs. Non-Renewable Resources & Comprehensive Review",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What are useful materials and energy sources provided directly by nature called?",
+          "options": [
+            "Human-made resources",
+            "Synthetic plastics",
+            "Natural resources",
+            "Artificial machines"
+          ],
+          "answer_index": 2,
+          "answer": "Natural resources",
+          "explanation": "Air, water, sunlight, forests, soil, rocks, minerals, and fossil fuels are natural resources.",
+          "id": "g6_ch11_ws_s10_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which group contains ONLY HUMAN-MADE resources?",
+          "options": [
+            "Air, iron ore, marble, rain",
+            "Sunlight, wind, river water, granite",
+            "Coal, petroleum, soil, forest",
+            "Plastic chair, glass tumbler, smartphone, nylon rope"
+          ],
+          "answer_index": 3,
+          "answer": "Plastic chair, glass tumbler, smartphone, nylon rope",
+          "explanation": "Plastic, glass, smartphones, and nylon are manufactured by humans.",
+          "id": "g6_ch11_ws_s10_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which group contains ONLY RENEWABLE natural resources?",
+          "options": [
+            "Petrol, CNG, gold, and copper",
+            "Granite, marble, coal, and diesel",
+            "Coal, petroleum, natural gas, and iron ore",
+            "Sunlight, wind (air), water, and forests"
+          ],
+          "answer_index": 3,
+          "answer": "Sunlight, wind (air), water, and forests",
+          "explanation": "Sunlight, air, water, and responsibly managed forests replenish naturally.",
+          "id": "g6_ch11_ws_s10_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which group contains ONLY NON-RENEWABLE natural resources?",
+          "options": [
+            "Air, rain, forests, and wind",
+            "Coal, petroleum, natural gas, and minerals",
+            "Solar energy, water, soil, and wind",
+            "Sunlight, wind, water, and trees"
+          ],
+          "answer_index": 1,
+          "answer": "Coal, petroleum, natural gas, and minerals",
+          "explanation": "Fossil fuels and minerals exist in finite reserves and take millions of years to form.",
+          "id": "g6_ch11_ws_s10_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an INCORRECT match?",
+          "options": [
+            "Bawadi — Windmill farm in Tamil Nadu",
+            "Muppandal — Windmill farm in Tamil Nadu",
+            "Vav — Traditional stepwell in Gujarat",
+            "Van Mahotsav — Tree-planting festival in July"
+          ],
+          "answer_index": 0,
+          "answer": "Bawadi — Windmill farm in Tamil Nadu",
+          "explanation": "Bawadi is a traditional stepwell in Rajasthan, not a wind farm!",
+          "id": "g6_ch11_ws_s10_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why can a RENEWABLE resource like forests or local groundwater STILL become scarce if humans misuse it?",
+          "options": [
+            "Because sunlight stops shining",
+            "Because forests are actually fossil fuels",
+            "If we cut trees or pump groundwater much faster than nature can regrow or recharge them, they become depleted locally!",
+            "Because water cannot evaporate"
+          ],
+          "answer_index": 2,
+          "answer": "If we cut trees or pump groundwater much faster than nature can regrow or recharge them, they become depleted locally!",
+          "explanation": "Renewable still requires responsible, sustainable management!",
+          "id": "g6_ch11_ws_s10_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "A school installs rooftop solar panels, a rainwater harvesting pit, and plants 50 native saplings during Van Mahotsav. Which THREE natural treasures is the school actively conserving/harnessing?",
+          "options": [
+            "Solar energy, freshwater (groundwater), and forests (green cover)",
+            "Only air",
+            "Iron ore, salt, and kerosene",
+            "Coal, petroleum, and granite"
+          ],
+          "answer_index": 0,
+          "answer": "Solar energy, freshwater (groundwater), and forests (green cover)",
+          "explanation": "Integrates three major conservation pillars of Chapter 11.",
+          "id": "g6_ch11_ws_s10_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which pair of resources are BOTH clean, non-polluting sources of electricity?",
+          "options": [
+            "Coal and diesel",
+            "Petrol and kerosene",
+            "Wood and coal",
+            "Solar energy (solar panels) and Wind energy (windmill farms)"
+          ],
+          "answer_index": 3,
+          "answer": "Solar energy (solar panels) and Wind energy (windmill farms)",
+          "explanation": "Both solar and wind generate clean renewable electricity.",
+          "id": "g6_ch11_ws_s10_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why is recycling an aluminum soda can or an old iron bicycle directly linked to conserving NON-RENEWABLE resources?",
+          "options": [
+            "Because recycling makes coal",
+            "Because aluminum and iron come from finite non-renewable mineral ores mined from rocks—recycling saves both ore reserves and energy!",
+            "Because iron is a renewable gas",
+            "Because aluminum grows on trees"
+          ],
+          "answer_index": 1,
+          "answer": "Because aluminum and iron come from finite non-renewable mineral ores mined from rocks—recycling saves both ore reserves and energy!",
+          "explanation": "Connects recycling directly to non-renewable mineral conservation.",
+          "id": "g6_ch11_ws_s10_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which single sentence BEST summarizes Chapter 11: 'Nature's Treasures'?",
+          "options": [
+            "Water and forests need no conservation because they are renewable",
+            "Non-renewable resources like coal and petroleum will never run out",
+            "Only human-made plastics are useful resources",
+            "Earth's natural treasures—renewable (air, water, sunlight, forests) and non-renewable (soil, rocks, minerals, fossil fuels)—sustain all life and civilization, so we must conserve them wisely and transition to clean renewable practices"
+          ],
+          "answer_index": 3,
+          "answer": "Earth's natural treasures—renewable (air, water, sunlight, forests) and non-renewable (soil, rocks, minerals, fossil fuels)—sustain all life and civilization, so we must conserve them wisely and transition to clean renewable practices",
+          "explanation": "Synthesizes every theme of Chapter 11.",
+          "id": "g6_ch11_ws_s10_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Resources that are replenished naturally within a reasonable time (like sunlight and wind) are called ______ resources.",
+          "answer": "renewable",
+          "explanation": "Replenish naturally.",
+          "id": "g6_ch11_ws_s10_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Resources that take millions of years to form and exist in limited amounts (like coal and minerals) are called ______ resources.",
+          "answer": "non-renewable",
+          "explanation": "Finite reserves.",
+          "id": "g6_ch11_ws_s10_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Air contains about 78% ______ and 21% oxygen.",
+          "answer": "nitrogen",
+          "explanation": "Core air composition.",
+          "id": "g6_ch11_ws_s10_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Traditional stepwells are called ______ in Rajasthan and Vav in Gujarat.",
+          "answer": "Bawadi",
+          "explanation": "Historic Indian water conservation.",
+          "id": "g6_ch11_ws_s10_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "______ (first week of July) is India's annual tree-planting festival.",
+          "answer": "Van Mahotsav",
+          "explanation": "Promotes green cover.",
+          "id": "g6_ch11_ws_s10_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Sunlight and wind are non-renewable resources.",
+          "answer": false,
+          "explanation": "Sunlight and wind are renewable resources.",
+          "id": "g6_ch11_ws_s10_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Coal, petroleum, natural gas, and minerals are non-renewable resources.",
+          "answer": true,
+          "explanation": "They exist in limited reserves and take millions of years to form.",
+          "id": "g6_ch11_ws_s10_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Plastic bottles and electric cars are natural resources.",
+          "answer": false,
+          "explanation": "They are human-made resources (crafted from natural raw materials).",
+          "id": "g6_ch11_ws_s10_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Even renewable resources like freshwater and forests must be used responsibly so they do not get depleted or polluted.",
+          "answer": true,
+          "explanation": "Core principle of sustainability.",
+          "id": "g6_ch11_ws_s10_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Using public transport, solar panels, and rainwater harvesting all help protect nature's treasures.",
+          "answer": true,
+          "explanation": "Practical sustainable living.",
+          "id": "g6_ch11_ws_s10_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Differentiate between renewable and non-renewable natural resources with two examples of each.",
+          "model_answer": "Renewable resources get replenished naturally within a reasonable time (e.g., sunlight, air/wind, water, forests). Non-renewable resources exist in limited amounts and take millions of years to form, so they cannot be replaced once exhausted (e.g., coal, petroleum, natural gas, minerals).",
+          "explanation": "Clear contrast + examples.",
+          "id": "g6_ch11_ws_s10_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Distinguish between natural resources and human-made resources with two examples of each.",
+          "model_answer": "Natural resources are provided directly by nature (e.g., air, water, sunlight, forests, soil, rocks, coal). Human-made resources are crafted or manufactured by humans using natural materials (e.g., plastic, glass, chairs, smartphones, bicycles).",
+          "explanation": "Clean foundational distinction.",
+          "id": "g6_ch11_ws_s10_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why forests are classified as renewable, yet cutting them down recklessly is still dangerous.",
+          "model_answer": "Forests are renewable because new trees can grow from seeds and saplings, but mature forests take decades to grow back. Reckless deforestation causes immediate wildlife habitat loss, soil erosion, and local climate disruption.",
+          "explanation": "Nuanced sustainability reasoning.",
+          "id": "g6_ch11_ws_s10_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How do traditional Indian practices (Bawadis/Vavs, Chipko Movement) and modern technologies (solar panels, Muppandal wind farms) share the exact same goal?",
+          "model_answer": "Both aim to use nature's treasures sustainably—harvesting renewable water and clean energy while protecting forests and finite resources for future generations.",
+          "explanation": "Unites heritage and modern science.",
+          "id": "g6_ch11_ws_s10_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Write a 4-point 'Eco-Pledge' of daily habits a Grade 6 student can follow to protect air, water, forests, and fossil fuels.",
+          "model_answer": "1. Water: Turn off taps while brushing and support rainwater harvesting. 2. Air & Fuels: Walk/cycle short distances and switch off lights/fans when not needed. 3. Forests: Plant and care for saplings during Van Mahotsav and avoid wasting paper. 4. Minerals: Recycle paper, metal, and electronics instead of littering.",
+          "explanation": "Actionable chapter synthesis.",
+          "id": "g6_ch11_ws_s10_q25",
+          "question_number": 25
+        }
+      ]
+    }
+  ]
+}

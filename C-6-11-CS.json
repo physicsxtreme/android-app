@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 11,
+    "chapter_title": "Nature's Treasures",
+    "section": "chapter_summary",
+    "file_code": "C-6-11-CS",
+    "version": "1.0"
+  },
+  "overview": "This chapter introduces Earth's vital natural resources—nature's treasures—including air, water, solar energy, forests, soil, rocks, minerals, and fossil fuels. Students learn how each resource sustains life and supports human civilization, explore traditional and modern Indian conservation practices (such as stepwells, rainwater harvesting, wind farms, and Van Mahotsav), and distinguish between renewable and non-renewable resources to appreciate the importance of sustainable living.",
+  "subtopics": [
+    {
+      "id": "sub_11_1",
+      "title": "Air: Composition, Wind & Wind Energy",
+      "content": "Air surrounds Earth and is essential for the survival of all living beings—we cannot survive even a few minutes without oxygen. Air is a mixture of gases: approximately 78% nitrogen, 21% oxygen, and 1% other gases including argon, carbon dioxide, and water vapour. Moving air is called wind. Wind moves clouds, disperses seeds, dries clothes, and can be harnessed using windmills to grind grain, pump water, or generate clean electricity. Large areas with many windmills generating electricity are called windmill farms—major Indian examples include Muppandal in Tamil Nadu, Jaisalmer in Rajasthan, and Brahmanvel in Maharashtra.",
+      "key_takeaways": [
+        "Air is a mixture of gases: ~78% nitrogen, ~21% oxygen, and ~1% argon, carbon dioxide, and other gases.",
+        "Moving air is called wind; windmills convert wind energy into useful work or electricity.",
+        "Major Indian windmill farms include Muppandal (Tamil Nadu), Jaisalmer (Rajasthan), and Brahmanvel (Maharashtra)."
+      ]
+    },
+    {
+      "id": "sub_11_2",
+      "title": "Water: Freshwater, Rainwater Harvesting & Stepwells",
+      "content": "Water is indispensable for drinking, cooking, cleaning, agriculture, and industry. Although about two-thirds of Earth's surface is covered with water, most of it is salty ocean water unfit for drinking or farming—only a tiny fraction is usable freshwater in rivers, lakes, ponds, and underground aquifers. Because freshwater is limited and easily polluted by garbage and industrial waste, we must conserve it by fixing leaks, turning off taps, and practicing rainwater harvesting (collecting and storing rainwater from rooftops). India has a rich heritage of water harvesting, including traditional stepwells called Bawadi in Rajasthan and Vav in Gujarat, which stored rainwater for dry months.",
+      "key_takeaways": [
+        "Most of Earth's water is salty; only a tiny fraction is usable freshwater.",
+        "Rainwater harvesting collects and stores rainwater to recharge groundwater and meet daily needs.",
+        "Traditional Indian stepwells (Bawadi in Rajasthan, Vav in Gujarat) are historic water-conservation structures."
+      ]
+    },
+    {
+      "id": "sub_11_3",
+      "title": "Energy from the Sun: The Ultimate Energy Source",
+      "content": "The Sun is the primary source of heat and light energy on Earth. Green plants use sunlight to prepare food, which in turn feeds all animals and humans directly or indirectly. Sunlight also drives evaporation in the water cycle, dries clothes and harvested crops, and warms our planet. Today, humans harness solar energy directly using solar panels (to generate electricity for streetlamps, traffic signals, homes, and space satellites), solar cookers (to cook food without fuel), and solar water heaters.",
+      "key_takeaways": [
+        "The Sun is the main source of energy on Earth, powering plant food-making and the water cycle.",
+        "Solar panels convert sunlight directly into clean electricity.",
+        "Solar cookers and solar water heaters use sunlight to heat food and water without burning fuels."
+      ]
+    },
+    {
+      "id": "sub_11_4",
+      "title": "Forests: Biodiversity, Soil Protection & Van Mahotsav",
+      "content": "Forests are vast areas dense with trees, shrubs, herbs, and grasses that serve as natural homes (habitats) providing food and shelter for countless wild animals, birds, and insects. Tree roots bind soil particles firmly together, preventing soil erosion by wind and rainwater, while fallen leaves decay to enrich soil nutrients. Forests also purify air and provide timber, medicines, fruits, and honey. Because cutting down forests (deforestation) destroys habitats and takes decades to restore, conservation movements like the Chipko Movement (where villagers hugged trees to stop logging) and annual tree-planting festivals like Van Mahotsav (celebrated across India during the first week of July) are vital.",
+      "key_takeaways": [
+        "Forests provide food and shelter to wildlife, enrich soil, and prevent soil erosion.",
+        "Deforestation destroys habitats and takes many years to recover.",
+        "Van Mahotsav (first week of July) and the Chipko Movement promote forest conservation in India."
+      ]
+    },
+    {
+      "id": "sub_11_5",
+      "title": "Soil, Rocks & Minerals",
+      "content": "Soil is the uppermost layer of Earth's crust that supports plant growth and houses organisms like earthworms, which loosen soil and make it fertile. Soil forms very slowly over thousands of years by the breaking down (weathering) of rocks by the Sun, water, wind, and living organisms, mixed with decayed organic matter (humus). Rocks themselves—such as granite, sandstone, marble, and slate—are used for building houses, roads, temples, and roofs. Rocks are made of minerals, from which we extract essential metals like iron, aluminum, copper, and gold to make everything from bridges and electrical wires to smartphones and jewelry.",
+      "key_takeaways": [
+        "Soil forms over thousands of years through the weathering of rocks mixed with decayed organic matter.",
+        "Earthworms loosen and enrich soil, helping plants grow.",
+        "Rocks (granite, marble, sandstone, slate) are used in construction, and minerals provide vital metals like iron, copper, aluminum, and gold."
+      ]
+    },
+    {
+      "id": "sub_11_6",
+      "title": "Fossil Fuels: Coal, Petroleum & Natural Gas",
+      "content": "Fossil fuels—coal, petroleum (crude oil), and natural gas—were formed deep underground over millions of years from the buried remains of ancient plants and marine organisms subjected to intense heat and pressure. Petroleum is refined to obtain petrol, diesel, and kerosene for vehicles, planes, and stoves. Coal is widely burned to generate electricity, while natural gas (used as CNG in cleaner vehicles and PNG/LPG in kitchens) burns more cleanly than coal or diesel. However, fossil fuels are strictly limited in supply and burning them releases smoke and carbon dioxide, causing air pollution and global warming.",
+      "key_takeaways": [
+        "Coal, petroleum, and natural gas are fossil fuels formed over millions of years from buried ancient organisms.",
+        "Petrol, diesel, and kerosene are obtained from petroleum; CNG is a cleaner fuel for vehicles.",
+        "Burning fossil fuels causes air pollution, and their reserves are limited and will eventually run out."
+      ]
+    },
+    {
+      "id": "sub_11_7",
+      "title": "Natural Resources: Renewable vs. Non-Renewable",
+      "content": "Resources provided by nature that humans use to survive and thrive are called natural resources (as opposed to human-made resources like plastic, glass, or machines). Natural resources are classified into two groups: Renewable resources are replenished naturally within a reasonable time—such as air, water, sunlight, and forests (if replanted responsibly). Non-renewable resources exist in limited amounts and take millions of years to form, so once exhausted they cannot be replaced within human lifetimes—such as coal, petroleum, natural gas, rocks, and minerals. Using renewable energy, conserving water and electricity, planting trees, and walking or using public transport help protect nature's treasures for future generations.",
+      "key_takeaways": [
+        "Natural resources come from nature; human-made resources are crafted by humans.",
+        "Renewable resources (air, water, sunlight, forests) replenish naturally within a reasonable time.",
+        "Non-renewable resources (coal, petroleum, natural gas, minerals) are limited and take millions of years to form, so we must use them wisely."
+      ]
+    }
+  ],
+  "chapter_glossary": [
+    {
+      "term": "Natural Resources",
+      "definition": "Useful materials and energy sources provided directly by nature, such as air, water, sunlight, forests, soil, rocks, minerals, and fossil fuels."
+    },
+    {
+      "term": "Windmill Farm",
+      "definition": "A large area with many windmills installed together to harness wind energy and generate electricity (e.g., Muppandal, Jaisalmer)."
+    },
+    {
+      "term": "Rainwater Harvesting",
+      "definition": "The practice of collecting and storing rainwater from rooftops or open grounds for daily use and groundwater recharge."
+    },
+    {
+      "term": "Stepwell (Bawadi / Vav)",
+      "definition": "A traditional Indian underground water-storage structure with steps leading down to the water, built in regions like Rajasthan and Gujarat."
+    },
+    {
+      "term": "Solar Panel",
+      "definition": "A device that captures sunlight and converts solar energy directly into clean electricity."
+    },
+    {
+      "term": "Van Mahotsav",
+      "definition": "An annual week-long tree-planting festival celebrated across India in July to promote forest conservation and greenery."
+    },
+    {
+      "term": "Minerals",
+      "definition": "Naturally occurring substances that make up rocks and yield valuable metals such as iron, copper, aluminum, and gold."
+    },
+    {
+      "term": "Fossil Fuels",
+      "definition": "Fuels such as coal, petroleum, and natural gas formed over millions of years from the buried remains of ancient plants and animals."
+    },
+    {
+      "term": "Renewable Resources",
+      "definition": "Natural resources that get replenished naturally within a reasonable period of time (e.g., air, water, sunlight, forests)."
+    },
+    {
+      "term": "Non-Renewable Resources",
+      "definition": "Natural resources present in limited quantities that take millions of years to form and cannot be replaced once used up (e.g., coal, petroleum, natural gas, minerals)."
+    }
+  ]
+}

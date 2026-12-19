@@ -1,0 +1,3816 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 11,
+    "chapter_title": "Nature's Treasures",
+    "section": "interactive_quizzes",
+    "file_code": "C-6-11-IQ",
+    "total_sets": 5,
+    "questions_per_set": 50,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "quizzes": [
+    {
+      "set_number": 1,
+      "level": 1,
+      "title": "Level 1: Foundational — Air, Water, Sun & Natural Resources Basics",
+      "difficulty": "Beginner",
+      "recommended_time_minutes": 25,
+      "passing_score_percent": 60,
+      "questions": [
+        {
+          "question": "What is the approximate percentage of NITROGEN in the air around us?",
+          "options": [
+            "50%",
+            "78%",
+            "21%",
+            "1%"
+          ],
+          "answer_index": 1,
+          "answer": "78%",
+          "explanation": "Air contains about 78% nitrogen, 21% oxygen, and 1% other gases.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q01",
+          "question_number": 1
+        },
+        {
+          "question": "What is the approximate percentage of OXYGEN in the air around us?",
+          "options": [
+            "78%",
+            "90%",
+            "21%",
+            "1%"
+          ],
+          "answer_index": 2,
+          "answer": "21%",
+          "explanation": "Oxygen makes up roughly 21% of Earth's atmosphere.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Which gas in the air is essential for humans and animals to breathe and survive?",
+          "options": [
+            "Neon",
+            "Helium",
+            "Oxygen",
+            "Argon"
+          ],
+          "answer_index": 2,
+          "answer": "Oxygen",
+          "explanation": "Living beings cannot survive even a few minutes without oxygen.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q03",
+          "question_number": 3
+        },
+        {
+          "question": "What is moving air called?",
+          "options": [
+            "Wind",
+            "Soil",
+            "Dew",
+            "Humidity"
+          ],
+          "answer_index": 0,
+          "answer": "Wind",
+          "explanation": "Air in motion is called wind.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Which gas in air is used by green plants during photosynthesis to prepare food?",
+          "options": [
+            "Neon",
+            "Carbon dioxide",
+            "Helium",
+            "Argon"
+          ],
+          "answer_index": 1,
+          "answer": "Carbon dioxide",
+          "explanation": "Plants absorb carbon dioxide from air to make food in sunlight.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Which machine uses moving air (wind) to rotate large blades and generate electricity?",
+          "options": [
+            "Stepwell",
+            "Windmill (wind turbine)",
+            "Bar magnet",
+            "Solar cooker"
+          ],
+          "answer_index": 1,
+          "answer": "Windmill (wind turbine)",
+          "explanation": "Windmills convert wind energy into useful work or clean electricity.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q06",
+          "question_number": 6
+        },
+        {
+          "question": "What is a large area with many windmills installed together to generate electricity called?",
+          "options": [
+            "Salt pan",
+            "Windmill farm",
+            "Stepwell",
+            "Greenhouse"
+          ],
+          "answer_index": 1,
+          "answer": "Windmill farm",
+          "explanation": "Windmill farms produce large-scale clean electricity.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q07",
+          "question_number": 7
+        },
+        {
+          "question": "In which Indian state is the Muppandal Wind Farm located?",
+          "options": [
+            "Punjab",
+            "Bihar",
+            "Assam",
+            "Tamil Nadu"
+          ],
+          "answer_index": 3,
+          "answer": "Tamil Nadu",
+          "explanation": "Muppandal in Tamil Nadu is one of India's major wind farms.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q08",
+          "question_number": 8
+        },
+        {
+          "question": "In which Indian state is the Jaisalmer Wind Park located?",
+          "options": [
+            "Rajasthan",
+            "Sikkim",
+            "Goa",
+            "Kerala"
+          ],
+          "answer_index": 0,
+          "answer": "Rajasthan",
+          "explanation": "Jaisalmer in Rajasthan harnesses strong desert winds.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q09",
+          "question_number": 9
+        },
+        {
+          "question": "In which Indian state is the Brahmanvel Wind Farm located?",
+          "options": [
+            "Odisha",
+            "Bihar",
+            "Maharashtra",
+            "Himachal Pradesh"
+          ],
+          "answer_index": 2,
+          "answer": "Maharashtra",
+          "explanation": "NCERT Curiosity highlights Brahmanvel in Maharashtra.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Roughly how much of Earth's surface is covered with water?",
+          "options": [
+            "Only 5%",
+            "Only 20%",
+            "Only 10%",
+            "About two-thirds (over 70%)"
+          ],
+          "answer_index": 3,
+          "answer": "About two-thirds (over 70%)",
+          "explanation": "Most of Earth's surface is covered by oceans and seas.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s01_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Why can we NOT drink ocean water directly?",
+          "options": [
+            "Because it has no oxygen",
+            "Because it is frozen solid",
+            "Because it is very salty (saline)",
+            "Because it is opaque mud"
+          ],
+          "answer_index": 2,
+          "answer": "Because it is very salty (saline)",
+          "explanation": "High dissolved salt makes seawater unfit for drinking.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s01_q12",
+          "question_number": 12
+        },
+        {
+          "question": "What is the practice of collecting and storing rainwater from rooftops or open grounds called?",
+          "options": [
+            "Deforestation",
+            "Mining",
+            "Winnowing",
+            "Rainwater harvesting"
+          ],
+          "answer_index": 3,
+          "answer": "Rainwater harvesting",
+          "explanation": "Rainwater harvesting stores rain for daily use and groundwater recharge.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s01_q13",
+          "question_number": 13
+        },
+        {
+          "question": "What are traditional Indian underground stepwells called in RAJASTHAN?",
+          "options": [
+            "Soop",
+            "Mathani",
+            "Bawadi",
+            "Vav"
+          ],
+          "answer_index": 2,
+          "answer": "Bawadi",
+          "explanation": "In Rajasthan, traditional stepwells are called Bawadis.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s01_q14",
+          "question_number": 14
+        },
+        {
+          "question": "What are traditional Indian underground stepwells called in GUJARAT?",
+          "options": [
+            "Matka",
+            "Bawadi",
+            "Firki",
+            "Vav"
+          ],
+          "answer_index": 3,
+          "answer": "Vav",
+          "explanation": "In Gujarat, traditional stepwells are called Vavs.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s01_q15",
+          "question_number": 15
+        },
+        {
+          "question": "What is the PRIMARY (main) source of heat and light energy on Earth?",
+          "options": [
+            "The Moon",
+            "Coal",
+            "The Sun",
+            "Electric batteries"
+          ],
+          "answer_index": 2,
+          "answer": "The Sun",
+          "explanation": "The Sun powers photosynthesis, the water cycle, winds, and solar energy.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s01_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Which device converts sunlight directly into clean electricity?",
+          "options": [
+            "Windmill",
+            "Stepwell",
+            "Solar panel",
+            "Thermometer"
+          ],
+          "answer_index": 2,
+          "answer": "Solar panel",
+          "explanation": "Solar panels convert solar energy directly into electricity.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s01_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Which solar device uses sunlight to cook food without burning wood or LPG?",
+          "options": [
+            "Solar cooker",
+            "Windmill",
+            "Solar fan",
+            "Bar magnet"
+          ],
+          "answer_index": 0,
+          "answer": "Solar cooker",
+          "explanation": "Solar cookers trap solar heat to cook food cleanly.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s01_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Which solar device is mounted on rooftops to heat water for bathing using sunlight?",
+          "options": [
+            "Solar water heater",
+            "Filter paper",
+            "Solar streetlamp",
+            "Wind turbine"
+          ],
+          "answer_index": 0,
+          "answer": "Solar water heater",
+          "explanation": "Solar water heaters warm water without electricity or gas.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s01_q19",
+          "question_number": 19
+        },
+        {
+          "question": "What is the large-scale cutting down of forests called?",
+          "options": [
+            "Afforestation",
+            "Germination",
+            "Harvesting",
+            "Deforestation"
+          ],
+          "answer_index": 3,
+          "answer": "Deforestation",
+          "explanation": "Deforestation destroys habitats and causes soil erosion.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s01_q20",
+          "question_number": 20
+        },
+        {
+          "question": "When is Van Mahotsav (India's annual tree-planting festival) celebrated?",
+          "options": [
+            "Mid-December",
+            "Mid-May",
+            "First week of July",
+            "First week of January"
+          ],
+          "answer_index": 2,
+          "answer": "First week of July",
+          "explanation": "Celebrated in July during the monsoon so saplings get natural rain.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s01_q21",
+          "question_number": 21
+        },
+        {
+          "question": "In which famous Indian conservation movement did villagers hug trees to stop loggers from cutting them?",
+          "options": [
+            "Chipko Movement",
+            "Blue Revolution",
+            "Green Revolution",
+            "Dandi March"
+          ],
+          "answer_index": 0,
+          "answer": "Chipko Movement",
+          "explanation": "Chipko literally means 'to hug'—protecting forests in Uttarakhand.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s01_q22",
+          "question_number": 22
+        },
+        {
+          "question": "How do forest trees help prevent soil erosion?",
+          "options": [
+            "They freeze the ground",
+            "Their leaves turn soil into rock",
+            "Their roots bind soil particles firmly together",
+            "They stop rain from falling"
+          ],
+          "answer_index": 2,
+          "answer": "Their roots bind soil particles firmly together",
+          "explanation": "Spreading roots anchor fertile topsoil securely.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s01_q23",
+          "question_number": 23
+        },
+        {
+          "question": "How is SOIL formed naturally on Earth?",
+          "options": [
+            "By freezing seawater",
+            "In a single rainy day",
+            "By the slow breaking down (weathering) of rocks over thousands of years mixed with decayed organic matter",
+            "By factories grinding plastic"
+          ],
+          "answer_index": 2,
+          "answer": "By the slow breaking down (weathering) of rocks over thousands of years mixed with decayed organic matter",
+          "explanation": "Soil takes thousands of years to form from weathered rocks.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s01_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Which small soil organisms are called 'farmers' friends' because they loosen and enrich soil?",
+          "options": [
+            "Spiders",
+            "Earthworms",
+            "Mosquitoes",
+            "Butterflies"
+          ],
+          "answer_index": 1,
+          "answer": "Earthworms",
+          "explanation": "Earthworms aerate soil and enrich it with nutrient-rich castings.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s01_q25",
+          "question_number": 25
+        },
+        {
+          "question": "What is the dark, nutrient-rich decayed plant and animal matter in fertile soil called?",
+          "options": [
+            "Humus",
+            "Granite",
+            "Kerosene",
+            "Argon"
+          ],
+          "answer_index": 0,
+          "answer": "Humus",
+          "explanation": "Humus makes topsoil fertile and helps it hold moisture.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s01_q26",
+          "question_number": 26
+        },
+        {
+          "question": "What are rocks naturally made up of?",
+          "options": [
+            "Plastic",
+            "Minerals",
+            "Pure water",
+            "Paper"
+          ],
+          "answer_index": 1,
+          "answer": "Minerals",
+          "explanation": "Rocks are natural aggregates of one or more minerals.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s01_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Which smooth white rock was used to build the famous Taj Mahal?",
+          "options": [
+            "Marble",
+            "Coal",
+            "Clay",
+            "Slate"
+          ],
+          "answer_index": 0,
+          "answer": "Marble",
+          "explanation": "White marble is prized for monuments and flooring.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s01_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Which layered rock splits into thin flat sheets used for roofing and writing slates?",
+          "options": [
+            "Petroleum",
+            "Coal",
+            "Slate",
+            "Granite"
+          ],
+          "answer_index": 2,
+          "answer": "Slate",
+          "explanation": "Slate splits cleanly into flat sheets.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s01_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which important metals are extracted from MINERALS found in rocks?",
+          "options": [
+            "Oxygen and nitrogen",
+            "Sugar and salt only",
+            "Iron, aluminum, copper, and gold",
+            "Wood and cotton"
+          ],
+          "answer_index": 2,
+          "answer": "Iron, aluminum, copper, and gold",
+          "explanation": "Essential metals are mined from mineral ores in Earth's crust.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s01_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which three fuels are classified as FOSSIL FUELS?",
+          "options": [
+            "Coal, petroleum, and natural gas",
+            "Soil, rocks, and sand",
+            "Wood, paper, and cotton",
+            "Sunlight, wind, and water"
+          ],
+          "answer_index": 0,
+          "answer": "Coal, petroleum, and natural gas",
+          "explanation": "Coal, petroleum, and natural gas are Earth's major fossil fuels.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s01_q31",
+          "question_number": 31
+        },
+        {
+          "question": "How long did fossil fuels take to form deep underground?",
+          "options": [
+            "1 month",
+            "Millions of years",
+            "10 years",
+            "100 days"
+          ],
+          "answer_index": 1,
+          "answer": "Millions of years",
+          "explanation": "Fossil fuels formed over millions of years from buried ancient organisms.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s01_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which fuels are obtained by refining PETROLEUM (crude oil)?",
+          "options": [
+            "Petrol, diesel, and kerosene",
+            "Oxygen and nitrogen",
+            "Coal and wood",
+            "Sunlight and wind"
+          ],
+          "answer_index": 0,
+          "answer": "Petrol, diesel, and kerosene",
+          "explanation": "Petroleum is refined into petrol, diesel, kerosene, and aviation fuel.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s01_q33",
+          "question_number": 33
+        },
+        {
+          "question": "What does CNG stand for?",
+          "options": [
+            "Cold Nitrogen Gas",
+            "Compressed Natural Gas",
+            "Clean Nuclear Gas",
+            "Carbon Natural Grain"
+          ],
+          "answer_index": 1,
+          "answer": "Compressed Natural Gas",
+          "explanation": "CNG is a cleaner-burning fossil fuel used in city vehicles.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s01_q34",
+          "question_number": 34
+        },
+        {
+          "question": "What does LPG stand for?",
+          "options": [
+            "Liquefied Petroleum Gas",
+            "Light Petrol Grain",
+            "Low Pressure Gas",
+            "Liquid Pure Gas"
+          ],
+          "answer_index": 0,
+          "answer": "Liquefied Petroleum Gas",
+          "explanation": "LPG is used as a clean cooking fuel in household cylinders.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s01_q35",
+          "question_number": 35
+        },
+        {
+          "question": "What are useful materials and energy sources provided directly by nature called?",
+          "options": [
+            "Human-made resources",
+            "Natural resources",
+            "Synthetic plastics",
+            "Artificial machines"
+          ],
+          "answer_index": 1,
+          "answer": "Natural resources",
+          "explanation": "Air, water, sunlight, forests, soil, rocks, minerals, and fossil fuels are natural resources.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s01_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which of the following is a HUMAN-MADE resource?",
+          "options": [
+            "Sunlight",
+            "Plastic bottle",
+            "Granite rock",
+            "River water"
+          ],
+          "answer_index": 1,
+          "answer": "Plastic bottle",
+          "explanation": "Plastic is manufactured by humans, not provided directly by nature.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s01_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which of the following is a RENEWABLE natural resource?",
+          "options": [
+            "Petroleum",
+            "Coal",
+            "Natural gas",
+            "Sunlight and wind"
+          ],
+          "answer_index": 3,
+          "answer": "Sunlight and wind",
+          "explanation": "Sunlight and wind replenish naturally and continuously.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s01_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Which of the following is a NON-RENEWABLE natural resource?",
+          "options": [
+            "Air (wind)",
+            "Sunlight",
+            "Rainwater",
+            "Coal and petroleum"
+          ],
+          "answer_index": 3,
+          "answer": "Coal and petroleum",
+          "explanation": "Coal and petroleum exist in finite reserves and take millions of years to form.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s01_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Which paper toy demonstrates how moving air (wind) spins a windmill?",
+          "options": [
+            "Cardboard box",
+            "Paper pinwheel (firki)",
+            "Paper airplane",
+            "Paper boat"
+          ],
+          "answer_index": 1,
+          "answer": "Paper pinwheel (firki)",
+          "explanation": "Wind pushes against the angled blades of a firki to spin it.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of the following causes WATER POLLUTION?",
+          "options": [
+            "Dumping garbage and factory waste into rivers",
+            "Planting trees",
+            "Fixing leaking taps",
+            "Rainwater harvesting"
+          ],
+          "answer_index": 0,
+          "answer": "Dumping garbage and factory waste into rivers",
+          "explanation": "Waste dumping contaminates limited freshwater.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s01_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Which everyday habit helps CONSERVE water at home?",
+          "options": [
+            "Using a running hose to wash cars",
+            "Leaving taps dripping all night",
+            "Turning off the tap while brushing teeth",
+            "Wasting drinking water"
+          ],
+          "answer_index": 2,
+          "answer": "Turning off the tap while brushing teeth",
+          "explanation": "Small daily habits save thousands of litres of water.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s01_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which fossil fuel is widely burned in thermal power plants to generate electricity?",
+          "options": [
+            "Water",
+            "Slate",
+            "Marble",
+            "Coal"
+          ],
+          "answer_index": 3,
+          "answer": "Coal",
+          "explanation": "Coal-fired power plants generate a large share of electricity.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s01_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which gas makes up about 1% of air along with argon and water vapour?",
+          "options": [
+            "Carbon dioxide",
+            "Nitrogen",
+            "Oxygen",
+            "None of these"
+          ],
+          "answer_index": 0,
+          "answer": "Carbon dioxide",
+          "explanation": "Nitrogen is 78%, oxygen is 21%, and the remaining ~1% includes argon, CO₂, and water vapour.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s01_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Which hard rock is commonly used for kitchen countertops and strong roadways?",
+          "options": [
+            "Granite",
+            "Clay",
+            "Chalk",
+            "Humus"
+          ],
+          "answer_index": 0,
+          "answer": "Granite",
+          "explanation": "Granite is extremely hard and durable.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s01_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of the following products comes from FORESTS?",
+          "options": [
+            "Petrol and diesel",
+            "Plastic bags",
+            "Iron ore",
+            "Timber, medicines, fruits, and honey"
+          ],
+          "answer_index": 3,
+          "answer": "Timber, medicines, fruits, and honey",
+          "explanation": "Forests provide many useful renewable products.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s01_q46",
+          "question_number": 46
+        },
+        {
+          "question": "When is World Water Day celebrated every year?",
+          "options": [
+            "26 January",
+            "2 October",
+            "15 August",
+            "22 March"
+          ],
+          "answer_index": 3,
+          "answer": "22 March",
+          "explanation": "World Water Day raises global awareness about freshwater conservation.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s01_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which of the following is a clean, non-polluting source of electricity?",
+          "options": [
+            "Burning coal",
+            "Solar panels and wind farms",
+            "Burning diesel",
+            "Burning plastic"
+          ],
+          "answer_index": 1,
+          "answer": "Solar panels and wind farms",
+          "explanation": "Solar and wind generate electricity with zero smoke.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s01_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Are rocks and minerals renewable or non-renewable resources?",
+          "options": [
+            "Infinite",
+            "Human-made",
+            "Non-renewable",
+            "Renewable within 1 week"
+          ],
+          "answer_index": 2,
+          "answer": "Non-renewable",
+          "explanation": "Rocks and minerals take millions of years to form.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s01_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Why must we use non-renewable resources like coal and petroleum very carefully?",
+          "options": [
+            "Because they come from the Sun daily",
+            "Because their reserves are limited and once used up they cannot be replaced in human lifetimes",
+            "Because they are infinite",
+            "Because they form again every week"
+          ],
+          "answer_index": 1,
+          "answer": "Because their reserves are limited and once used up they cannot be replaced in human lifetimes",
+          "explanation": "Finite reserves and pollution make conservation essential.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s01_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "level": 2,
+      "title": "Level 2: Developing — Wind Farms, Stepwells, Forests, Soil & Minerals",
+      "difficulty": "Easy-Medium",
+      "recommended_time_minutes": 30,
+      "passing_score_percent": 65,
+      "questions": [
+        {
+          "question": "Why is air considered a MIXTURE rather than a single pure gas?",
+          "options": [
+            "Because it is solid",
+            "Because it contains ~78% nitrogen, ~21% oxygen, and ~1% argon, carbon dioxide, water vapour, and other gases",
+            "Because it contains only oxygen",
+            "Because it is made in factories"
+          ],
+          "answer_index": 1,
+          "answer": "Because it contains ~78% nitrogen, ~21% oxygen, and ~1% argon, carbon dioxide, water vapour, and other gases",
+          "explanation": "Air is a natural physical mixture of multiple gases.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s02_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Why are windmill farms built in open coastal areas or desert plains like Muppandal and Jaisalmer?",
+          "options": [
+            "Because wind only exists in Tamil Nadu",
+            "To hide the windmills",
+            "Open areas with few obstacles allow strong, steady winds to blow regularly and spin turbine blades efficiently",
+            "Because cities have no air"
+          ],
+          "answer_index": 2,
+          "answer": "Open areas with few obstacles allow strong, steady winds to blow regularly and spin turbine blades efficiently",
+          "explanation": "Consistent wind speeds maximize electricity generation.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s02_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Besides generating electricity, what TWO traditional tasks have windmills been used for?",
+          "options": [
+            "Freezing ice and cooking rice",
+            "Grinding grains into flour and pumping water from wells",
+            "Making glass and plastic",
+            "Mining gold and refining petrol"
+          ],
+          "answer_index": 1,
+          "answer": "Grinding grains into flour and pumping water from wells",
+          "explanation": "Traditional windmills ground flour and pumped groundwater.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s02_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Even though two-thirds of Earth's surface is covered with water, why is usable freshwater scarce?",
+          "options": [
+            "Rivers have no water",
+            "Rainwater is salty",
+            "Oceans dry up in summer",
+            "Most of Earth's water is salty ocean water, and much of the freshwater is locked in glaciers/ice caps, leaving only a tiny fraction accessible"
+          ],
+          "answer_index": 3,
+          "answer": "Most of Earth's water is salty ocean water, and much of the freshwater is locked in glaciers/ice caps, leaving only a tiny fraction accessible",
+          "explanation": "Less than 1% of Earth's water is easily accessible liquid freshwater.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s02_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Why were traditional Indian stepwells (Bawadis in Rajasthan, Vavs in Gujarat) built deeply underground?",
+          "options": [
+            "To collect scarce monsoon rain and groundwater, keeping it shaded and cool to minimize summer evaporation",
+            "To grow rice underwater",
+            "To mine coal",
+            "To trap wind"
+          ],
+          "answer_index": 0,
+          "answer": "To collect scarce monsoon rain and groundwater, keeping it shaded and cool to minimize summer evaporation",
+          "explanation": "Deep shaded reservoirs conserved water in arid climates.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s02_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Why does rainwater run off quickly into drains in modern concrete cities instead of recharging groundwater?",
+          "options": [
+            "Gravity stops in cities",
+            "Waterproof concrete roads and paved yards block rainwater from seeping into the soil",
+            "City rain is too heavy",
+            "Soil disappears in cities"
+          ],
+          "answer_index": 1,
+          "answer": "Waterproof concrete roads and paved yards block rainwater from seeping into the soil",
+          "explanation": "Paved surfaces prevent natural infiltration, making rainwater harvesting essential.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s02_q06",
+          "question_number": 6
+        },
+        {
+          "question": "In rooftop rainwater harvesting, why is rainwater passed through a simple sand-and-gravel filter before entering the storage tank?",
+          "options": [
+            "To remove dust, dry leaves, and roof debris (filtration) before storage",
+            "To freeze the water",
+            "To turn it muddy",
+            "To add salt to the water"
+          ],
+          "answer_index": 0,
+          "answer": "To remove dust, dry leaves, and roof debris (filtration) before storage",
+          "explanation": "Filtration keeps harvested rainwater clean.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s02_q07",
+          "question_number": 7
+        },
+        {
+          "question": "How does reusing water from washing vegetables to water potted plants help conserve water?",
+          "options": [
+            "It makes plants salty",
+            "It increases water bills",
+            "It stops evaporation",
+            "It reduces the amount of fresh tap water needed for gardening"
+          ],
+          "answer_index": 3,
+          "answer": "It reduces the amount of fresh tap water needed for gardening",
+          "explanation": "Reusing greywater lowers total freshwater demand.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s02_q08",
+          "question_number": 8
+        },
+        {
+          "question": "How does a solar streetlamp light up the road at night when the Sun is not shining?",
+          "options": [
+            "It uses moonlight directly",
+            "It does not work at night",
+            "During the day, its solar panel charges a rechargeable battery; at night, the stored battery energy powers the LED lamp",
+            "It burns coal at night"
+          ],
+          "answer_index": 2,
+          "answer": "During the day, its solar panel charges a rechargeable battery; at night, the stored battery energy powers the LED lamp",
+          "explanation": "Batteries store daytime solar electricity for nighttime lighting.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s02_q09",
+          "question_number": 9
+        },
+        {
+          "question": "How does the Sun provide food energy to lions and humans even though neither can perform photosynthesis?",
+          "options": [
+            "Lions absorb sunlight through their fur",
+            "Green plants capture sunlight to make food, and plant-eaters and meat-eaters get that stored solar energy through food chains",
+            "Humans eat coal",
+            "Sunlight turns into soil"
+          ],
+          "answer_index": 1,
+          "answer": "Green plants capture sunlight to make food, and plant-eaters and meat-eaters get that stored solar energy through food chains",
+          "explanation": "The Sun is the ultimate energy source of every food chain.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s02_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Why are solar cookers painted black on the inside?",
+          "options": [
+            "For decoration only",
+            "Black reflects all sunlight",
+            "Black paint burns like coal",
+            "Black surfaces absorb maximum heat from sunlight, helping cook food faster"
+          ],
+          "answer_index": 3,
+          "answer": "Black surfaces absorb maximum heat from sunlight, helping cook food faster",
+          "explanation": "Dark/black surfaces absorb solar radiation most efficiently.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s02_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Why is Van Mahotsav celebrated during the first week of JULY in India rather than in dry May?",
+          "options": [
+            "July has no sunlight",
+            "May has no soil",
+            "Trees cannot be planted in May",
+            "July monsoon rains provide natural moisture so newly planted saplings take root and survive easily"
+          ],
+          "answer_index": 3,
+          "answer": "July monsoon rains provide natural moisture so newly planted saplings take root and survive easily",
+          "explanation": "Monsoon moisture maximizes sapling survival.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s02_q12",
+          "question_number": 12
+        },
+        {
+          "question": "How do fallen leaves on a forest floor keep forest soil naturally fertile?",
+          "options": [
+            "They turn into solid granite",
+            "They evaporate into air",
+            "They turn into plastic",
+            "They decay (decompose) over time into dark, nutrient-rich humus"
+          ],
+          "answer_index": 3,
+          "answer": "They decay (decompose) over time into dark, nutrient-rich humus",
+          "explanation": "Natural decomposition recycles nutrients back into forest soil.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s02_q13",
+          "question_number": 13
+        },
+        {
+          "question": "What happens to wildlife when forests are cleared by deforestation?",
+          "options": [
+            "Wild animals lose their natural food and shelter (habitats), causing their populations to decline",
+            "Nothing changes",
+            "They turn into fish",
+            "They build concrete houses"
+          ],
+          "answer_index": 0,
+          "answer": "Wild animals lose their natural food and shelter (habitats), causing their populations to decline",
+          "explanation": "Habitat destruction is the primary threat to biodiversity.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s02_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Why is it dangerous to cut down a mature forest even though trees are classified as a renewable resource?",
+          "options": [
+            "Because rain stops forever",
+            "A mature forest ecosystem takes decades to regrow, and clearing it causes immediate soil erosion and wildlife habitat loss",
+            "Because trees can never grow from seeds",
+            "Because forests are fossil fuels"
+          ],
+          "answer_index": 1,
+          "answer": "A mature forest ecosystem takes decades to regrow, and clearing it causes immediate soil erosion and wildlife habitat loss",
+          "explanation": "Renewable resources still require sustainable, responsible management.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s02_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Which natural agents slowly break down rocks into soil over thousands of years?",
+          "options": [
+            "Heat of the Sun, flowing water, blowing wind, and plant roots/living organisms",
+            "Only bar magnets",
+            "Only moonlight",
+            "Only human hammers"
+          ],
+          "answer_index": 0,
+          "answer": "Heat of the Sun, flowing water, blowing wind, and plant roots/living organisms",
+          "explanation": "Weathering by sun, water, wind, and organisms forms soil.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s02_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Why are earthworms so valuable to farmers and gardeners?",
+          "options": [
+            "They make soil waterproof",
+            "They burrow through soil to loosen and aerate it, and enrich it with nutrient-rich castings",
+            "They eat all crop seeds",
+            "They turn soil into granite"
+          ],
+          "answer_index": 1,
+          "answer": "They burrow through soil to loosen and aerate it, and enrich it with nutrient-rich castings",
+          "explanation": "Earthworms improve both soil structure and fertility.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s02_q17",
+          "question_number": 17
+        },
+        {
+          "question": "When you stir garden soil in a jar of water and let it settle, which layer settles at the VERY BOTTOM and which floats near the TOP?",
+          "options": [
+            "Everything dissolves completely",
+            "Bottom: humus | Top: pebbles",
+            "Nothing settles",
+            "Bottom: heavy pebbles and coarse sand | Top: light decayed organic matter (humus)"
+          ],
+          "answer_index": 3,
+          "answer": "Bottom: heavy pebbles and coarse sand | Top: light decayed organic matter (humus)",
+          "explanation": "Density sorts soil into gravel/sand, silt/clay, water, and floating humus.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s02_q18",
+          "question_number": 18
+        },
+        {
+          "question": "How did Stone-Age early humans use rocks before metals were discovered?",
+          "options": [
+            "To refine petroleum",
+            "To build smartphones",
+            "To generate solar electricity",
+            "To craft sharp stone tools like hand axes, spearheads, and hammers for cutting and hunting"
+          ],
+          "answer_index": 3,
+          "answer": "To craft sharp stone tools like hand axes, spearheads, and hammers for cutting and hunting",
+          "explanation": "Hard rocks provided humanity's earliest tools.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s02_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Why is recycling scrap iron, aluminum cans, and old electronics important for mineral conservation?",
+          "options": [
+            "Because metals grow on trees",
+            "Because recycling creates coal",
+            "Because metals are renewable gases",
+            "Metals come from finite non-renewable mineral ores—recycling reuses existing metals and reduces mining"
+          ],
+          "answer_index": 3,
+          "answer": "Metals come from finite non-renewable mineral ores—recycling reuses existing metals and reduces mining",
+          "explanation": "Recycling extends finite non-renewable mineral reserves.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s02_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Why is CNG (Compressed Natural Gas) preferred over diesel in city buses and auto-rickshaws?",
+          "options": [
+            "CNG is infinitely renewable",
+            "CNG is a solid rock",
+            "Diesel cannot run buses",
+            "CNG burns more cleanly, releasing far less smoke and harmful particulate air pollution"
+          ],
+          "answer_index": 3,
+          "answer": "CNG burns more cleanly, releasing far less smoke and harmful particulate air pollution",
+          "explanation": "Cleaner combustion improves urban air quality.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s02_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Why did households shift from burning firewood and coal indoors to using LPG or PNG?",
+          "options": [
+            "LPG creates more smoke than coal",
+            "Coal is a liquid",
+            "Burning wood/coal indoors creates heavy smoke harmful to lungs and cuts down trees, whereas LPG/PNG burn cleanly",
+            "Wood cannot burn"
+          ],
+          "answer_index": 2,
+          "answer": "Burning wood/coal indoors creates heavy smoke harmful to lungs and cuts down trees, whereas LPG/PNG burn cleanly",
+          "explanation": "Cleaner cooking fuels protect health and forests.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s02_q22",
+          "question_number": 22
+        },
+        {
+          "question": "What are the TWO biggest drawbacks of relying heavily on fossil fuels (coal, petroleum, natural gas)?",
+          "options": [
+            "1. Limited non-renewable reserves that will run out; 2. Burning them causes air pollution and releases carbon dioxide",
+            "They are too clean",
+            "They create too many forests",
+            "They never burn"
+          ],
+          "answer_index": 0,
+          "answer": "1. Limited non-renewable reserves that will run out; 2. Burning them causes air pollution and releases carbon dioxide",
+          "explanation": "Scarcity and air pollution drive the shift to renewables.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s02_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Which everyday transport choice saves petrol and reduces air pollution?",
+          "options": [
+            "Walking/cycling short distances, using public buses/metro, or carpooling",
+            "Leaving car engines idling at long red lights",
+            "Burning extra coal",
+            "Driving alone for 300 metres"
+          ],
+          "answer_index": 0,
+          "answer": "Walking/cycling short distances, using public buses/metro, or carpooling",
+          "explanation": "Smart mobility lowers fossil fuel consumption.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s02_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a RENEWABLE resource?",
+          "options": [
+            "Coal",
+            "Sunlight",
+            "Water",
+            "Wind"
+          ],
+          "answer_index": 0,
+          "answer": "Coal",
+          "explanation": "Coal is non-renewable; sunlight, wind, and water are renewable.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s02_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a NON-RENEWABLE resource?",
+          "options": [
+            "Wind energy",
+            "Petroleum",
+            "Iron ore",
+            "Natural gas"
+          ],
+          "answer_index": 0,
+          "answer": "Wind energy",
+          "explanation": "Wind energy is renewable; the other three are non-renewable.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s02_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a NATURAL resource?",
+          "options": [
+            "Sunlight",
+            "Soil",
+            "Forest",
+            "Plastic chair"
+          ],
+          "answer_index": 3,
+          "answer": "Plastic chair",
+          "explanation": "A plastic chair is human-made; soil, forest, and sunlight are natural resources.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s02_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a FUEL obtained from petroleum?",
+          "options": [
+            "Kerosene",
+            "Petrol",
+            "Diesel",
+            "Coal"
+          ],
+          "answer_index": 3,
+          "answer": "Coal",
+          "explanation": "Coal is a separate solid fossil fuel; petrol, diesel, and kerosene are refined from petroleum.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s02_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Which pair of Indian landmarks are BOTH traditional rainwater-harvesting stepwells?",
+          "options": [
+            "Taj Mahal and Red Fort",
+            "Muppandal and Jaisalmer",
+            "Bawadi (Rajasthan) and Vav (Gujarat)",
+            "Brahmanvel and Muppandal"
+          ],
+          "answer_index": 2,
+          "answer": "Bawadi (Rajasthan) and Vav (Gujarat)",
+          "explanation": "Bawadis and Vavs are historic stepwells.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s02_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which pair of Indian locations are BOTH major windmill farms?",
+          "options": [
+            "Muppandal (Tamil Nadu) and Jaisalmer (Rajasthan)",
+            "Bawadi and Vav",
+            "Shimla and Leh",
+            "Cherrapunji and Mawsynram"
+          ],
+          "answer_index": 0,
+          "answer": "Muppandal (Tamil Nadu) and Jaisalmer (Rajasthan)",
+          "explanation": "Both are major wind-energy centers highlighted in NCERT Curiosity.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s02_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Why is fertile topsoil considered almost non-renewable on a human timescale even though rocks weather continuously?",
+          "options": [
+            "Because soil never forms from rocks",
+            "Because earthworms destroy soil",
+            "Because soil is made of plastic",
+            "Because forming just a few centimetres of fertile soil takes thousands of years, while erosion can wash it away in a single monsoon!"
+          ],
+          "answer_index": 3,
+          "answer": "Because forming just a few centimetres of fertile soil takes thousands of years, while erosion can wash it away in a single monsoon!",
+          "explanation": "Extremely slow formation makes soil conservation critical.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s02_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Which human activity directly POLLUTES soil?",
+          "options": [
+            "Adding kitchen-peel compost",
+            "Dumping non-biodegradable plastic waste and excessive chemical pesticides",
+            "Protecting earthworms",
+            "Planting native trees"
+          ],
+          "answer_index": 1,
+          "answer": "Dumping non-biodegradable plastic waste and excessive chemical pesticides",
+          "explanation": "Plastics and harsh chemicals degrade soil ecosystems.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s02_q32",
+          "question_number": 32
+        },
+        {
+          "question": "How do solar panels help reduce air pollution?",
+          "options": [
+            "They vacuum smoke from the sky",
+            "They freeze air",
+            "They generate electricity directly from sunlight instead of burning polluting coal in power plants",
+            "They turn coal into water"
+          ],
+          "answer_index": 2,
+          "answer": "They generate electricity directly from sunlight instead of burning polluting coal in power plants",
+          "explanation": "Replacing coal power with solar power cuts smoke and CO₂ emissions.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s02_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Why is it important to switch off lights, fans, and ACs when leaving a room?",
+          "options": [
+            "Lights use up oxygen",
+            "Switches break if left ON",
+            "Most electricity is still generated by burning finite coal, so saving electricity directly conserves coal and reduces air pollution!",
+            "Electricity is a solid rock"
+          ],
+          "answer_index": 2,
+          "answer": "Most electricity is still generated by burning finite coal, so saving electricity directly conserves coal and reduces air pollution!",
+          "explanation": "Connecting home electricity habits to fossil-fuel conservation.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s02_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Which of the following is a rock commonly used in historic Indian forts like the Red Fort in Delhi?",
+          "options": [
+            "Coal",
+            "Humus",
+            "Slate",
+            "Sandstone (red sandstone)"
+          ],
+          "answer_index": 3,
+          "answer": "Sandstone (red sandstone)",
+          "explanation": "Red sandstone is a classic Indian building stone.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s02_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Which natural resource is used to make copper electrical wires and aluminum aircraft bodies?",
+          "options": [
+            "Wind energy",
+            "Fossil fuels",
+            "Rainwater",
+            "Minerals (metal ores mined from rocks)"
+          ],
+          "answer_index": 3,
+          "answer": "Minerals (metal ores mined from rocks)",
+          "explanation": "Copper and aluminum are extracted from mineral ores.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s02_q36",
+          "question_number": 36
+        },
+        {
+          "question": "What is the main difference between NATURAL resources and HUMAN-MADE resources?",
+          "options": [
+            "Human-made resources are always renewable",
+            "Natural resources are provided directly by nature (air, water, sunlight, coal), whereas human-made resources are crafted by humans (plastic, glass, machines)",
+            "Natural resources are always non-living",
+            "There is no difference"
+          ],
+          "answer_index": 1,
+          "answer": "Natural resources are provided directly by nature (air, water, sunlight, coal), whereas human-made resources are crafted by humans (plastic, glass, machines)",
+          "explanation": "Clear foundational distinction.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s02_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Why does air pollution from vehicles and factories harm BOTH humans and plants?",
+          "options": [
+            "Smoke and toxic gases harm human lungs and coat plant leaves, blocking stomata and sunlight",
+            "It only affects cars",
+            "Air pollution turns rocks into water",
+            "Plants love thick black smoke"
+          ],
+          "answer_index": 0,
+          "answer": "Smoke and toxic gases harm human lungs and coat plant leaves, blocking stomata and sunlight",
+          "explanation": "Clean air is vital for both human health and plant growth.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s02_q38",
+          "question_number": 38
+        },
+        {
+          "question": "What happens to groundwater levels when a neighborhood builds rooftop rainwater harvesting recharge pits?",
+          "options": [
+            "Groundwater turns salty",
+            "Groundwater disappears",
+            "Nothing changes",
+            "Groundwater levels rise and stay healthier even during dry summer months"
+          ],
+          "answer_index": 3,
+          "answer": "Groundwater levels rise and stay healthier even during dry summer months",
+          "explanation": "Recharge pits channel monsoon rain directly into underground aquifers.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s02_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Which of the following is a limitation of relying ONLY on solar energy without batteries?",
+          "options": [
+            "Solar panels do not generate electricity at night or during heavy storms",
+            "Sunlight is non-renewable",
+            "Solar panels create thick smoke",
+            "Solar panels burn petrol"
+          ],
+          "answer_index": 0,
+          "answer": "Solar panels do not generate electricity at night or during heavy storms",
+          "explanation": "Storage batteries or hybrid grids handle nighttime demand.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s02_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Why do farmers add natural compost or cow-dung manure to crop fields?",
+          "options": [
+            "To make soil waterproof",
+            "To add nutrient-rich humus and support earthworms that keep soil fertile",
+            "To kill earthworms",
+            "To turn soil into granite"
+          ],
+          "answer_index": 1,
+          "answer": "To add nutrient-rich humus and support earthworms that keep soil fertile",
+          "explanation": "Organic manure sustains long-term soil fertility.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s02_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Which of the following statements about PETROLEUM is TRUE?",
+          "options": [
+            "It is extracted from forest trees",
+            "It is a dark liquid fossil fuel formed underground over millions of years and refined into petrol, diesel, and kerosene",
+            "It is pure water",
+            "It is a renewable liquid"
+          ],
+          "answer_index": 1,
+          "answer": "It is a dark liquid fossil fuel formed underground over millions of years and refined into petrol, diesel, and kerosene",
+          "explanation": "Accurate description of petroleum.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s02_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which of the following is an example of conserving FORESTS in daily school life?",
+          "options": [
+            "Throwing plastic in parks",
+            "Tearing blank pages out of notebooks",
+            "Breaking tree branches",
+            "Using both sides of notebook paper and recycling old newspapers instead of wasting paper"
+          ],
+          "answer_index": 3,
+          "answer": "Using both sides of notebook paper and recycling old newspapers instead of wasting paper",
+          "explanation": "Paper is made from wood pulp—saving paper directly saves trees!",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s02_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Why is the Chipko Movement remembered as a milestone in environmental history?",
+          "options": [
+            "It drained stepwells",
+            "It invented solar panels",
+            "It built the first coal mine",
+            "Ordinary villagers peacefully hugged trees to protect their local forests from commercial logging, inspiring conservation worldwide"
+          ],
+          "answer_index": 3,
+          "answer": "Ordinary villagers peacefully hugged trees to protect their local forests from commercial logging, inspiring conservation worldwide",
+          "explanation": "Demonstrates the power of community conservation.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s02_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Which gas in air makes up nearly four-fifths (78%) of the atmosphere?",
+          "options": [
+            "Carbon dioxide",
+            "Oxygen",
+            "Argon",
+            "Nitrogen"
+          ],
+          "answer_index": 3,
+          "answer": "Nitrogen",
+          "explanation": "78% ≈ 4/5 of air is nitrogen.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s02_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which gas in air makes up roughly one-fifth (21%) of the atmosphere?",
+          "options": [
+            "Nitrogen",
+            "Water vapour",
+            "Carbon dioxide",
+            "Oxygen"
+          ],
+          "answer_index": 3,
+          "answer": "Oxygen",
+          "explanation": "21% ≈ 1/5 of air is oxygen.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s02_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Why does a paper pinwheel (firki) stop spinning when you stand still in a completely closed, calm room?",
+          "options": [
+            "Because gravity stopped",
+            "Because air disappeared from the room",
+            "Because there is no moving air (wind) pushing against its blades",
+            "Because paper got heavier"
+          ],
+          "answer_index": 2,
+          "answer": "Because there is no moving air (wind) pushing against its blades",
+          "explanation": "Wind (moving air) is needed to transfer kinetic energy to blades.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s02_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which resource is BOTH essential for drinking AND for irrigating crops to grow all our food?",
+          "options": [
+            "Granite",
+            "Freshwater",
+            "Petroleum",
+            "Natural gas"
+          ],
+          "answer_index": 1,
+          "answer": "Freshwater",
+          "explanation": "Freshwater sustains both direct human hydration and agriculture.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s02_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Which of the following is a clean, renewable alternative to burning coal for generating electricity?",
+          "options": [
+            "Burning wood",
+            "Solar panels and windmill farms",
+            "Diesel generators",
+            "Petrol engines"
+          ],
+          "answer_index": 1,
+          "answer": "Solar panels and windmill farms",
+          "explanation": "Both solar and wind are clean renewable electricity sources.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s02_q49",
+          "question_number": 49
+        },
+        {
+          "question": "What is the core message of Chapter 11: 'Nature's Treasures'?",
+          "options": [
+            "Only human-made things matter",
+            "Fossil fuels are unlimited",
+            "Nature provides priceless renewable and non-renewable resources that sustain life, so we must conserve them and use them sustainably",
+            "Water and forests need no care"
+          ],
+          "answer_index": 2,
+          "answer": "Nature provides priceless renewable and non-renewable resources that sustain life, so we must conserve them and use them sustainably",
+          "explanation": "Captures the chapter's central theme.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s02_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "level": 3,
+      "title": "Level 3: Intermediate — Fossil Fuels, Conservation & Renewability",
+      "difficulty": "Medium",
+      "recommended_time_minutes": 35,
+      "passing_score_percent": 70,
+      "questions": [
+        {
+          "question": "A city replaces 500 diesel buses with 500 CNG buses and installs solar panels on all bus-depot roofs. What TWO environmental benefits does this achieve?",
+          "options": [
+            "It stops rainwater harvesting",
+            "1. Cuts smoke and particulate air pollution in city air; 2. Reduces coal/diesel consumption by harnessing clean renewable solar energy",
+            "It increases coal mining",
+            "It destroys forests"
+          ],
+          "answer_index": 1,
+          "answer": "1. Cuts smoke and particulate air pollution in city air; 2. Reduces coal/diesel consumption by harnessing clean renewable solar energy",
+          "explanation": "Combines cleaner transport fuel with renewable solar electricity.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s03_q01",
+          "question_number": 1
+        },
+        {
+          "question": "A hillside village cuts down all the trees on a steep slope to sell timber. During the very next monsoon, the village river turns thick brown with mud and landslides occur. Why?",
+          "options": [
+            "Trees were holding back rocks magnetically",
+            "The river evaporated",
+            "Without tree roots to bind the soil, heavy monsoon rain washed away the fertile topsoil (severe soil erosion) into the river!",
+            "Rainwater created new mud out of air"
+          ],
+          "answer_index": 2,
+          "answer": "Without tree roots to bind the soil, heavy monsoon rain washed away the fertile topsoil (severe soil erosion) into the river!",
+          "explanation": "Direct consequence of deforestation on sloped terrain.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s03_q02",
+          "question_number": 2
+        },
+        {
+          "question": "A school collects rainwater from its 200 m² flat roof during a 50 mm (0.05 m) rainstorm. Volume of rainwater = Area × Depth = 200 m² × 0.05 m = 10 m³. Remembering 1 m³ = 1000 L, how many LITRES of clean rainwater did the school harvest from just ONE storm?",
+          "options": [
+            "500 L",
+            "1000 L",
+            "10,000 L",
+            "100,000 L"
+          ],
+          "answer_index": 2,
+          "answer": "10,000 L",
+          "explanation": "10 m³ × 1000 L/m³ = 10,000 litres harvested from a single rainstorm!",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s03_q03",
+          "question_number": 3
+        },
+        {
+          "question": "In a dry Rajasthan town, an old stone Bawadi (stepwell) was filled with plastic trash for 20 years, and nearby borewells began drying up in May. After villagers cleaned and restored the Bawadi, nearby borewells stayed full all summer! Why?",
+          "options": [
+            "Plastic was drinking the water",
+            "Restoring the Bawadi allowed monsoon rainwater to collect and slowly seep underground, recharging the local groundwater aquifer!",
+            "Cleaning stopped summer heat",
+            "Bawadi stones created water"
+          ],
+          "answer_index": 1,
+          "answer": "Restoring the Bawadi allowed monsoon rainwater to collect and slowly seep underground, recharging the local groundwater aquifer!",
+          "explanation": "Real-world impact of reviving traditional Indian stepwells.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s03_q04",
+          "question_number": 4
+        },
+        {
+          "question": "A family switches from an electric geyser (powered by coal-fired electricity) to a rooftop solar water heater. Which NON-RENEWABLE resource are they directly conserving?",
+          "options": [
+            "Coal (burned in thermal power plants)",
+            "Sunlight",
+            "Rainwater",
+            "Wind"
+          ],
+          "answer_index": 0,
+          "answer": "Coal (burned in thermal power plants)",
+          "explanation": "Saving grid electricity reduces coal burned at power stations.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s03_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Why is a forest classified as a RENEWABLE resource, whereas coal (which also came from ancient forests!) is classified as a NON-RENEWABLE resource?",
+          "options": [
+            "Coal is made of plastic",
+            "Forests grow in 1 day",
+            "Coal is renewable too",
+            "Forests can regrow from seeds in decades, whereas coal took millions of years of burial, heat, and pressure to form and cannot be replaced in human lifetimes!"
+          ],
+          "answer_index": 3,
+          "answer": "Forests can regrow from seeds in decades, whereas coal took millions of years of burial, heat, and pressure to form and cannot be replaced in human lifetimes!",
+          "explanation": "Timescale of replenishment (decades vs. millions of years) defines the difference!",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s03_q06",
+          "question_number": 6
+        },
+        {
+          "question": "A student inspects two soil samples under a magnifying glass:\n• Sample A (forest floor): Dark brown, crumbly, rich in decaying leaves and earthworms.\n• Sample B (barren construction site): Pale, hard, compacted, with zero organic matter.\nWhich sample will support healthy plant growth better, and why?",
+          "options": [
+            "Neither can hold water",
+            "Sample A, because it is rich in nutrient-packed humus and aerated by earthworms",
+            "Both are identical",
+            "Sample B, because hard compacted soil is best"
+          ],
+          "answer_index": 1,
+          "answer": "Sample A, because it is rich in nutrient-packed humus and aerated by earthworms",
+          "explanation": "Humus and earthworm aeration make forest topsoil highly fertile.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s03_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Why does a smartphone contain dozens of different MINERALS (copper, gold, lithium, silicon, aluminum) even though it looks like just glass and plastic?",
+          "options": [
+            "Smartphones are carved from one solid marble block",
+            "Smartphones are made only of wood",
+            "Metals and minerals extracted from rocks are needed for its microchips, battery, wiring, screen, and casing—making e-waste recycling crucial!",
+            "Minerals are only in jewelry"
+          ],
+          "answer_index": 2,
+          "answer": "Metals and minerals extracted from rocks are needed for its microchips, battery, wiring, screen, and casing—making e-waste recycling crucial!",
+          "explanation": "Connects modern daily gadgets to non-renewable mineral resources.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s03_q08",
+          "question_number": 8
+        },
+        {
+          "question": "If you burn a piece of coal or petrol in an engine, what happens to the carbon stored underground for millions of years?",
+          "options": [
+            "It vanishes without a trace",
+            "It turns into pure oxygen",
+            "It combines with oxygen and is released into the air as carbon dioxide (CO₂) and smoke, contributing to air pollution and warming",
+            "It turns back into coal"
+          ],
+          "answer_index": 2,
+          "answer": "It combines with oxygen and is released into the air as carbon dioxide (CO₂) and smoke, contributing to air pollution and warming",
+          "explanation": "Combustion releases stored carbon into the atmosphere.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s03_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Why is a hybrid power grid combining BOTH solar panels AND wind farms smarter than relying on solar panels alone?",
+          "options": [
+            "Windmills only work at noon",
+            "Both burn coal",
+            "Solar panels work only at night",
+            "Solar panels generate power during sunny days, while winds often blow strongly at night or during cloudy monsoons—complementing each other!"
+          ],
+          "answer_index": 3,
+          "answer": "Solar panels generate power during sunny days, while winds often blow strongly at night or during cloudy monsoons—complementing each other!",
+          "explanation": "Combining complementary renewables improves reliability.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s03_q10",
+          "question_number": 10
+        },
+        {
+          "question": "A student notices that 100 mL of water poured into sandy soil drains through in 15 seconds, while 100 mL poured into clayey soil takes 4 minutes. Why is a balanced loamy soil (mix of sand, clay, and humus) best for most crops?",
+          "options": [
+            "It has no minerals",
+            "It holds enough moisture for roots while still draining excess water so air pockets remain for root respiration!",
+            "It is completely waterproof",
+            "It turns into granite"
+          ],
+          "answer_index": 1,
+          "answer": "It holds enough moisture for roots while still draining excess water so air pockets remain for root respiration!",
+          "explanation": "Connects Chapter 10 (air + moisture) with Chapter 11 (soil texture)!",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s03_q11",
+          "question_number": 11
+        },
+        {
+          "question": "In which of these three Indian states would a traditional VAV stepwell be most historically common: Gujarat, Assam, or Kerala?",
+          "options": [
+            "None of them",
+            "Gujarat (an arid/semi-arid western state where storing monsoon water was vital)",
+            "Assam",
+            "Kerala"
+          ],
+          "answer_index": 1,
+          "answer": "Gujarat (an arid/semi-arid western state where storing monsoon water was vital)",
+          "explanation": "Vavs are iconic heritage structures of Gujarat.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s03_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Why do coastal states like Tamil Nadu (Muppandal) and Gujarat have massive wind farms?",
+          "options": [
+            "Strong, consistent sea breezes and coastal winds blow almost year-round, turning turbines steadily",
+            "Wind only blows near oceans",
+            "They have no sunlight",
+            "They have no coal"
+          ],
+          "answer_index": 0,
+          "answer": "Strong, consistent sea breezes and coastal winds blow almost year-round, turning turbines steadily",
+          "explanation": "Consistent coastal wind patterns maximize wind-farm output.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s03_q13",
+          "question_number": 13
+        },
+        {
+          "question": "A student says: 'Since air is 78% nitrogen, we must breathe in nitrogen to release energy from food.' How would you correct them?",
+          "options": [
+            "Actually air is 78% oxygen",
+            "Humans use argon to breathe",
+            "Although nitrogen is 78% of air, humans and animals use OXYGEN (21%) for respiration; we inhale and exhale nitrogen unchanged!",
+            "Air has no nitrogen"
+          ],
+          "answer_index": 2,
+          "answer": "Although nitrogen is 78% of air, humans and animals use OXYGEN (21%) for respiration; we inhale and exhale nitrogen unchanged!",
+          "explanation": "Clears up a common misconception about air's composition!",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s03_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Why does recycling 1 tonne of old newspapers save roughly 17 mature trees?",
+          "options": [
+            "Newspapers are made of coal",
+            "Trees eat old newspapers",
+            "Recycling turns plastic into trees",
+            "Paper is manufactured from wood pulp obtained by cutting trees—recycling old paper reduces the need to log living forests!"
+          ],
+          "answer_index": 3,
+          "answer": "Paper is manufactured from wood pulp obtained by cutting trees—recycling old paper reduces the need to log living forests!",
+          "explanation": "Direct link between paper conservation and forest protection.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s03_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Which of the following pairs are BOTH obtained from the exact same non-renewable source (petroleum)?",
+          "options": [
+            "Marble and natural gas",
+            "Wood and diesel",
+            "Coal and granite",
+            "Petrol and kerosene (plus diesel and LPG)"
+          ],
+          "answer_index": 3,
+          "answer": "Petrol and kerosene (plus diesel and LPG)",
+          "explanation": "Petroleum refineries separate crude oil into multiple fuels.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s03_q16",
+          "question_number": 16
+        },
+        {
+          "question": "A village sets up a community solar cooker to boil dal and rice for midday meals. Which TWO problems does this solve compared to burning firewood?",
+          "options": [
+            "It makes food salty",
+            "1. Prevents cutting down local forest trees; 2. Eliminates indoor kitchen smoke that harms cooks' lungs!",
+            "It uses more coal",
+            "It increases deforestation"
+          ],
+          "answer_index": 1,
+          "answer": "1. Prevents cutting down local forest trees; 2. Eliminates indoor kitchen smoke that harms cooks' lungs!",
+          "explanation": "Solar cooking protects both health and forests.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s03_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Why is it scientifically inaccurate to call plastic a 'natural resource' even though plastic is originally made from petroleum?",
+          "options": [
+            "Plastic grows on trees",
+            "Petroleum is human-made",
+            "Plastic is made from pure rainwater",
+            "Natural resources are materials provided directly by nature; plastic is chemically manufactured in factories, making it a HUMAN-MADE resource"
+          ],
+          "answer_index": 3,
+          "answer": "Natural resources are materials provided directly by nature; plastic is chemically manufactured in factories, making it a HUMAN-MADE resource",
+          "explanation": "Distinguishes raw natural resources from manufactured human-made materials.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s03_q18",
+          "question_number": 18
+        },
+        {
+          "question": "If a city's air pollution index spikes due to traffic, which fuel transition helps reduce smoke and soot the most?",
+          "options": [
+            "Switching to coal-powered cars",
+            "Shifting from old diesel/petrol vehicles to CNG, electric vehicles (charged by solar/wind), and public metro/buses",
+            "Idling engines longer",
+            "Burning dry leaves on roads"
+          ],
+          "answer_index": 1,
+          "answer": "Shifting from old diesel/petrol vehicles to CNG, electric vehicles (charged by solar/wind), and public metro/buses",
+          "explanation": "Clean fuels and public transit reduce urban air pollution.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s03_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Why do farmers protect earthworms in their fields instead of spraying harsh chemicals that kill them?",
+          "options": [
+            "Earthworms stop rain",
+            "Earthworms naturally plough, aerate, and fertilize the soil for free—killing them makes soil hard and less fertile!",
+            "Earthworms eat weeds only",
+            "Earthworms are made of iron"
+          ],
+          "answer_index": 1,
+          "answer": "Earthworms naturally plough, aerate, and fertilize the soil for free—killing them makes soil hard and less fertile!",
+          "explanation": "Healthy soil ecosystems depend on earthworms and microbes.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s03_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which of the following is an example of conserving WATER, ENERGY, and FORESTS all at the same time?",
+          "options": [
+            "Leaving taps running",
+            "Throwing plastic in lakes",
+            "Burning coal",
+            "Using recycled paper (saves trees, plus water and electricity used in paper mills!)"
+          ],
+          "answer_index": 3,
+          "answer": "Using recycled paper (saves trees, plus water and electricity used in paper mills!)",
+          "explanation": "Recycling paper saves trees, manufacturing water, and energy simultaneously!",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s03_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Why are fossil fuels called 'FOSSIL' fuels?",
+          "options": [
+            "Because they are found only in museums",
+            "Because they are made of modern wood",
+            "Because they formed over millions of years from the fossilized/buried remains of ancient plants and marine organisms!",
+            "Because dinosaurs burned them"
+          ],
+          "answer_index": 2,
+          "answer": "Because they formed over millions of years from the fossilized/buried remains of ancient plants and marine organisms!",
+          "explanation": "Explains the origin of the name 'fossil fuel'.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s03_q22",
+          "question_number": 22
+        },
+        {
+          "question": "A student compares two roofs: Roof A has dark solar panels generating 5 kW of electricity; Roof B has empty concrete. What energy transformation happens inside Roof A's solar panels?",
+          "options": [
+            "Electrical energy → Wind energy",
+            "Water energy → Sound energy",
+            "Light energy (from the Sun) → Electrical energy",
+            "Coal energy → Light energy"
+          ],
+          "answer_index": 2,
+          "answer": "Light energy (from the Sun) → Electrical energy",
+          "explanation": "Photovoltaic cells convert solar light directly into electrical energy.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s03_q23",
+          "question_number": 23
+        },
+        {
+          "question": "What energy transformation happens inside a giant wind turbine at Muppandal Wind Farm?",
+          "options": [
+            "Kinetic energy of moving air (wind) → Mechanical rotation → Electrical energy",
+            "Chemical energy of coal → Electrical energy",
+            "Light energy → Sound energy",
+            "Magnetic energy → Water"
+          ],
+          "answer_index": 0,
+          "answer": "Kinetic energy of moving air (wind) → Mechanical rotation → Electrical energy",
+          "explanation": "Wind spins blades connected to an electrical generator.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s03_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Why do people in arid Rajasthan traditionally build flat roofs with small rainwater channels leading to an underground tanka (cistern)?",
+          "options": [
+            "To make roofs heavier",
+            "To capture every drop of scarce monsoon rain cleanly for drinking and cooking throughout the dry year!",
+            "To waste rainwater",
+            "To cool the sky"
+          ],
+          "answer_index": 1,
+          "answer": "To capture every drop of scarce monsoon rain cleanly for drinking and cooking throughout the dry year!",
+          "explanation": "Traditional Indian water-harvesting ingenuity.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s03_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Which of the following rocks is commonly used for carving durable statues and strong building foundations?",
+          "options": [
+            "Humus",
+            "Granite (or sandstone / marble)",
+            "Coal",
+            "Petroleum"
+          ],
+          "answer_index": 1,
+          "answer": "Granite (or sandstone / marble)",
+          "explanation": "Hard igneous/metamorphic/sedimentary rocks are used in architecture.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s03_q26",
+          "question_number": 26
+        },
+        {
+          "question": "If you leave a bucket of soil outside in a windstorm, dry bare soil blows away easily, whereas grass-covered soil stays put. What does this mini-experiment prove?",
+          "options": [
+            "Bare soil is magnetic",
+            "Plant roots bind soil particles together and prevent wind erosion—just like forests protect land!",
+            "Grass is heavier than rocks",
+            "Wind cannot touch grass"
+          ],
+          "answer_index": 1,
+          "answer": "Plant roots bind soil particles together and prevent wind erosion—just like forests protect land!",
+          "explanation": "Simple proof of vegetation's role in preventing soil erosion.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s03_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Which of the following is a TRUE statement about Earth's oxygen supply?",
+          "options": [
+            "Oxygen makes up 78% of air",
+            "Green plants and forests continuously replenish oxygen in the air through photosynthesis, keeping it around 21%",
+            "Oxygen never gets used up by animals",
+            "Oxygen is mined from coal"
+          ],
+          "answer_index": 1,
+          "answer": "Green plants and forests continuously replenish oxygen in the air through photosynthesis, keeping it around 21%",
+          "explanation": "Forests and marine algae maintain Earth's breathable oxygen balance.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s03_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Why does burning coal in a power plant release carbon dioxide that was locked away for 300 million years?",
+          "options": [
+            "Coal is made of pure nitrogen",
+            "Power plants freeze air",
+            "Coal absorbs CO₂ when burned",
+            "Ancient swamp plants absorbed CO₂ from prehistoric air and became coal; burning coal today releases that ancient carbon back into modern air!"
+          ],
+          "answer_index": 3,
+          "answer": "Ancient swamp plants absorbed CO₂ from prehistoric air and became coal; burning coal today releases that ancient carbon back into modern air!",
+          "explanation": "Connects fossil fuel formation to modern climate impact.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s03_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which Indian state is famous for BOTH the Jaisalmer Wind Park AND historic Bawadi stepwells?",
+          "options": [
+            "Tamil Nadu",
+            "Maharashtra",
+            "Assam",
+            "Rajasthan"
+          ],
+          "answer_index": 3,
+          "answer": "Rajasthan",
+          "explanation": "Rajasthan showcases both ancient water heritage (Bawadi) and modern wind power (Jaisalmer)!",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s03_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Why is it important to check that a car's tyres are properly inflated and the engine is serviced regularly?",
+          "options": [
+            "Well-maintained engines and properly inflated tyres burn less petrol/diesel per kilometre, conserving fossil fuels and cutting pollution!",
+            "It turns petrol into water",
+            "It stops wind",
+            "It makes the car magnetic"
+          ],
+          "answer_index": 0,
+          "answer": "Well-maintained engines and properly inflated tyres burn less petrol/diesel per kilometre, conserving fossil fuels and cutting pollution!",
+          "explanation": "Practical fuel-conservation science.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s03_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Which of the following is an example of a NON-RENEWABLE resource that is NOT a fossil fuel?",
+          "options": [
+            "Coal",
+            "Petroleum",
+            "Iron ore, copper ore, granite, or marble (rocks and minerals)",
+            "Natural gas"
+          ],
+          "answer_index": 2,
+          "answer": "Iron ore, copper ore, granite, or marble (rocks and minerals)",
+          "explanation": "Rocks and minerals are non-renewable natural resources distinct from fuels.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s03_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Why should we NEVER burn dry fallen garden leaves in open heaps?",
+          "options": [
+            "Smoke fertilizes the air",
+            "Dry leaves cannot burn",
+            "Burning leaves creates thick harmful smoke (air pollution); instead, composting them turns them into nutrient-rich humus for soil!",
+            "Leaves turn into coal in 1 hour"
+          ],
+          "answer_index": 2,
+          "answer": "Burning leaves creates thick harmful smoke (air pollution); instead, composting them turns them into nutrient-rich humus for soil!",
+          "explanation": "Composting turns garden waste into soil treasure without polluting air.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s03_q33",
+          "question_number": 33
+        },
+        {
+          "question": "A town's river is polluted by untreated factory dyes. Which TWO natural treasures are directly harmed?",
+          "options": [
+            "Granite and marble",
+            "Coal and petroleum",
+            "Sunlight and wind",
+            "Freshwater (becomes unsafe for drinking/farming) AND aquatic living organisms (fish and plants die)"
+          ],
+          "answer_index": 3,
+          "answer": "Freshwater (becomes unsafe for drinking/farming) AND aquatic living organisms (fish and plants die)",
+          "explanation": "Water pollution damages both water supply and ecosystems.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s03_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Why is solar energy especially abundant and promising across most of India?",
+          "options": [
+            "India has no wind",
+            "India receives bright, abundant sunshine for nearly 300 days a year across most regions!",
+            "India has no rivers",
+            "Solar panels only work in India"
+          ],
+          "answer_index": 1,
+          "answer": "India receives bright, abundant sunshine for nearly 300 days a year across most regions!",
+          "explanation": "India's tropical geography makes solar power a massive clean-energy advantage.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s03_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Which of the following lists contains ONE renewable resource, ONE non-renewable fossil fuel, and ONE non-renewable mineral?",
+          "options": [
+            "Plastic, glass, nylon",
+            "Sunlight, coal, iron ore",
+            "Coal, petroleum, natural gas",
+            "Wind, water, forests"
+          ],
+          "answer_index": 1,
+          "answer": "Sunlight, coal, iron ore",
+          "explanation": "Sunlight (renewable), coal (fossil fuel), iron ore (mineral).",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s03_q36",
+          "question_number": 36
+        },
+        {
+          "question": "How does a pressure cooker help conserve LPG (Liquefied Petroleum Gas) in the kitchen?",
+          "options": [
+            "It cooks without heat",
+            "It uses wind energy",
+            "It turns water into LPG",
+            "It traps steam under pressure, raising water's boiling point above 100 °C so food cooks much faster using far less LPG!"
+          ],
+          "answer_index": 3,
+          "answer": "It traps steam under pressure, raising water's boiling point above 100 °C so food cooks much faster using far less LPG!",
+          "explanation": "Connects Chapter 7 (pressure & boiling point) with Chapter 11 (fuel conservation)!",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s03_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Why do builders prefer SLATE for sloped roofs in hilly rainy regions?",
+          "options": [
+            "Slate splits into thin, flat, waterproof sheets that shed rainwater cleanly and last for decades",
+            "Slate is softer than cotton",
+            "Slate is a liquid",
+            "Slate dissolves in rain"
+          ],
+          "answer_index": 0,
+          "answer": "Slate splits into thin, flat, waterproof sheets that shed rainwater cleanly and last for decades",
+          "explanation": "Matches rock property to architectural function.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s03_q38",
+          "question_number": 38
+        },
+        {
+          "question": "What happens to the temperature of a city neighborhood when thousands of trees are planted along streets and parks?",
+          "options": [
+            "Shading and plant transpiration cool the local air, making the neighborhood noticeably cooler and cleaner!",
+            "Nothing changes",
+            "Trees block all oxygen",
+            "The city gets hotter"
+          ],
+          "answer_index": 0,
+          "answer": "Shading and plant transpiration cool the local air, making the neighborhood noticeably cooler and cleaner!",
+          "explanation": "Urban forests provide natural cooling and cleaner air.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s03_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Which of the following is a FALSE statement about renewable resources?",
+          "options": [
+            "Water is recycled by the water cycle",
+            "Forests can regrow if replanted and protected",
+            "Renewable resources can never be polluted or overused locally",
+            "Sunlight and wind are renewable resources"
+          ],
+          "answer_index": 2,
+          "answer": "Renewable resources can never be polluted or overused locally",
+          "explanation": "Even renewable resources like freshwater and forests can be polluted or depleted locally if misused!",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s03_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Why are metals like copper, aluminum, and iron extracted from ROCKS rather than found lying around as pure shiny bars?",
+          "options": [
+            "In nature, most metals occur chemically combined inside minerals within rocks (ores) and must be mined and extracted",
+            "Rocks are made of plastic",
+            "Metals evaporate from oceans",
+            "Pure iron bars grow on trees"
+          ],
+          "answer_index": 0,
+          "answer": "In nature, most metals occur chemically combined inside minerals within rocks (ores) and must be mined and extracted",
+          "explanation": "Explains why minerals and mining are tied to rocks.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s03_q41",
+          "question_number": 41
+        },
+        {
+          "question": "In a school eco-club survey, 10 dripping taps each waste 30 L of water per week. How many litres of freshwater will the school save in 4 weeks just by fixing those 10 taps?",
+          "options": [
+            "120 L",
+            "1200 L (10 taps × 30 L/week × 4 weeks = 1200 L)",
+            "300 L",
+            "400 L"
+          ],
+          "answer_index": 1,
+          "answer": "1200 L (10 taps × 30 L/week × 4 weeks = 1200 L)",
+          "explanation": "10 × 30 = 300 L/week; 300 × 4 = 1200 L saved in one month!",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s03_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Why do space satellites orbiting Earth rely on giant folding SOLAR PANELS instead of coal or diesel generators?",
+          "options": [
+            "Sunlight is continuously available in space with zero fuel weight to launch, whereas coal/diesel would run out and need oxygen to burn!",
+            "Space has too much water",
+            "Windmills spin faster in space",
+            "Coal floats away in space"
+          ],
+          "answer_index": 0,
+          "answer": "Sunlight is continuously available in space with zero fuel weight to launch, whereas coal/diesel would run out and need oxygen to burn!",
+          "explanation": "Solar panels are the ideal power source for space exploration.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s03_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which natural resource takes THOUSANDS of years to form from rocks, and which takes MILLIONS of years to form from buried ancient organisms?",
+          "options": [
+            "Soil (thousands of years) and Fossil fuels (millions of years)",
+            "Wind (thousands of years) and Sunlight (millions of years)",
+            "Rain (thousands of years) and Air (millions of years)",
+            "Both form in 1 week"
+          ],
+          "answer_index": 0,
+          "answer": "Soil (thousands of years) and Fossil fuels (millions of years)",
+          "explanation": "Compares geological timescales of soil vs. fossil fuels.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s03_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Why is it smarter to carry a reusable cloth bag instead of taking new plastic bags every time you shop?",
+          "options": [
+            "Cloth bags generate electricity",
+            "Plastic is made from non-renewable petroleum and pollutes soil and water for centuries, whereas reusable cloth reduces waste!",
+            "Plastic dissolves in 1 day",
+            "Cloth bags are made of coal"
+          ],
+          "answer_index": 1,
+          "answer": "Plastic is made from non-renewable petroleum and pollutes soil and water for centuries, whereas reusable cloth reduces waste!",
+          "explanation": "Connects daily choices to petroleum and soil conservation.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s03_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of the following is an example of using wind energy WITHOUT electricity?",
+          "options": [
+            "Turning on a coal power plant",
+            "Boiling water on LPG",
+            "Driving a diesel truck",
+            "Sailing a boat across a lake or flying a kite or winnowing grain"
+          ],
+          "answer_index": 3,
+          "answer": "Sailing a boat across a lake or flying a kite or winnowing grain",
+          "explanation": "Direct mechanical uses of wind energy.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s03_q46",
+          "question_number": 46
+        },
+        {
+          "question": "What is the role of the SUN in creating WIND on Earth?",
+          "options": [
+            "Trees push air to create global winds",
+            "Moonlight creates wind",
+            "The Sun blows air like a fan",
+            "Uneven heating of Earth's land and oceans by the Sun makes warm air rise and cooler air rush in to replace it—creating wind!"
+          ],
+          "answer_index": 3,
+          "answer": "Uneven heating of Earth's land and oceans by the Sun makes warm air rise and cooler air rush in to replace it—creating wind!",
+          "explanation": "Even wind energy ultimately originates from solar energy!",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s03_q47",
+          "question_number": 47
+        },
+        {
+          "question": "If a country runs out of its underground coal and petroleum reserves, why can't it simply 'wait a few years' for them to refill?",
+          "options": [
+            "Because Earth has no more heat",
+            "Because coal only forms on the Moon",
+            "Actually, they refill every 5 years",
+            "Because fossil fuels require millions of years of geological heat and pressure to form—far longer than human history!"
+          ],
+          "answer_index": 3,
+          "answer": "Because fossil fuels require millions of years of geological heat and pressure to form—far longer than human history!",
+          "explanation": "Reinforces the true meaning of non-renewable.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s03_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Which of the following is a sustainable practice for ALL FOUR: air, water, forests, and fossil fuels?",
+          "options": [
+            "Planting trees, harvesting rainwater, using solar/wind energy, and walking/cycling/recycling",
+            "Cutting forests and burning coal",
+            "Dumping plastic in rivers",
+            "Leaving engines idling"
+          ],
+          "answer_index": 0,
+          "answer": "Planting trees, harvesting rainwater, using solar/wind energy, and walking/cycling/recycling",
+          "explanation": "Holistic sustainability across all resources.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s03_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Why did NCERT title Chapter 11 'Nature's Treasures'?",
+          "options": [
+            "Because gold is buried under every school",
+            "Because nature is non-living",
+            "Because air, water, sunlight, forests, soil, rocks, minerals, and fuels are priceless gifts from nature that make life and human progress possible—and must be treasured and protected!",
+            "Because only diamonds matter"
+          ],
+          "answer_index": 2,
+          "answer": "Because air, water, sunlight, forests, soil, rocks, minerals, and fuels are priceless gifts from nature that make life and human progress possible—and must be treasured and protected!",
+          "explanation": "Captures the spirit of the chapter.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s03_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "level": 4,
+      "title": "Level 4: Proficient — Resource Math, Environmental Impact & Analysis",
+      "difficulty": "Medium-Hard",
+      "recommended_time_minutes": 40,
+      "passing_score_percent": 75,
+      "questions": [
+        {
+          "question": "A coastal school in Tamil Nadu installs a 200 m² rainwater harvesting roof. During a 100 mm (0.1 m) monsoon week, how many LITRES of rainwater fall on the roof (1 m³ = 1000 L)?",
+          "options": [
+            "200,000 L",
+            "20,000 L (200 m² × 0.1 m = 20 m³ = 20,000 L)",
+            "1000 L",
+            "2000 L"
+          ],
+          "answer_index": 1,
+          "answer": "20,000 L (200 m² × 0.1 m = 20 m³ = 20,000 L)",
+          "explanation": "Volume = 200 × 0.1 = 20 m³; 20 × 1000 = 20,000 L!",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s04_q01",
+          "question_number": 1
+        },
+        {
+          "question": "If that school's rainwater harvesting system captures 80% of the 20,000 L into an underground tank, and the school uses 400 L/day for gardening and cleaning, for how many DAYS will that single week's harvested rainwater last?",
+          "options": [
+            "10 days",
+            "40 days (80% of 20,000 L = 16,000 L; 16,000 ÷ 400 = 40 days!)",
+            "50 days",
+            "20 days"
+          ],
+          "answer_index": 1,
+          "answer": "40 days (80% of 20,000 L = 16,000 L; 16,000 ÷ 400 = 40 days!)",
+          "explanation": "0.80 × 20,000 = 16,000 L; 16,000 ÷ 400 = 40 days!",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s04_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Compare the percentages of gases in dry air: Nitrogen (78%), Oxygen (21%), Others (1%). In a closed classroom containing 100,000 L of air, roughly how many LITRES of OXYGEN and how many LITRES of NITROGEN are present?",
+          "options": [
+            "Oxygen = 78,000 L; Nitrogen = 21,000 L",
+            "Oxygen = 21,000 L; Nitrogen = 78,000 L",
+            "Oxygen = 2100 L; Nitrogen = 7800 L",
+            "Both = 50,000 L"
+          ],
+          "answer_index": 1,
+          "answer": "Oxygen = 21,000 L; Nitrogen = 78,000 L",
+          "explanation": "21% of 100,000 = 21,000 L O₂; 78% of 100,000 = 78,000 L N₂!",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s04_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Why is NITROGEN (78% of air) still vital for living beings even though humans do not use it directly when breathing?",
+          "options": [
+            "Nitrogen is used to burn coal",
+            "Nitrogen is a liquid fuel",
+            "Actually nitrogen has no use in nature",
+            "Nitrogen is essential for plants to make proteins (converted by soil bacteria into usable nitrates), which then feed all animals and humans!"
+          ],
+          "answer_index": 3,
+          "answer": "Nitrogen is essential for plants to make proteins (converted by soil bacteria into usable nitrates), which then feed all animals and humans!",
+          "explanation": "Connects atmospheric nitrogen to plant nutrition and proteins!",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s04_q04",
+          "question_number": 4
+        },
+        {
+          "question": "A village has 100 homes. Each home installs a rooftop solar water heater that saves 3 kWh of coal-based electricity per day. How many kWh of electricity does the village save in 30 days?",
+          "options": [
+            "300 kWh",
+            "90,000 kWh",
+            "9,000 kWh (100 × 3 × 30 = 9,000 kWh)",
+            "900 kWh"
+          ],
+          "answer_index": 2,
+          "answer": "9,000 kWh (100 × 3 × 30 = 9,000 kWh)",
+          "explanation": "100 homes × 3 kWh/day = 300 kWh/day × 30 days = 9,000 kWh!",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s04_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Why do scientists say that even FOSSIL FUELS (coal and petroleum) are actually 'ancient stored solar energy'?",
+          "options": [
+            "Because the Sun shoots coal at Earth",
+            "Because petrol is made of sunlight directly",
+            "Because coal glows in the dark",
+            "Because coal and petroleum formed from ancient plants and marine algae that originally captured SUNLIGHT via photosynthesis millions of years ago!"
+          ],
+          "answer_index": 3,
+          "answer": "Because coal and petroleum formed from ancient plants and marine algae that originally captured SUNLIGHT via photosynthesis millions of years ago!",
+          "explanation": "Brilliant unifying energy insight: fossil fuels = prehistoric solar energy!",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s04_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Why does clearing a forest on a riverbank often cause BOTH (1) muddy floods downstream during monsoon AND (2) dry wells during summer?",
+          "options": [
+            "Trees create floods",
+            "Mud causes summer",
+            "Without tree roots and spongy forest soil to slow rain and soak it underground, monsoon rain rushes off carrying mud (floods) instead of recharging groundwater for summer!",
+            "Roots block groundwater recharge"
+          ],
+          "answer_index": 2,
+          "answer": "Without tree roots and spongy forest soil to slow rain and soak it underground, monsoon rain rushes off carrying mud (floods) instead of recharging groundwater for summer!",
+          "explanation": "Forests act as natural sponges regulating both floods and dry-season water!",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s04_q07",
+          "question_number": 7
+        },
+        {
+          "question": "A student tests 3 energy sources for a remote Himalayan village with bright sun, moderate wind, and no highway for fuel trucks:\n• Option 1: Diesel generator\n• Option 2: Solar panels + battery bank\n• Option 3: Coal power plant\nWhich option is MOST sustainable and practical, and why?",
+          "options": [
+            "Option 3 (Coal)",
+            "Option 1 (Diesel)",
+            "None of them",
+            "Option 2 (Solar panels + battery bank)—sunlight is free, local, clean, renewable, and needs no fuel trucks on mountain roads!"
+          ],
+          "answer_index": 3,
+          "answer": "Option 2 (Solar panels + battery bank)—sunlight is free, local, clean, renewable, and needs no fuel trucks on mountain roads!",
+          "explanation": "Decentralized renewable solar power shines in remote off-grid areas!",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s04_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Why does burning CNG produce LESS air pollution than burning coal or diesel, yet CNG is STILL classified as a non-renewable fossil fuel?",
+          "options": [
+            "CNG is made from solar panels",
+            "CNG is actually renewable",
+            "CNG burns cleaner with less soot/smoke, but it is still natural gas formed underground over millions of years in limited reserves and still emits CO₂!",
+            "CNG produces more smoke than coal"
+          ],
+          "answer_index": 2,
+          "answer": "CNG burns cleaner with less soot/smoke, but it is still natural gas formed underground over millions of years in limited reserves and still emits CO₂!",
+          "explanation": "Nuanced distinction: 'cleaner fossil fuel' ≠ 'renewable'!",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s04_q09",
+          "question_number": 9
+        },
+        {
+          "question": "In a city, 50% of electricity comes from coal, 30% from solar/wind, and 20% from hydro (flowing river water). What percentage of the city's electricity currently comes from RENEWABLE sources?",
+          "options": [
+            "80%",
+            "50% (30% solar/wind + 20% hydro = 50%)",
+            "30%",
+            "20%"
+          ],
+          "answer_index": 1,
+          "answer": "50% (30% solar/wind + 20% hydro = 50%)",
+          "explanation": "Solar, wind, and hydro are all renewable (30% + 20% = 50%)!",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s04_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Why is soil formation considered a bridge between NON-LIVING rocks and LIVING ecosystems?",
+          "options": [
+            "Non-living rocks weather into mineral particles, which mix with humus from decayed living organisms and shelter living earthworms, microbes, and plant roots!",
+            "Rocks are living organisms",
+            "Soil is 100% plastic",
+            "Soil has no minerals"
+          ],
+          "answer_index": 0,
+          "answer": "Non-living rocks weather into mineral particles, which mix with humus from decayed living organisms and shelter living earthworms, microbes, and plant roots!",
+          "explanation": "Soil unites geological (abiotic) and biological (biotic) worlds!",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s04_q11",
+          "question_number": 11
+        },
+        {
+          "question": "A farmer notices that after 10 years of growing the exact same crop with only harsh chemical fertilizers and zero compost, the soil became hard and earthworms vanished. How can the farmer restore soil health?",
+          "options": [
+            "Dump plastic bags in the field",
+            "Flood it with seawater",
+            "Cover the field with concrete",
+            "Add organic compost/manure, practice crop rotation, avoid excess chemicals, and plant trees/cover crops so earthworms and humus return!"
+          ],
+          "answer_index": 3,
+          "answer": "Add organic compost/manure, practice crop rotation, avoid excess chemicals, and plant trees/cover crops so earthworms and humus return!",
+          "explanation": "Sustainable soil restoration.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s04_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Why are traditional stepwells (Bawadis and Vavs) built with stone steps descending on multiple sides down to the water?",
+          "options": [
+            "To help cars drive inside",
+            "Only for decoration",
+            "To boil the water",
+            "Because groundwater levels rise in monsoon and drop several metres in dry summer—steps let people safely walk down to reach water at ANY level!"
+          ],
+          "answer_index": 3,
+          "answer": "Because groundwater levels rise in monsoon and drop several metres in dry summer—steps let people safely walk down to reach water at ANY level!",
+          "explanation": "Clever architectural adaptation to seasonal water-level fluctuations!",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s04_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which of the following metals is matched INCORRECTLY with its common everyday use?",
+          "options": [
+            "Iron/Steel — Bridges, vehicles, and construction",
+            "Aluminum — Lightweight aircraft bodies and utensils",
+            "Copper — Electrical wires and cables",
+            "Gold — Heavy railway tracks and bridges"
+          ],
+          "answer_index": 3,
+          "answer": "Gold — Heavy railway tracks and bridges",
+          "explanation": "Iron/steel is used for railway tracks and bridges; gold is too soft, rare, and expensive!",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s04_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Why does a wind turbine blade stop spinning—or get locked safely—during an extreme cyclone (150 km/h wind)?",
+          "options": [
+            "Extreme cyclone winds exert excessive mechanical force that could snap the giant blades or overheat the generator!",
+            "Blades melt in wind",
+            "Air disappears in cyclones",
+            "Windmills only work in cyclones"
+          ],
+          "answer_index": 0,
+          "answer": "Extreme cyclone winds exert excessive mechanical force that could snap the giant blades or overheat the generator!",
+          "explanation": "Real-world engineering safety limit of wind turbines.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s04_q15",
+          "question_number": 15
+        },
+        {
+          "question": "A student compares two houses:\n• House A: Uses incandescent bulbs, leaves taps dripping, throws away aluminum cans, drives 500 m to buy milk.\n• House B: Uses LED bulbs, harvests rainwater, recycles metal/paper, walks 500 m to buy milk.\nWhich house has a smaller 'resource footprint', and why?",
+          "options": [
+            "Neither uses natural resources",
+            "Both have identical footprints",
+            "House A",
+            "House B—LEDs save coal-based electricity, rainwater harvesting saves freshwater, recycling saves non-renewable minerals/trees, and walking saves petrol!"
+          ],
+          "answer_index": 3,
+          "answer": "House B—LEDs save coal-based electricity, rainwater harvesting saves freshwater, recycling saves non-renewable minerals/trees, and walking saves petrol!",
+          "explanation": "Directly links daily lifestyle choices to resource conservation.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s04_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Why is it important to conserve BIODIVERSITY in forests rather than just planting a single row of identical eucalyptus trees?",
+          "options": [
+            "Natural forests with diverse native trees, shrubs, and grasses support far more birds, insects, mammals, and healthy soil than a single-species plantation!",
+            "Native trees do not produce oxygen",
+            "Wildlife prefers concrete",
+            "Single-species plantations cannot grow"
+          ],
+          "answer_index": 0,
+          "answer": "Natural forests with diverse native trees, shrubs, and grasses support far more birds, insects, mammals, and healthy soil than a single-species plantation!",
+          "explanation": "Connects Chapter 2 (biodiversity) with Chapter 11 (forests)!",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s04_q17",
+          "question_number": 17
+        },
+        {
+          "question": "A petroleum refinery heats crude oil and separates it into petrol, kerosene, diesel, and lubricating oil. Which physical property difference (studied in higher grades) makes this separation possible?",
+          "options": [
+            "Difference in color only",
+            "Winnowing",
+            "Difference in magnetism",
+            "Difference in their boiling points (fractional distillation)"
+          ],
+          "answer_index": 3,
+          "answer": "Difference in their boiling points (fractional distillation)",
+          "explanation": "Connects Chapter 9 separation concepts to Chapter 11 petroleum refining!",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s04_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Why do desert towns in Rajasthan have huge potential for BOTH solar parks AND wind farms?",
+          "options": [
+            "Coal is free in deserts",
+            "Deserts have huge rivers",
+            "Deserts have thick forests",
+            "Wide-open flat desert land receives intense sunshine almost all year AND strong unobstructed winds!"
+          ],
+          "answer_index": 3,
+          "answer": "Wide-open flat desert land receives intense sunshine almost all year AND strong unobstructed winds!",
+          "explanation": "Geographic synergy of solar + wind in Rajasthan.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s04_q19",
+          "question_number": 19
+        },
+        {
+          "question": "If Earth's atmosphere suddenly lost all its CARBON DIOXIDE (the tiny < 0.1% fraction inside the 1% 'other gases'), what would happen to life on Earth?",
+          "options": [
+            "Green plants could NOT perform photosynthesis to make food and oxygen, collapsing food chains—and Earth would freeze without its natural greenhouse blanket!",
+            "Nothing would happen",
+            "Humans would breathe better",
+            "Forests would double in size"
+          ],
+          "answer_index": 0,
+          "answer": "Green plants could NOT perform photosynthesis to make food and oxygen, collapsing food chains—and Earth would freeze without its natural greenhouse blanket!",
+          "explanation": "Even trace gases in the 1% fraction are vital for life!",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s04_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which of the following is an example of a resource that is RENEWABLE in quantity, yet can be ruined in QUALITY by human carelessness?",
+          "options": [
+            "Coal",
+            "Freshwater and Air (both replenish naturally, yet pollution makes them unsafe to drink or breathe!)",
+            "Petroleum",
+            "Gold ore"
+          ],
+          "answer_index": 1,
+          "answer": "Freshwater and Air (both replenish naturally, yet pollution makes them unsafe to drink or breathe!)",
+          "explanation": "Quantity vs. quality in renewable resource management.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s04_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Why do farmers in hilly regions like Uttarakhand or Himachal Pradesh build flat step-like TERRACES on mountain slopes for farming?",
+          "options": [
+            "Terrace farming slows down rushing rainwater on steep slopes, preventing fertile topsoil from washing away (soil erosion)!",
+            "To block sunlight",
+            "To speed up landslides",
+            "To make mountains taller"
+          ],
+          "answer_index": 0,
+          "answer": "Terrace farming slows down rushing rainwater on steep slopes, preventing fertile topsoil from washing away (soil erosion)!",
+          "explanation": "Classic soil-conservation technique.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s04_q22",
+          "question_number": 22
+        },
+        {
+          "question": "A family uses 1 LPG cylinder (14.2 kg) every 30 days. By using a solar cooker for afternoon rice/dal and a pressure cooker for dinner, they stretch 1 cylinder to 45 days. How many cylinders do they save over 180 days?",
+          "options": [
+            "1 cylinder",
+            "2 cylinders saved (180 ÷ 30 = 6 cylinders before; 180 ÷ 45 = 4 cylinders after → 6 − 4 = 2 cylinders saved!)",
+            "3 cylinders",
+            "4 cylinders"
+          ],
+          "answer_index": 1,
+          "answer": "2 cylinders saved (180 ÷ 30 = 6 cylinders before; 180 ÷ 45 = 4 cylinders after → 6 − 4 = 2 cylinders saved!)",
+          "explanation": "6 − 4 = 2 LPG cylinders saved every 6 months!",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s04_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why is Granite used for kitchen countertops and railway ballast, while Marble is carved for monuments and Slate is split for roof tiles?",
+          "options": [
+            "All rocks have identical properties",
+            "Slate is harder than granite",
+            "Marble is a liquid",
+            "Each rock has distinct mineral hardness, texture, and splitting properties suited to its specific job!"
+          ],
+          "answer_index": 3,
+          "answer": "Each rock has distinct mineral hardness, texture, and splitting properties suited to its specific job!",
+          "explanation": "Connects Chapter 6 (material properties) with Chapter 11 (rocks)!",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s04_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Which of the following is a TRUE statement about groundwater?",
+          "options": [
+            "Groundwater can never run dry",
+            "Groundwater is a giant hollow underground ocean with no rocks",
+            "Groundwater is always salty",
+            "Groundwater is stored in tiny pores and cracks in underground soil and rock layers (aquifers) and is recharged by seeping rainwater"
+          ],
+          "answer_index": 3,
+          "answer": "Groundwater is stored in tiny pores and cracks in underground soil and rock layers (aquifers) and is recharged by seeping rainwater",
+          "explanation": "Accurate geological picture of groundwater.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s04_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Why does planting trees along the edges of farm fields (windbreaks/shelterbelts) help farmers in windy dry areas?",
+          "options": [
+            "Trees eat soil minerals only",
+            "Trees make wind stronger",
+            "Trees block all rain",
+            "Trees slow down strong dry winds, reducing both wind erosion of topsoil AND wasteful evaporation of soil moisture!"
+          ],
+          "answer_index": 3,
+          "answer": "Trees slow down strong dry winds, reducing both wind erosion of topsoil AND wasteful evaporation of soil moisture!",
+          "explanation": "Connects wind, evaporation, soil erosion, and forests!",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s04_q26",
+          "question_number": 26
+        },
+        {
+          "question": "A student says: 'Since petrol is a liquid and water is a liquid, both are renewable.' What is the flaw in this reasoning?",
+          "options": [
+            "Both are gases",
+            "Water is non-renewable",
+            "Petrol is actually a solid",
+            "Physical state (liquid) has nothing to do with renewability—water cycles back continuously via the water cycle (renewable), whereas petroleum took millions of years to form underground (non-renewable)!"
+          ],
+          "answer_index": 3,
+          "answer": "Physical state (liquid) has nothing to do with renewability—water cycles back continuously via the water cycle (renewable), whereas petroleum took millions of years to form underground (non-renewable)!",
+          "explanation": "Distinguishes state of matter from renewability.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s04_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Why are LED bulbs preferred over old incandescent bulbs for conserving natural resources?",
+          "options": [
+            "LEDs are made of wood",
+            "LEDs produce the same bright light using up to 80% less electricity, directly saving coal burned in power plants!",
+            "LEDs run on petrol",
+            "Incandescent bulbs use zero electricity"
+          ],
+          "answer_index": 1,
+          "answer": "LEDs produce the same bright light using up to 80% less electricity, directly saving coal burned in power plants!",
+          "explanation": "Energy efficiency directly conserves non-renewable fossil fuels.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s04_q28",
+          "question_number": 28
+        },
+        {
+          "question": "In a city, where does MOST of the carbon monoxide and smoke in outdoor air pollution come from?",
+          "options": [
+            "Rainwater harvesting pits",
+            "Solar panels",
+            "Windmill farms",
+            "Exhaust from petrol/diesel vehicles and smoke from coal-burning factories/power plants"
+          ],
+          "answer_index": 3,
+          "answer": "Exhaust from petrol/diesel vehicles and smoke from coal-burning factories/power plants",
+          "explanation": "Fossil-fuel combustion is the leading source of urban air pollution.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s04_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Why is it important to segregate wet kitchen waste (vegetable peels) from dry recyclable waste (metal, paper, plastic)?",
+          "options": [
+            "Just to use two bins",
+            "To make garbage heavier",
+            "Wet organic waste can be composted into fertile soil humus, while dry metal/paper/plastic can be recycled to conserve non-renewable minerals, forests, and petroleum!",
+            "So plastic turns into humus"
+          ],
+          "answer_index": 2,
+          "answer": "Wet organic waste can be composted into fertile soil humus, while dry metal/paper/plastic can be recycled to conserve non-renewable minerals, forests, and petroleum!",
+          "explanation": "Waste segregation protects multiple natural treasures at once.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s04_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which of the following pairs of Indian heritage/modern sites are BOTH located in GUJARAT?",
+          "options": [
+            "Rani ki Vav (stepwell) and coastal salt pans (solar evaporation)",
+            "Taj Mahal and Red Fort",
+            "Muppandal Wind Farm and Brahmanvel Wind Farm",
+            "Chipko Movement and Muppandal"
+          ],
+          "answer_index": 0,
+          "answer": "Rani ki Vav (stepwell) and coastal salt pans (solar evaporation)",
+          "explanation": "Gujarat is famous for historic Vavs and coastal salt pans.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s04_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why does a solar cooker have a clear glass lid on top of the black-painted insulated box?",
+          "options": [
+            "Glass freezes the food",
+            "Glass blocks all sunlight",
+            "Glass is opaque",
+            "Clear glass lets sunlight pass in easily (transparent) while trapping heat inside the box so it stays hot enough to cook food!"
+          ],
+          "answer_index": 3,
+          "answer": "Clear glass lets sunlight pass in easily (transparent) while trapping heat inside the box so it stays hot enough to cook food!",
+          "explanation": "Connects Chapter 6 (transparency) with Chapter 11 (solar cookers)!",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s04_q32",
+          "question_number": 32
+        },
+        {
+          "question": "What happens to the rate of soil erosion if you compare a forested hillside vs. a deforested hillside during the same heavy rainstorm?",
+          "options": [
+            "Neither erodes",
+            "Both erode identically",
+            "The deforested hillside loses dramatically more fertile topsoil because no tree roots hold the soil and no canopy cushions falling raindrops",
+            "The forested hillside erodes faster"
+          ],
+          "answer_index": 2,
+          "answer": "The deforested hillside loses dramatically more fertile topsoil because no tree roots hold the soil and no canopy cushions falling raindrops",
+          "explanation": "Forest canopy + roots provide dual protection against erosion.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s04_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of the following is an example of conserving MINERALS at home?",
+          "options": [
+            "Repairing and reusing metal tools/electronics and recycling old steel/aluminum scrap instead of throwing them in landfills",
+            "Buying new plastic toys daily",
+            "Leaving taps open",
+            "Burning coal"
+          ],
+          "answer_index": 0,
+          "answer": "Repairing and reusing metal tools/electronics and recycling old steel/aluminum scrap instead of throwing them in landfills",
+          "explanation": "Repairing and recycling extend finite mineral supplies.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s04_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Why do we call air, water, sunlight, forests, soil, rocks, minerals, and fossil fuels 'interconnected'?",
+          "options": [
+            "Only coal interacts with air",
+            "Sunlight drives the water cycle and plant growth; plants enrich soil and purify air; forests protect soil and recharge groundwater—harming one treasure harms the others!",
+            "Only water interacts with rocks",
+            "They never interact at all"
+          ],
+          "answer_index": 1,
+          "answer": "Sunlight drives the water cycle and plant growth; plants enrich soil and purify air; forests protect soil and recharge groundwater—harming one treasure harms the others!",
+          "explanation": "Systems-thinking view of Earth's natural resources.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s04_q35",
+          "question_number": 35
+        },
+        {
+          "question": "A wind farm has 25 wind turbines, each generating 2 megawatts (MW) of clean electricity when the wind blows steadily. What is the total power output of the wind farm?",
+          "options": [
+            "100 MW",
+            "27 MW",
+            "50 MW (25 × 2 MW = 50 MW)",
+            "12.5 MW"
+          ],
+          "answer_index": 2,
+          "answer": "50 MW (25 × 2 MW = 50 MW)",
+          "explanation": "25 turbines × 2 MW = 50 MW of clean renewable power!",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s04_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Why is rainwater collected in a clean rooftop tank generally MUCH softer and lower in dissolved minerals than deep borewell water?",
+          "options": [
+            "Rainwater is salty",
+            "Borewells add sugar",
+            "Rainwater formed by natural solar evaporation and condensation (distillation!), leaving dissolved salts behind!",
+            "Rainwater is filtered through plastic"
+          ],
+          "answer_index": 2,
+          "answer": "Rainwater formed by natural solar evaporation and condensation (distillation!), leaving dissolved salts behind!",
+          "explanation": "Connects Chapters 8, 9, and 11 seamlessly!",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s04_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which of the following is a renewable energy source that does NOT depend directly on the Sun?",
+          "options": [
+            "Solar energy",
+            "Geothermal energy (Earth's internal heat) — though solar, wind, and hydro all depend on the Sun!",
+            "Wind energy",
+            "Hydroelectric energy (water cycle)"
+          ],
+          "answer_index": 1,
+          "answer": "Geothermal energy (Earth's internal heat) — though solar, wind, and hydro all depend on the Sun!",
+          "explanation": "Nice Olympiad extension: solar, wind, and water-cycle hydro all trace back to solar heating!",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s04_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Why does burning wet wood in an open chulha produce much more irritating smoke than burning dry LPG in a gas stove?",
+          "options": [
+            "Wood is a liquid",
+            "LPG is made of water",
+            "Incomplete combustion of damp wood releases thick soot, ash, and carbon monoxide, whereas LPG burns cleanly and completely",
+            "Smoke is pure oxygen"
+          ],
+          "answer_index": 2,
+          "answer": "Incomplete combustion of damp wood releases thick soot, ash, and carbon monoxide, whereas LPG burns cleanly and completely",
+          "explanation": "Explains why cleaner cooking fuels improve rural health.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s04_q39",
+          "question_number": 39
+        },
+        {
+          "question": "A student notices that earthworm tunnels in garden soil look like tiny vertical pipes. How do these tunnels help during a monsoon rainstorm?",
+          "options": [
+            "They block rainwater",
+            "They make soil salty",
+            "They turn soil into marble",
+            "They act as natural micro-channels letting rainwater soak deep into the soil instead of running off the surface!"
+          ],
+          "answer_index": 3,
+          "answer": "They act as natural micro-channels letting rainwater soak deep into the soil instead of running off the surface!",
+          "explanation": "Earthworms enhance both aeration and rainwater infiltration!",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s04_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of the following is the BEST reason to celebrate Van Mahotsav by caring for saplings for 2–3 years rather than just planting them and forgetting them?",
+          "options": [
+            "Saplings grow into full trees in 1 week",
+            "Young saplings need protection from grazing animals and watering during dry spells until their roots grow deep enough to survive on their own!",
+            "Planting alone is enough",
+            "Trees do not need water after Day 1"
+          ],
+          "answer_index": 1,
+          "answer": "Young saplings need protection from grazing animals and watering during dry spells until their roots grow deep enough to survive on their own!",
+          "explanation": "True afforestation requires follow-up care, not just one-day planting.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s04_q41",
+          "question_number": 41
+        },
+        {
+          "question": "If a city's population doubles while its local river stays the same size, which TWO strategies are essential to avoid a water crisis?",
+          "options": [
+            "1. Strict water conservation and recycling/reuse; 2. Widespread rooftop rainwater harvesting and preventing river pollution",
+            "Dumping sewage into the river",
+            "Using hoses to wash streets daily",
+            "Paving all parks with concrete"
+          ],
+          "answer_index": 0,
+          "answer": "1. Strict water conservation and recycling/reuse; 2. Widespread rooftop rainwater harvesting and preventing river pollution",
+          "explanation": "Demand management + rainwater recharge solve urban water stress.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s04_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Why are non-renewable resources like petroleum and coal unevenly distributed across different countries?",
+          "options": [
+            "Actually they are spread 100% evenly everywhere",
+            "Because wind blew all coal to one place",
+            "Because they formed only where specific prehistoric swamps, ancient seas, and geological rock traps existed millions of years ago!",
+            "Because some countries forgot to plant coal"
+          ],
+          "answer_index": 2,
+          "answer": "Because they formed only where specific prehistoric swamps, ancient seas, and geological rock traps existed millions of years ago!",
+          "explanation": "Geological history dictates where fossil fuel and mineral deposits exist.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s04_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which of the following correctly pairs a natural resource with a human-made product made from it?",
+          "options": [
+            "Petroleum → Plastic & Petrol | Silica sand (mineral) → Glass | Forest wood → Paper",
+            "Sunlight → Iron | Wind → Marble | Coal → Oxygen",
+            "Water → Copper | Air → Granite | Soil → Petrol",
+            "None of these"
+          ],
+          "answer_index": 0,
+          "answer": "Petroleum → Plastic & Petrol | Silica sand (mineral) → Glass | Forest wood → Paper",
+          "explanation": "Traces everyday human-made items back to their natural raw resources.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s04_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Why is it harmful to dump used motor oil or paint thinner onto bare ground?",
+          "options": [
+            "It helps seeds germinate faster",
+            "It evaporates into oxygen",
+            "It seeps down through soil pores, killing earthworms/microbes and contaminating underground groundwater!",
+            "It turns soil into humus"
+          ],
+          "answer_index": 2,
+          "answer": "It seeps down through soil pores, killing earthworms/microbes and contaminating underground groundwater!",
+          "explanation": "Soil and groundwater are directly linked.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s04_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of the following is a TRUE statement about Earth's wind, water, and solar energy?",
+          "options": [
+            "All three will run out in 50 years",
+            "All three are non-renewable fossil fuels",
+            "None of them can generate electricity",
+            "All three are clean, renewable resources that produce zero smoke when harnessed for electricity"
+          ],
+          "answer_index": 3,
+          "answer": "All three are clean, renewable resources that produce zero smoke when harnessed for electricity",
+          "explanation": "Core advantage of renewable energy.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s04_q46",
+          "question_number": 46
+        },
+        {
+          "question": "A school replaces 100 single-use plastic water bottles per day with reusable steel bottles. Over a 200-day school year, how many single-use plastic bottles are prevented from polluting soil and water?",
+          "options": [
+            "2,000 plastic bottles",
+            "200,000 plastic bottles",
+            "20,000 plastic bottles (100 × 200)",
+            "300 plastic bottles"
+          ],
+          "answer_index": 2,
+          "answer": "20,000 plastic bottles (100 × 200)",
+          "explanation": "100 bottles/day × 200 days = 20,000 plastic bottles saved!",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s04_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Why do engineers place solar panels facing SOUTH (tilted slightly) in India (Northern Hemisphere)?",
+          "options": [
+            "Because south is magnetic",
+            "To face the North Pole",
+            "To catch wind",
+            "To face the Sun's path across the southern sky and capture maximum direct sunlight throughout the day!"
+          ],
+          "answer_index": 3,
+          "answer": "To face the Sun's path across the southern sky and capture maximum direct sunlight throughout the day!",
+          "explanation": "Practical solar-engineering orientation in India.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s04_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Which of the following is an example of a NON-RENEWABLE resource being used responsibly?",
+          "options": [
+            "Leaving coal-powered ACs on in empty rooms",
+            "Idling a petrol car for 30 minutes",
+            "Using CNG in public buses, carpooling, and recycling scrap iron/copper from old appliances",
+            "Throwing copper wires in landfills"
+          ],
+          "answer_index": 2,
+          "answer": "Using CNG in public buses, carpooling, and recycling scrap iron/copper from old appliances",
+          "explanation": "Efficiency and recycling extend finite resources.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s04_q49",
+          "question_number": 49
+        },
+        {
+          "question": "What is the most important responsibility of our generation toward 'Nature's Treasures'?",
+          "options": [
+            "To use up all coal and oil as fast as possible",
+            "To ignore water conservation",
+            "To use renewable resources sustainably, conserve and recycle non-renewable resources, prevent pollution, and pass a healthy planet to future generations",
+            "To cut all forests for concrete"
+          ],
+          "answer_index": 2,
+          "answer": "To use renewable resources sustainably, conserve and recycle non-renewable resources, prevent pollution, and pass a healthy planet to future generations",
+          "explanation": "Core ethical and scientific takeaway of Chapter 11.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s04_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "level": 5,
+      "title": "Level 5: Mastery — Assertion-Reason, Sustainability & HOTS",
+      "difficulty": "Hard",
+      "recommended_time_minutes": 45,
+      "passing_score_percent": 80,
+      "questions": [
+        {
+          "question": "Assertion (A): Air is a mixture of gases containing about 78% nitrogen, 21% oxygen, and 1% other gases.\nReason (R): Humans and animals depend on oxygen in the air for respiration, while plants use carbon dioxide for photosynthesis.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 1,
+          "answer": "Both A and R are true, but R is NOT the correct explanation of A",
+          "explanation": "Both A and R are true facts about air, though R explains the biological roles of gases rather than why air has those exact percentages.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch11_qz_s05_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Assertion (A): Coal, petroleum, and natural gas are classified as non-renewable natural resources.\nReason (R): Fossil fuels exist in limited reserves and take millions of years to form from buried ancient organisms, so they cannot be replaced within human lifetimes.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Formation timescale of millions of years directly explains why fossil fuels are non-renewable.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch11_qz_s05_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Assertion (A): Traditional Indian stepwells (Bawadis in Rajasthan and Vavs in Gujarat) were built deeply underground.\nReason (R): Storing rainwater deeply in shaded underground structures kept water cool and minimized evaporation during scorching dry summers.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Deep shaded design directly minimized evaporative water loss in arid regions.",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch11_qz_s05_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Assertion (A): Cutting down forests helps prevent soil erosion during heavy monsoon rains.\nReason (R): Tree roots bind soil particles firmly together so wind and rushing rainwater cannot wash fertile topsoil away.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is FALSE (cutting down forests CAUSES soil erosion!); R is true and explains why A is false!",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch11_qz_s05_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Assertion (A): Plastic bottles and smartphones are classified as natural resources.\nReason (R): Natural resources are useful materials and energy sources provided directly by nature, such as sunlight, air, water, soil, and minerals.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is FALSE (plastic bottles and smartphones are HUMAN-MADE resources); R is true!",
+          "topic_tag": "assertion_reason",
+          "id": "g6_ch11_qz_s05_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Statement I: Muppandal (Tamil Nadu), Jaisalmer (Rajasthan), and Brahmanvel (Maharashtra) are major windmill farms in India.\nStatement II: Windmill farms generate clean electricity without producing smoke or air pollution.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both statements accurately describe Indian wind farms and clean wind energy.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch11_qz_s05_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Statement I: Van Mahotsav is celebrated across India during the first week of July to promote tree planting.\nStatement II: In the Chipko Movement, villagers hugged trees to protect forests from being cut down.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both are landmark Indian forest conservation initiatives.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch11_qz_s05_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Statement I: Soil forms naturally within 2 to 3 weeks whenever rainwater falls on bare rocks.\nStatement II: Earthworms loosen, aerate, and enrich soil, earning them the name 'farmers' friends'.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 3,
+          "answer": "Statement I is false, but Statement II is true",
+          "explanation": "Statement I is FALSE (soil takes thousands of years to form!); Statement II is true.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch11_qz_s05_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Statement I: Petrol, diesel, and kerosene are obtained by refining petroleum (crude oil).\nStatement II: CNG (Compressed Natural Gas) is a renewable fuel that never runs out.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 2,
+          "answer": "Statement I is true, but Statement II is false",
+          "explanation": "Statement I is true; Statement II is FALSE (CNG is a cleaner fossil fuel, but it is still NON-RENEWABLE!).",
+          "topic_tag": "statement_based",
+          "id": "g6_ch11_qz_s05_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Statement I: Rocks are made of minerals, from which metals like iron, copper, aluminum, and gold are extracted.\nStatement II: Solar panels convert sunlight directly into electricity and are even used to power space satellites.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both statements are completely true.",
+          "topic_tag": "statement_based",
+          "id": "g6_ch11_qz_s05_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Match Column I (Indian Conservation / Energy Example) with Column II (State / Feature):\n(P) Muppandal Wind Farm — (1) Traditional stepwell in Gujarat\n(Q) Bawadi — (2) Windmill farm in Tamil Nadu\n(R) Vav — (3) Villagers hugged trees to stop logging (Uttarakhand)\n(S) Chipko Movement — (4) Traditional stepwell in Rajasthan",
+          "options": [
+            "P-2, Q-1, R-4, S-3",
+            "P-3, Q-4, R-1, S-2",
+            "P-2, Q-4, R-1, S-3",
+            "P-4, Q-2, R-1, S-3"
+          ],
+          "answer_index": 2,
+          "answer": "P-2, Q-4, R-1, S-3",
+          "explanation": "Muppandal (2), Bawadi (4), Vav (1), Chipko Movement (3).",
+          "topic_tag": "matching",
+          "id": "g6_ch11_qz_s05_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Match Column I (Resource) with Column II (Category / Key Property):\n(P) Sunlight & Wind — (1) Human-made resource\n(Q) Coal & Petroleum — (2) Renewable clean energy resources\n(R) Granite & Iron ore — (3) Non-renewable fossil fuels\n(S) Plastic & Glass — (4) Non-renewable rocks and minerals",
+          "options": [
+            "P-1, Q-3, R-4, S-2",
+            "P-3, Q-2, R-4, S-1",
+            "P-2, Q-4, R-3, S-1",
+            "P-2, Q-3, R-4, S-1"
+          ],
+          "answer_index": 3,
+          "answer": "P-2, Q-3, R-4, S-1",
+          "explanation": "Sunlight/Wind (2), Coal/Petroleum (3), Granite/Iron ore (4), Plastic/Glass (1).",
+          "topic_tag": "matching",
+          "id": "g6_ch11_qz_s05_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a RENEWABLE natural resource?",
+          "options": [
+            "Wind energy",
+            "Natural gas (CNG)",
+            "Solar energy",
+            "Freshwater"
+          ],
+          "answer_index": 1,
+          "answer": "Natural gas (CNG)",
+          "explanation": "Natural gas is a non-renewable fossil fuel; the other three are renewable.",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch11_qz_s05_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a ROCK?",
+          "options": [
+            "Humus",
+            "Granite",
+            "Slate",
+            "Marble"
+          ],
+          "answer_index": 0,
+          "answer": "Humus",
+          "explanation": "Humus is decayed organic matter in soil; granite, marble, and slate are rocks.",
+          "topic_tag": "odd_one_out",
+          "id": "g6_ch11_qz_s05_q14",
+          "question_number": 14
+        },
+        {
+          "question": "A town of 1,000 houses implements rooftop rainwater harvesting. Each house has a 100 m² roof. During a monsoon season with 0.5 m (500 mm) of total rainfall, if 70% of the falling rain is captured, how many LITRES of water does the town harvest (1 m³ = 1000 L)?",
+          "options": [
+            "35,000,000 L (35 million litres!)",
+            "50,000,000 L",
+            "3,500,000 L",
+            "350,000 L"
+          ],
+          "answer_index": 0,
+          "answer": "35,000,000 L (35 million litres!)",
+          "explanation": "Total roof area = 1,000 × 100 = 100,000 m². Total rain volume = 100,000 × 0.5 = 50,000 m³ = 50,000,000 L. 70% captured = 35,000,000 L!",
+          "topic_tag": "hots_application",
+          "id": "g6_ch11_qz_s05_q15",
+          "question_number": 15
+        },
+        {
+          "question": "A student argues: 'Since we cannot run out of air or water on Earth, air pollution and water pollution do not really matter.' Which counterargument is scientifically STRONGEST?",
+          "options": [
+            "Actually, pollution makes water cleaner",
+            "Although total air and water on Earth are renewable, pollution ruins their QUALITY—making air toxic to breathe and freshwater unsafe to drink or support aquatic life!",
+            "Pollution only affects rocks",
+            "Air and water will vanish into space tomorrow"
+          ],
+          "answer_index": 1,
+          "answer": "Although total air and water on Earth are renewable, pollution ruins their QUALITY—making air toxic to breathe and freshwater unsafe to drink or support aquatic life!",
+          "explanation": "Quantity vs. usable quality is a core environmental principle.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch11_qz_s05_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Why do coal-fired power plants, petrol cars, and open garbage fires ALL contribute to the same global environmental problem?",
+          "options": [
+            "All three produce pure oxygen",
+            "All three burn carbon-containing materials, releasing excess carbon dioxide (CO₂) and smoke into the atmosphere, driving air pollution and global warming!",
+            "All three use solar panels",
+            "All three conserve fossil fuels"
+          ],
+          "answer_index": 1,
+          "answer": "All three burn carbon-containing materials, releasing excess carbon dioxide (CO₂) and smoke into the atmosphere, driving air pollution and global warming!",
+          "explanation": "Combustion of carbon-based fuels/waste increases atmospheric CO₂ and pollutants.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s05_q17",
+          "question_number": 17
+        },
+        {
+          "question": "A hilly region in India has strong winds on ridges, bright sunshine 280 days a year, and heavy monsoon rain in July–August, but suffers dry wells in April. Which 3-part sustainability plan uses Chapter 11's treasures best?",
+          "options": [
+            "Cut all hillside trees and burn coal",
+            "1. Wind turbines on ridges + solar panels on roofs for clean power; 2. Rainwater harvesting tanks/check-dams to store July–August rain for April; 3. Terrace farming + Van Mahotsav native trees to stop soil erosion!",
+            "Pave the entire hillside with concrete",
+            "Import diesel trucks daily"
+          ],
+          "answer_index": 1,
+          "answer": "1. Wind turbines on ridges + solar panels on roofs for clean power; 2. Rainwater harvesting tanks/check-dams to store July–August rain for April; 3. Terrace farming + Van Mahotsav native trees to stop soil erosion!",
+          "explanation": "Integrates wind, solar, rainwater harvesting, and forest/soil conservation.",
+          "topic_tag": "hots_application",
+          "id": "g6_ch11_qz_s05_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Why is it accurate to say that 'recycling aluminum cans saves BOTH minerals AND fossil fuels'?",
+          "options": [
+            "Recycling creates new sunlight",
+            "Aluminum is a liquid fuel",
+            "Recycling aluminum avoids mining finite bauxite mineral ore AND uses about 95% less electricity (mostly coal-generated) than extracting fresh aluminum from ore!",
+            "Aluminum cans are made of coal"
+          ],
+          "answer_index": 2,
+          "answer": "Recycling aluminum avoids mining finite bauxite mineral ore AND uses about 95% less electricity (mostly coal-generated) than extracting fresh aluminum from ore!",
+          "explanation": "Double conservation win: saves non-renewable ore AND energy!",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s05_q19",
+          "question_number": 19
+        },
+        {
+          "question": "A student compares two fuels for city auto-rickshaws: Fuel X (old diesel) vs. Fuel Y (CNG) vs. Option Z (electric auto charged by rooftop solar panels). Arrange them from CLEANEST (least pollution) to MOST POLLUTING:",
+          "options": [
+            "Fuel X < Fuel Y < Option Z",
+            "Fuel Y < Option Z < Fuel X",
+            "All three pollute equally",
+            "Option Z (Solar-electric) < Fuel Y (CNG) < Fuel X (Old diesel)"
+          ],
+          "answer_index": 3,
+          "answer": "Option Z (Solar-electric) < Fuel Y (CNG) < Fuel X (Old diesel)",
+          "explanation": "Solar-electric produces zero tailpipe/generation smoke; CNG is cleaner than diesel; old diesel emits the most smoke/soot.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s05_q20",
+          "question_number": 20
+        },
+        {
+          "question": "In a soil-in-water jar test, Sample 1 shows a thick dark floating layer on top and balanced sand/clay below; Sample 2 shows almost NO floating organic layer and mostly coarse pebbles. Which sample came from a healthy FOREST floor?",
+          "options": [
+            "Neither is soil",
+            "Both came from a desert",
+            "Sample 1 (thick humus layer from decaying forest leaves + balanced weathered rock particles)",
+            "Sample 2"
+          ],
+          "answer_index": 2,
+          "answer": "Sample 1 (thick humus layer from decaying forest leaves + balanced weathered rock particles)",
+          "explanation": "Forest floors are rich in dark floating humus.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s05_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Why does a solar cooker work BEST between 10:00 AM and 3:00 PM on a clear day, and why does it have an angled plane mirror on its lid?",
+          "options": [
+            "Sunlight is strongest at midnight",
+            "The mirror generates wind",
+            "Midday sunlight is strongest, and the angled mirror reflects extra sunlight straight down through the glass lid into the black cooking box!",
+            "The mirror cools the box"
+          ],
+          "answer_index": 2,
+          "answer": "Midday sunlight is strongest, and the angled mirror reflects extra sunlight straight down through the glass lid into the black cooking box!",
+          "explanation": "Combines reflection of light with solar heat absorption.",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s05_q22",
+          "question_number": 22
+        },
+        {
+          "question": "A city replaces 10,000 old 60-watt incandescent streetlamps with 10,000 solar-powered 15-watt LED streetlamps. How much electrical power (in kilowatts, kW) is saved from the coal grid every evening (1 kW = 1000 W)?",
+          "options": [
+            "6,000 kW",
+            "150 kW",
+            "60 kW",
+            "600 kW of coal-grid power saved (all 10,000 × 60 W = 600,000 W = 600 kW is completely replaced by solar!)"
+          ],
+          "answer_index": 3,
+          "answer": "600 kW of coal-grid power saved (all 10,000 × 60 W = 600,000 W = 600 kW is completely replaced by solar!)",
+          "explanation": "10,000 × 60 W = 600,000 W = 600 kW removed from the coal grid!",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s05_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why is topsoil erosion from deforestation considered a long-term disaster for food security?",
+          "options": [
+            "Crops depend on nutrient-rich topsoil; once washed away, nature takes thousands of years to weather rocks into new fertile soil!",
+            "Topsoil regrows in 10 days",
+            "Only oceans grow wheat",
+            "Crops grow fine on bare granite"
+          ],
+          "answer_index": 0,
+          "answer": "Crops depend on nutrient-rich topsoil; once washed away, nature takes thousands of years to weather rocks into new fertile soil!",
+          "explanation": "Connects deforestation → soil erosion → agricultural food security.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s05_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Which of the following correctly traces the origin of ENERGY in (1) a windmill, (2) a solar panel, and (3) a coal power plant?",
+          "options": [
+            "Wind comes from the Moon",
+            "Only the solar panel traces back to the Sun",
+            "All three trace back to the SUN! (Solar heats air → wind; solar hits panel directly; ancient solar grew prehistoric plants → coal!)",
+            "None of them trace back to the Sun"
+          ],
+          "answer_index": 2,
+          "answer": "All three trace back to the SUN! (Solar heats air → wind; solar hits panel directly; ancient solar grew prehistoric plants → coal!)",
+          "explanation": "Unifies Earth's major energy pathways back to the Sun!",
+          "topic_tag": "solar_energy",
+          "id": "g6_ch11_qz_s05_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Why did ancient Indian architects carve intricate stone pavilions and cool corridors inside Gujarat's Vavs (like Rani ki Vav)?",
+          "options": [
+            "Besides storing rainwater cleanly for dry months, deep shaded stepwells served as cool community resting places during harsh summer heat!",
+            "To burn coal underground",
+            "To block groundwater",
+            "To launch satellites"
+          ],
+          "answer_index": 0,
+          "answer": "Besides storing rainwater cleanly for dry months, deep shaded stepwells served as cool community resting places during harsh summer heat!",
+          "explanation": "Cultural and climatic brilliance of traditional Indian stepwells.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s05_q26",
+          "question_number": 26
+        },
+        {
+          "question": "A student checks a list of 6 items: (1) Air, (2) Marble, (3) Nylon rope, (4) Petroleum, (5) Forest, (6) Glass bottle. How many are NATURAL resources, and how many are HUMAN-MADE?",
+          "options": [
+            "5 Natural and 1 Human-made",
+            "4 Natural (Air, Marble, Petroleum, Forest) and 2 Human-made (Nylon rope, Glass bottle)",
+            "3 Natural and 3 Human-made",
+            "2 Natural and 4 Human-made"
+          ],
+          "answer_index": 1,
+          "answer": "4 Natural (Air, Marble, Petroleum, Forest) and 2 Human-made (Nylon rope, Glass bottle)",
+          "explanation": "Nylon and glass are manufactured by humans; the other four are natural.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s05_q27",
+          "question_number": 27
+        },
+        {
+          "question": "From those 4 natural resources above (Air, Marble, Petroleum, Forest), which TWO are renewable and which TWO are non-renewable?",
+          "options": [
+            "Renewable: Marble, Air | Non-renewable: Forest, Petroleum",
+            "All four are renewable",
+            "Renewable: Air, Forest | Non-renewable: Marble, Petroleum",
+            "Renewable: Petroleum, Forest | Non-renewable: Air, Marble"
+          ],
+          "answer_index": 2,
+          "answer": "Renewable: Air, Forest | Non-renewable: Marble, Petroleum",
+          "explanation": "Air and forests replenish naturally; marble (rock) and petroleum (fossil fuel) take millions of years.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s05_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Why does composting kitchen vegetable peels at home help conserve BOTH soil AND air?",
+          "options": [
+            "Composting turns organic waste into fertile humus for soil instead of letting it rot in landfills or get burned (which causes air pollution)!",
+            "Composting turns peels into granite",
+            "Composting uses coal",
+            "Composting creates petrol"
+          ],
+          "answer_index": 0,
+          "answer": "Composting turns organic waste into fertile humus for soil instead of letting it rot in landfills or get burned (which causes air pollution)!",
+          "explanation": "Simple household sustainability practice.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s05_q29",
+          "question_number": 29
+        },
+        {
+          "question": "In an arid desert town, why is DRIP IRRIGATION (delivering slow water drops right at plant roots) far better than flood irrigation?",
+          "options": [
+            "Desert air has 100% humidity",
+            "Flood irrigation uses zero water",
+            "Drip irrigation freezes roots",
+            "Drip irrigation minimizes wasteful surface evaporation in hot dry air and delivers almost 100% of precious freshwater directly to plant roots!"
+          ],
+          "answer_index": 3,
+          "answer": "Drip irrigation minimizes wasteful surface evaporation in hot dry air and delivers almost 100% of precious freshwater directly to plant roots!",
+          "explanation": "Connects Chapter 8 (evaporation) with Chapter 11 (water conservation)!",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s05_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which of the following is a FALSE statement about earthworms and soil?",
+          "options": [
+            "Earthworms loosen and aerate soil by burrowing",
+            "Earthworms are called 'farmers' friends'",
+            "Earthworms enrich soil with nutrient-rich castings",
+            "Earthworms eat plastic bags and turn them into fertile humus"
+          ],
+          "answer_index": 3,
+          "answer": "Earthworms eat plastic bags and turn them into fertile humus",
+          "explanation": "Earthworms digest organic plant matter, NOT non-biodegradable plastic!",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s05_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why is the conservation of NON-RENEWABLE minerals like lithium, cobalt, and copper becoming even MORE important in the 21st century?",
+          "options": [
+            "Because they are renewable",
+            "Because we no longer use metals",
+            "Modern smartphones, laptops, electric-vehicle batteries, and solar/wind wiring all require huge amounts of these finite minerals—making recycling essential!",
+            "Because they grow in forests"
+          ],
+          "answer_index": 2,
+          "answer": "Modern smartphones, laptops, electric-vehicle batteries, and solar/wind wiring all require huge amounts of these finite minerals—making recycling essential!",
+          "explanation": "Connects green technology to responsible mineral recycling.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s05_q32",
+          "question_number": 32
+        },
+        {
+          "question": "A factory dumps hot, chemical-laden wastewater into a clean river. Even if the water looks clear, how does this harm the river's ecosystem?",
+          "options": [
+            "Rivers cannot be polluted",
+            "Toxic chemicals poison fish and plants, AND warm water holds LESS dissolved oxygen (Ch 6!), suffocating aquatic life!",
+            "Warm chemical water helps fish grow",
+            "Chemicals turn into humus"
+          ],
+          "answer_index": 1,
+          "answer": "Toxic chemicals poison fish and plants, AND warm water holds LESS dissolved oxygen (Ch 6!), suffocating aquatic life!",
+          "explanation": "Cross-chapter link: Chapter 6 (gas solubility vs. temperature) + Chapter 11 (water pollution)!",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s05_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Why do farmers avoid burning leftover paddy stubble in open fields after harvest?",
+          "options": [
+            "Stubble burning creates severe winter smog and air pollution AND kills beneficial soil microbes and earthworms—mixing stubble into soil enriches humus instead!",
+            "Smoke helps lungs",
+            "Stubble cannot burn",
+            "Burning stubble creates rainwater"
+          ],
+          "answer_index": 0,
+          "answer": "Stubble burning creates severe winter smog and air pollution AND kills beneficial soil microbes and earthworms—mixing stubble into soil enriches humus instead!",
+          "explanation": "Timely Indian environmental science connection.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s05_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Which pair of Indian wind farms are located in Western/Southern India and showcase India's growing renewable energy leadership?",
+          "options": [
+            "Chipko and Van Mahotsav",
+            "Bawadi and Vav",
+            "Jaisalmer (Rajasthan), Brahmanvel (Maharashtra), and Muppandal (Tamil Nadu)",
+            "Only coal mines"
+          ],
+          "answer_index": 2,
+          "answer": "Jaisalmer (Rajasthan), Brahmanvel (Maharashtra), and Muppandal (Tamil Nadu)",
+          "explanation": "All three are NCERT Curiosity Chapter 11 wind-farm highlights.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s05_q35",
+          "question_number": 35
+        },
+        {
+          "question": "If a community cuts down 100 trees and plants 100 saplings on the same day, is the forest ecosystem instantly restored to its original state?",
+          "options": [
+            "Yes—100 saplings equal 100 mature trees immediately",
+            "Yes—within 1 month",
+            "Trees never grow back",
+            "No—new saplings take decades to grow into mature trees that shelter wildlife and bind deep soil, so protecting existing mature forests is always priority #1!"
+          ],
+          "answer_index": 3,
+          "answer": "No—new saplings take decades to grow into mature trees that shelter wildlife and bind deep soil, so protecting existing mature forests is always priority #1!",
+          "explanation": "Highlights why preventing deforestation beats trying to replace mature forests.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s05_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Which of the following is the BEST example of using a renewable resource to REPLACE a non-renewable resource?",
+          "options": [
+            "Mining more granite",
+            "Installing rooftop solar panels to replace coal-generated grid electricity (or riding a bicycle instead of a petrol scooter)",
+            "Using diesel instead of petrol",
+            "Using coal instead of LPG"
+          ],
+          "answer_index": 1,
+          "answer": "Installing rooftop solar panels to replace coal-generated grid electricity (or riding a bicycle instead of a petrol scooter)",
+          "explanation": "Directly substitutes renewable energy for finite fossil fuel.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s05_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Why does air around a dense forest feel fresher and cooler than air in the middle of a crowded highway?",
+          "options": [
+            "Highways have no nitrogen",
+            "Forest trees absorb CO₂, release oxygen, trap dust on leaves, and cool the air via shade and transpiration—while highways emit vehicle exhaust heat and smoke!",
+            "Cars absorb heat",
+            "Forests have 100% oxygen"
+          ],
+          "answer_index": 1,
+          "answer": "Forest trees absorb CO₂, release oxygen, trap dust on leaves, and cool the air via shade and transpiration—while highways emit vehicle exhaust heat and smoke!",
+          "explanation": "Contrasts forest air quality with urban traffic pollution.",
+          "topic_tag": "forests",
+          "id": "g6_ch11_qz_s05_q38",
+          "question_number": 38
+        },
+        {
+          "question": "A student says: 'Rocks are completely useless except for building walls.' Which fact from Chapter 11 proves them wrong?",
+          "options": [
+            "Rocks are made of petrol",
+            "Rocks weather over thousands of years to form ALL fertile soil on Earth AND contain the minerals from which iron, copper, aluminum, and gold are extracted!",
+            "Rocks are renewable in 1 week",
+            "Rocks are actually liquids"
+          ],
+          "answer_index": 1,
+          "answer": "Rocks weather over thousands of years to form ALL fertile soil on Earth AND contain the minerals from which iron, copper, aluminum, and gold are extracted!",
+          "explanation": "Shows the deep dual role of rocks in soil and minerals.",
+          "topic_tag": "soil_rocks_minerals",
+          "id": "g6_ch11_qz_s05_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Why is it important to close the lid of a cooking pot while boiling vegetables on an LPG stove?",
+          "options": [
+            "Open pots freeze water",
+            "Lids make food magnetic",
+            "Covering the pot traps heat and steam inside, cooking food faster and saving precious non-renewable LPG!",
+            "Lids create extra LPG"
+          ],
+          "answer_index": 2,
+          "answer": "Covering the pot traps heat and steam inside, cooking food faster and saving precious non-renewable LPG!",
+          "explanation": "Simple daily kitchen habit that conserves fossil fuel.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s05_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of the following correctly ranks these three resources from FASTEST natural replenishment to SLOWEST natural formation?",
+          "options": [
+            "All three form at the exact same speed",
+            "Mature forest → Coal → Sunlight",
+            "Coal → Mature forest → Sunlight",
+            "Sunlight (instant/daily) → Mature forest (decades) → Coal & Petroleum (millions of years)"
+          ],
+          "answer_index": 3,
+          "answer": "Sunlight (instant/daily) → Mature forest (decades) → Coal & Petroleum (millions of years)",
+          "explanation": "Places renewable vs. non-renewable on a clear timescale spectrum!",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s05_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Why do coastal cities like Chennai or Mumbai have sea breezes that can be harnessed for wind energy?",
+          "options": [
+            "Oceans push air magnetically",
+            "Fish create wind",
+            "Coastal cities have no Sun",
+            "Differential solar heating of land and ocean creates regular daily sea and land breezes!"
+          ],
+          "answer_index": 3,
+          "answer": "Differential solar heating of land and ocean creates regular daily sea and land breezes!",
+          "explanation": "Connects solar heating to coastal wind patterns.",
+          "topic_tag": "air_wind",
+          "id": "g6_ch11_qz_s05_q42",
+          "question_number": 42
+        },
+        {
+          "question": "A school eco-club audits its campus and finds: 5 leaking taps, lights left on in empty classrooms, and dry leaves being burned. Which THREE natural treasures are being wasted or harmed?",
+          "options": [
+            "Only granite",
+            "Only sunlight",
+            "Only wind",
+            "Freshwater (leaking taps), Coal/fossil fuels (wasted electricity), and Clean Air + Soil humus (burning leaves instead of composting)!"
+          ],
+          "answer_index": 3,
+          "answer": "Freshwater (leaking taps), Coal/fossil fuels (wasted electricity), and Clean Air + Soil humus (burning leaves instead of composting)!",
+          "explanation": "Practical campus resource audit.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s05_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Why is World Water Day (22 March) and Van Mahotsav (July) celebrated every year?",
+          "options": [
+            "To remind communities and students that protecting freshwater and planting/caring for trees are ongoing, lifelong responsibilities!",
+            "Just for a school holiday",
+            "Because water only exists in March",
+            "Because trees only grow in July"
+          ],
+          "answer_index": 0,
+          "answer": "To remind communities and students that protecting freshwater and planting/caring for trees are ongoing, lifelong responsibilities!",
+          "explanation": "Sustains public awareness and action.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s05_q44",
+          "question_number": 44
+        },
+        {
+          "question": "Which of the following is an example of a NON-RENEWABLE fossil fuel used in aviation (airplanes)?",
+          "options": [
+            "Solar panels",
+            "Wind energy",
+            "Rainwater",
+            "Refined kerosene (aviation turbine fuel) obtained from petroleum"
+          ],
+          "answer_index": 3,
+          "answer": "Refined kerosene (aviation turbine fuel) obtained from petroleum",
+          "explanation": "Jet fuel is a specialized kerosene fraction refined from petroleum.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s05_q45",
+          "question_number": 45
+        },
+        {
+          "question": "If you pour rainwater harvested from a clean roof into a recharge pit filled with layers of gravel and sand, what TWO benefits happen simultaneously?",
+          "options": [
+            "It turns rainwater salty",
+            "1. The sand/gravel filters out dirt (filtration); 2. Clean water seeps underground to recharge the local groundwater aquifer!",
+            "It boils the water",
+            "It creates coal"
+          ],
+          "answer_index": 1,
+          "answer": "1. The sand/gravel filters out dirt (filtration); 2. Clean water seeps underground to recharge the local groundwater aquifer!",
+          "explanation": "Combines Chapter 9 filtration with Chapter 11 groundwater recharge.",
+          "topic_tag": "water_conservation",
+          "id": "g6_ch11_qz_s05_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Why do scientists warn that human beings are currently using fossil fuels much faster than nature can ever form them?",
+          "options": [
+            "Because we no longer use petrol",
+            "Because coal is infinite",
+            "Because we burn in a single year what took prehistoric ecosystems millions of years to form underground!",
+            "Because fossil fuels form in 2 days"
+          ],
+          "answer_index": 2,
+          "answer": "Because we burn in a single year what took prehistoric ecosystems millions of years to form underground!",
+          "explanation": "Core definition of unsustainable non-renewable consumption.",
+          "topic_tag": "fossil_fuels",
+          "id": "g6_ch11_qz_s05_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which of the following is a TRUE statement about ALL natural resources?",
+          "options": [
+            "All natural resources are living",
+            "They are provided by nature (not made in factories), sustain life and civilization, and must be used wisely without waste or pollution",
+            "All natural resources are infinite",
+            "All natural resources are non-renewable"
+          ],
+          "answer_index": 1,
+          "answer": "They are provided by nature (not made in factories), sustain life and civilization, and must be used wisely without waste or pollution",
+          "explanation": "Accurate universal statement about natural resources.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s05_q48",
+          "question_number": 48
+        },
+        {
+          "question": "A student wants to explain 'sustainable living' to a younger sibling in one sentence. Which sentence is BEST?",
+          "options": [
+            "Using up all coal and oil before anyone else does",
+            "Replacing all forests with plastic",
+            "Using nature's treasures—water, air, forests, soil, minerals, and fuels—wisely today so that plenty of clean resources remain for future generations!",
+            "Never using water or air at all"
+          ],
+          "answer_index": 2,
+          "answer": "Using nature's treasures—water, air, forests, soil, minerals, and fuels—wisely today so that plenty of clean resources remain for future generations!",
+          "explanation": "Clear, age-appropriate definition of sustainability.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s05_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Looking across all of Chapter 11, why are air, water, sunlight, forests, soil, rocks, minerals, and fuels called 'Nature's Treasures'?",
+          "options": [
+            "Because only gold is a treasure",
+            "Because every single one is an irreplaceable foundation of life, health, food, shelter, and energy on Earth—more valuable than any vault of gold!",
+            "Because they are all human-made",
+            "Because they can all be bought in a toy shop"
+          ],
+          "answer_index": 1,
+          "answer": "Because every single one is an irreplaceable foundation of life, health, food, shelter, and energy on Earth—more valuable than any vault of gold!",
+          "explanation": "Brings Chapter 11 to a memorable close.",
+          "topic_tag": "renewable_nonrenewable",
+          "id": "g6_ch11_qz_s05_q50",
+          "question_number": 50
+        }
+      ]
+    }
+  ]
+}
