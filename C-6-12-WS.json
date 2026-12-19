@@ -1,0 +1,2786 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 12,
+    "chapter_title": "Beyond Earth",
+    "section": "worksheets",
+    "file_code": "C-6-12-WS",
+    "total_sets": 10,
+    "questions_per_set": 25,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "worksheets": [
+    {
+      "set_number": 1,
+      "title": "Stars, Constellations & Famous Star Patterns",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What are giant glowing balls of hot gases in space that shine with their own light called?",
+          "options": [
+            "Asteroids",
+            "Moons",
+            "Stars",
+            "Planets"
+          ],
+          "answer_index": 2,
+          "answer": "Stars",
+          "explanation": "Stars emit their own light and heat, whereas planets and moons reflect sunlight.",
+          "id": "g6_ch12_ws_s01_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What is a group of stars forming a recognizable pattern or region in the night sky called?",
+          "options": [
+            "Comet",
+            "Asteroid belt",
+            "Galaxy",
+            "Constellation"
+          ],
+          "answer_index": 3,
+          "answer": "Constellation",
+          "explanation": "Ancient observers grouped stars into recognizable patterns called constellations.",
+          "id": "g6_ch12_ws_s01_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What is the traditional Indian name for the Big Dipper (a prominent seven-star pattern in Ursa Major)?",
+          "options": [
+            "Shukra",
+            "Akasha Ganga",
+            "Saptarishi",
+            "Dhruva Tara"
+          ],
+          "answer_index": 2,
+          "answer": "Saptarishi",
+          "explanation": "Saptarishi (meaning Seven Sages) is the traditional Indian name for the Big Dipper.",
+          "id": "g6_ch12_ws_s01_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which constellation is famously imagined as a 'Hunter' with three bright stars forming a straight belt in the middle?",
+          "options": [
+            "Taurus",
+            "Orion",
+            "Canis Major",
+            "Little Dipper"
+          ],
+          "answer_index": 1,
+          "answer": "Orion",
+          "explanation": "Orion's three bright belt stars make it one of the easiest constellations to recognize.",
+          "id": "g6_ch12_ws_s01_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which star is the BRIGHTEST star visible in Earth's night sky?",
+          "options": [
+            "Betelgeuse",
+            "Sirius",
+            "Polaris",
+            "Pluto"
+          ],
+          "answer_index": 1,
+          "answer": "Sirius",
+          "explanation": "Sirius, located in the constellation Canis Major, is the brightest star in the night sky.",
+          "id": "g6_ch12_ws_s01_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "In which constellation is the brightest night-sky star, Sirius, located?",
+          "options": [
+            "Ursa Minor",
+            "Taurus",
+            "Cassiopeia",
+            "Canis Major"
+          ],
+          "answer_index": 3,
+          "answer": "Canis Major",
+          "explanation": "Sirius is the brightest star in Canis Major (the Greater Dog).",
+          "id": "g6_ch12_ws_s01_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "How can you use the three belt stars of ORION to locate Sirius in the night sky?",
+          "options": [
+            "Follow an imaginary straight line through Orion's three belt stars downward toward the East/southeast to find bright Sirius",
+            "Look directly underneath your feet",
+            "Follow the Moon",
+            "Look only at noon"
+          ],
+          "answer_index": 0,
+          "answer": "Follow an imaginary straight line through Orion's three belt stars downward toward the East/southeast to find bright Sirius",
+          "explanation": "Orion's belt acts as a natural pointer toward Sirius.",
+          "id": "g6_ch12_ws_s01_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "In traditional Indian astronomy, certain star groups and lunar mansions along the sky are known as:",
+          "options": [
+            "Bawadis",
+            "Nakshatras",
+            "Crescographs",
+            "Craters"
+          ],
+          "answer_index": 1,
+          "answer": "Nakshatras",
+          "explanation": "Nakshatras are traditional Indian astronomical star groups.",
+          "id": "g6_ch12_ws_s01_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "How many bright stars make up the famous ladle/dipper shape of the Big Dipper (Saptarishi)?",
+          "options": [
+            "3 stars",
+            "2 stars",
+            "7 stars",
+            "12 stars"
+          ],
+          "answer_index": 2,
+          "answer": "7 stars",
+          "explanation": "Saptarishi literally means 'Seven Sages', referring to its seven bright stars.",
+          "id": "g6_ch12_ws_s01_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why do stars appear to twinkle in the night sky while planets usually shine steadily?",
+          "options": [
+            "Stars switch on and off like bulbs",
+            "Stars are so far away they look like tiny pinpoints whose light bends through moving layers of Earth's atmosphere",
+            "Stars are closer than the Moon",
+            "Planets have no light"
+          ],
+          "answer_index": 1,
+          "answer": "Stars are so far away they look like tiny pinpoints whose light bends through moving layers of Earth's atmosphere",
+          "explanation": "Atmospheric turbulence bends pinpoint starlight, creating the twinkling effect.",
+          "id": "g6_ch12_ws_s01_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A recognizable pattern formed by a group of stars in the night sky is called a ______.",
+          "answer": "constellation",
+          "explanation": "Examples: Orion, Big Dipper, Canis Major.",
+          "id": "g6_ch12_ws_s01_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Big Dipper (part of Ursa Major) is traditionally known in India as ______.",
+          "answer": "Saptarishi",
+          "explanation": "Means Seven Sages.",
+          "id": "g6_ch12_ws_s01_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The brightest star in the night sky is ______, located in Canis Major.",
+          "answer": "Sirius",
+          "explanation": "Easily found using Orion's belt.",
+          "id": "g6_ch12_ws_s01_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The constellation ______ is often imagined as a hunter with three bright stars forming his belt.",
+          "answer": "Orion",
+          "explanation": "Prominent winter constellation.",
+          "id": "g6_ch12_ws_s01_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Stars shine with their ______ light, whereas planets reflect sunlight.",
+          "answer": "own",
+          "explanation": "Key difference between stars and planets.",
+          "id": "g6_ch12_ws_s01_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Stars do not produce their own light; they only reflect light from the Moon.",
+          "answer": false,
+          "explanation": "Stars shine with their own light; the Moon reflects sunlight.",
+          "id": "g6_ch12_ws_s01_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Saptarishi is the Indian name for the Big Dipper.",
+          "answer": true,
+          "explanation": "Seven bright stars in Ursa Major.",
+          "id": "g6_ch12_ws_s01_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Sirius is the brightest star visible in the night sky.",
+          "answer": true,
+          "explanation": "Located in Canis Major.",
+          "id": "g6_ch12_ws_s01_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Orion has three bright stars arranged in a straight line representing a hunter's belt.",
+          "answer": true,
+          "explanation": "Signature feature of Orion.",
+          "id": "g6_ch12_ws_s01_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Constellations are single giant planets.",
+          "answer": false,
+          "explanation": "Constellations are groups/patterns of many stars.",
+          "id": "g6_ch12_ws_s01_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is a constellation? Name any three constellations mentioned in Chapter 12.",
+          "model_answer": "A constellation is a group of stars that appears to form a recognizable pattern or region in the night sky. Examples: Orion, Canis Major, Taurus, Ursa Major (Big Dipper), Ursa Minor (Little Dipper).",
+          "explanation": "Clear definition + examples.",
+          "id": "g6_ch12_ws_s01_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you locate the brightest star in the night sky, Sirius, using the constellation Orion?",
+          "model_answer": "Locate the three bright stars in a straight line forming Orion's belt, then extend an imaginary straight line through those three stars toward the East—it points directly to bright Sirius in Canis Major.",
+          "explanation": "Direct NCERT Curiosity sky-watching skill.",
+          "id": "g6_ch12_ws_s01_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "What is Saptarishi, and how many bright stars form its ladle-like shape?",
+          "model_answer": "Saptarishi (meaning Seven Sages) is the traditional Indian name for the Big Dipper (part of Ursa Major), formed by seven bright stars arranged like a ladle or dipper.",
+          "explanation": "Connects Indian heritage to astronomy.",
+          "id": "g6_ch12_ws_s01_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why did ancient travellers and sailors find constellations so useful?",
+          "model_answer": "Before modern compasses and GPS, recognizable constellations helped travellers and sailors identify directions at night and keep track of seasons.",
+          "explanation": "Practical historical value of constellations.",
+          "id": "g6_ch12_ws_s01_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "State one key difference between a star and a planet.",
+          "model_answer": "A star emits its own heat and light (and appears to twinkle), whereas a planet does not emit its own light—it shines by reflecting sunlight and generally shines steadily.",
+          "explanation": "Core astronomical distinction.",
+          "id": "g6_ch12_ws_s01_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "title": "Finding the Pole Star (Dhruva Tara) & Night Sky Watching",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which star appears nearly stationary in the Northern sky throughout the night and year?",
+          "options": [
+            "The Sun",
+            "Betelgeuse",
+            "Sirius",
+            "Pole Star (Polaris / Dhruva Tara)"
+          ],
+          "answer_index": 3,
+          "answer": "Pole Star (Polaris / Dhruva Tara)",
+          "explanation": "The Pole Star lies almost directly above Earth's North Pole axis.",
+          "id": "g6_ch12_ws_s02_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What is the traditional Indian name for the Pole Star (Polaris)?",
+          "options": [
+            "Dhruva Tara",
+            "Mangala",
+            "Saptarishi",
+            "Akasha Ganga"
+          ],
+          "answer_index": 0,
+          "answer": "Dhruva Tara",
+          "explanation": "Dhruva Tara means 'fixed/immovable star'.",
+          "id": "g6_ch12_ws_s02_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Of which constellation is the Pole Star (Polaris) a part?",
+          "options": [
+            "Little Dipper (Ursa Minor)",
+            "Canis Major",
+            "Orion",
+            "Taurus"
+          ],
+          "answer_index": 0,
+          "answer": "Little Dipper (Ursa Minor)",
+          "explanation": "Polaris sits right at the tip of the handle of the Little Dipper (Ursa Minor).",
+          "id": "g6_ch12_ws_s02_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How can you locate the Pole Star using the Big Dipper (Saptarishi)?",
+          "options": [
+            "Follow an imaginary straight line through the two pointer stars at the front end of the Big Dipper's bowl, extending about 5 times their distance",
+            "Follow Orion's belt straight down",
+            "Look directly South",
+            "Look at the Moon"
+          ],
+          "answer_index": 0,
+          "answer": "Follow an imaginary straight line through the two pointer stars at the front end of the Big Dipper's bowl, extending about 5 times their distance",
+          "explanation": "The two front bowl stars of the Big Dipper point straight toward the Pole Star!",
+          "id": "g6_ch12_ws_s02_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "In which hemisphere of Earth is the Pole Star (Dhruva Tara) visible for finding the North direction?",
+          "options": [
+            "Nowhere on Earth",
+            "Only on the Moon",
+            "Northern Hemisphere",
+            "Southern Hemisphere only"
+          ],
+          "answer_index": 2,
+          "answer": "Northern Hemisphere",
+          "explanation": "Observers in the Northern Hemisphere (including India) can see the Pole Star in the North.",
+          "id": "g6_ch12_ws_s02_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "When you are planning a night-sky watching session, which night is BEST for spotting faint stars and constellations?",
+          "options": [
+            "A cloudy evening under streetlights",
+            "A rainy afternoon",
+            "A foggy full-moon night in a bright mall parking lot",
+            "A clear, cloudless, moonless (new-moon) night away from city lights"
+          ],
+          "answer_index": 3,
+          "answer": "A clear, cloudless, moonless (new-moon) night away from city lights",
+          "explanation": "Moonlight, clouds, and city lights wash out faint stars.",
+          "id": "g6_ch12_ws_s02_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "How long should you wait in the dark for your eyes to fully adjust (dark-adapt) when stargazing?",
+          "options": [
+            "1 second",
+            "About 30 minutes",
+            "Eyes never adjust to darkness",
+            "5 hours"
+          ],
+          "answer_index": 1,
+          "answer": "About 30 minutes",
+          "explanation": "NCERT Curiosity recommends waiting about 30 minutes for eyes to adapt to darkness.",
+          "id": "g6_ch12_ws_s02_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why should you choose an open ground away from tall buildings and dense trees for night-sky watching?",
+          "options": [
+            "Because trees attract stars",
+            "To hear the stars better",
+            "So you have a wide, unobstructed view of the horizon and constellations across the sky",
+            "Because buildings make stars fall"
+          ],
+          "answer_index": 2,
+          "answer": "So you have a wide, unobstructed view of the horizon and constellations across the sky",
+          "explanation": "Open horizons let you spot low constellations like the Big Dipper or Pole Star.",
+          "id": "g6_ch12_ws_s02_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which modern tool can help beginners identify constellations and planets in the night sky?",
+          "options": [
+            "A clinical thermometer",
+            "A bar magnet",
+            "A sieve",
+            "A star map (planisphere) or a sky-mapping mobile app"
+          ],
+          "answer_index": 3,
+          "answer": "A star map (planisphere) or a sky-mapping mobile app",
+          "explanation": "Sky-mapping apps and star charts guide beginners accurately.",
+          "id": "g6_ch12_ws_s02_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why does the Pole Star appear stationary while all other stars seem to move slowly across the sky during the night?",
+          "options": [
+            "Because the Pole Star is a planet",
+            "Because the Pole Star lies almost directly along Earth's northern axis of rotation",
+            "Because Earth does not rotate",
+            "Because the Pole Star is glued to clouds"
+          ],
+          "answer_index": 1,
+          "answer": "Because the Pole Star lies almost directly along Earth's northern axis of rotation",
+          "explanation": "Just like the center of a spinning top stays still, the star above Earth's rotation axis appears fixed.",
+          "id": "g6_ch12_ws_s02_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Pole Star is traditionally known in India as ______ Tara.",
+          "answer": "Dhruva",
+          "explanation": "Fixed star in the North.",
+          "id": "g6_ch12_ws_s02_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Pole Star helps travellers in the Northern Hemisphere find the ______ direction.",
+          "answer": "North",
+          "explanation": "Reliable natural compass at night.",
+          "id": "g6_ch12_ws_s02_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Pole Star lies at the tip of the Little ______ (Ursa Minor).",
+          "answer": "Dipper",
+          "explanation": "Also acceptable: Bear.",
+          "id": "g6_ch12_ws_s02_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "For best stargazing, let your eyes adapt to darkness for about ______ minutes.",
+          "answer": "30",
+          "explanation": "Improves visibility of faint stars.",
+          "id": "g6_ch12_ws_s02_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The two end stars of the Big Dipper's bowl act as pointers to locate the ______ Star.",
+          "answer": "Pole",
+          "explanation": "Also acceptable: North.",
+          "id": "g6_ch12_ws_s02_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "The Pole Star (Dhruva Tara) rises in the East and sets in the West every night like the Sun.",
+          "answer": false,
+          "explanation": "The Pole Star appears nearly stationary in the North.",
+          "id": "g6_ch12_ws_s02_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "The Pole Star is part of the Little Dipper (Ursa Minor).",
+          "answer": true,
+          "explanation": "Located at the end of its handle.",
+          "id": "g6_ch12_ws_s02_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A bright full-moon night is better for spotting faint stars than a moonless night.",
+          "answer": false,
+          "explanation": "Bright moonlight washes out faint stars; a moonless night is best.",
+          "id": "g6_ch12_ws_s02_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Waiting about 30 minutes in the dark helps your eyes see many more faint stars.",
+          "answer": true,
+          "explanation": "Dark adaptation increases eye sensitivity.",
+          "id": "g6_ch12_ws_s02_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "The Pole Star can be seen clearly from the Southern Hemisphere (like Australia).",
+          "answer": false,
+          "explanation": "It is visible only from the Northern Hemisphere (and near the equator).",
+          "id": "g6_ch12_ws_s02_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain step-by-step how to find the Pole Star (Dhruva Tara) using the Big Dipper (Saptarishi).",
+          "model_answer": "First locate the seven stars of the Big Dipper in the Northern sky. Look at the two stars at the outer end of its bowl (the pointer stars). Imagine a straight line joining them and extend it upward about five times the distance between them—it leads to the moderately bright Pole Star (Dhruva Tara).",
+          "explanation": "Classic NCERT Curiosity activity.",
+          "id": "g6_ch12_ws_s02_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does the Pole Star appear stationary in the Northern sky while other stars appear to move?",
+          "model_answer": "Because the Pole Star lies almost directly in line with Earth's northern axis of rotation, so as Earth rotates, other stars appear to circle around it while the Pole Star stays nearly fixed.",
+          "explanation": "Clear rotational explanation.",
+          "id": "g6_ch12_ws_s02_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "List four helpful tips for enjoying a night-sky watching session.",
+          "model_answer": "1. Choose a clear, cloudless, moonless night. 2. Go to a dark, open place away from city lights, tall buildings, and trees. 3. Wait about 30 minutes for your eyes to adapt to darkness. 4. Carry a star map or sky-mapping app (and go with an adult).",
+          "explanation": "Complete NCERT Curiosity stargazing checklist.",
+          "id": "g6_ch12_ws_s02_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is a moonless night better than a full-moon night for spotting faint constellations and the Milky Way?",
+          "model_answer": "Bright moonlight scatters in Earth's atmosphere and lights up the sky, hiding faint stars and the misty band of the Milky Way.",
+          "explanation": "Explains sky brightness effect.",
+          "id": "g6_ch12_ws_s02_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How did the Pole Star help ancient Indian sailors and caravan travellers at night?",
+          "model_answer": "Because Dhruva Tara stays fixed in the North all night, facing it immediately told travellers where North was—and therefore South (behind), East (right), and West (left).",
+          "explanation": "Connects astronomy to navigation.",
+          "id": "g6_ch12_ws_s02_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "title": "Light Pollution & India's Hanle Dark Sky Reserve",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is excessive artificial light at night from cities, streetlights, and illuminated buildings called?",
+          "options": [
+            "Water pollution",
+            "Sound pollution",
+            "Soil pollution",
+            "Light pollution"
+          ],
+          "answer_index": 3,
+          "answer": "Light pollution",
+          "explanation": "Light pollution brightens the night sky and hides faint stars.",
+          "id": "g6_ch12_ws_s03_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Why can you see thousands of stars from a quiet village or mountain top, yet only a few dozen bright stars from a big metro city?",
+          "options": [
+            "Because excessive artificial city lights (light pollution) wash out faint stars in the night sky",
+            "Because city roofs block gravity",
+            "Because villages are closer to the Sun",
+            "Because stars do not exist above cities"
+          ],
+          "answer_index": 0,
+          "answer": "Because excessive artificial city lights (light pollution) wash out faint stars in the night sky",
+          "explanation": "Skyglow from artificial lights makes faint stars invisible.",
+          "id": "g6_ch12_ws_s03_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Where is India's first protected Dark Sky Reserve (Hanle Dark Sky Reserve) located?",
+          "options": [
+            "Goa",
+            "Kerala",
+            "West Bengal",
+            "Ladakh"
+          ],
+          "answer_index": 3,
+          "answer": "Ladakh",
+          "explanation": "Hanle in Ladakh is celebrated in NCERT Curiosity Chapter 12 as India's Dark Sky Reserve!",
+          "id": "g6_ch12_ws_s03_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Why is Hanle in Ladakh such an extraordinary location for astronomical observatories and stargazing?",
+          "options": [
+            "It has bright neon billboards",
+            "It is below sea level",
+            "It rains every single night",
+            "It has high altitude, clear dry air, very few clouds, and minimal artificial light pollution"
+          ],
+          "answer_index": 3,
+          "answer": "It has high altitude, clear dry air, very few clouds, and minimal artificial light pollution",
+          "explanation": "High, dry, dark skies give crystal-clear views of stars and galaxies.",
+          "id": "g6_ch12_ws_s03_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Besides spoiling stargazing, how else can excessive artificial light at night (light pollution) cause harm?",
+          "options": [
+            "It cools down the Sun",
+            "It turns soil into marble",
+            "It makes trees grow 100 metres overnight",
+            "It wastes electricity (fossil fuels) and can disturb nocturnal wildlife, birds, and insects"
+          ],
+          "answer_index": 3,
+          "answer": "It wastes electricity (fossil fuels) and can disturb nocturnal wildlife, birds, and insects",
+          "explanation": "Light pollution wastes energy and disrupts natural ecosystems.",
+          "id": "g6_ch12_ws_s03_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What simple design feature on outdoor streetlights helps REDUCE light pollution?",
+          "options": [
+            "Using twice as many unshielded bulbs",
+            "Pointing giant spotlights straight up into space",
+            "Shielded downward-pointing covers so light shines only on the road below instead of upward into the sky",
+            "Leaving broken lights flashing all day"
+          ],
+          "answer_index": 2,
+          "answer": "Shielded downward-pointing covers so light shines only on the road below instead of upward into the sky",
+          "explanation": "Shielded fixtures direct light where needed without wasting it into the sky.",
+          "id": "g6_ch12_ws_s03_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which simple habit at home helps reduce BOTH light pollution AND electricity waste?",
+          "options": [
+            "Keeping TVs on outdoors",
+            "Leaving floodlights on all night",
+            "Switching off unnecessary outdoor and balcony lights at night",
+            "Painting windows black"
+          ],
+          "answer_index": 2,
+          "answer": "Switching off unnecessary outdoor and balcony lights at night",
+          "explanation": "Turning off unneeded night lights saves energy and keeps skies darker.",
+          "id": "g6_ch12_ws_s03_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "What is a 'Dark Sky Reserve'?",
+          "options": [
+            "A room without windows",
+            "A coal mine",
+            "A specially protected region where artificial outdoor lighting is kept minimal to preserve naturally dark, starry skies for astronomy and wildlife",
+            "A cave with no air"
+          ],
+          "answer_index": 2,
+          "answer": "A specially protected region where artificial outdoor lighting is kept minimal to preserve naturally dark, starry skies for astronomy and wildlife",
+          "explanation": "Dark Sky Reserves protect the night sky as a natural heritage.",
+          "id": "g6_ch12_ws_s03_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Besides light pollution, what OTHER atmospheric factor in big cities makes stargazing blurry and difficult?",
+          "options": [
+            "Gravity",
+            "Air pollution (smoke, dust, and haze scattering light in the sky)",
+            "Oxygen gas",
+            "Nitrogen gas"
+          ],
+          "answer_index": 1,
+          "answer": "Air pollution (smoke, dust, and haze scattering light in the sky)",
+          "explanation": "Haze and dust scatter city light and dim starlight.",
+          "id": "g6_ch12_ws_s03_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why do professional astronomers build major optical telescopes on remote, high-altitude mountains rather than inside crowded cities?",
+          "options": [
+            "To escape city light pollution, haze, and thick lower-atmosphere air for razor-sharp views of distant stars and galaxies",
+            "Because telescopes are afraid of traffic",
+            "Because mountains are closer to the Moon by half",
+            "Because cities have no electricity"
+          ],
+          "answer_index": 0,
+          "answer": "To escape city light pollution, haze, and thick lower-atmosphere air for razor-sharp views of distant stars and galaxies",
+          "explanation": "Dark, dry, high-altitude sites give the clearest astronomical observations.",
+          "id": "g6_ch12_ws_s03_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Excessive artificial light at night that washes out faint stars is called ______ pollution.",
+          "answer": "light",
+          "explanation": "Major barrier to urban stargazing.",
+          "id": "g6_ch12_ws_s03_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "India's Hanle Dark Sky Reserve is located in ______.",
+          "answer": "Ladakh",
+          "explanation": "Highlighted in NCERT Curiosity Chapter 12.",
+          "id": "g6_ch12_ws_s03_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In big cities, ______ pollution and air pollution make only the brightest stars visible.",
+          "answer": "light",
+          "explanation": "Washes out faint constellations.",
+          "id": "g6_ch12_ws_s03_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Shielding streetlights so they shine ______ onto roads helps reduce light pollution.",
+          "answer": "downward",
+          "explanation": "Prevents wasted upward skyglow.",
+          "id": "g6_ch12_ws_s03_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Protecting dark skies also helps nocturnal ______ and saves electricity.",
+          "answer": "wildlife",
+          "explanation": "Also acceptable: animals or birds.",
+          "id": "g6_ch12_ws_s03_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Light pollution makes it much easier to see faint stars and the Milky Way from a city center.",
+          "answer": false,
+          "explanation": "Light pollution hides faint stars and the Milky Way.",
+          "id": "g6_ch12_ws_s03_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Hanle in Ladakh is home to India's Dark Sky Reserve.",
+          "answer": true,
+          "explanation": "Featured in NCERT Curiosity Chapter 12.",
+          "id": "g6_ch12_ws_s03_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Switching off unnecessary outdoor lights at night reduces both light pollution and energy waste.",
+          "answer": true,
+          "explanation": "Dual environmental benefit.",
+          "id": "g6_ch12_ws_s03_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Air pollution (smoke and dust) has zero effect on viewing stars at night.",
+          "answer": false,
+          "explanation": "Smoke and dust scatter light and obscure faint stars.",
+          "id": "g6_ch12_ws_s03_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "High-altitude, dry, dark places like Ladakh are ideal for astronomical telescopes.",
+          "answer": true,
+          "explanation": "Clear, dark skies offer sharp views of space.",
+          "id": "g6_ch12_ws_s03_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is light pollution, and how does it affect night-sky watching?",
+          "model_answer": "Light pollution is excessive, misdirected artificial light at night from streetlights, buildings, and billboards. It brightens the night sky (skyglow), washing out faint stars, constellations, and the Milky Way.",
+          "explanation": "Clear definition + effect.",
+          "id": "g6_ch12_ws_s03_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Where is India's Dark Sky Reserve located, and why is it special?",
+          "model_answer": "It is located at Hanle in Ladakh. Its high altitude, dry clear weather, and strict control of artificial light keep the skies naturally dark, making it ideal for astronomy and stargazing.",
+          "explanation": "Direct NCERT Curiosity highlight.",
+          "id": "g6_ch12_ws_s03_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Suggest two practical ways cities and families can reduce light pollution.",
+          "model_answer": "1. Use shielded outdoor streetlights that point light downward onto roads rather than upward into the sky. 2. Switch off unnecessary outdoor, garden, and balcony lights at night.",
+          "explanation": "Actionable solutions.",
+          "id": "g6_ch12_ws_s03_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why can a student visiting a village in Ladakh see the Milky Way clearly, while the same student in central Bengaluru sees only a few bright stars?",
+          "model_answer": "Because central Bengaluru has heavy light pollution and urban haze that wash out faint starlight, whereas remote Ladakh has dark, clear, unpolluted skies.",
+          "explanation": "Relatable rural vs. urban contrast.",
+          "id": "g6_ch12_ws_s03_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does reducing light pollution also help conserve Chapter 11's 'Nature's Treasures'?",
+          "model_answer": "Turning off unnecessary outdoor lights reduces electricity consumption—saving non-renewable coal burned in power plants—and protects nocturnal birds and insects.",
+          "explanation": "Cross-chapter link (Ch 11 + Ch 12).",
+          "id": "g6_ch12_ws_s03_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "title": "Our Solar System & The Sun",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What sits at the very center of our Solar System?",
+          "options": [
+            "Jupiter",
+            "Earth",
+            "The Moon",
+            "The Sun"
+          ],
+          "answer_index": 3,
+          "answer": "The Sun",
+          "explanation": "The Sun is at the center, holding the entire Solar System together by gravity.",
+          "id": "g6_ch12_ws_s04_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What kind of celestial body is the Sun?",
+          "options": [
+            "A planet",
+            "A star (the star closest to Earth)",
+            "A natural satellite",
+            "A comet"
+          ],
+          "answer_index": 1,
+          "answer": "A star (the star closest to Earth)",
+          "explanation": "The Sun is an extremely hot glowing star.",
+          "id": "g6_ch12_ws_s04_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Approximately how far is the Sun from Earth?",
+          "options": [
+            "About 1,000 km",
+            "About 384,000 km",
+            "About 150 million km (1 Astronomical Unit, 1 AU)",
+            "About 15 million km"
+          ],
+          "answer_index": 2,
+          "answer": "About 150 million km (1 Astronomical Unit, 1 AU)",
+          "explanation": "The average Earth–Sun distance is ~150 million km, defined as 1 AU.",
+          "id": "g6_ch12_ws_s04_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "What is the average distance between Earth and the Sun (~150 million km) called in astronomy?",
+          "options": [
+            "1 Kilometre",
+            "1 Kelvin",
+            "1 Light-second",
+            "1 Astronomical Unit (1 AU)"
+          ],
+          "answer_index": 3,
+          "answer": "1 Astronomical Unit (1 AU)",
+          "explanation": "1 AU is a convenient unit for measuring distances inside the Solar System.",
+          "id": "g6_ch12_ws_s04_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Approximately how many times wider is the Sun's diameter compared to Earth's diameter?",
+          "options": [
+            "About 2 times wider",
+            "About 100 times wider",
+            "Smaller than Earth",
+            "About 10 times wider"
+          ],
+          "answer_index": 1,
+          "answer": "About 100 times wider",
+          "explanation": "Around 100 Earths could line up side-by-side across the Sun's diameter!",
+          "id": "g6_ch12_ws_s04_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why do all other stars in the night sky look like tiny pinpoints compared to our Sun, even though many are actually BIGGER than the Sun?",
+          "options": [
+            "Because other stars do not emit light",
+            "Because Earth blocks them",
+            "Because other stars are smaller than pebbles",
+            "Because other stars are vastly (trillions of kilometres) farther away from Earth than the Sun is!"
+          ],
+          "answer_index": 3,
+          "answer": "Because other stars are vastly (trillions of kilometres) farther away from Earth than the Sun is!",
+          "explanation": "Vast distance makes giant stars look like tiny dots.",
+          "id": "g6_ch12_ws_s04_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What holds the eight planets, asteroids, and comets in their orbits around the Sun?",
+          "options": [
+            "Wind energy",
+            "Invisible metal wires",
+            "The Sun's gravitational pull (gravity)",
+            "Magnetism"
+          ],
+          "answer_index": 2,
+          "answer": "The Sun's gravitational pull (gravity)",
+          "explanation": "Gravity keeps all Solar System bodies orbiting the Sun.",
+          "id": "g6_ch12_ws_s04_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Besides the Sun and eight planets, what OTHER celestial bodies belong to our Solar System?",
+          "options": [
+            "Other galaxies",
+            "Only stars",
+            "Only clouds",
+            "Moons (natural satellites), dwarf planets, asteroids, and comets"
+          ],
+          "answer_index": 3,
+          "answer": "Moons (natural satellites), dwarf planets, asteroids, and comets",
+          "explanation": "The Solar System includes the Sun, planets, moons, dwarf planets, asteroids, and comets.",
+          "id": "g6_ch12_ws_s04_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why can we NOT see stars in the sky during daytime?",
+          "options": [
+            "Because stars move behind the Moon",
+            "Because stars turn off at sunrise",
+            "Because the bright glare of sunlight scattered by Earth's atmosphere outshines the faint stars (even though stars are still up there!)",
+            "Because stars disappear every morning"
+          ],
+          "answer_index": 2,
+          "answer": "Because the bright glare of sunlight scattered by Earth's atmosphere outshines the faint stars (even though stars are still up there!)",
+          "explanation": "Stars shine 24 hours a day, but daytime sunlight is far brighter.",
+          "id": "g6_ch12_ws_s04_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why is the Sun essential for life on Earth?",
+          "options": [
+            "It stops gravity",
+            "It gives Earth oxygen directly",
+            "It provides the continuous heat and light energy that keeps Earth warm, powers plant food-making, and drives weather and the water cycle",
+            "It is made of water"
+          ],
+          "answer_index": 2,
+          "answer": "It provides the continuous heat and light energy that keeps Earth warm, powers plant food-making, and drives weather and the water cycle",
+          "explanation": "Without solar energy, Earth would be a frozen, lifeless world.",
+          "id": "g6_ch12_ws_s04_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Sun is the ______ closest to Earth.",
+          "answer": "star",
+          "explanation": "Giant glowing ball of hot gases.",
+          "id": "g6_ch12_ws_s04_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The average distance between Earth and the Sun is about 150 million km, called 1 ______ Unit (AU).",
+          "answer": "Astronomical",
+          "explanation": "Standard Solar System distance unit.",
+          "id": "g6_ch12_ws_s04_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The diameter of the Sun is about ______ times the diameter of Earth.",
+          "answer": "100",
+          "explanation": "Highlighted in NCERT Curiosity Chapter 12.",
+          "id": "g6_ch12_ws_s04_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The fixed path along which a planet revolves around the Sun is called its ______.",
+          "answer": "orbit",
+          "explanation": "Held in place by the Sun's gravity.",
+          "id": "g6_ch12_ws_s04_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Stars are still present in the sky during daytime, but the bright glare of ______ hides them from our view.",
+          "answer": "sunlight",
+          "explanation": "Bright sky outshines faint stars.",
+          "id": "g6_ch12_ws_s04_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "The Sun is a giant planet at the center of our Solar System.",
+          "answer": false,
+          "explanation": "The Sun is a STAR, not a planet.",
+          "id": "g6_ch12_ws_s04_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "1 Astronomical Unit (1 AU) is approximately 150 million km.",
+          "answer": true,
+          "explanation": "Average distance from Earth to the Sun.",
+          "id": "g6_ch12_ws_s04_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "The Sun is smaller than Earth.",
+          "answer": false,
+          "explanation": "The Sun's diameter is about 100 times larger than Earth's!",
+          "id": "g6_ch12_ws_s04_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Other stars look much smaller than the Sun because they are extremely far away.",
+          "answer": true,
+          "explanation": "Vast distance makes even huge stars look like tiny dots.",
+          "id": "g6_ch12_ws_s04_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "The Sun is the main source of heat and light energy for Earth.",
+          "answer": true,
+          "explanation": "Sustains all life on Earth.",
+          "id": "g6_ch12_ws_s04_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is the Solar System? Name the main types of celestial bodies it contains.",
+          "model_answer": "The Solar System is the family of the Sun and all celestial objects bound to it by gravity. It contains the Sun, eight planets, their moons (natural satellites), dwarf planets, asteroids, and comets.",
+          "explanation": "Complete definition.",
+          "id": "g6_ch12_ws_s04_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What is 1 Astronomical Unit (AU), and why do astronomers use it?",
+          "model_answer": "1 Astronomical Unit (1 AU) is the average distance between Earth and the Sun, approximately 150 million km. Astronomers use it because kilometres become inconveniently huge numbers when measuring distances across the Solar System.",
+          "explanation": "Explains both value and utility.",
+          "id": "g6_ch12_ws_s04_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does the Sun look like a large bright disc in our sky while other stars—many of which are bigger than the Sun—look like tiny twinkling dots?",
+          "model_answer": "Because the Sun is vastly closer to Earth (~150 million km away), whereas other stars are trillions of kilometres farther away.",
+          "explanation": "Clear perspective explanation.",
+          "id": "g6_ch12_ws_s04_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why we cannot see stars during the daytime even though they are still shining in the sky.",
+          "model_answer": "During the day, bright sunlight scatters throughout Earth's atmosphere, making the sky so bright that it completely outshines the much fainter light from distant stars.",
+          "explanation": "Clears up a common childhood misconception.",
+          "id": "g6_ch12_ws_s04_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How large is the Sun compared to Earth, and what is the Sun made of?",
+          "model_answer": "The Sun's diameter is about 100 times Earth's diameter, and it is an extremely hot, glowing ball of gases.",
+          "explanation": "Core NCERT Curiosity facts.",
+          "id": "g6_ch12_ws_s04_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "title": "The Eight Planets: Order, Inner Rocky & Outer Gas Giants",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the CORRECT order of the eight planets from CLOSEST to the Sun to FARTHEST from the Sun?",
+          "options": [
+            "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune",
+            "Venus, Mercury, Earth, Mars, Saturn, Jupiter, Uranus, Neptune",
+            "Mercury, Mars, Earth, Venus, Jupiter, Saturn, Neptune, Uranus",
+            "Earth, Mars, Venus, Mercury, Jupiter, Saturn, Uranus, Neptune"
+          ],
+          "answer_index": 0,
+          "answer": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune",
+          "explanation": "Mnemonic: My Very Educated Mother Just Served Us Noodles!",
+          "id": "g6_ch12_ws_s05_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which FOUR planets are the INNER, smaller, ROCKY planets with solid surfaces?",
+          "options": [
+            "Jupiter, Saturn, Uranus, and Neptune",
+            "Mercury, Venus, Uranus, and Neptune",
+            "Earth, Mars, Jupiter, and Saturn",
+            "Mercury, Venus, Earth, and Mars"
+          ],
+          "answer_index": 3,
+          "answer": "Mercury, Venus, Earth, and Mars",
+          "explanation": "The four planets closest to the Sun are rocky terrestrial planets.",
+          "id": "g6_ch12_ws_s05_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which FOUR planets are the OUTER, GIANT planets made mostly of gases and liquids?",
+          "options": [
+            "Mars, Jupiter, Saturn, and Earth",
+            "Jupiter, Saturn, Uranus, and Neptune",
+            "Mercury, Jupiter, Saturn, and Pluto",
+            "Mercury, Venus, Earth, and Mars"
+          ],
+          "answer_index": 1,
+          "answer": "Jupiter, Saturn, Uranus, and Neptune",
+          "explanation": "The four outer planets are huge gas/ice giants.",
+          "id": "g6_ch12_ws_s05_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the eight planets have RING SYSTEMS around them?",
+          "options": [
+            "Only Saturn",
+            "All eight planets",
+            "All four outer giant planets (Jupiter, Saturn, Uranus, and Neptune), with Saturn's rings being the brightest and most prominent",
+            "Only Earth and Mars"
+          ],
+          "answer_index": 2,
+          "answer": "All four outer giant planets (Jupiter, Saturn, Uranus, and Neptune), with Saturn's rings being the brightest and most prominent",
+          "explanation": "NCERT Curiosity notes that all four giant outer planets have rings, though Saturn's are the most dramatic!",
+          "id": "g6_ch12_ws_s05_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which planet is the CLOSEST to the Sun?",
+          "options": [
+            "Earth (Prithvi)",
+            "Mercury (Budha)",
+            "Mars (Mangala)",
+            "Venus (Shukra)"
+          ],
+          "answer_index": 1,
+          "answer": "Mercury (Budha)",
+          "explanation": "Mercury is the innermost and smallest planet.",
+          "id": "g6_ch12_ws_s05_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which planet is the FARTHEST from the Sun among the eight planets?",
+          "options": [
+            "Jupiter",
+            "Saturn",
+            "Uranus",
+            "Neptune"
+          ],
+          "answer_index": 3,
+          "answer": "Neptune",
+          "explanation": "Neptune is the eighth and outermost planet.",
+          "id": "g6_ch12_ws_s05_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which planet is the LARGEST planet in our Solar System?",
+          "options": [
+            "Saturn (Shani)",
+            "Jupiter (Brihaspati / Guru)",
+            "Earth (Prithvi)",
+            "Neptune"
+          ],
+          "answer_index": 1,
+          "answer": "Jupiter (Brihaspati / Guru)",
+          "explanation": "Jupiter is the giant king of the planets.",
+          "id": "g6_ch12_ws_s05_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which planet is the THIRD planet from the Sun?",
+          "options": [
+            "Mars (Mangala)",
+            "Mercury (Budha)",
+            "Venus (Shukra)",
+            "Earth (Prithvi)"
+          ],
+          "answer_index": 3,
+          "answer": "Earth (Prithvi)",
+          "explanation": "Mercury (1), Venus (2), Earth (3).",
+          "id": "g6_ch12_ws_s05_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "What is the traditional Indian name for Mercury, Venus, Mars, Jupiter, and Saturn respectively?",
+          "options": [
+            "Budha, Shukra, Mangala, Brihaspati (Guru), Shani",
+            "Shani, Budha, Guru, Shukra, Mangala",
+            "Prithvi, Dhruva, Saptarishi, Shani, Budha",
+            "None of these"
+          ],
+          "answer_index": 0,
+          "answer": "Budha, Shukra, Mangala, Brihaspati (Guru), Shani",
+          "explanation": "Highlighted in NCERT Curiosity Chapter 12!",
+          "id": "g6_ch12_ws_s05_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "How does a planet shine brightly in our night sky even though it does NOT produce its own light?",
+          "options": [
+            "By electricity from Earth",
+            "By burning coal",
+            "By glowing like a star",
+            "By reflecting sunlight falling on its surface/clouds"
+          ],
+          "answer_index": 3,
+          "answer": "By reflecting sunlight falling on its surface/clouds",
+          "explanation": "Planets and moons shine purely by reflected sunlight.",
+          "id": "g6_ch12_ws_s05_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "There are ______ planets revolving around the Sun in our Solar System.",
+          "answer": "eight",
+          "explanation": "Also acceptable: 8.",
+          "id": "g6_ch12_ws_s05_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The four inner rocky planets are Mercury, Venus, ______, and Mars.",
+          "answer": "Earth",
+          "explanation": "Solid rocky surfaces.",
+          "id": "g6_ch12_ws_s05_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The four outer giant gaseous planets are Jupiter, ______, Uranus, and Neptune.",
+          "answer": "Saturn",
+          "explanation": "All four have ring systems.",
+          "id": "g6_ch12_ws_s05_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The largest planet in our Solar System is ______.",
+          "answer": "Jupiter",
+          "explanation": "Indian name: Brihaspati / Guru.",
+          "id": "g6_ch12_ws_s05_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In Indian astronomy, Venus is called Shukra and Saturn is called ______.",
+          "answer": "Shani",
+          "explanation": "Traditional Indian planet names.",
+          "id": "g6_ch12_ws_s05_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "All eight planets in our Solar System are made of solid rock.",
+          "answer": false,
+          "explanation": "The four inner planets are rocky, while the four outer planets are giant gaseous/liquid planets.",
+          "id": "g6_ch12_ws_s05_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Saturn is the ONLY planet in our Solar System that has rings.",
+          "answer": false,
+          "explanation": "Jupiter, Uranus, and Neptune also have faint ring systems, though Saturn's are the brightest.",
+          "id": "g6_ch12_ws_s05_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Planets emit their own light just like stars.",
+          "answer": false,
+          "explanation": "Planets shine by reflecting sunlight.",
+          "id": "g6_ch12_ws_s05_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Earth is the third planet from the Sun.",
+          "answer": true,
+          "explanation": "Mercury, Venus, Earth...",
+          "id": "g6_ch12_ws_s05_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Neptune is the farthest of the eight planets from the Sun.",
+          "answer": true,
+          "explanation": "Eighth planet from the Sun.",
+          "id": "g6_ch12_ws_s05_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "List the eight planets of our Solar System in order of increasing distance from the Sun.",
+          "model_answer": "1. Mercury, 2. Venus, 3. Earth, 4. Mars, 5. Jupiter, 6. Saturn, 7. Uranus, 8. Neptune.",
+          "explanation": "Core ordered list.",
+          "id": "g6_ch12_ws_s05_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "State two differences between the four inner planets and the four outer planets.",
+          "model_answer": "1. Composition: Inner planets (Mercury, Venus, Earth, Mars) are smaller and made of solid rock; Outer planets (Jupiter, Saturn, Uranus, Neptune) are giant planets made mostly of gases and liquids. 2. Rings: Inner planets have no rings, while all four outer giant planets have ring systems.",
+          "explanation": "Clear structural contrast.",
+          "id": "g6_ch12_ws_s05_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Write the traditional Indian names for: (a) Mercury, (b) Venus, (c) Earth, (d) Mars, (e) Jupiter, (f) Saturn.",
+          "model_answer": "(a) Budha, (b) Shukra, (c) Prithvi, (d) Mangala, (e) Brihaspati (or Guru), (f) Shani.",
+          "explanation": "Direct NCERT Curiosity Indian astronomy table.",
+          "id": "g6_ch12_ws_s05_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How can you tell a bright planet (like Venus or Jupiter) apart from stars when looking at the night sky?",
+          "model_answer": "Planets generally shine with a steady, non-twinkling light, whereas stars appear to twinkle—and over weeks, planets slowly shift their positions against the background star constellations.",
+          "explanation": "Practical night-sky observation tip.",
+          "id": "g6_ch12_ws_s05_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Which planets of the Solar System are clearly visible to the naked eye from Earth without a telescope?",
+          "model_answer": "Mercury, Venus, Mars, Jupiter, and Saturn are visible to the naked eye (Uranus and Neptune are too faint/far and require a telescope).",
+          "explanation": "Key observational fact.",
+          "id": "g6_ch12_ws_s05_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 6,
+      "title": "Special Features of Planets & Dwarf Planets (Pluto)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which planet is the BRIGHTEST planet in Earth's sky, often called the 'Morning Star' or 'Evening Star' (even though it is a planet)?",
+          "options": [
+            "Mars",
+            "Venus",
+            "Mercury",
+            "Saturn"
+          ],
+          "answer_index": 1,
+          "answer": "Venus",
+          "explanation": "Venus reflects sunlight strongly from its thick bright clouds.",
+          "id": "g6_ch12_ws_s06_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which planet is the HOTTEST planet in our Solar System—even hotter than Mercury which is closer to the Sun?",
+          "options": [
+            "Jupiter",
+            "Mars",
+            "Venus, because its thick atmosphere traps heat intensely",
+            "Mercury"
+          ],
+          "answer_index": 2,
+          "answer": "Venus, because its thick atmosphere traps heat intensely",
+          "explanation": "Venus's dense carbon-dioxide atmosphere creates an extreme greenhouse effect!",
+          "id": "g6_ch12_ws_s06_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which planet is called the 'Red Planet', and why?",
+          "options": [
+            "Venus, because it is hot",
+            "Saturn, because of its rings",
+            "Jupiter, because it is huge",
+            "Mars, because its soil is reddish in color (rich in iron oxide)"
+          ],
+          "answer_index": 3,
+          "answer": "Mars, because its soil is reddish in color (rich in iron oxide)",
+          "explanation": "Iron-rich reddish dust covers the surface of Mars.",
+          "id": "g6_ch12_ws_s06_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Why is Earth called the 'Blue Planet'?",
+          "options": [
+            "Because a large fraction (about two-thirds) of Earth's surface is covered with water, making it look blue from space",
+            "Because Earth has blue rocks",
+            "Because its atmosphere is solid blue",
+            "Because Earth has no land"
+          ],
+          "answer_index": 0,
+          "answer": "Because a large fraction (about two-thirds) of Earth's surface is covered with water, making it look blue from space",
+          "explanation": "Oceans give Earth its iconic blue glow from space.",
+          "id": "g6_ch12_ws_s06_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which planet is famous for its bright, spectacular system of rings made of ice and rock?",
+          "options": [
+            "Mercury",
+            "Venus",
+            "Mars",
+            "Saturn"
+          ],
+          "answer_index": 3,
+          "answer": "Saturn",
+          "explanation": "Saturn's rings are easily visible even through a small telescope.",
+          "id": "g6_ch12_ws_s06_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why was PLUTO reclassified in 2006 by the International Astronomical Union (IAU) from a planet to a DWARF PLANET?",
+          "options": [
+            "Because it is smaller than Earth's Moon and has not cleared other small icy objects from its orbital neighbourhood beyond Neptune",
+            "Because Pluto disappeared from space",
+            "Because Pluto turned into a star",
+            "Because Pluto crashed into Mars"
+          ],
+          "answer_index": 0,
+          "answer": "Because it is smaller than Earth's Moon and has not cleared other small icy objects from its orbital neighbourhood beyond Neptune",
+          "explanation": "In 2006, the IAU defined Pluto as a dwarf planet.",
+          "id": "g6_ch12_ws_s06_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why is VENUS seen only near sunrise (in the East) or near sunset (in the West), and NEVER at midnight straight overhead?",
+          "options": [
+            "Because Venus turns off at midnight",
+            "Because Venus orbits CLOSER to the Sun than Earth does, so from Earth it always appears near the Sun's direction in the sky!",
+            "Because Venus is behind Mars",
+            "Because Venus is a star"
+          ],
+          "answer_index": 1,
+          "answer": "Because Venus orbits CLOSER to the Sun than Earth does, so from Earth it always appears near the Sun's direction in the sky!",
+          "explanation": "Inner-orbit geometry keeps Venus close to dawn and dusk.",
+          "id": "g6_ch12_ws_s06_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why is Earth the ONLY known planet in our Solar System that supports rich life?",
+          "options": [
+            "It sits at the right distance from the Sun for liquid water, has a breathable atmosphere with oxygen, and has protective conditions for life",
+            "Because Earth has the brightest rings",
+            "Because Earth is closest to the Sun",
+            "Because Earth is the largest planet"
+          ],
+          "answer_index": 0,
+          "answer": "It sits at the right distance from the Sun for liquid water, has a breathable atmosphere with oxygen, and has protective conditions for life",
+          "explanation": "Liquid water, suitable temperature, and atmosphere make Earth uniquely habitable.",
+          "id": "g6_ch12_ws_s06_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following planets is COLD and windy because it is farthest from the Sun?",
+          "options": [
+            "Venus",
+            "Earth",
+            "Neptune (and Uranus)",
+            "Mercury"
+          ],
+          "answer_index": 2,
+          "answer": "Neptune (and Uranus)",
+          "explanation": "Outer planets receive very little solar heat.",
+          "id": "g6_ch12_ws_s06_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "If a friend points to bright Venus at dawn and says, 'Look at that bright Morning Star!', how should you politely clarify?",
+          "options": [
+            "Yes, it is a giant star",
+            "No, it is the Moon",
+            "No, it is a comet",
+            "Even though it is popularly called the Morning Star or Evening Star, Venus is actually a PLANET shining by reflected sunlight, not a star!"
+          ],
+          "answer_index": 3,
+          "answer": "Even though it is popularly called the Morning Star or Evening Star, Venus is actually a PLANET shining by reflected sunlight, not a star!",
+          "explanation": "Clears up the popular nickname vs. scientific identity.",
+          "id": "g6_ch12_ws_s06_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "______ is the brightest and hottest planet in our Solar System.",
+          "answer": "Venus",
+          "explanation": "Thick heat-trapping atmosphere.",
+          "id": "g6_ch12_ws_s06_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Mars is known as the ______ Planet because its soil is reddish.",
+          "answer": "Red",
+          "explanation": "Iron-rich reddish surface.",
+          "id": "g6_ch12_ws_s06_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Earth is known as the ______ Planet because most of its surface is covered with water.",
+          "answer": "Blue",
+          "explanation": "Seen clearly from space.",
+          "id": "g6_ch12_ws_s06_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Pluto is classified by the International Astronomical Union (IAU) as a ______ planet.",
+          "answer": "dwarf",
+          "explanation": "Reclassified in 2006.",
+          "id": "g6_ch12_ws_s06_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Venus is popularly called the ______ Star or Evening Star because it shines brightly near dawn or dusk.",
+          "answer": "Morning",
+          "explanation": "Actually a planet, not a star!",
+          "id": "g6_ch12_ws_s06_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Mercury is hotter than Venus because Mercury is closer to the Sun.",
+          "answer": false,
+          "explanation": "Venus is hotter than Mercury because Venus's thick atmosphere traps heat!",
+          "id": "g6_ch12_ws_s06_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Mars is called the Red Planet because of its reddish soil.",
+          "answer": true,
+          "explanation": "Iron-rich dust gives Mars its red hue.",
+          "id": "g6_ch12_ws_s06_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Pluto is currently counted as the ninth major planet of our Solar System.",
+          "answer": false,
+          "explanation": "There are eight planets; Pluto is classified as a dwarf planet.",
+          "id": "g6_ch12_ws_s06_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Venus shines brightly because it emits its own starlight.",
+          "answer": false,
+          "explanation": "Venus reflects sunlight strongly from its thick clouds.",
+          "id": "g6_ch12_ws_s06_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Earth is uniquely suited for life because of liquid water, suitable temperature, and its atmosphere.",
+          "answer": true,
+          "explanation": "Our home planet's special conditions.",
+          "id": "g6_ch12_ws_s06_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is Venus HOTTER than Mercury even though Mercury is much closer to the Sun?",
+          "model_answer": "Venus has a very thick atmosphere (mostly carbon dioxide) that traps solar heat intensely like a blanket, making its surface far hotter than Mercury, which has almost no atmosphere to hold heat.",
+          "explanation": "Key NCERT Curiosity concept.",
+          "id": "g6_ch12_ws_s06_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is Mars called the Red Planet and Earth called the Blue Planet?",
+          "model_answer": "Mars is called the Red Planet because its surface soil is reddish (rich in iron oxide). Earth is called the Blue Planet because about two-thirds of its surface is covered with water, making it appear blue from space.",
+          "explanation": "Crisp comparison.",
+          "id": "g6_ch12_ws_s06_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is Venus popularly called the 'Morning Star' or 'Evening Star', and why is that name scientifically misleading?",
+          "model_answer": "It shines very brightly just before sunrise or just after sunset. The name is scientifically misleading because Venus is a PLANET reflecting sunlight, NOT a star emitting its own light.",
+          "explanation": "Clarifies popular vs. scientific terms.",
+          "id": "g6_ch12_ws_s06_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is Pluto no longer counted as one of the eight major planets?",
+          "model_answer": "Because in 2006, the International Astronomical Union (IAU) reclassified Pluto (which is smaller than Earth's Moon and shares its outer orbital region with many icy bodies) as a dwarf planet.",
+          "explanation": "Accurate 2006 IAU update.",
+          "id": "g6_ch12_ws_s06_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "State three features that make Earth uniquely capable of supporting life.",
+          "model_answer": "1. Right distance from the Sun for moderate temperatures and liquid water. 2. A breathable atmosphere containing oxygen and protecting us from harmful radiation. 3. Fertile soil and natural resources.",
+          "explanation": "Connects Ch 11 and Ch 12.",
+          "id": "g6_ch12_ws_s06_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "title": "Earth's Moon & India's Chandrayaan Missions",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is a celestial object that revolves around a planet called?",
+          "options": [
+            "Star",
+            "Comet",
+            "Constellation",
+            "Natural satellite (moon)"
+          ],
+          "answer_index": 3,
+          "answer": "Natural satellite (moon)",
+          "explanation": "Earth has one natural satellite: the Moon.",
+          "id": "g6_ch12_ws_s07_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Approximately how far is the Moon from Earth?",
+          "options": [
+            "About 1,000 km",
+            "About 150 million km",
+            "About 10,000 km",
+            "About 384,000 km"
+          ],
+          "answer_index": 3,
+          "answer": "About 384,000 km",
+          "explanation": "The Moon is Earth's closest celestial neighbour at ~384,000 km.",
+          "id": "g6_ch12_ws_s07_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Approximately how many days does the Moon take to complete ONE revolution around Earth?",
+          "options": [
+            "365 days",
+            "About 27 days",
+            "1 day",
+            "7 days"
+          ],
+          "answer_index": 1,
+          "answer": "About 27 days",
+          "explanation": "The Moon orbits Earth in ~27 days.",
+          "id": "g6_ch12_ws_s07_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "What are the circular, bowl-like depressions covering the Moon's surface called?",
+          "options": [
+            "Stomata",
+            "Valleys of water",
+            "Craters",
+            "Stepwells"
+          ],
+          "answer_index": 2,
+          "answer": "Craters",
+          "explanation": "Lunar craters were formed by impacts of space rocks (meteoroids/asteroids).",
+          "id": "g6_ch12_ws_s07_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why have craters on the Moon remained unchanged for billions of years, whereas impact craters on Earth fade away?",
+          "options": [
+            "Because no rocks hit Earth",
+            "Because the Moon is a star",
+            "Because the Moon has almost NO atmosphere, wind, or liquid water to erode them away!",
+            "Because the Moon is made of iron"
+          ],
+          "answer_index": 2,
+          "answer": "Because the Moon has almost NO atmosphere, wind, or liquid water to erode them away!",
+          "explanation": "Lack of air and water prevents weathering and erosion on the Moon.",
+          "id": "g6_ch12_ws_s07_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which historic milestone did ISRO's CHANDRAYAAN-3 achieve on August 23, 2023?",
+          "options": [
+            "It landed on the Sun",
+            "It built a wind farm on Mars",
+            "It discovered Pluto",
+            "India became the first country in the world to achieve a soft landing near the Moon's south pole!"
+          ],
+          "answer_index": 3,
+          "answer": "India became the first country in the world to achieve a soft landing near the Moon's south pole!",
+          "explanation": "Chandrayaan-3's Vikram lander and Pragyan rover made history near the lunar south pole!",
+          "id": "g6_ch12_ws_s07_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which date is celebrated every year in India as NATIONAL SPACE DAY to honor Chandrayaan-3's lunar landing?",
+          "options": [
+            "August 23",
+            "March 22",
+            "January 26",
+            "July 1"
+          ],
+          "answer_index": 0,
+          "answer": "August 23",
+          "explanation": "India declared August 23 as National Space Day.",
+          "id": "g6_ch12_ws_s07_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "What were the names of the lander and the rover of India's Chandrayaan-3 mission?",
+          "options": [
+            "Saptarishi and Dhruva",
+            "Muppandal and Hanle",
+            "Aryabhata and Bhaskara",
+            "Vikram (lander) and Pragyan (rover)"
+          ],
+          "answer_index": 3,
+          "answer": "Vikram (lander) and Pragyan (rover)",
+          "explanation": "Vikram soft-landed safely and deployed the Pragyan rover to study lunar soil.",
+          "id": "g6_ch12_ws_s07_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "How many natural satellites (moons) do Mercury, Venus, Earth, and Mars have respectively?",
+          "options": [
+            "Mercury = 0, Venus = 0, Earth = 1, Mars = 2",
+            "Earth = 2, Mars = 1",
+            "All four have 1 moon each",
+            "Mercury = 5, Venus = 2"
+          ],
+          "answer_index": 0,
+          "answer": "Mercury = 0, Venus = 0, Earth = 1, Mars = 2",
+          "explanation": "Mercury and Venus have 0 moons; Earth has 1; Mars has 2; giant outer planets have dozens!",
+          "id": "g6_ch12_ws_s07_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why can astronauts NOT breathe normally or hear each other speaking directly through the air on the Moon?",
+          "options": [
+            "Because the Moon has almost no atmosphere (no air/oxygen to breathe and no air medium to carry sound waves)",
+            "Because the Moon is underwater",
+            "Because gravity is infinite",
+            "Because the Moon is too loud"
+          ],
+          "answer_index": 0,
+          "answer": "Because the Moon has almost no atmosphere (no air/oxygen to breathe and no air medium to carry sound waves)",
+          "explanation": "Astronauts wear spacesuits with oxygen and use radio communication.",
+          "id": "g6_ch12_ws_s07_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Objects that revolve around planets are called natural ______ (or moons).",
+          "answer": "satellites",
+          "explanation": "Earth has one natural satellite.",
+          "id": "g6_ch12_ws_s07_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Moon is about ______ km away from Earth.",
+          "answer": "384,000",
+          "explanation": "Also acceptable: 3,84,000.",
+          "id": "g6_ch12_ws_s07_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Moon takes about ______ days to complete one revolution around Earth.",
+          "answer": "27",
+          "explanation": "Sidereal orbital period.",
+          "id": "g6_ch12_ws_s07_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Circular bowl-like depressions on the Moon's surface formed by space-rock impacts are called ______.",
+          "answer": "craters",
+          "explanation": "Preserved due to lack of atmosphere/water.",
+          "id": "g6_ch12_ws_s07_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "India celebrates ______ 23 every year as National Space Day to mark Chandrayaan-3's landing.",
+          "answer": "August",
+          "explanation": "Historic August 23, 2023 landing.",
+          "id": "g6_ch12_ws_s07_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "The Moon has a thick breathable atmosphere and flowing rivers like Earth.",
+          "answer": false,
+          "explanation": "The Moon has almost no atmosphere and no liquid surface water.",
+          "id": "g6_ch12_ws_s07_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Craters on the Moon were formed by impacts of space rocks.",
+          "answer": true,
+          "explanation": "Preserved for billions of years.",
+          "id": "g6_ch12_ws_s07_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Chandrayaan-3 made India the first country to soft-land near the Moon's south pole on August 23, 2023.",
+          "answer": true,
+          "explanation": "Historic ISRO achievement.",
+          "id": "g6_ch12_ws_s07_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Earth's Moon takes 365 days to complete one revolution around Earth.",
+          "answer": false,
+          "explanation": "The Moon takes ~27 days; Earth takes ~365 days around the Sun.",
+          "id": "g6_ch12_ws_s07_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Jupiter and Saturn have many moons revolving around them.",
+          "answer": true,
+          "explanation": "Outer giant planets have dozens of natural satellites.",
+          "id": "g6_ch12_ws_s07_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe the surface of the Moon and explain how its craters were formed.",
+          "model_answer": "The Moon's surface is rocky, dusty, and covered with circular bowl-like depressions called craters. These craters were formed over billions of years by space rocks crashing into the Moon, and they remain preserved because the Moon has almost no air or water to erode them.",
+          "explanation": "Clear geological explanation.",
+          "id": "g6_ch12_ws_s07_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What made India's Chandrayaan-3 mission historic, and which national day celebrates it?",
+          "model_answer": "On August 23, 2023, ISRO's Chandrayaan-3 (with its Vikram lander and Pragyan rover) made India the first country in the world to achieve a soft landing near the Moon's south pole. India celebrates August 23 every year as National Space Day.",
+          "explanation": "Key Indian space milestone.",
+          "id": "g6_ch12_ws_s07_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "State the approximate distance of the Moon from Earth and the time it takes to revolve once around Earth.",
+          "model_answer": "Distance: about 384,000 km. Time for one revolution around Earth: about 27 days.",
+          "explanation": "Core numerical facts.",
+          "id": "g6_ch12_ws_s07_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is the Moon visible brightly in our night sky even though it does not emit its own light?",
+          "model_answer": "Because the Moon reflects sunlight falling on its surface toward Earth.",
+          "explanation": "Reflected sunlight principle.",
+          "id": "g6_ch12_ws_s07_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is the Moon's south pole (explored by Chandrayaan-3) of special scientific interest to space agencies?",
+          "model_answer": "Scientists discovered evidence of frozen water ice in permanently shadowed craters near the Moon's south pole, which could support future human lunar exploration.",
+          "explanation": "Connects Chandrayaan to space science.",
+          "id": "g6_ch12_ws_s07_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "title": "Asteroids, Asteroid Belt & Comets",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What are small, irregular, rocky objects orbiting the Sun—mostly between Mars and Jupiter—called?",
+          "options": [
+            "Stars",
+            "Asteroids",
+            "Comets",
+            "Galaxies"
+          ],
+          "answer_index": 1,
+          "answer": "Asteroids",
+          "explanation": "Asteroids are rocky remnants from the early Solar System.",
+          "id": "g6_ch12_ws_s08_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Between the orbits of which TWO planets is the main ASTEROID BELT located?",
+          "options": [
+            "Mercury and Venus",
+            "Saturn and Uranus",
+            "Earth and Mars",
+            "Mars and Jupiter"
+          ],
+          "answer_index": 3,
+          "answer": "Mars and Jupiter",
+          "explanation": "The Asteroid Belt lies between rocky Mars and giant Jupiter.",
+          "id": "g6_ch12_ws_s08_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What are icy visitors from the outer Solar System made of dust, frozen gases, mud, and rock that grow a glowing tail near the Sun called?",
+          "options": [
+            "Moons",
+            "Planets",
+            "Asteroids",
+            "Comets"
+          ],
+          "answer_index": 3,
+          "answer": "Comets",
+          "explanation": "Comets vaporize when approaching the Sun, forming a bright head and tail.",
+          "id": "g6_ch12_ws_s08_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "WHY does a comet develop a long glowing tail ONLY when it comes close to the Sun?",
+          "options": [
+            "Because comets catch fire from Earth's air",
+            "Because planets pull out their rocks",
+            "Solar heat vaporizes the comet's frozen gases and ice, releasing dust and glowing gas into a long tail",
+            "Because comets are stars"
+          ],
+          "answer_index": 2,
+          "answer": "Solar heat vaporizes the comet's frozen gases and ice, releasing dust and glowing gas into a long tail",
+          "explanation": "Far from the Sun in freezing space, a comet is just a dark icy lump with no tail!",
+          "id": "g6_ch12_ws_s08_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "In which direction does a comet's glowing tail ALWAYS point?",
+          "options": [
+            "Always straight South",
+            "Always toward Earth",
+            "Away from the Sun (pushed by solar radiation and solar wind)",
+            "Toward the Sun"
+          ],
+          "answer_index": 2,
+          "answer": "Away from the Sun (pushed by solar radiation and solar wind)",
+          "explanation": "Even as a comet moves away from the Sun, its tail streams AWAY from the Sun!",
+          "id": "g6_ch12_ws_s08_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "How often does the famous HALLEY'S COMET return to the inner Solar System and become visible from Earth?",
+          "options": [
+            "Every 1 year",
+            "Approximately once every 76 years",
+            "Every 27 days",
+            "Every 1,000 years"
+          ],
+          "answer_index": 1,
+          "answer": "Approximately once every 76 years",
+          "explanation": "Halley's Comet was last seen in 1986 and will return around 2061–2062!",
+          "id": "g6_ch12_ws_s08_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "If Halley's Comet was last seen in 1986 and returns roughly every 76 years, around which year will it next be visible?",
+          "options": [
+            "2200",
+            "2026",
+            "Around 2061–2062",
+            "2010"
+          ],
+          "answer_index": 2,
+          "answer": "Around 2061–2062",
+          "explanation": "1986 + 76 = 2062 (perihelion in 2061).",
+          "id": "g6_ch12_ws_s08_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "How do ASTEROIDS differ from COMETS in composition?",
+          "options": [
+            "Comets are made of solid iron only",
+            "Asteroids are made of pure water",
+            "Asteroids are mostly rocky/metallic, whereas comets are icy mixtures of dust, frozen gases, and rock",
+            "There is no difference"
+          ],
+          "answer_index": 2,
+          "answer": "Asteroids are mostly rocky/metallic, whereas comets are icy mixtures of dust, frozen gases, and rock",
+          "explanation": "Rock vs. ice/frozen gases cleanly separates asteroids from comets.",
+          "id": "g6_ch12_ws_s08_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "How do asteroids differ in SHAPE from major planets like Earth or Jupiter?",
+          "options": [
+            "Planets are flat squares",
+            "Asteroids are perfectly spherical and bigger than Jupiter",
+            "Planets are large and nearly spherical, whereas most asteroids are much smaller and irregular (potato-like) in shape",
+            "Both are identical in size"
+          ],
+          "answer_index": 2,
+          "answer": "Planets are large and nearly spherical, whereas most asteroids are much smaller and irregular (potato-like) in shape",
+          "explanation": "Small asteroids lack enough gravity to pull themselves into spheres.",
+          "id": "g6_ch12_ws_s08_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "In ancient times, people often feared comets as bad omens, whereas modern science recognizes comets as:",
+          "options": [
+            "Angry gods in the sky",
+            "Natural icy members of our Solar System following predictable orbits around the Sun",
+            "Pieces of the Moon falling off",
+            "Burning clouds in Earth's sky"
+          ],
+          "answer_index": 1,
+          "answer": "Natural icy members of our Solar System following predictable orbits around the Sun",
+          "explanation": "Scientific understanding replaced superstition with predictable orbital physics.",
+          "id": "g6_ch12_ws_s08_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Small, irregular rocky bodies revolving around the Sun are called ______.",
+          "answer": "asteroids",
+          "explanation": "Mostly in the Asteroid Belt.",
+          "id": "g6_ch12_ws_s08_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Asteroid Belt lies between the orbits of ______ and Jupiter.",
+          "answer": "Mars",
+          "explanation": "Boundary between inner and outer planets.",
+          "id": "g6_ch12_ws_s08_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Icy bodies from the outer Solar System that develop a glowing tail near the Sun are called ______.",
+          "answer": "comets",
+          "explanation": "Example: Halley's Comet.",
+          "id": "g6_ch12_ws_s08_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Famous ______ Comet returns to the inner Solar System about once every 76 years.",
+          "answer": "Halley's",
+          "explanation": "Last seen in 1986.",
+          "id": "g6_ch12_ws_s08_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A comet's glowing tail always points ______ from the Sun.",
+          "answer": "away",
+          "explanation": "Pushed by solar radiation and wind.",
+          "id": "g6_ch12_ws_s08_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "The Asteroid Belt is located between Earth and Venus.",
+          "answer": false,
+          "explanation": "It is located between Mars and Jupiter.",
+          "id": "g6_ch12_ws_s08_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Comets are icy bodies of dust, frozen gases, and rock that grow glowing tails near the Sun.",
+          "answer": true,
+          "explanation": "Core definition of comets.",
+          "id": "g6_ch12_ws_s08_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Halley's Comet is visible from Earth every single year.",
+          "answer": false,
+          "explanation": "It returns approximately once every 76 years.",
+          "id": "g6_ch12_ws_s08_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Most asteroids are small and irregular in shape compared to nearly spherical planets.",
+          "answer": true,
+          "explanation": "Range from metres to hundreds of kilometres wide, mostly irregular.",
+          "id": "g6_ch12_ws_s08_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A comet's tail disappears when it travels far back into the cold outer Solar System.",
+          "answer": true,
+          "explanation": "Without solar heat, frozen gases stop vaporizing.",
+          "id": "g6_ch12_ws_s08_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What are asteroids, and where is the Asteroid Belt located?",
+          "model_answer": "Asteroids are small, irregular, rocky objects that revolve around the Sun. Most of them orbit in a wide region called the Asteroid Belt located between the orbits of Mars and Jupiter.",
+          "explanation": "Clear definition + location.",
+          "id": "g6_ch12_ws_s08_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What is a comet, and why does it develop a bright tail when approaching the Sun?",
+          "model_answer": "A comet is an icy body from the outer Solar System made of dust, frozen gases, mud, and rock. When it comes close to the Sun, solar heat vaporizes its frozen materials, forming a glowing head and a long luminous tail pointing away from the Sun.",
+          "explanation": "Explains comet composition and tail.",
+          "id": "g6_ch12_ws_s08_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "State two differences between an asteroid and a comet.",
+          "model_answer": "1. Composition: Asteroids are mostly rocky, whereas comets contain lots of frozen gases, ice, and dust. 2. Appearance near Sun: Comets develop a long glowing tail when heated by the Sun, whereas asteroids do not.",
+          "explanation": "Crisp side-by-side comparison.",
+          "id": "g6_ch12_ws_s08_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "What is Halley's Comet, and when will it next appear if it was last seen in 1986?",
+          "model_answer": "Halley's Comet is a famous periodic comet that returns to the inner Solar System roughly every 76 years. Last seen in 1986, it will next appear around 2061–2062.",
+          "explanation": "Connects textbook fact to future astronomy.",
+          "id": "g6_ch12_ws_s08_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does a comet's tail always point AWAY from the Sun rather than trailing behind its path of motion?",
+          "model_answer": "Because streams of energy and particles blowing outward from the Sun (solar radiation and solar wind) push the comet's vaporized gas and dust directly away from the Sun.",
+          "explanation": "Clears up a very common misconception!",
+          "id": "g6_ch12_ws_s08_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "title": "The Milky Way Galaxy (Akasha Ganga) & The Universe",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is a gigantic system of billions of stars, gas, and dust bound together by gravity called?",
+          "options": [
+            "An asteroid",
+            "A galaxy",
+            "A constellation",
+            "A satellite"
+          ],
+          "answer_index": 1,
+          "answer": "A galaxy",
+          "explanation": "Galaxies are vast star cities across the Universe.",
+          "id": "g6_ch12_ws_s09_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What is the name of OUR home galaxy, to which the Sun and Solar System belong?",
+          "options": [
+            "Saptarishi",
+            "The Milky Way Galaxy (Akasha Ganga)",
+            "Andromeda",
+            "Orion"
+          ],
+          "answer_index": 1,
+          "answer": "The Milky Way Galaxy (Akasha Ganga)",
+          "explanation": "Our Solar System is a tiny part of the Milky Way Galaxy.",
+          "id": "g6_ch12_ws_s09_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What is the traditional Indian name for the Milky Way Galaxy?",
+          "options": [
+            "Saptarishi",
+            "Dhruva Tara",
+            "Prithvi",
+            "Akasha Ganga"
+          ],
+          "answer_index": 3,
+          "answer": "Akasha Ganga",
+          "explanation": "Akasha Ganga means 'celestial river in the sky'.",
+          "id": "g6_ch12_ws_s09_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How does the Milky Way Galaxy appear from Earth on a very dark, clear, moonless night far from city lights?",
+          "options": [
+            "As a bright red ring",
+            "As a single giant moon",
+            "It can never be seen from Earth",
+            "As a faint, misty white band of light stretching across the sky"
+          ],
+          "answer_index": 3,
+          "answer": "As a faint, misty white band of light stretching across the sky",
+          "explanation": "Combined light of billions of distant stars creates a milky band.",
+          "id": "g6_ch12_ws_s09_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What lies BEYOND our Milky Way Galaxy in the vast Universe?",
+          "options": [
+            "Only the Moon",
+            "Billions of other galaxies, each containing billions of stars!",
+            "Nothing—a solid brick wall",
+            "Only Pluto"
+          ],
+          "answer_index": 1,
+          "answer": "Billions of other galaxies, each containing billions of stars!",
+          "explanation": "Our Milky Way is just one of billions of galaxies in the Universe.",
+          "id": "g6_ch12_ws_s09_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Arrange these cosmic structures from SMALLEST to LARGEST:",
+          "options": [
+            "Solar System < Earth < Moon < Universe < Milky Way Galaxy",
+            "Moon < Earth < Solar System < Milky Way Galaxy < Universe",
+            "Earth < Moon < Milky Way Galaxy < Solar System < Universe",
+            "Universe < Milky Way Galaxy < Solar System < Earth < Moon"
+          ],
+          "answer_index": 1,
+          "answer": "Moon < Earth < Solar System < Milky Way Galaxy < Universe",
+          "explanation": "Correct cosmic scale hierarchy!",
+          "id": "g6_ch12_ws_s09_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What are planets discovered orbiting OTHER stars outside our Solar System called?",
+          "options": [
+            "Asteroids",
+            "Craters",
+            "Exoplanets",
+            "Comets"
+          ],
+          "answer_index": 2,
+          "answer": "Exoplanets",
+          "explanation": "Astronomers have discovered thousands of exoplanets orbiting distant stars!",
+          "id": "g6_ch12_ws_s09_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why are astronomers so excited to search for exoplanets using powerful space telescopes?",
+          "options": [
+            "To study how planetary systems form and search for Earth-like worlds that might have liquid water and signs of life beyond Earth",
+            "To stop light pollution",
+            "To replace the Moon",
+            "To find more coal"
+          ],
+          "answer_index": 0,
+          "answer": "To study how planetary systems form and search for Earth-like worlds that might have liquid water and signs of life beyond Earth",
+          "explanation": "Searching for life beyond Earth is one of astronomy's grandest quests.",
+          "id": "g6_ch12_ws_s09_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "How is a GALAXY different from a CONSTELLATION?",
+          "options": [
+            "A galaxy is a gigantic real system of billions of stars (like the Milky Way), whereas a constellation is just a pattern of a few nearby bright stars as viewed from Earth",
+            "A constellation is bigger than a galaxy",
+            "Both mean the exact same thing",
+            "Galaxies have only 7 stars"
+          ],
+          "answer_index": 0,
+          "answer": "A galaxy is a gigantic real system of billions of stars (like the Milky Way), whereas a constellation is just a pattern of a few nearby bright stars as viewed from Earth",
+          "explanation": "Distinguishes true cosmic structures from sky patterns.",
+          "id": "g6_ch12_ws_s09_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Is our Sun located at the exact center of the Universe?",
+          "options": [
+            "No, Earth is the center of the Universe",
+            "Yes, the Sun is the center of the entire Universe",
+            "Yes, there are no other galaxies",
+            "No—our Sun is just one ordinary star among billions in the Milky Way Galaxy, which itself is one of billions of galaxies in the Universe!"
+          ],
+          "answer_index": 3,
+          "answer": "No—our Sun is just one ordinary star among billions in the Milky Way Galaxy, which itself is one of billions of galaxies in the Universe!",
+          "explanation": "Places our Solar System in true cosmic perspective.",
+          "id": "g6_ch12_ws_s09_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Our Solar System is a part of the ______ Way Galaxy.",
+          "answer": "Milky",
+          "explanation": "Contains billions of stars.",
+          "id": "g6_ch12_ws_s09_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In India, the Milky Way Galaxy is traditionally called ______ Ganga.",
+          "answer": "Akasha",
+          "explanation": "Means celestial river.",
+          "id": "g6_ch12_ws_s09_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The vast ______ contains billions of galaxies beyond the Milky Way.",
+          "answer": "Universe",
+          "explanation": "Encompasses all space, matter, and galaxies.",
+          "id": "g6_ch12_ws_s09_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Planets that revolve around stars OTHER than our Sun are called ______.",
+          "answer": "exoplanets",
+          "explanation": "Key frontier of modern astronomy.",
+          "id": "g6_ch12_ws_s09_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Milky Way Galaxy appears as a faint, misty ______ of light stretching across a dark night sky.",
+          "answer": "band",
+          "explanation": "Visible only away from light pollution.",
+          "id": "g6_ch12_ws_s09_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Our Solar System is the only planetary system in the entire Universe.",
+          "answer": false,
+          "explanation": "Astronomers have discovered thousands of exoplanets around other stars.",
+          "id": "g6_ch12_ws_s09_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "The Milky Way Galaxy (Akasha Ganga) contains billions of stars.",
+          "answer": true,
+          "explanation": "Our Sun is just one of those billions of stars.",
+          "id": "g6_ch12_ws_s09_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A constellation is much larger than a galaxy.",
+          "answer": false,
+          "explanation": "A galaxy contains billions of stars; a constellation is just a visual pattern of stars in our sky.",
+          "id": "g6_ch12_ws_s09_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "The Universe contains billions of galaxies beyond our Milky Way.",
+          "answer": true,
+          "explanation": "Vast scale of the cosmos.",
+          "id": "g6_ch12_ws_s09_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Light pollution in cities hides the faint misty band of the Milky Way from view.",
+          "answer": true,
+          "explanation": "Dark skies like Hanle reveal the Milky Way clearly.",
+          "id": "g6_ch12_ws_s09_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is the Milky Way Galaxy, and what is it traditionally called in India?",
+          "model_answer": "The Milky Way Galaxy is our home galaxy—a gigantic system of billions of stars, gas, and dust to which our Sun and Solar System belong. In India, it is traditionally called Akasha Ganga.",
+          "explanation": "Clear definition + Indian name.",
+          "id": "g6_ch12_ws_s09_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Arrange the following in increasing order of size (smallest to largest): Universe, Earth, Solar System, Moon, Milky Way Galaxy.",
+          "model_answer": "Moon < Earth < Solar System < Milky Way Galaxy < Universe.",
+          "explanation": "Tests cosmic scale understanding.",
+          "id": "g6_ch12_ws_s09_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Differentiate between a constellation and a galaxy.",
+          "model_answer": "A constellation is simply an apparent pattern formed by a small group of stars as seen from Earth (e.g., Orion, Saptarishi), whereas a galaxy is a colossal real physical system of billions of stars held together by gravity (e.g., Milky Way).",
+          "explanation": "Crisp conceptual distinction.",
+          "id": "g6_ch12_ws_s09_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "What are exoplanets, and why do scientists search for them?",
+          "model_answer": "Exoplanets are planets that orbit stars other than our Sun. Scientists search for them to understand planetary systems across the galaxy and look for habitable worlds where life might exist beyond Earth.",
+          "explanation": "Modern astronomy connection.",
+          "id": "g6_ch12_ws_s09_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why can we see the Milky Way as a misty band of light from Hanle in Ladakh, yet almost never from a big metro city?",
+          "model_answer": "Because the Milky Way is made of billions of very faint distant stars whose glow is completely washed out by city light pollution, whereas Hanle's dark, clear, high-altitude sky preserves that faint light.",
+          "explanation": "Links dark skies to galactic observation.",
+          "id": "g6_ch12_ws_s09_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "title": "Comprehensive Chapter Review & Mixed Application",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which of the following is an INCORRECT match?",
+          "options": [
+            "Akasha Ganga — Milky Way Galaxy",
+            "Dhruva Tara — Pole Star in the North",
+            "Sirius — Brightest planet in our Solar System",
+            "Venus — Brightest and hottest planet"
+          ],
+          "answer_index": 2,
+          "answer": "Sirius — Brightest planet in our Solar System",
+          "explanation": "Sirius is the brightest STAR in the night sky, NOT a planet!",
+          "id": "g6_ch12_ws_s10_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Identify the INCORRECT pair among these space facts:",
+          "options": [
+            "Hanle Dark Sky Reserve — Ladakh",
+            "Asteroid Belt — Between Earth and Mars",
+            "Chandrayaan-3 — Soft landing near Moon's south pole (Aug 23, 2023)",
+            "Halley's Comet — Returns roughly every 76 years"
+          ],
+          "answer_index": 1,
+          "answer": "Asteroid Belt — Between Earth and Mars",
+          "explanation": "The Asteroid Belt lies between MARS and JUPITER!",
+          "id": "g6_ch12_ws_s10_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "A student looks at the night sky in a dark village and spots: (1) a ladle of 7 stars in the North, (2) a steady star at the tip of the Little Dipper, (3) a super-bright non-twinkling object near the western horizon right after sunset. Identify (1), (2), and (3):",
+          "options": [
+            "(1) Orion, (2) Sirius, (3) Mars",
+            "(1) Milky Way, (2) Moon, (3) Pluto",
+            "(1) Big Dipper (Saptarishi), (2) Pole Star (Dhruva Tara), (3) Planet Venus (Evening Star)",
+            "(1) Halley's Comet, (2) Sun, (3) Saturn"
+          ],
+          "answer_index": 2,
+          "answer": "(1) Big Dipper (Saptarishi), (2) Pole Star (Dhruva Tara), (3) Planet Venus (Evening Star)",
+          "explanation": "Integrates constellations, Pole Star, and Venus observation!",
+          "id": "g6_ch12_ws_s10_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Compare the Sun–Earth distance (150 million km) and the Earth–Moon distance (384,000 km). Roughly how many times FARTHER away is the Sun than the Moon?",
+          "options": [
+            "They are the same distance",
+            "Nearly 400 times farther away! (150,000,000 ÷ 384,000 ≈ 390)",
+            "10 times farther",
+            "2 times farther"
+          ],
+          "answer_index": 1,
+          "answer": "Nearly 400 times farther away! (150,000,000 ÷ 384,000 ≈ 390)",
+          "explanation": "Even though the Sun is ~400× farther, it is also ~400× wider than the Moon—which is why both look the same size in our sky!",
+          "id": "g6_ch12_ws_s10_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why do all four inner planets (Mercury, Venus, Earth, Mars) have solid rocky surfaces, while all four outer planets (Jupiter, Saturn, Uranus, Neptune) are huge gas/ice giants with rings?",
+          "options": [
+            "Because inner planets have no gravity",
+            "Because outer planets stole Earth's rocks",
+            "Because of how the Solar System formed: heat near the young Sun left rocky materials in the inner region while cold outer regions gathered vast gases and ices",
+            "By pure accident"
+          ],
+          "answer_index": 2,
+          "answer": "Because of how the Solar System formed: heat near the young Sun left rocky materials in the inner region while cold outer regions gathered vast gases and ices",
+          "explanation": "Connects planetary structure to Solar System architecture.",
+          "id": "g6_ch12_ws_s10_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "If you stood on the Moon's south pole next to Chandrayaan-3's Pragyan rover and looked up at the daytime sky, what would you notice?",
+          "options": [
+            "Flowing rivers",
+            "A bright blue sky with rain clouds",
+            "The sky looks pitch BLACK even during lunar daytime (because there is almost no atmosphere to scatter sunlight!), and craters stay preserved for billions of years",
+            "Strong wind blowing dust storms"
+          ],
+          "answer_index": 2,
+          "answer": "The sky looks pitch BLACK even during lunar daytime (because there is almost no atmosphere to scatter sunlight!), and craters stay preserved for billions of years",
+          "explanation": "Lack of lunar atmosphere means black daytime skies and no wind/weather.",
+          "id": "g6_ch12_ws_s10_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which statement accurately compares an ASTEROID, a COMET, and a DWARF PLANET (Pluto)?",
+          "options": [
+            "All three orbit Earth",
+            "All three have thick atmospheres",
+            "All three are stars",
+            "Asteroids = rocky bodies mostly between Mars & Jupiter; Comets = icy bodies growing tails near the Sun; Pluto = icy dwarf planet beyond Neptune"
+          ],
+          "answer_index": 3,
+          "answer": "Asteroids = rocky bodies mostly between Mars & Jupiter; Comets = icy bodies growing tails near the Sun; Pluto = icy dwarf planet beyond Neptune",
+          "explanation": "Cleanly distinguishes all three minor Solar System families.",
+          "id": "g6_ch12_ws_s10_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "A student claims: 'Since Pluto is a dwarf planet, it is NOT part of our Solar System anymore.' Is the student right?",
+          "options": [
+            "Yes—Pluto is in another galaxy",
+            "Yes—Pluto became a moon of Earth",
+            "Yes—Pluto left the Solar System in 2006",
+            "No—Pluto still orbits the Sun and is very much part of our Solar System; it is simply classified as a dwarf planet rather than one of the eight major planets!"
+          ],
+          "answer_index": 3,
+          "answer": "No—Pluto still orbits the Sun and is very much part of our Solar System; it is simply classified as a dwarf planet rather than one of the eight major planets!",
+          "explanation": "Clarifies a widespread misconception about Pluto's 2006 reclassification.",
+          "id": "g6_ch12_ws_s10_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why is August 23 celebrated across Indian schools as National Space Day?",
+          "options": [
+            "Because Pluto was discovered on August 23",
+            "Because Halley's Comet lands on August 23",
+            "To commemorate India's historic Chandrayaan-3 soft landing near the Moon's south pole on August 23, 2023—inspiring youth in space science",
+            "Because the Sun is closest on August 23"
+          ],
+          "answer_index": 2,
+          "answer": "To commemorate India's historic Chandrayaan-3 soft landing near the Moon's south pole on August 23, 2023—inspiring youth in space science",
+          "explanation": "Honors ISRO's landmark lunar achievement.",
+          "id": "g6_ch12_ws_s10_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which single sentence BEST summarizes Chapter 12: 'Beyond Earth'?",
+          "options": [
+            "Only Earth has a moon",
+            "The Solar System has nine rocky planets and ends at Saturn",
+            "Stars twinkle only because of city streetlights",
+            "From twinkling constellations and the Pole Star in dark skies, across our Sun, eight planets, Moon, asteroids, and comets, out to the Milky Way Galaxy and billions of other galaxies, astronomy reveals our place in a vast, wondrous Universe"
+          ],
+          "answer_index": 3,
+          "answer": "From twinkling constellations and the Pole Star in dark skies, across our Sun, eight planets, Moon, asteroids, and comets, out to the Milky Way Galaxy and billions of other galaxies, astronomy reveals our place in a vast, wondrous Universe",
+          "explanation": "Unites the entire chapter.",
+          "id": "g6_ch12_ws_s10_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The average distance between the Sun and Earth (~150 million km) is called 1 ______.",
+          "answer": "Astronomical Unit",
+          "explanation": "Also acceptable: AU.",
+          "id": "g6_ch12_ws_s10_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The eight planets in order start with ______ (closest) and end with ______ (farthest).",
+          "answer": "Mercury, Neptune",
+          "explanation": "Innermost and outermost planets.",
+          "id": "g6_ch12_ws_s10_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The Asteroid Belt lies between the orbits of Mars and ______.",
+          "answer": "Jupiter",
+          "explanation": "Separates inner and outer planets.",
+          "id": "g6_ch12_ws_s10_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "ISRO's ______-3 achieved the world's first soft landing near the Moon's south pole on August 23, 2023.",
+          "answer": "Chandrayaan",
+          "explanation": "Celebrated as National Space Day.",
+          "id": "g6_ch12_ws_s10_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Our Solar System belongs to the ______ Way Galaxy, known in India as Akasha Ganga.",
+          "answer": "Milky",
+          "explanation": "Our home galaxy.",
+          "id": "g6_ch12_ws_s10_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Venus is the hottest planet in our Solar System due to its thick heat-trapping atmosphere.",
+          "answer": true,
+          "explanation": "Even hotter than Mercury!",
+          "id": "g6_ch12_ws_s10_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "A comet's glowing tail always points toward the Sun.",
+          "answer": false,
+          "explanation": "It always points AWAY from the Sun.",
+          "id": "g6_ch12_ws_s10_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Hanle in Ladakh is India's Dark Sky Reserve.",
+          "answer": true,
+          "explanation": "Protected from light pollution.",
+          "id": "g6_ch12_ws_s10_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "The Moon takes about 27 days to complete one revolution around Earth.",
+          "answer": true,
+          "explanation": "Core lunar orbital period.",
+          "id": "g6_ch12_ws_s10_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "The Milky Way Galaxy is the ONLY galaxy in the Universe.",
+          "answer": false,
+          "explanation": "There are billions of galaxies in the Universe.",
+          "id": "g6_ch12_ws_s10_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Name the following: (a) Brightest star in the night sky, (b) Brightest and hottest planet, (c) Red Planet, (d) Largest planet.",
+          "model_answer": "(a) Sirius, (b) Venus, (c) Mars, (d) Jupiter.",
+          "explanation": "Rapid-fire astronomy recall.",
+          "id": "g6_ch12_ws_s10_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why (a) the Pole Star helps find North, and (b) city dwellers see far fewer stars than people at Hanle in Ladakh.",
+          "model_answer": "(a) The Pole Star (Dhruva Tara) lies almost directly above Earth's northern rotation axis, so it appears nearly stationary in the North. (b) Cities have severe light pollution (and air haze) that wash out faint stars, whereas Hanle Dark Sky Reserve has minimal artificial light and clear high-altitude skies.",
+          "explanation": "Connects Chapters 12.1 and 12.2.",
+          "id": "g6_ch12_ws_s10_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Compare the Moon and Earth on: (a) atmosphere, (b) surface craters, and (c) whether each is a planet or natural satellite.",
+          "model_answer": "(a) Earth has a thick breathable atmosphere; the Moon has almost no atmosphere. (b) Moon's surface is heavily covered with preserved impact craters; Earth's craters erode away due to wind and water. (c) Earth is a planet orbiting the Sun; the Moon is Earth's natural satellite orbiting Earth.",
+          "explanation": "Clear comparative table in prose.",
+          "id": "g6_ch12_ws_s10_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does a comet look like a fuzzy star with a long tail near the Sun, yet look dark and tailless far out in space?",
+          "model_answer": "Near the Sun, solar heat vaporizes the comet's frozen gases and ice, releasing dust and glowing gas pushed away from the Sun as a bright tail. Far from the Sun in freezing space, everything stays frozen solid with no tail.",
+          "explanation": "Explains dynamic comet behavior.",
+          "id": "g6_ch12_ws_s10_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Write your complete 'Cosmic Address' from smallest to largest: City/Country → Planet → Planetary System → Galaxy → Universe.",
+          "model_answer": "Bengaluru, India → Earth (3rd planet) → Solar System → Milky Way Galaxy (Akasha Ganga) → The Universe!",
+          "explanation": "Memorable closing perspective.",
+          "id": "g6_ch12_ws_s10_q25",
+          "question_number": 25
+        }
+      ]
+    }
+  ]
+}

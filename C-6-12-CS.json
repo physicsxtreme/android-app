@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "grade": 6,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 12,
+    "chapter_title": "Beyond Earth",
+    "section": "chapter_summary",
+    "file_code": "C-6-12-CS",
+    "version": "1.0"
+  },
+  "overview": "This chapter takes students on a journey into the night sky and outer space, starting with stars, constellations, and night-sky observation tips (such as avoiding light pollution). Students explore our Solar System—including the Sun, the eight planets, dwarf planets like Pluto, Earth's Moon, India's Chandrayaan missions, asteroids, and comets—before zooming out to the Milky Way Galaxy (Akasha Ganga) and the vast Universe.",
+  "subtopics": [
+    {
+      "id": "sub_12_1",
+      "title": "Stars, Constellations & Finding the Pole Star",
+      "content": "On a clear, dark night away from city lights, thousands of twinkling stars fill the sky. Stars are giant glowing balls of hot gases that shine with their own light. Ancient observers noticed recognizable patterns formed by groups of stars in the sky, called constellations (in Indian astronomy, certain star groups and lunar mansions are traditionally known as Nakshatras). Famous constellations include Orion (the Hunter, with its distinctive three-star belt), Canis Major (containing Sirius, the brightest star in the night sky), Taurus, Big Dipper (part of Ursa Major, known in India as Saptarishi), and Little Dipper (part of Ursa Minor). The Pole Star (Polaris, or Dhruva Tara) sits at the tip of the Little Dipper and appears nearly stationary in the Northern sky—making it a reliable natural guide to find the North direction in the Northern Hemisphere by following an imaginary line through the two pointer stars at the end of the Big Dipper.",
+      "key_takeaways": [
+        "Stars shine with their own light; constellations are recognizable patterns formed by groups of stars in the sky.",
+        "Big Dipper (Saptarishi) helps locate the Pole Star (Dhruva Tara), which appears fixed in the North.",
+        "Orion (the Hunter) has three bright belt stars and points toward Sirius (in Canis Major), the brightest star in the night sky."
+      ]
+    },
+    {
+      "id": "sub_12_2",
+      "title": "Night Sky Watching & Light Pollution",
+      "content": "Seeing faint stars and constellations clearly requires a dark, open sky away from tall buildings, trees, and bright artificial city lights. Excessive artificial light at night—called light pollution—washes out faint stars and makes stargazing difficult in cities. To enjoy night-sky watching: choose a clear, moonless night in a dark open area, wait about 30 minutes for your eyes to adapt to darkness, and use a star map or sky-mapping app. Because dark skies are becoming rare, protected dark-sky parks and reserves have been created around the world—including India's Hanle Dark Sky Reserve in Ladakh.",
+      "key_takeaways": [
+        "Light pollution from city streetlights and buildings hides faint stars from view.",
+        "Stargazing is best on a clear, moonless night in a dark open area after letting eyes adjust for ~30 minutes.",
+        "Hanle in Ladakh is home to India's Dark Sky Reserve."
+      ]
+    },
+    {
+      "id": "sub_12_3",
+      "title": "Our Solar System: The Sun",
+      "content": "Our Solar System consists of the Sun at the center, eight planets, their moons, dwarf planets, asteroids, and comets—all bound together by the Sun's gravity. The Sun is a star—the closest star to Earth—located about 150 million km away (a distance defined as 1 Astronomical Unit, or 1 AU). Even though the Sun is about 100 times wider in diameter than Earth, it looks small in our sky because of its vast distance, while other stars look like tiny pinpoints because they are trillions of kilometres farther away! The Sun is an extremely hot glowing ball of gases and serves as the main source of heat and light energy for Earth.",
+      "key_takeaways": [
+        "The Sun is the star closest to Earth (~150 million km = 1 AU away) and is ~100 times Earth's diameter.",
+        "Other stars look like tiny dots because they are vastly farther away than the Sun.",
+        "The Sun provides the heat and light energy that sustain life on Earth."
+      ]
+    },
+    {
+      "id": "sub_12_4",
+      "title": "The Eight Planets & Dwarf Planets",
+      "content": "A planet is a large, nearly spherical celestial body that revolves around the Sun in a fixed path called an orbit; unlike stars, planets do not emit their own light—they shine by reflecting sunlight and generally do not twinkle. In order of increasing distance from the Sun, the eight planets are: Mercury (Budha), Venus (Shukra), Earth (Prithvi), Mars (Mangala), Jupiter (Brihaspati/Guru), Saturn (Shani), Uranus, and Neptune. The four inner planets (Mercury, Venus, Earth, Mars) are smaller and made of rock with solid surfaces. The four outer planets (Jupiter, Saturn, Uranus, Neptune) are giant planets made mostly of gases and liquids, and all four have ring systems (with Saturn's rings being the brightest and most prominent). Venus is the brightest planet (often called the Morning Star or Evening Star) and the hottest planet due to its thick heat-trapping atmosphere; Mars is the Red Planet due to reddish iron-rich soil; Earth is the Blue Planet because most of its surface is water. Beyond Neptune lies Pluto, which was reclassified by the International Astronomical Union (IAU) in 2006 as a dwarf planet.",
+      "key_takeaways": [
+        "Eight planets in order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+        "Inner planets (Mercury–Mars) are rocky; outer planets (Jupiter–Neptune) are giant gaseous planets with rings.",
+        "Venus is the brightest and hottest planet; Mars is the Red Planet; Earth is the Blue Planet; Pluto is a dwarf planet."
+      ]
+    },
+    {
+      "id": "sub_12_5",
+      "title": "Natural Satellites: The Moon & India's Chandrayaan Missions",
+      "content": "Objects that revolve around planets are called natural satellites or moons. Earth has one natural satellite—the Moon—located about 384,000 km away. The Moon takes approximately 27 days to complete one revolution around Earth. Its surface has almost no atmosphere or liquid water and is covered with circular bowl-like depressions called craters, formed by impacts of space rocks over billions of years. India's space agency ISRO has explored the Moon through the Chandrayaan programme: Chandrayaan-1 (2008), Chandrayaan-2 (2019), and Chandrayaan-3, which made India the first country in the world to achieve a soft landing near the Moon's south pole on August 23, 2023 (with the Vikram lander and Pragyan rover). To celebrate this historic milestone, India observes August 23 every year as National Space Day.",
+      "key_takeaways": [
+        "Earth's Moon is ~384,000 km away, takes ~27 days to orbit Earth, and has a cratered surface with almost no atmosphere.",
+        "On August 23, 2023, ISRO's Chandrayaan-3 achieved the world's first soft landing near the lunar south pole.",
+        "August 23 is celebrated annually in India as National Space Day."
+      ]
+    },
+    {
+      "id": "sub_12_6",
+      "title": "Asteroids & Comets",
+      "content": "Besides planets and moons, smaller celestial bodies also revolve around the Sun. Asteroids are small, irregular, rocky objects—mostly orbiting in a wide region called the Asteroid Belt located between the orbits of Mars and Jupiter. Comets are icy visitors from the cold outer regions of the Solar System made of dust, frozen gases, mud, and rock. When a comet's long orbit brings it close to the Sun, solar heat vaporizes its frozen materials, creating a bright glowing head and a long luminous tail that always points away from the Sun. Famous Halley's Comet returns to the inner Solar System approximately once every 76 years (last seen in 1986).",
+      "key_takeaways": [
+        "Asteroids are small, irregular rocky bodies mostly found in the Asteroid Belt between Mars and Jupiter.",
+        "Comets are icy bodies from the outer Solar System that develop a glowing tail when they approach the Sun.",
+        "Halley's Comet is a famous periodic comet visible roughly every 76 years."
+      ]
+    },
+    {
+      "id": "sub_12_7",
+      "title": "The Milky Way Galaxy & The Universe",
+      "content": "On a very dark, clear night far from city lights, a faint, misty band of light stretches across the sky. This is our home galaxy—the Milky Way Galaxy (traditionally called Akasha Ganga in India)—a gigantic collection of billions of stars, gas, and dust, of which our Sun and Solar System are just one tiny part. Beyond the Milky Way exist billions of other galaxies spread across the vast Universe. Astronomers continue to explore the Universe using powerful telescopes, searching for exoplanets (planets orbiting other stars) and investigating whether life exists anywhere beyond Earth.",
+      "key_takeaways": [
+        "Our Solar System belongs to the Milky Way Galaxy (Akasha Ganga), which contains billions of stars.",
+        "The Universe contains billions of galaxies beyond the Milky Way.",
+        "Scientists study exoplanets around other stars to search for signs of life beyond Earth."
+      ]
+    }
+  ],
+  "chapter_glossary": [
+    {
+      "term": "Constellation",
+      "definition": "A group of stars that appears to form a recognizable pattern or region in the night sky (e.g., Orion, Big Dipper / Saptarishi)."
+    },
+    {
+      "term": "Pole Star (Dhruva Tara)",
+      "definition": "The star (Polaris) that appears nearly stationary in the Northern sky, helping observers locate the North direction."
+    },
+    {
+      "term": "Light Pollution",
+      "definition": "Excessive artificial light at night from cities and buildings that washes out faint stars and disrupts night-sky viewing."
+    },
+    {
+      "term": "Astronomical Unit (AU)",
+      "definition": "The average distance between the Sun and Earth, equal to approximately 150 million km."
+    },
+    {
+      "term": "Planet & Orbit",
+      "definition": "A large, nearly spherical celestial body that shines by reflecting sunlight and revolves around the Sun along a fixed path called an orbit."
+    },
+    {
+      "term": "Natural Satellite (Moon)",
+      "definition": "A celestial object that revolves around a planet (e.g., Earth's Moon, which orbits Earth in ~27 days)."
+    },
+    {
+      "term": "Craters",
+      "definition": "Circular bowl-like depressions on the Moon's surface formed by impacts of space rocks."
+    },
+    {
+      "term": "Asteroids & Asteroid Belt",
+      "definition": "Small, irregular rocky bodies orbiting the Sun, mostly concentrated in the Asteroid Belt between Mars and Jupiter."
+    },
+    {
+      "term": "Comet",
+      "definition": "An icy body of dust, frozen gases, and rock from the outer Solar System that forms a glowing tail when passing close to the Sun (e.g., Halley's Comet)."
+    },
+    {
+      "term": "Milky Way Galaxy (Akasha Ganga)",
+      "definition": "Our home galaxy—a vast system of billions of stars, including our Sun and Solar System, visible as a faint band of light in dark skies."
+    }
+  ]
+}
