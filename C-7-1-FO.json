@@ -1,0 +1,949 @@
+{
+  "metadata": {
+    "grade": 7,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 1,
+    "chapter_title": "The Ever-Evolving World of Science",
+    "section": "foundation_olympiad",
+    "file_code": "C-7-1-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c1_01",
+      "title": "The Scientific Method: Variables, Controls & Logical Inference",
+      "summary": "Designing truly fair experiments in Olympiad and Foundation science requires mastering independent, dependent, and controlled variables, control groups, and distinguishing observation from inference.",
+      "detailed_notes": [
+        {
+          "term": "Three Types of Experimental Variables",
+          "explanation": "Independent Variable = the ONE factor you deliberately change (e.g., water temperature). Dependent Variable = the factor you measure as the outcome (e.g., time to dissolve sugar). Controlled Variables = all other factors kept strictly identical (water volume, sugar mass, stirring speed)."
+        },
+        {
+          "term": "Control Group & Sample Size",
+          "explanation": "A control group (e.g., unfertilized plants in identical sun/water) provides an unchanged baseline to prove that your independent variable caused the effect. Testing multiple trials or larger sample sizes (e.g., 10 plants instead of 1) averages out random natural variation."
+        },
+        {
+          "term": "Observation vs. Inference & Correlation vs. Causation",
+          "explanation": "Observation is directly detected/measured ('turmeric turned reddish-brown'); Inference is the logical conclusion ('soap is basic'). Correlation (two things rising together, like ice-cream sales and sunburns in May) does NOT prove causation—a third factor (hot summer sun) causes both!"
+        }
+      ],
+      "olympiad_key_point": "Disproving a hypothesis is NOT a failure—it eliminates a wrong explanation and guides scientists directly toward the truth!"
+    },
+    {
+      "id": "fo_c1_02",
+      "title": "Precision Measurement, Indirect Methods & Quantitative Motion",
+      "summary": "Grade 7 physics moves from qualitative watching to quantitative measurement—using indirect averaging tricks, SI unit conversions, and distance–time graphs.",
+      "detailed_notes": [
+        {
+          "term": "Indirect Averaging to Beat Instrument Limits",
+          "explanation": "To measure 1 thin paper sheet with a 1 mm ruler, measure a stack of 100 or 200 sheets and divide! Similarly, to measure a pendulum's time period accurately, time 20 full oscillations and divide by 20—shrinking human stopwatch reaction-time error by 20×."
+        },
+        {
+          "term": "Average Speed & km/h ↔ m/s Conversion",
+          "explanation": "Average speed is ALWAYS Total Distance ÷ Total Time (never the simple average of two speeds over unequal times!). To convert km/h to m/s, divide by 3.6 (or multiply by 5/18): e.g., 72 km/h = 20 m/s, and 54 km/h = 15 m/s."
+        },
+        {
+          "term": "Reading Distance–Time Graphs",
+          "explanation": "A steeper upward straight line means a higher constant speed; a completely flat (horizontal) line means the object is AT REST (speed = 0 m/s)."
+        }
+      ],
+      "olympiad_key_point": "Classic NSO Trap: A horizontal flat line on a Distance-vs.-Time graph means the object is STATIONARY (at rest), NOT moving at constant speed!"
+    },
+    {
+      "id": "fo_c1_03",
+      "title": "Chemistry Foundations: Indicators, Neutralization & Tricky Changes",
+      "summary": "Connecting everyday kitchen observations—like haldi stains, ant stings, and rusting iron—to core chemical principles prepares students for Chapters 2, 4, and 5.",
+      "detailed_notes": [
+        {
+          "term": "Indicators & Neutralization",
+          "explanation": "Turmeric stays yellow in acids/neutral water and turns reddish-brown in bases (soap). Applying acidic lemon juice neutralizes the basic soap, turning it yellow again! Neutralization (Acid + Base → Salt + Water + Heat) is an exothermic chemical reaction."
+        },
+        {
+          "term": "Physical vs. Chemical Nuances",
+          "explanation": "A chemical change ALWAYS forms one or more new substances (rusting, burning, ripening, digestion). Most physical changes are reversible (melting ice, dissolving salt), but mechanical breaking/cutting (shattering a glass, sawing wood) is an IRREVERSIBLE physical change!"
+        },
+        {
+          "term": "Rusting & Non-Metal Conductivity Exception",
+          "explanation": "Rusting of iron strictly requires BOTH oxygen (air) AND water (moisture)—and sea salt speeds it up. Among non-metals, graphite (carbon in pencil lead) is a famous exception that conducts electricity well."
+        }
+      ],
+      "olympiad_key_point": "New substance formation—NOT whether a change is reversible or fast—is the true scientific test of a chemical change!"
+    },
+    {
+      "id": "fo_c1_04",
+      "title": "Physics Foundations: Heat Transfer, Thermal Sensation & Circuits",
+      "summary": "Understanding how heat moves through solids, fluids, and vacuum—and how electric circuits control energy safely—explains everyday engineering.",
+      "detailed_notes": [
+        {
+          "term": "Three Modes of Heat Transfer & The Thermos Flask",
+          "explanation": "Conduction moves heat through solids (fastest in metals like copper); Convection moves heat through rising warm fluids and sinking cool fluids (sea breezes, high ACs, low heaters); Radiation travels even across empty space (sunlight). A thermos flask uses a vacuum gap (stops conduction + convection) and shiny silvered walls (reflect radiation)."
+        },
+        {
+          "term": "Why Metal Feels Colder Than Wood at Room Temperature",
+          "explanation": "Both spoons sitting on a desk are at the exact same room temperature! Metal only FEELS colder because it is a fast thermal conductor that draws heat out of your warm 37 °C hand much faster than insulating wood."
+        },
+        {
+          "term": "Series Cells, Electromagnets & Electrical Safety",
+          "explanation": "Connecting cells in series (+ to −) boosts voltage and bulb brightness, while opposing polarities (+ to +) cancel out. Coiled current-carrying wire around iron creates an electromagnet, and fuses/MCBs automatically open circuits during dangerous overloads."
+        }
+      ],
+      "olympiad_key_point": "Never judge temperature by bare touch—touch senses the RATE of heat flow out of your skin, not true temperature!"
+    },
+    {
+      "id": "fo_c1_05",
+      "title": "Biology Foundations: Interconnected Life Processes & Hormones",
+      "summary": "From starch testing in sunlit leaves to limewater breath tests and adolescent hormones, living systems run on tightly coordinated chemical and physical processes.",
+      "detailed_notes": [
+        {
+          "term": "Classic Lab Proofs of Photosynthesis & Respiration",
+          "explanation": "Boiling a leaf in alcohol and adding iodine turns sunlit parts blue-black (proving starch formation by photosynthesis). Exhaling through a straw into clear limewater turns it milky white (proving CO₂ release from cellular respiration)."
+        },
+        {
+          "term": "Digestion, Circulation & Plant Transport",
+          "explanation": "Digestion begins right in the mouth as salivary amylase breaks tasteless starch into sweet sugars. Arteries carry oxygen-rich blood away from the heart while veins return oxygen-poor blood. In plants, vascular xylem tubes carry soil water upward to treetops."
+        },
+        {
+          "term": "Adolescence & Hormonal Regulation",
+          "explanation": "Chemical messengers called hormones drive rapid adolescent growth spurts, active sweat/oil glands (requiring daily hygiene), and emotional development—making protein, calcium, iron, sleep, and open communication with trusted adults vital."
+        }
+      ],
+      "olympiad_key_point": "A single growing tree unites physics (sunlight), chemistry (photosynthesis & respiration), and biology (living cells & vascular transport)!"
+    },
+    {
+      "id": "fo_c1_06",
+      "title": "Optics & Cosmic Geometry: Shadows, Mirrors & Eclipses",
+      "summary": "The exact same straight-line light behavior that creates classroom shadows and plane-mirror images also governs solar and lunar eclipses across space.",
+      "detailed_notes": [
+        {
+          "term": "Rectilinear Propagation & Similar-Triangle Shadows",
+          "explanation": "Because light travels in straight lines, moving an opaque object closer to a point light source enlarges its shadow proportionally: Shadow Height ÷ Object Height = Screen Distance ÷ Object Distance (both measured from the light source)."
+        },
+        {
+          "term": "Plane, Concave & Convex Mirrors",
+          "explanation": "Plane mirrors form upright, same-size, laterally inverted images ('AMBULANCE') at the exact same distance behind the mirror as the object is in front. Concave mirrors focus sunlight / magnify close teeth; convex mirrors give upright, smaller, wide-angle rear views in vehicles."
+        },
+        {
+          "term": "Eclipse Alignment & Why Eclipses Are Rare",
+          "explanation": "Solar Eclipse (New Moon): Sun — Moon — Earth (narrow shadow strip on Earth). Lunar Eclipse (Full Moon): Sun — Earth — Moon (Earth's huge shadow visible across Earth's entire night side). Eclipses don't happen every month because the Moon's orbit is tilted ~5°."
+        }
+      ],
+      "olympiad_key_point": "If you stand d metres in front of a plane mirror, your image is d metres behind it—so the distance between YOU and YOUR IMAGE is always 2d!"
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g7_ch01_fo_hots_01",
+      "question_number": 1,
+      "topic": "Designing a Controlled Fair Experiment (Variables & Controls)",
+      "difficulty": "High",
+      "question": "A student wants to test the hypothesis: 'Adding salt to water lowers the temperature at which it freezes.' Design a fair experiment using two identical plastic cups, a freezer, a thermometer, tap water, and table salt. Clearly identify: (a) the Independent Variable, (b) the Dependent Variable, (c) the Control Group, and (d) three Controlled Variables that must stay identical.",
+      "hint": "Recall: Independent = what you change; Dependent = what you measure; Control = plain tap water baseline.",
+      "model_answer": "Setup: Fill Cup A (Control Group) with 100 mL plain tap water and Cup B with 100 mL tap water + 20 g dissolved salt. Place both side-by-side in the same freezer and check temperature with a thermometer every 5 minutes until ice crystals form. (a) Independent Variable: Presence/amount of dissolved salt. (b) Dependent Variable: Freezing temperature (°C) of the liquid. (c) Control Group: Cup A (plain unsalted tap water). (d) Controlled Variables: Equal water volume (100 mL), identical cups, same starting temperature, and same freezer shelf."
+    },
+    {
+      "id": "g7_ch01_fo_hots_02",
+      "question_number": 2,
+      "topic": "Diagnosing a Flawed Experiment & Correlation vs. Causation",
+      "difficulty": "High",
+      "question": "A classmate claims: 'I proved that playing loud music makes marigold plants grow faster! I kept Plant 1 on my sunny balcony with daily water and played music to it for 2 hours daily; I kept Plant 2 inside a quiet dark cupboard with water once a week. After 3 weeks, Plant 1 grew 15 cm and Plant 2 died!' (a) Identify TWO fatal flaws that make this experiment unfair. (b) Redesign it into a reliable fair test using 10 plants.",
+      "hint": "Check how many variables changed at once, and remember sample size.",
+      "model_answer": "(a) Fatal flaws: (1) Three variables were changed simultaneously—music, sunlight (balcony vs. dark cupboard), AND watering frequency (daily vs. weekly)—so Plant 1 thrived from sun and water, not proven by music! (2) Testing only 1 plant per group is too small to rule out individual seed differences. (b) Fair Redesign: Place 5 identical marigold plants (Experimental group) and 5 identical plants (Control group) in two separate rooms with IDENTICAL sunlight, soil, pot size, temperature, and daily watering; play music ONLY to the experimental group and compare the average height of all 5 plants in each group after 3 weeks."
+    },
+    {
+      "id": "g7_ch01_fo_hots_03",
+      "question_number": 3,
+      "topic": "Indirect Precision Measurement & Pendulum Error Reduction",
+      "difficulty": "Medium-High",
+      "question": "(a) A student has an ordinary ruler marked in 1 mm divisions and needs to find the thickness of ONE single sheet of notebook paper. Explain how measuring a stack of 250 tightly pressed sheets (total thickness = 22.5 mm) gives the exact answer, and calculate the thickness of 1 sheet. (b) Similarly, why does a physics student time 20 full swings of a pendulum (32.0 s) rather than timing just 1 single swing? Calculate the pendulum's time period.",
+      "hint": "Divide total thickness by 250; divide total time by 20.",
+      "model_answer": "(a) Measuring 1 sheet directly is impossible on a 1 mm scale because a sheet is thinner than 1 mm. Measuring 250 sheets spreads any ruler reading error across 250 sheets: Thickness of 1 sheet = 22.5 mm ÷ 250 = 0.09 mm. (b) Human reaction time (~0.2 s) causes a huge percentage error on a single 1.6 s swing, but dividing a 20-swing total by 20 shrinks that reaction error by 20 times! Time period T = 32.0 s ÷ 20 = 1.60 s."
+    },
+    {
+      "id": "g7_ch01_fo_hots_04",
+      "question_number": 4,
+      "topic": "Average Speed Trap & Distance–Time Analysis",
+      "difficulty": "High",
+      "question": "A school bus drives 36 km to a science museum at 36 km/h (taking 1 hour), stays parked at the museum for 1 hour, and then drives 36 km back at 72 km/h (taking 0.5 hours). (a) Convert 72 km/h into m/s. (b) Calculate the bus's TRUE average speed for the entire 2.5-hour outing (including the parked hour) and its average moving speed (excluding the parked hour). Explain why neither equals the simple average (36 + 72) ÷ 2 = 54 km/h.",
+      "hint": "Average speed = Total Distance ÷ Total Time; divide km/h by 3.6 for m/s.",
+      "model_answer": "(a) 72 km/h ÷ 3.6 = 20 m/s. (b) Total Distance = 36 + 36 = 72 km. Including parked hour: Total Time = 1 + 1 + 0.5 = 2.5 h → Average speed = 72 ÷ 2.5 = 28.8 km/h. Excluding parked hour: Moving Time = 1 + 0.5 = 1.5 h → Moving average speed = 72 ÷ 1.5 = 48 km/h. Neither equals 54 km/h because the bus spent TWICE as much time moving at the slower speed (1 h at 36 km/h) as at the faster speed (0.5 h at 72 km/h)!"
+    },
+    {
+      "id": "g7_ch01_fo_hots_05",
+      "question_number": 5,
+      "topic": "Thermos Flask Engineering & Thermal Sensation Paradox",
+      "difficulty": "Medium-High",
+      "question": "(a) A metal doorknob and a wooden door have been in the same 24 °C classroom all morning, yet the metal doorknob feels icy cold while the wooden door feels comfortable. Explain this scientifically without claiming the metal is colder. (b) Explain how a vacuum thermos flask blocks ALL THREE modes of heat transfer (conduction, convection, and radiation).",
+      "hint": "Connect thermal conductivity to heat flow rate out of your 37 °C skin, and list vacuum + silvering.",
+      "model_answer": "(a) Both the metal doorknob and the wooden door are at the exact same 24 °C temperature. Your hand is at ~37 °C, so heat flows from your hand into whichever object you touch. Because metal is an excellent thermal conductor, it drains heat rapidly from your skin—making your nerves sense 'cold'—whereas wood is an insulator that draws heat away very slowly. (b) Inside a thermos flask: the vacuum gap between double walls eliminates Conduction and Convection (both need a material medium), while shiny silvered inner walls reflect thermal Radiation back inside."
+    },
+    {
+      "id": "g7_ch01_fo_hots_06",
+      "question_number": 6,
+      "topic": "Turmeric Indicator Cycle & Reversible vs. Irreversible Changes",
+      "difficulty": "Medium-High",
+      "question": "(a) A student drips yellow turmeric solution onto a strip of filter paper, dips it in soap water (it turns reddish-brown), and then squeezes lemon juice onto it (it turns yellow again). Identify the chemical nature of soap and lemon juice, and name the chemical reaction that restored the yellow color. (b) Give one example of a REVERSIBLE physical change, one IRREVERSIBLE physical change, and one USEFUL chemical change.",
+      "hint": "Soap = base; lemon = acid; acid + base = neutralization. Think of shattered glass for irreversible physical change.",
+      "model_answer": "(a) Soap water is BASIC (turning natural indicator turmeric reddish-brown), and lemon juice is ACIDIC. Adding lemon juice caused a NEUTRALIZATION reaction with the basic soap, restoring the yellow color. (b) Reversible physical change: melting ice into water (or folding paper). Irreversible physical change: shattering a glass tumbler or sawing wood into sawdust (no new substance forms, yet cannot be reassembled). Useful chemical change: setting milk into curd, baking bread, or digestion of food."
+    },
+    {
+      "id": "g7_ch01_fo_hots_07",
+      "question_number": 7,
+      "topic": "Rectilinear Light Geometry: Shadow Sizing & Plane Mirror Distance",
+      "difficulty": "High",
+      "question": "(a) In a dark room, an opaque 12 cm tall cutout is placed 25 cm in front of a tiny point LED torch, and a white wall is 100 cm from the LED torch (75 cm behind the cutout). Assuming straight-line light travel, calculate the height of the shadow on the wall. (b) A student stands 2.5 m in front of a flat plane mirror and then steps 0.8 m BACKWARD away from the mirror. What is the new distance between the student and their image?",
+      "hint": "(a) Scale factor = 100 ÷ 25; (b) New object distance = 2.5 + 0.8 = 3.3 m; total distance = 2 × object distance.",
+      "model_answer": "(a) By similar triangles of straight-line rays: Shadow Height ÷ Object Height = Screen Distance ÷ Object Distance → Shadow Height = 12 cm × (100 ÷ 25) = 12 cm × 4 = 48 cm tall! (b) New distance from student to mirror = 2.5 + 0.8 = 3.3 m. Since the image sits 3.3 m behind the mirror, the new distance between the student and their image = 3.3 + 3.3 = 6.6 m!"
+    },
+    {
+      "id": "g7_ch01_fo_hots_08",
+      "question_number": 8,
+      "topic": "Cosmic Shadows: Solar vs. Lunar Eclipse Geometry & Rarity",
+      "difficulty": "High",
+      "question": "(a) Compare a solar eclipse and a lunar eclipse by stating (i) the alignment of Sun, Earth, and Moon, (ii) the lunar phase (New Moon vs. Full Moon), and (iii) why a lunar eclipse is visible across Earth's entire night side while a total solar eclipse is seen only along a narrow ~150 km strip. (b) Why do eclipses NOT occur every single month?",
+      "hint": "Compare Earth's giant shadow on the small Moon vs. the small Moon's narrow shadow on large Earth, plus the 5° orbital tilt.",
+      "model_answer": "(a) Solar eclipse: Alignment Sun–Moon–Earth; occurs on New Moon; the small Moon casts a narrow shadow cone (~150 km wide at Earth's surface), so only people inside that thin path see totality. Lunar eclipse: Alignment Sun–Earth–Moon; occurs on Full Moon; Earth is ~4× wider than the Moon, so Earth's huge shadow completely engulfs the Moon and everyone on Earth's entire night hemisphere sees it at once! (b) The Moon's orbit is tilted ~5° relative to Earth's orbit around the Sun, so most months the shadows pass slightly above or below."
+    },
+    {
+      "id": "g7_ch01_fo_hots_09",
+      "question_number": 9,
+      "topic": "Cross-Disciplinary System Analysis: The Growing Tree & Electric Iron",
+      "difficulty": "Medium-High",
+      "question": "Chapter 1 emphasizes that physics, chemistry, and biology are deeply interconnected in real life. Explain how at least TWO different branches of science work together inside: (a) a green plant growing in a sunny garden, and (b) a household electric iron pressing a cotton shirt.",
+      "hint": "Trace energy, chemical reactions, and living tissues/materials in each.",
+      "model_answer": "(a) Growing green plant: Astronomy/Physics (sunlight radiation and upward capillary/xylem water transport), Chemistry (photosynthesis converting CO₂ + H₂O into glucose + O₂, plus 24-hour cellular respiration), and Biology (living leaf cells, chlorophyll, stomata, and growth). (b) Electric iron: Physics (electric current flowing in a closed circuit, heating effect in nichrome coil, conduction through metal soleplate, insulation in plastic handle) and Chemistry/Materials (selecting heat-resistant metal alloys and insulating polymers, plus steam relaxing cotton fibres)."
+    },
+    {
+      "id": "g7_ch01_fo_hots_10",
+      "question_number": 10,
+      "topic": "Applying Scientific Temper to Everyday Claims",
+      "difficulty": "Medium-High",
+      "question": "You receive two forwarded messages on a family chat group:\n• Message 1: 'Never step outside or eat food during a lunar eclipse because eclipses release mysterious poison rays!'\n• Message 2: 'Adding a pinch of baking soda paste helps soothe an acidic red-ant sting.'\nUsing scientific temper and Grade 7 concepts from Chapter 1, evaluate BOTH messages—explaining which is superstition and which is supported by real science.",
+      "hint": "Remember what an eclipse actually is (just Earth's shadow!) vs. acid–base neutralization.",
+      "model_answer": "Message 1 is SUPERSTITION (false): A lunar eclipse is simply Earth's ordinary shadow falling on the Moon—no mysterious or poisonous rays are created at all, and watching a lunar eclipse with naked eyes is completely safe! Message 2 is SCIENTIFICALLY SUPPORTED (true): Red-ant stings inject acidic formic acid into the skin, and mild basic baking soda paste neutralizes the acid through a real acid–base neutralization reaction, soothing the sting."
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "Experimental Design",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "A student tests how water temperature (20 °C vs. 60 °C) affects the time it takes 10 g of sugar to dissolve in 100 mL of water. Identify the INDEPENDENT variable and DEPENDENT variable:",
+      "options": [
+        "Both are controlled variables",
+        "Independent = Time taken | Dependent = Water temperature",
+        "Independent = 100 mL water | Dependent = 10 g sugar",
+        "Independent = Water temperature | Dependent = Time taken to dissolve"
+      ],
+      "answer_index": 3,
+      "answer": "Independent = Water temperature | Dependent = Time taken to dissolve",
+      "explanation": "Independent = factor deliberately changed (temperature); Dependent = outcome measured (dissolving time).",
+      "id": "g7_ch01_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Observation vs Inference",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A student rubs soap onto a yellow turmeric stain and sees it turn reddish-brown, then writes in their notebook: 'The soap must be basic.' Which part is the OBSERVATION and which is the INFERENCE?",
+      "options": [
+        "Both are guesses",
+        "Observation = 'it turned reddish-brown' | Inference = 'the soap must be basic'",
+        "Observation = 'the soap must be basic' | Inference = 'it turned reddish-brown'",
+        "Both are inferences"
+      ],
+      "answer_index": 1,
+      "answer": "Observation = 'it turned reddish-brown' | Inference = 'the soap must be basic'",
+      "explanation": "Observations are directly sensed/measured; inferences are logical conclusions drawn from them.",
+      "id": "g7_ch01_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "Correlation vs Causation",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A town notices that ice-cream sales AND hospital sunburn cases both triple every May compared to December. A student concludes: 'Eating ice cream causes sunburns!' What logical error did the student make?",
+      "options": [
+        "May has no sunlight",
+        "December has more sunburns",
+        "Actually ice cream does cause sunburns",
+        "Confusing correlation with causation—hot summer sunlight is the hidden common cause driving BOTH ice-cream sales and sunburns!"
+      ],
+      "answer_index": 3,
+      "answer": "Confusing correlation with causation—hot summer sunlight is the hidden common cause driving BOTH ice-cream sales and sunburns!",
+      "explanation": "Two variables rising together does not prove one causes the other.",
+      "id": "g7_ch01_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Indirect Measurement",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "Using a 1 mm ruler, a student measures a tightly pressed stack of 250 sheets of paper as 20.0 mm thick. What is the thickness of ONE single sheet?",
+      "options": [
+        "0.008 mm",
+        "12.5 mm",
+        "0.80 mm",
+        "0.08 mm (20.0 ÷ 250)"
+      ],
+      "answer_index": 3,
+      "answer": "0.08 mm (20.0 ÷ 250)",
+      "explanation": "20.0 mm ÷ 250 = 0.08 mm per sheet!",
+      "id": "g7_ch01_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Pendulum Math",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "A simple pendulum completes 40 full oscillations in 60 seconds. What is its time period (time for 1 oscillation), and why did the student time 40 swings instead of 1?",
+      "options": [
+        "2.4 s; to waste time",
+        "1.5 s; timing 40 swings greatly reduces human stopwatch reaction-time error",
+        "20 s; pendulums slow down after 1 swing",
+        "0.67 s; timing 1 swing is always better"
+      ],
+      "answer_index": 1,
+      "answer": "1.5 s; timing 40 swings greatly reduces human stopwatch reaction-time error",
+      "explanation": "T = 60 s ÷ 40 = 1.5 s; averaging over many cycles minimizes reaction-time error.",
+      "id": "g7_ch01_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Average Speed Trap",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A car drives 60 km at 60 km/h (1 h) and returns the same 60 km at 30 km/h (2 h). What is the car's TRUE average speed for the entire 120 km round trip?",
+      "options": [
+        "40 km/h (Total distance 120 km ÷ Total time 3 h = 40 km/h)",
+        "90 km/h",
+        "45 km/h",
+        "50 km/h"
+      ],
+      "answer_index": 0,
+      "answer": "40 km/h (Total distance 120 km ÷ Total time 3 h = 40 km/h)",
+      "explanation": "Classic Olympiad speed trap: 120 km ÷ (1 h + 2 h) = 40 km/h—NOT (60 + 30) ÷ 2 = 45 km/h!",
+      "id": "g7_ch01_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Unit Conversion",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Convert a train's speed of 90 km/h into the SI unit of speed (m/s):",
+      "options": [
+        "25 m/s (90 ÷ 3.6)",
+        "90 m/s",
+        "15 m/s",
+        "32.4 m/s"
+      ],
+      "answer_index": 0,
+      "answer": "25 m/s (90 ÷ 3.6)",
+      "explanation": "90,000 m ÷ 3,600 s = 25 m/s!",
+      "id": "g7_ch01_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Motion Graphs",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "On a Distance-vs.-Time graph, Car A's graph is a steep upward straight line, Car B's is a gentler upward straight line, and Car C's is a completely horizontal flat line. Which statement is TRUE?",
+      "options": [
+        "Car B is faster than Car A",
+        "Car C is fastest",
+        "All three are moving at the same speed",
+        "Car A is fastest, Car B is moving slower, and Car C is stationary (at rest)"
+      ],
+      "answer_index": 3,
+      "answer": "Car A is fastest, Car B is moving slower, and Car C is stationary (at rest)",
+      "explanation": "Slope of a distance–time graph equals speed: steeper = faster; flat horizontal = 0 m/s (at rest)!",
+      "id": "g7_ch01_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Shadow Geometry",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "In a dark room, an opaque 8 cm tall coin is held 20 cm from a point-source LED, and a screen sits 60 cm from the LED (40 cm behind the coin). How tall is the coin's shadow on the screen?",
+      "options": [
+        "16 cm",
+        "8 cm",
+        "24 cm (60 ÷ 20 = 3× → 3 × 8 cm = 24 cm)",
+        "4 cm"
+      ],
+      "answer_index": 2,
+      "answer": "24 cm (60 ÷ 20 = 3× → 3 × 8 cm = 24 cm)",
+      "explanation": "Straight-line rays form similar triangles: 8 × (60/20) = 24 cm!",
+      "id": "g7_ch01_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Shattering a glass bottle into tiny fragments is a chemical change because you cannot glue it back into a new bottle.\nReason (R): A chemical change occurs only when one or more NEW substances with different chemical properties are formed.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (shattered glass is still chemically glass—an irreversible PHYSICAL change!); R is true!",
+      "id": "g7_ch01_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Air conditioners (ACs) are mounted high near the ceiling while room heaters are placed low near the floor.\nReason (R): Cool dense air sinks downward while warm light air rises upward, creating natural convection currents that cool or warm the entire room evenly.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Convection current direction directly dictates AC and heater placement.",
+      "id": "g7_ch01_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A solar eclipse occurs on every single New Moon day and a lunar eclipse on every single Full Moon night.\nReason (R): The Moon's orbit around Earth is tilted by about 5° relative to Earth's orbit around the Sun.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (eclipses are rare); R is true and explains why shadows usually miss slightly above or below!",
+      "id": "g7_ch01_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): A thermos flask keeps hot tea hot AND cold water cold using the exact same design (vacuum gap + silvered walls).\nReason (R): The vacuum gap blocks heat conduction and convection in BOTH directions, while shiny silvered walls reflect heat radiation.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Blocking all three heat-transfer modes stops heat from leaving hot tea OR entering cold water!",
+      "id": "g7_ch01_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Exhaling through a straw into clear limewater turns it milky white, proving exhaled breath contains carbon dioxide.\nStatement II: Chewing plain boiled rice slowly makes it taste slightly sweet because salivary amylase begins digesting starch into simple sugars.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both classic Grade 7 animal life-process experiments are true.",
+      "id": "g7_ch01_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: A student standing 2.5 m in front of a plane mirror is 5.0 m away from their reflected image.\nStatement II: Vehicle side-view mirrors use convex mirrors because they form upright, smaller images giving a wider field of view.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both optics statements are completely accurate.",
+      "id": "g7_ch01_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Lab Test / Tool) with Column II (What It Proves / Detects):\n(P) Turmeric paper turning reddish-brown — (1) Presence of carbon dioxide in exhaled breath\n(Q) Clear limewater turning milky — (2) Presence of starch made by photosynthesis\n(R) Iodine turning a boiled leaf blue-black — (3) Presence of a basic substance (like soap)\n(S) Graphite pencil lead lighting an LED in a circuit — (4) A non-metal that conducts electricity",
+      "options": [
+        "P-3, Q-1, R-2, S-4",
+        "P-4, Q-1, R-2, S-3",
+        "P-3, Q-2, R-1, S-4",
+        "P-1, Q-3, R-2, S-4"
+      ],
+      "answer_index": 0,
+      "answer": "P-3, Q-1, R-2, S-4",
+      "explanation": "Turmeric (3), Limewater (1), Iodine leaf test (2), Graphite LED (4).",
+      "id": "g7_ch01_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Heat Transfer Mode / Device) with Column II (Mechanism / Example):\n(P) Conduction — (1) Sunlight warming Earth across empty space\n(Q) Convection — (2) Automatically opens an overloaded electric circuit for safety\n(R) Radiation — (3) Sea breeze blowing from cool ocean to warm land\n(S) Fuse / MCB — (4) Heat moving along a solid metal spoon in hot soup",
+      "options": [
+        "P-4, Q-1, R-3, S-2",
+        "P-4, Q-3, R-1, S-2",
+        "P-2, Q-3, R-1, S-4",
+        "P-3, Q-4, R-1, S-2"
+      ],
+      "answer_index": 1,
+      "answer": "P-4, Q-3, R-1, S-2",
+      "explanation": "Conduction (4), Convection (3), Radiation (1), Fuse/MCB (2).",
+      "id": "g7_ch01_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Plane Mirror Motion",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A student stands 4.0 m in front of a plane mirror and walks 1.5 m closer to the mirror. What is the new distance between the student and their image?",
+      "options": [
+        "5.0 m (new object distance = 2.5 m → total = 2.5 + 2.5 = 5.0 m)",
+        "2.5 m",
+        "8.0 m",
+        "6.5 m"
+      ],
+      "answer_index": 0,
+      "answer": "5.0 m (new object distance = 2.5 m → total = 2.5 + 2.5 = 5.0 m)",
+      "explanation": "Object is 2.5 m in front, image is 2.5 m behind → 5.0 m apart!",
+      "id": "g7_ch01_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Rusting Conditions",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Three iron nails are placed in three sealed test tubes for 1 week:\n• Tube 1: Tap water + open air\n• Tube 2: Boiled cooled water + floating oil layer on top (no air)\n• Tube 3: Dry air + calcium chloride drying powder (no moisture)\nIn WHICH tube(s) will the iron nail rust?",
+      "options": [
+        "Tube 1 and Tube 2",
+        "Tube 1 and Tube 3",
+        "All three tubes",
+        "Tube 1 only (rusting requires BOTH oxygen and water together!)"
+      ],
+      "answer_index": 3,
+      "answer": "Tube 1 only (rusting requires BOTH oxygen and water together!)",
+      "explanation": "Removing oxygen (Tube 2) or removing moisture (Tube 3) completely prevents rusting!",
+      "id": "g7_ch01_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Sound & Thunder Math",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "You see a lightning flash and hear thunder 5 seconds later (speed of sound ≈ 340 m/s). Approximately how far away was the lightning strike?",
+      "options": [
+        "68 m",
+        "17 km",
+        "340 m",
+        "1,700 m (1.7 km)"
+      ],
+      "answer_index": 3,
+      "answer": "1,700 m (1.7 km)",
+      "explanation": "Distance = 340 m/s × 5 s = 1,700 m = 1.7 km!",
+      "id": "g7_ch01_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Thermal Sensation",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why does a tiled bathroom floor feel much colder on bare feet than a cotton rug right beside it, even though both are at 22 °C?",
+      "options": [
+        "Tile absorbs gravity",
+        "Cotton generates electricity",
+        "Tile conducts heat away from your warm feet much faster than insulating cotton",
+        "Tile is actually at 10 °C"
+      ],
+      "answer_index": 2,
+      "answer": "Tile conducts heat away from your warm feet much faster than insulating cotton",
+      "explanation": "Rate of heat conduction from skin creates the feeling of coldness.",
+      "id": "g7_ch01_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Electromagnetism",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "A student wraps insulated copper wire around an iron nail and connects it to a battery, picking up 5 paperclips. How can they pick up MORE paperclips?",
+      "options": [
+        "Replace the iron nail with a wooden stick",
+        "Disconnect the switch",
+        "Connect two batteries + to +",
+        "Wrap MORE turns of wire around the nail or add a second battery in series (+ to −)"
+      ],
+      "answer_index": 3,
+      "answer": "Wrap MORE turns of wire around the nail or add a second battery in series (+ to −)",
+      "explanation": "More coil turns or higher current increases electromagnet strength.",
+      "id": "g7_ch01_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Neutralization",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "When an acid reacts with a base in the right proportion, what are the products of neutralization?",
+      "options": [
+        "Iron and oxygen",
+        "Salt and water (usually releasing heat)",
+        "Only pure gas",
+        "Plastic and smoke"
+      ],
+      "answer_index": 1,
+      "answer": "Salt and water (usually releasing heat)",
+      "explanation": "Acid + Base → Salt + Water (+ Heat).",
+      "id": "g7_ch01_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "Eclipse Visibility",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Why can a total LUNAR eclipse be seen simultaneously by half the world (Earth's entire night side), while a total SOLAR eclipse is seen only along a thin strip?",
+      "options": [
+        "The Moon is bigger than Earth",
+        "Lunar eclipses happen inside Earth's clouds",
+        "Earth's giant shadow easily covers the small Moon (visible from all of Earth's night side), whereas the small Moon's narrow shadow tip touches only a thin strip of Earth",
+        "Solar eclipses happen only at the North Pole"
+      ],
+      "answer_index": 2,
+      "answer": "Earth's giant shadow easily covers the small Moon (visible from all of Earth's night side), whereas the small Moon's narrow shadow tip touches only a thin strip of Earth",
+      "explanation": "Size ratio of Earth (~4× wider) vs. Moon determines shadow widths.",
+      "id": "g7_ch01_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "Adolescence Biology",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "What are the natural chemical messengers inside the human body that trigger rapid physical growth and emotional changes during adolescence?",
+      "options": [
+        "Indicators",
+        "Hormones",
+        "Conductors",
+        "Chlorophyll"
+      ],
+      "answer_index": 1,
+      "answer": "Hormones",
+      "explanation": "Hormones coordinate adolescent growth and maturation.",
+      "id": "g7_ch01_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Color & Optics",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "In a completely dark room, a pure red rose is illuminated ONLY by a pure green spotlight (zero red light). What color does the red rose appear to your eyes?",
+      "options": [
+        "Bright white",
+        "Bright yellow",
+        "Bright green",
+        "Nearly BLACK (a red rose absorbs green light and has no red light to reflect!)"
+      ],
+      "answer_index": 3,
+      "answer": "Nearly BLACK (a red rose absorbs green light and has no red light to reflect!)",
+      "explanation": "Objects appear colored by reflecting their own wavelength—without red light to reflect, a red object looks black!",
+      "id": "g7_ch01_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "Sundial Astronomy",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why do shadows on a sundial in India (Northern Hemisphere) move in the CLOCKWISE direction from morning to evening?",
+      "options": [
+        "Shadows move counterclockwise in India",
+        "Because clocks control the Sun",
+        "Earth rotates West to East, so the Sun arcs East → South → West, sweeping shadows West → North → East (clockwise)",
+        "Wind pushes shadows clockwise"
+      ],
+      "answer_index": 2,
+      "answer": "Earth rotates West to East, so the Sun arcs East → South → West, sweeping shadows West → North → East (clockwise)",
+      "explanation": "Clock hands were originally designed to mimic Northern-Hemisphere sundial shadows!",
+      "id": "g7_ch01_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "Thermal Expansion",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why are small gaps left between adjacent steel railway tracks, and why are overhead power lines strung slightly loose in summer?",
+      "options": [
+        "To let rainwater pass",
+        "To save metal costs",
+        "Because iron is a liquid",
+        "To allow metals to expand safely in summer heat and contract safely in winter cold without buckling or snapping"
+      ],
+      "answer_index": 3,
+      "answer": "To allow metals to expand safely in summer heat and contract safely in winter cold without buckling or snapping",
+      "explanation": "Thermal expansion and contraction of metals in civil engineering.",
+      "id": "g7_ch01_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "Scientific Attitude",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "A student measures pure water boiling at 88 °C in Leh (Ladakh) instead of 100 °C. What is the BEST scientific response?",
+      "options": [
+        "Throw the thermometer away",
+        "Fake the data to write 100 °C",
+        "Conclude water never boils in Ladakh",
+        "Check the thermometer and investigate how Leh's high altitude and lower air pressure lower water's boiling point!"
+      ],
+      "answer_index": 3,
+      "answer": "Check the thermometer and investigate how Leh's high altitude and lower air pressure lower water's boiling point!",
+      "explanation": "Curiosity + evidence turns a surprising measurement into deeper physics learning.",
+      "id": "g7_ch01_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A cyclist rides 12 km at 12 km/h, rests for 30 minutes (0.5 h), and rides the final 18 km at 18 km/h. What is the cyclist's average speed for the ENTIRE journey (including the rest)?",
+      "options": [
+        "12 km/h (Total distance = 30 km; Total time = 1 h + 0.5 h + 1 h = 2.5 h → 30 ÷ 2.5 = 12 km/h!)",
+        "14 km/h",
+        "15 km/h",
+        "10 km/h"
+      ],
+      "answer_index": 0,
+      "answer": "12 km/h (Total distance = 30 km; Total time = 1 h + 0.5 h + 1 h = 2.5 h → 30 ÷ 2.5 = 12 km/h!)",
+      "explanation": "Total Distance = 12 + 18 = 30 km; Total Time = 1.0 + 0.5 + 1.0 = 2.5 h → 30 ÷ 2.5 = 12 km/h!",
+      "id": "g7_ch01_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g7_ch01_fo_cs_01",
+      "title": "Case Study 1: The Great Kitchen Indicator & Neutralization Lab",
+      "scenario": "A Grade 7 science club investigates four unlabeled clear/colored household liquids (A, B, C, D) using yellow turmeric paper, red litmus paper, and blue litmus paper:\n\n• Liquid A: Turmeric stays yellow | Blue litmus turns RED | Red litmus stays red\n• Liquid B: Turmeric turns REDDISH-BROWN | Blue litmus stays blue | Red litmus turns BLUE\n• Liquid C: Turmeric stays yellow | Blue litmus stays blue | Red litmus stays red\n• Mixing Liquid A + Liquid B in equal amounts makes the beaker slightly WARM, and the resulting mixture leaves turmeric yellow and both litmus papers unchanged!",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Identify the chemical nature of Liquids A, B, and C:",
+          "options": [
+            "A = Acidic; B = Basic; C = Neutral",
+            "A = Basic; B = Acidic; C = Neutral",
+            "A = Neutral; B = Basic; C = Acidic",
+            "All three are neutral"
+          ],
+          "answer_index": 0,
+          "answer": "A = Acidic; B = Basic; C = Neutral",
+          "explanation": "Acid turns blue litmus red; Base turns turmeric reddish-brown & red litmus blue; Neutral changes none.",
+          "id": "g7_ch01_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What chemical reaction occurred when Liquid A and Liquid B were mixed, causing the beaker to warm up and leaving all indicators unchanged?",
+          "options": [
+            "Neutralization (Acid + Base → Salt + Water + Heat)",
+            "Rusting",
+            "Evaporation",
+            "Physical melting"
+          ],
+          "answer_index": 0,
+          "answer": "Neutralization (Acid + Base → Salt + Water + Heat)",
+          "explanation": "Neutralization cancels out acidic and basic properties while releasing heat!",
+          "id": "g7_ch01_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which everyday pair of household substances matches Liquid A and Liquid B?",
+          "options": [
+            "Liquid A = Lemon juice (or vinegar); Liquid B = Soap solution (or baking soda solution)",
+            "Liquid A = Pure water; Liquid B = Sugar water",
+            "Liquid A = Mustard oil; Liquid B = Sand",
+            "Liquid A = Soap; Liquid B = Lemon juice"
+          ],
+          "answer_index": 0,
+          "answer": "Liquid A = Lemon juice (or vinegar); Liquid B = Soap solution (or baking soda solution)",
+          "explanation": "Lemon/vinegar are common acids; soap/baking soda are common bases.",
+          "id": "g7_ch01_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g7_ch01_fo_cs_02",
+      "title": "Case Study 2: Investigating Pendulum Time Periods & Motion Graphs",
+      "scenario": "To understand how ancient pendulum clocks kept steady time, a Grade 7 team tested three simple pendulums by timing 20 full oscillations each with a digital stopwatch:\n\n• Pendulum 1: Length = 25 cm | Bob mass = 50 g | 20 swings = 20.0 s\n• Pendulum 2: Length = 25 cm | Bob mass = 100 g | 20 swings = 20.0 s\n• Pendulum 3: Length = 100 cm | Bob mass = 50 g | 20 swings = 40.0 s",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What is the time period (time for 1 full swing) of Pendulum 1 and Pendulum 3 respectively?",
+          "options": [
+            "Pendulum 1 = 0.5 s | Pendulum 3 = 1.0 s",
+            "Both = 1.0 s",
+            "Pendulum 1 = 1.0 s | Pendulum 3 = 2.0 s",
+            "Pendulum 1 = 20.0 s | Pendulum 3 = 40.0 s"
+          ],
+          "answer_index": 2,
+          "answer": "Pendulum 1 = 1.0 s | Pendulum 3 = 2.0 s",
+          "explanation": "T₁ = 20.0 ÷ 20 = 1.0 s; T₃ = 40.0 ÷ 20 = 2.0 s!",
+          "id": "g7_ch01_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which TWO pendulums should you compare to test ONLY the effect of BOB MASS, and what does the data prove?",
+          "options": [
+            "Compare Pendulum 1 (50 g) and Pendulum 2 (100 g)—both had the exact same 1.0 s period, proving bob mass does NOT change a pendulum's time period!",
+            "Heavier bobs swing twice as fast",
+            "Compare Pendulum 1 and Pendulum 3",
+            "Compare Pendulum 2 and Pendulum 3"
+          ],
+          "answer_index": 0,
+          "answer": "Compare Pendulum 1 (50 g) and Pendulum 2 (100 g)—both had the exact same 1.0 s period, proving bob mass does NOT change a pendulum's time period!",
+          "explanation": "Pendulums 1 and 2 keep length constant (25 cm) and vary only mass (50 g vs. 100 g) with zero change in period!",
+          "id": "g7_ch01_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why did the team time 20 full swings and divide by 20 instead of timing just 1 single swing?",
+          "options": [
+            "To make the string stretch",
+            "Because stopwatches cannot measure under 10 seconds",
+            "To reduce the effect of human stopwatch start/stop reaction-time error by 20 times!",
+            "Because pendulums stop after 1 swing"
+          ],
+          "answer_index": 2,
+          "answer": "To reduce the effect of human stopwatch start/stop reaction-time error by 20 times!",
+          "explanation": "Multi-cycle averaging is a classic physics precision technique.",
+          "id": "g7_ch01_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g7_ch01_fo_cs_03",
+      "title": "Case Study 3: Testing Heat Conduction, Radiation & Eclipse Shadows",
+      "scenario": "During an interdisciplinary science workshop, students ran two mini-labs:\n• Mini-Lab 1 (Heat): Equal volumes of 25 °C water were poured into two identical metal cans—Can X painted matte black, Can Y wrapped in shiny silver foil—and placed in bright noon sun for 30 minutes. Can X reached 43 °C while Can Y reached 31 °C.\n• Mini-Lab 2 (Light): A 10 cm diameter opaque ball was placed 25 cm from a bright point LED, casting a sharp circular shadow on a wall 75 cm from the LED.",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "In Mini-Lab 1, which mode of heat transfer warmed both cans from the Sun, and why did Can X warm up by 18 °C while Can Y warmed by only 6 °C?",
+          "options": [
+            "Convection; silver foil froze the water",
+            "Conduction; black paint is made of copper",
+            "Neither can received solar heat",
+            "Radiation; matte-black surfaces absorb far more solar radiation than shiny silver surfaces, which reflect most radiation away"
+          ],
+          "answer_index": 3,
+          "answer": "Radiation; matte-black surfaces absorb far more solar radiation than shiny silver surfaces, which reflect most radiation away",
+          "explanation": "Demonstrates radiation absorption (black) vs. reflection (shiny silver).",
+          "id": "g7_ch01_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "In Mini-Lab 2, using straight-line light geometry, what is the diameter of the circular shadow cast on the wall 75 cm from the LED?",
+          "options": [
+            "30 cm (75 ÷ 25 = 3× → 3 × 10 cm = 30 cm!)",
+            "50 cm",
+            "10 cm",
+            "20 cm"
+          ],
+          "answer_index": 0,
+          "answer": "30 cm (75 ÷ 25 = 3× → 3 × 10 cm = 30 cm!)",
+          "explanation": "Similar triangles: Shadow Diameter = 10 cm × (75 ÷ 25) = 30 cm!",
+          "id": "g7_ch01_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which grand celestial event in Chapter 12 operates on the EXACT same shadow principle as Mini-Lab 2?",
+          "options": [
+            "Rusting of iron",
+            "Solar and lunar eclipses (the Moon or Earth blocking straight-line sunlight to cast giant shadows in space!)",
+            "Photosynthesis",
+            "Acid–base neutralization"
+          ],
+          "answer_index": 1,
+          "answer": "Solar and lunar eclipses (the Moon or Earth blocking straight-line sunlight to cast giant shadows in space!)",
+          "explanation": "Directly links classroom shadow optics to solar and lunar eclipses.",
+          "id": "g7_ch01_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Thinking 'Average Speed' Is Always the Simple Average (v₁ + v₂) ÷ 2",
+      "how_to_avoid": "NEVER average two speeds directly unless the TIMES are equal! Always compute Average Speed = Total Distance ÷ Total Time."
+    },
+    {
+      "trap": "Reading a Flat Horizontal Line on a Distance–Time Graph as 'Constant Speed'",
+      "how_to_avoid": "On a Distance-vs.-Time graph, flat horizontal = distance not changing = AT REST (0 m/s)! Constant non-zero speed is a slanted straight line."
+    },
+    {
+      "trap": "Assuming Every Irreversible Change Must Be a Chemical Change",
+      "how_to_avoid": "Check whether a NEW substance formed! Shattering glass or sawing wood is irreversible, yet STILL a physical change because no new chemical substance was created."
+    },
+    {
+      "trap": "Believing Metal Feels Colder Than Wood Because Metal Is at a Lower Temperature",
+      "how_to_avoid": "Both are at the exact same room temperature! Metal only feels colder because its high thermal conductivity drains heat faster from your 37 °C hand."
+    },
+    {
+      "trap": "Forgetting to Double the Distance for Plane Mirror Problems",
+      "how_to_avoid": "If you stand d metres in front of a plane mirror, your image is d metres behind it—so the distance between YOU and YOUR IMAGE is 2d! Walking x metres closer reduces that gap by 2x."
+    }
+  ]
+}

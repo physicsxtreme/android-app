@@ -1,0 +1,3816 @@
+{
+  "metadata": {
+    "grade": 7,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 1,
+    "chapter_title": "The Ever-Evolving World of Science",
+    "section": "interactive_quizzes",
+    "file_code": "C-7-1-IQ",
+    "total_sets": 5,
+    "questions_per_set": 50,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "quizzes": [
+    {
+      "set_number": 1,
+      "level": 1,
+      "title": "Level 1: Foundational — Scientific Inquiry, Curiosity & Everyday Science",
+      "difficulty": "Beginner",
+      "recommended_time_minutes": 25,
+      "passing_score_percent": 60,
+      "questions": [
+        {
+          "question": "Why is science described as 'ever-evolving'?",
+          "options": [
+            "Because science is a fixed list of facts that never changes",
+            "Because scientists stop asking questions after one test",
+            "Because new observations and experiments continually refine ideas and open new questions",
+            "Because textbooks never change"
+          ],
+          "answer_index": 2,
+          "answer": "Because new observations and experiments continually refine ideas and open new questions",
+          "explanation": "Science evolves continuously as new evidence is discovered.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s01_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Which two questions sit at the heart of deeper scientific inquiry in Grade 7?",
+          "options": [
+            "'How?' and 'Why?'",
+            "'Who?' and 'Whose?'",
+            "'Guess!' and 'Memorize!'",
+            "None of these"
+          ],
+          "answer_index": 0,
+          "answer": "'How?' and 'Why?'",
+          "explanation": "Asking 'How?' and 'Why?' drives scientific investigation.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s01_q02",
+          "question_number": 2
+        },
+        {
+          "question": "What is the active process of asking questions, observing carefully, experimenting, and drawing evidence-based conclusions called?",
+          "options": [
+            "Guesswork",
+            "Scientific inquiry",
+            "Rote memorization",
+            "Superstition"
+          ],
+          "answer_index": 1,
+          "answer": "Scientific inquiry",
+          "explanation": "Scientific inquiry relies on observation, experimentation, and evidence.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s01_q03",
+          "question_number": 3
+        },
+        {
+          "question": "What is a testable scientific guess or proposed explanation made before running an experiment called?",
+          "options": [
+            "Shadow",
+            "Hypothesis",
+            "Instrument",
+            "Conclusion"
+          ],
+          "answer_index": 1,
+          "answer": "Hypothesis",
+          "explanation": "A hypothesis is a testable explanation checked through experiments.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s01_q04",
+          "question_number": 4
+        },
+        {
+          "question": "What is noticing and recording details carefully using our senses or measuring tools called?",
+          "options": [
+            "Ignoring",
+            "Imagining",
+            "Observation",
+            "Guessing"
+          ],
+          "answer_index": 2,
+          "answer": "Observation",
+          "explanation": "Careful observation provides the starting evidence for inquiry.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s01_q05",
+          "question_number": 5
+        },
+        {
+          "question": "What is a carefully planned hands-on test carried out to check a hypothesis called?",
+          "options": [
+            "Experiment",
+            "Story",
+            "Opinion",
+            "Rumor"
+          ],
+          "answer_index": 0,
+          "answer": "Experiment",
+          "explanation": "Experiments test hypotheses using observable evidence.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s01_q06",
+          "question_number": 6
+        },
+        {
+          "question": "What is a rational, curious, open-minded attitude that relies on logic and evidence rather than guesswork called?",
+          "options": [
+            "Scientific temper",
+            "Superstition",
+            "Anger",
+            "Bias"
+          ],
+          "answer_index": 0,
+          "answer": "Scientific temper",
+          "explanation": "Scientific temper values questioning, logic, and evidence.",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s01_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Observing the wings of which living creatures inspired humans to understand flight and design airplanes?",
+          "options": [
+            "Birds",
+            "Earthworms",
+            "Fish",
+            "Snails"
+          ],
+          "answer_index": 0,
+          "answer": "Birds",
+          "explanation": "Studying bird wings helped humans develop principles of aerodynamics.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s01_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Why do lemons, tamarind, and vinegar taste sour?",
+          "options": [
+            "Because they are neutral water",
+            "Because they are metals",
+            "Because they contain soap",
+            "Because they contain acidic substances (acids)"
+          ],
+          "answer_index": 3,
+          "answer": "Because they contain acidic substances (acids)",
+          "explanation": "Natural edible acids give citrus fruits and vinegar a sour taste.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s01_q09",
+          "question_number": 9
+        },
+        {
+          "question": "What color does a yellow turmeric (haldi) stain turn when washed with basic soap?",
+          "options": [
+            "Reddish-brown",
+            "Bright green",
+            "Pitch black",
+            "Bright blue"
+          ],
+          "answer_index": 0,
+          "answer": "Reddish-brown",
+          "explanation": "Turmeric acts as a natural indicator and turns reddish-brown in bases like soap.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s01_q10",
+          "question_number": 10
+        },
+        {
+          "question": "What is a substance like turmeric or litmus that changes color to test whether something is acidic or basic called?",
+          "options": [
+            "A magnet",
+            "An indicator",
+            "A conductor",
+            "A lens"
+          ],
+          "answer_index": 1,
+          "answer": "An indicator",
+          "explanation": "Indicators safely show whether a substance is acidic or basic.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s01_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Pure distilled water is neither acidic nor basic. It is classified as:",
+          "options": [
+            "Acidic",
+            "Basic",
+            "Neutral",
+            "Metallic"
+          ],
+          "answer_index": 2,
+          "answer": "Neutral",
+          "explanation": "Neutral substances are neither acidic nor basic.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s01_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Which of the following is a common household BASIC substance that feels slippery to touch?",
+          "options": [
+            "Soap solution",
+            "Lemon juice",
+            "Vinegar",
+            "Tamarind juice"
+          ],
+          "answer_index": 0,
+          "answer": "Soap solution",
+          "explanation": "Soap and baking soda solutions are common bases.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s01_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which of the following is a METAL commonly used to make electrical wires?",
+          "options": [
+            "Wood",
+            "Copper",
+            "Rubber",
+            "Plastic"
+          ],
+          "answer_index": 1,
+          "answer": "Copper",
+          "explanation": "Copper is a metal that conducts electricity efficiently.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s01_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Which of the following is a NON-METAL gas essential for breathing?",
+          "options": [
+            "Aluminum",
+            "Copper",
+            "Iron",
+            "Oxygen"
+          ],
+          "answer_index": 3,
+          "answer": "Oxygen",
+          "explanation": "Oxygen is a non-metal vital for respiration.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s01_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Which of the following is a REVERSIBLE physical change?",
+          "options": [
+            "Melting of ice into liquid water",
+            "Curdling of milk",
+            "Burning of paper into ash",
+            "Ripening of a raw mango"
+          ],
+          "answer_index": 0,
+          "answer": "Melting of ice into liquid water",
+          "explanation": "Melted water can be frozen back into ice; no new substance is formed.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s01_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Which of the following is an IRREVERSIBLE chemical change?",
+          "options": [
+            "Stretching a rubber band",
+            "Folding a paper sheet",
+            "Burning of wood into ash and smoke",
+            "Melting of ice"
+          ],
+          "answer_index": 2,
+          "answer": "Burning of wood into ash and smoke",
+          "explanation": "Burning creates new substances (ash, gases) that cannot be reversed.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s01_q17",
+          "question_number": 17
+        },
+        {
+          "question": "What is the reddish-brown flaky coating formed on iron objects left in moist air called?",
+          "options": [
+            "Humus",
+            "Rust",
+            "Chlorophyll",
+            "Indicator"
+          ],
+          "answer_index": 1,
+          "answer": "Rust",
+          "explanation": "Rusting is a chemical change forming iron oxide.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s01_q18",
+          "question_number": 18
+        },
+        {
+          "question": "What is a complete, unbroken closed path along which electric current flows called?",
+          "options": [
+            "A shadow",
+            "An eclipse",
+            "An electric circuit",
+            "A hypothesis"
+          ],
+          "answer_index": 2,
+          "answer": "An electric circuit",
+          "explanation": "Current flows only in a closed electric circuit.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s01_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Which component in an electric circuit is used to safely turn a device ON or OFF?",
+          "options": [
+            "Indicator",
+            "Switch",
+            "Sundial",
+            "Mirror"
+          ],
+          "answer_index": 1,
+          "answer": "Switch",
+          "explanation": "A switch opens or closes an electric circuit.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s01_q20",
+          "question_number": 20
+        },
+        {
+          "question": "In which direction does heat always flow naturally between two touching objects?",
+          "options": [
+            "From the hotter object to the cooler object",
+            "From the cooler object to the hotter object",
+            "Only upward",
+            "Heat never flows"
+          ],
+          "answer_index": 0,
+          "answer": "From the hotter object to the cooler object",
+          "explanation": "Heat flows spontaneously from higher temperature to lower temperature.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s01_q21",
+          "question_number": 21
+        },
+        {
+          "question": "By which mode of heat transfer does heat from the Sun reach Earth across empty space?",
+          "options": [
+            "Radiation",
+            "Digestion",
+            "Conduction",
+            "Sieving"
+          ],
+          "answer_index": 0,
+          "answer": "Radiation",
+          "explanation": "Radiation transfers heat even through a vacuum.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s01_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Which ancient device used the Sun's shadow to measure the time of day?",
+          "options": [
+            "Sundial",
+            "Microscope",
+            "Bar magnet",
+            "Thermometer"
+          ],
+          "answer_index": 0,
+          "answer": "Sundial",
+          "explanation": "Sundials tracked shadow position and length across sunny days.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s01_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Which historic Indian observatory in Jaipur and Delhi features giant stone sundials?",
+          "options": [
+            "Red Fort",
+            "Taj Mahal",
+            "Rani ki Vav",
+            "Jantar Mantar"
+          ],
+          "answer_index": 3,
+          "answer": "Jantar Mantar",
+          "explanation": "Jantar Mantar is famous for its huge precision stone sundials.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s01_q24",
+          "question_number": 24
+        },
+        {
+          "question": "What is the standard SI unit of TIME?",
+          "options": [
+            "Day",
+            "Second (s)",
+            "Hour (h)",
+            "Minute (min)"
+          ],
+          "answer_index": 1,
+          "answer": "Second (s)",
+          "explanation": "The second (s) is the SI base unit of time.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s01_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Which formula is used to calculate the SPEED of a moving object?",
+          "options": [
+            "Speed = Time ÷ Distance",
+            "Speed = Distance ÷ Time",
+            "Speed = Mass × Time",
+            "Speed = Distance × Time"
+          ],
+          "answer_index": 1,
+          "answer": "Speed = Distance ÷ Time",
+          "explanation": "Speed measures distance covered per unit time.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s01_q26",
+          "question_number": 26
+        },
+        {
+          "question": "What are essential biological functions like nutrition, respiration, and transport that keep organisms alive called?",
+          "options": [
+            "Circuits",
+            "Eclipses",
+            "Life processes",
+            "Physical changes"
+          ],
+          "answer_index": 2,
+          "answer": "Life processes",
+          "explanation": "Life processes sustain all living plants and animals.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s01_q27",
+          "question_number": 27
+        },
+        {
+          "question": "By which process do green plants make their own food using sunlight, water, and carbon dioxide?",
+          "options": [
+            "Digestion",
+            "Radiation",
+            "Rusting",
+            "Photosynthesis"
+          ],
+          "answer_index": 3,
+          "answer": "Photosynthesis",
+          "explanation": "Photosynthesis converts sunlight into chemical food energy.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s01_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Which green pigment in plant leaves captures sunlight for photosynthesis?",
+          "options": [
+            "Turmeric",
+            "Iron",
+            "Chlorophyll",
+            "Humus"
+          ],
+          "answer_index": 2,
+          "answer": "Chlorophyll",
+          "explanation": "Chlorophyll absorbs sunlight inside green leaves.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s01_q29",
+          "question_number": 29
+        },
+        {
+          "question": "What is the breakdown of complex food into simpler absorbable nutrients in animals called?",
+          "options": [
+            "Digestion",
+            "Conduction",
+            "Evaporation",
+            "Reflection"
+          ],
+          "answer_index": 0,
+          "answer": "Digestion",
+          "explanation": "Digestion prepares nutrients for absorption into blood.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s01_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which fluid pumped by the heart transports nutrients and oxygen throughout the human body?",
+          "options": [
+            "Vinegar",
+            "Sweat",
+            "Blood",
+            "Soap"
+          ],
+          "answer_index": 2,
+          "answer": "Blood",
+          "explanation": "Blood circulates oxygen and nutrients to every cell.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s01_q31",
+          "question_number": 31
+        },
+        {
+          "question": "What is the natural stage of rapid physical, emotional, and mental growth between childhood and adulthood called?",
+          "options": [
+            "Condensation",
+            "Adolescence",
+            "Germination",
+            "Hibernation"
+          ],
+          "answer_index": 1,
+          "answer": "Adolescence",
+          "explanation": "Adolescence is a vital stage of human growth and change.",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s01_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which mineral is especially important during adolescence for building strong growing bones and teeth?",
+          "options": [
+            "Argon",
+            "Calcium",
+            "Mercury",
+            "Copper"
+          ],
+          "answer_index": 1,
+          "answer": "Calcium",
+          "explanation": "Calcium (from milk, curd, ragi) builds strong bones.",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s01_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which mineral is essential during adolescence to make healthy blood and prevent anaemia?",
+          "options": [
+            "Granite",
+            "Iron",
+            "Neon",
+            "Plastic"
+          ],
+          "answer_index": 1,
+          "answer": "Iron",
+          "explanation": "Iron helps build haemoglobin to carry oxygen in blood.",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s01_q34",
+          "question_number": 34
+        },
+        {
+          "question": "How does light travel through a uniform transparent medium like air?",
+          "options": [
+            "In tight circles",
+            "In straight lines",
+            "Only around corners",
+            "In zig-zags"
+          ],
+          "answer_index": 1,
+          "answer": "In straight lines",
+          "explanation": "Straight-line travel of light produces sharp shadows.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s01_q35",
+          "question_number": 35
+        },
+        {
+          "question": "What happens when an opaque object blocks the path of light?",
+          "options": [
+            "It disappears",
+            "It casts a dark shadow behind it",
+            "Light passes straight through it",
+            "It turns into a mirror"
+          ],
+          "answer_index": 1,
+          "answer": "It casts a dark shadow behind it",
+          "explanation": "Opaque objects block light rays and cast shadows.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s01_q36",
+          "question_number": 36
+        },
+        {
+          "question": "What is the bouncing back of light from a smooth, shiny surface like a mirror called?",
+          "options": [
+            "Respiration",
+            "Digestion",
+            "Reflection",
+            "Rusting"
+          ],
+          "answer_index": 2,
+          "answer": "Reflection",
+          "explanation": "Reflection allows mirrors to form clear images.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s01_q37",
+          "question_number": 37
+        },
+        {
+          "question": "What celestial event occurs when Earth or the Moon casts its shadow on the other during alignment with the Sun?",
+          "options": [
+            "A monsoon",
+            "An eclipse",
+            "Rusting",
+            "A rainbow"
+          ],
+          "answer_index": 1,
+          "answer": "An eclipse",
+          "explanation": "Solar and lunar eclipses are giant shadows in space.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s01_q38",
+          "question_number": 38
+        },
+        {
+          "question": "During a SOLAR eclipse, which body comes directly between the Sun and Earth?",
+          "options": [
+            "Mars",
+            "The Moon",
+            "Jupiter",
+            "Venus"
+          ],
+          "answer_index": 1,
+          "answer": "The Moon",
+          "explanation": "Sun — Moon — Earth alignment casts the Moon's shadow on Earth.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s01_q39",
+          "question_number": 39
+        },
+        {
+          "question": "During a LUNAR eclipse, which body comes directly between the Sun and the Moon?",
+          "options": [
+            "Mercury",
+            "Earth",
+            "Saturn",
+            "Mars"
+          ],
+          "answer_index": 1,
+          "answer": "Earth",
+          "explanation": "Sun — Earth — Moon alignment casts Earth's shadow on the Moon.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s01_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which motion of Earth causes day and night every 24 hours?",
+          "options": [
+            "Revolution around the Sun",
+            "Wind blowing",
+            "The Moon's orbit",
+            "Rotation on its own axis"
+          ],
+          "answer_index": 3,
+          "answer": "Rotation on its own axis",
+          "explanation": "Earth rotates once every ~24 hours.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s01_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Which repeating motion was used in traditional wall clocks to measure equal intervals of time?",
+          "options": [
+            "Burning paper",
+            "Melting ice",
+            "The periodic swing of a pendulum",
+            "Random wind"
+          ],
+          "answer_index": 2,
+          "answer": "The periodic swing of a pendulum",
+          "explanation": "A pendulum swings back and forth in regular periodic intervals.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s01_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which mode of heat transfer carries heat along a solid metal spoon placed in hot soup?",
+          "options": [
+            "Photosynthesis",
+            "Radiation",
+            "Conduction",
+            "Evaporation"
+          ],
+          "answer_index": 2,
+          "answer": "Conduction",
+          "explanation": "Conduction transfers heat through solid materials.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s01_q43",
+          "question_number": 43
+        },
+        {
+          "question": "In a fair experiment, how many variables should you intentionally change at one time?",
+          "options": [
+            "Five variables randomly",
+            "Only one variable",
+            "Zero variables",
+            "All variables at once"
+          ],
+          "answer_index": 1,
+          "answer": "Only one variable",
+          "explanation": "Changing one variable at a time isolates cause and effect.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s01_q44",
+          "question_number": 44
+        },
+        {
+          "question": "What is a recorded collection of measurements and observations from an experiment called?",
+          "options": [
+            "Legend",
+            "Fiction",
+            "Rumor",
+            "Data (evidence)"
+          ],
+          "answer_index": 3,
+          "answer": "Data (evidence)",
+          "explanation": "Scientists analyze recorded data to draw conclusions.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s01_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which gas is released by green plants into the air during daytime photosynthesis?",
+          "options": [
+            "Smoke",
+            "Argon",
+            "Nitrogen",
+            "Oxygen"
+          ],
+          "answer_index": 3,
+          "answer": "Oxygen",
+          "explanation": "Photosynthesis releases oxygen vital for animal respiration.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s01_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Where can you observe science in action?",
+          "options": [
+            "Only in outer space",
+            "Only inside exam halls",
+            "Only inside locked university labs",
+            "Everywhere—in kitchens, gardens, skies, playgrounds, and laboratories"
+          ],
+          "answer_index": 3,
+          "answer": "Everywhere—in kitchens, gardens, skies, playgrounds, and laboratories",
+          "explanation": "Everyday life is rich with scientific phenomena.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s01_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Which of the following materials is a good electrical INSULATOR used to coat copper wires?",
+          "options": [
+            "Iron",
+            "Aluminum",
+            "Plastic (or dry rubber)",
+            "Silver"
+          ],
+          "answer_index": 2,
+          "answer": "Plastic (or dry rubber)",
+          "explanation": "Plastic insulates copper wires to prevent electric shocks.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s01_q48",
+          "question_number": 48
+        },
+        {
+          "question": "When an experiment gives an unexpected result, what should a good scientist do?",
+          "options": [
+            "Change the numbers to match the guess",
+            "Never do experiments again",
+            "Repeat and check the experiment carefully, then revise their idea based on reliable evidence",
+            "Throw away the unexpected result"
+          ],
+          "answer_index": 2,
+          "answer": "Repeat and check the experiment carefully, then revise their idea based on reliable evidence",
+          "explanation": "Evidence always guides scientific conclusions.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s01_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Which of the following is an example of a PHYSICAL change where no new substance is formed?",
+          "options": [
+            "Rusting of an iron nail",
+            "Ripening of a banana",
+            "Burning a matchstick",
+            "Folding a piece of paper into a boat"
+          ],
+          "answer_index": 3,
+          "answer": "Folding a piece of paper into a boat",
+          "explanation": "Folding paper only changes shape; the material remains paper.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s01_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "level": 2,
+      "title": "Level 2: Developing — Fair Tests, Everyday Chemistry, Heat & Electricity",
+      "difficulty": "Easy-Medium",
+      "recommended_time_minutes": 30,
+      "passing_score_percent": 65,
+      "questions": [
+        {
+          "question": "Why should you NEVER taste unknown liquids in a science lab to check whether they are acidic or basic?",
+          "options": [
+            "Because all lab liquids taste sweet",
+            "Because indicators do not work in labs",
+            "Many lab acids and bases are corrosive or toxic—safe indicators like litmus or turmeric must be used instead",
+            "Because tasting changes their color"
+          ],
+          "answer_index": 2,
+          "answer": "Many lab acids and bases are corrosive or toxic—safe indicators like litmus or turmeric must be used instead",
+          "explanation": "Lab safety requires using indicators instead of tasting.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s02_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Why does a yellow turmeric (haldi) stain on a school uniform turn reddish-brown when rubbed with soap?",
+          "options": [
+            "Soap adds red paint",
+            "Cloth turns red when wet",
+            "Turmeric burns in water",
+            "Turmeric is a natural indicator that changes from yellow to reddish-brown in the presence of basic soap"
+          ],
+          "answer_index": 3,
+          "answer": "Turmeric is a natural indicator that changes from yellow to reddish-brown in the presence of basic soap",
+          "explanation": "Classic acid–base indicator reaction introduced in Chapter 1.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s02_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Why are cooking pans made of metals like steel or aluminum while their handles are made of wood or plastic?",
+          "options": [
+            "Wood conducts heat faster than steel",
+            "Metals conduct heat quickly to cook food, while wood and plastic are poor conductors (insulators) that protect hands from burns",
+            "Plastic melts food faster",
+            "Just for color"
+          ],
+          "answer_index": 1,
+          "answer": "Metals conduct heat quickly to cook food, while wood and plastic are poor conductors (insulators) that protect hands from burns",
+          "explanation": "Combines metallic thermal conduction with non-metallic insulation.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s02_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Why does a torch bulb NOT glow if one wire connecting it to the battery is disconnected?",
+          "options": [
+            "Because the bulb lost its glass",
+            "Disconnecting a wire breaks (opens) the electric circuit, stopping the flow of electric current",
+            "Because batteries only work in sunlight",
+            "Because wires shrink"
+          ],
+          "answer_index": 1,
+          "answer": "Disconnecting a wire breaks (opens) the electric circuit, stopping the flow of electric current",
+          "explanation": "Electric current requires an unbroken closed circuit.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s02_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Why do electricians wear dry rubber gloves and stand on rubber mats while repairing live wires?",
+          "options": [
+            "To keep wires cold",
+            "Dry rubber is an electrical insulator that blocks dangerous electric current from passing through their bodies",
+            "Rubber is magnetic",
+            "Rubber conducts electricity faster"
+          ],
+          "answer_index": 1,
+          "answer": "Dry rubber is an electrical insulator that blocks dangerous electric current from passing through their bodies",
+          "explanation": "Insulators provide vital electrical safety.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s02_q05",
+          "question_number": 5
+        },
+        {
+          "question": "What happens to the direction of heat flow when you hold an ice cube in your warm palm?",
+          "options": [
+            "Heat flows from your warmer palm into the colder ice cube—your palm feels cold and the ice melts",
+            "Heat flows from ice to your palm",
+            "Cold flows out of the ice into your hand",
+            "No heat flows"
+          ],
+          "answer_index": 0,
+          "answer": "Heat flows from your warmer palm into the colder ice cube—your palm feels cold and the ice melts",
+          "explanation": "Heat always flows naturally from hotter to cooler objects.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s02_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Why did ancient civilizations invent water clocks and sandglasses (hourglasses) in addition to sundials?",
+          "options": [
+            "Because sundials needed direct sunlight and could not tell time at night or on cloudy days",
+            "Because sundials only worked in winter",
+            "Because water clocks were faster than light",
+            "Because sandglasses glowed at night"
+          ],
+          "answer_index": 0,
+          "answer": "Because sundials needed direct sunlight and could not tell time at night or on cloudy days",
+          "explanation": "Non-solar clocks solved nighttime and cloudy-day timekeeping.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s02_q07",
+          "question_number": 7
+        },
+        {
+          "question": "How does the length of a tree's shadow outdoors change from 8:00 AM morning to 12:00 PM noon?",
+          "options": [
+            "It stays the exact same length all day",
+            "It disappears at 8:00 AM",
+            "It becomes much longer at noon",
+            "It becomes shorter as the Sun rises higher in the sky, reaching its shortest length around noon"
+          ],
+          "answer_index": 3,
+          "answer": "It becomes shorter as the Sun rises higher in the sky, reaching its shortest length around noon",
+          "explanation": "Higher Sun altitude casts shorter shadows.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s02_q08",
+          "question_number": 8
+        },
+        {
+          "question": "If Runner A finishes a 100 m race in 13 seconds and Runner B finishes in 16 seconds, who is faster?",
+          "options": [
+            "Both ran at the same speed",
+            "Runner B",
+            "Runner A (covered the same distance in less time)",
+            "Cannot be determined"
+          ],
+          "answer_index": 2,
+          "answer": "Runner A (covered the same distance in less time)",
+          "explanation": "Smaller time for equal distance means higher speed.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s02_q09",
+          "question_number": 9
+        },
+        {
+          "question": "A car travels 120 km in 2 hours. What is its average speed?",
+          "options": [
+            "122 km/h",
+            "240 km/h",
+            "30 km/h",
+            "60 km/h (120 ÷ 2)"
+          ],
+          "answer_index": 3,
+          "answer": "60 km/h (120 ÷ 2)",
+          "explanation": "Speed = Distance ÷ Time = 120 ÷ 2 = 60 km/h.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s02_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Why is melting of ice considered a REVERSIBLE change, whereas ripening of a mango is IRREVERSIBLE?",
+          "options": [
+            "Melted water can be frozen back into ice (same substance), whereas ripening involves permanent chemical changes creating new sugars and softer tissues",
+            "Both are irreversible",
+            "Mangoes can be frozen back into raw green mangoes",
+            "Ice cannot melt completely"
+          ],
+          "answer_index": 0,
+          "answer": "Melted water can be frozen back into ice (same substance), whereas ripening involves permanent chemical changes creating new sugars and softer tissues",
+          "explanation": "Reversible state change vs. irreversible chemical/biological change.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s02_q11",
+          "question_number": 11
+        },
+        {
+          "question": "When a dry cell (battery) inside a toy or clock runs out completely, what happened inside it?",
+          "options": [
+            "The battery froze",
+            "Internal chemical changes used up the chemicals that produced electrical energy",
+            "All metal evaporated out",
+            "The battery turned into solid wood"
+          ],
+          "answer_index": 1,
+          "answer": "Internal chemical changes used up the chemicals that produced electrical energy",
+          "explanation": "Batteries generate electricity via internal chemical reactions.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s02_q12",
+          "question_number": 12
+        },
+        {
+          "question": "How does a burning candle demonstrate BOTH a physical change and a chemical change?",
+          "options": [
+            "Melting of solid wax into liquid wax is a physical change, while burning wax vapour into heat, light, and gases is a chemical change",
+            "Both melting and burning are physical changes",
+            "Both melting and burning are chemical changes",
+            "Neither is a change"
+          ],
+          "answer_index": 0,
+          "answer": "Melting of solid wax into liquid wax is a physical change, while burning wax vapour into heat, light, and gases is a chemical change",
+          "explanation": "Classic dual-change everyday example.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s02_q13",
+          "question_number": 13
+        },
+        {
+          "question": "What is the KEY difference between a physical change and a chemical change?",
+          "options": [
+            "Chemical changes only happen in water",
+            "A chemical change forms one or more NEW substances with different properties, whereas a physical change forms NO new substance",
+            "Physical changes are always slow; chemical changes are always fast",
+            "Physical changes always produce smoke"
+          ],
+          "answer_index": 1,
+          "answer": "A chemical change forms one or more NEW substances with different properties, whereas a physical change forms NO new substance",
+          "explanation": "New substance formation is the defining test of a chemical change.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s02_q14",
+          "question_number": 14
+        },
+        {
+          "question": "Why must scientists repeat an experiment before trusting its conclusion?",
+          "options": [
+            "To waste chemicals",
+            "To verify that the result is consistent and reliable, not just a random error or one-time fluke",
+            "Because they forgot what happened",
+            "Because one test is never allowed"
+          ],
+          "answer_index": 1,
+          "answer": "To verify that the result is consistent and reliable, not just a random error or one-time fluke",
+          "explanation": "Repeatability confirms experimental reliability.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s02_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Why are measuring tools (rulers, thermometers, stopwatches) better than bare human senses in experiments?",
+          "options": [
+            "Human senses never work",
+            "Tools guess automatically",
+            "They provide accurate, objective numerical measurements that anyone can reproduce and verify",
+            "Tools are prettier"
+          ],
+          "answer_index": 2,
+          "answer": "They provide accurate, objective numerical measurements that anyone can reproduce and verify",
+          "explanation": "Instruments remove subjectivity and improve precision.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s02_q16",
+          "question_number": 16
+        },
+        {
+          "question": "A student tests whether warm water dissolves sugar faster than cold water. Which variable is the student intentionally CHANGING?",
+          "options": [
+            "Amount of sugar",
+            "Water temperature (warm vs. cold)",
+            "Amount of water",
+            "Cup material"
+          ],
+          "answer_index": 1,
+          "answer": "Water temperature (warm vs. cold)",
+          "explanation": "Water temperature is the single independent variable being tested.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s02_q17",
+          "question_number": 17
+        },
+        {
+          "question": "In that same sugar-dissolving test, which variables must be kept CONSTANT for a fair test?",
+          "options": [
+            "Same volume of water, same mass of sugar, same cup size, and same stirring speed",
+            "Water in one cup and oil in the other",
+            "Nothing needs to stay constant",
+            "Different amounts of sugar"
+          ],
+          "answer_index": 0,
+          "answer": "Same volume of water, same mass of sugar, same cup size, and same stirring speed",
+          "explanation": "Controlling all other factors ensures a fair test.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s02_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Why do green plants NOT need to eat other organisms like animals do?",
+          "options": [
+            "Green plants contain chlorophyll and prepare their own food via photosynthesis using sunlight, water, and CO₂",
+            "Plants do not need any food or energy",
+            "Plants absorb cooked food from soil",
+            "Plants never grow"
+          ],
+          "answer_index": 0,
+          "answer": "Green plants contain chlorophyll and prepare their own food via photosynthesis using sunlight, water, and CO₂",
+          "explanation": "Autotrophic nutrition sets green plants apart from animals.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s02_q19",
+          "question_number": 19
+        },
+        {
+          "question": "How do tall trees lift water from underground soil to leaves 15 metres high without a beating heart?",
+          "options": [
+            "Only by mist",
+            "Through specialized internal pipe-like transport tissues (xylem) running from roots through stems to leaves",
+            "Through electric wires",
+            "By pumping blood"
+          ],
+          "answer_index": 1,
+          "answer": "Through specialized internal pipe-like transport tissues (xylem) running from roots through stems to leaves",
+          "explanation": "Plants have dedicated vascular transport systems.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s02_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Which life process happens continuously 24 hours a day inside BOTH animals and plants to release energy from food?",
+          "options": [
+            "Respiration",
+            "Photosynthesis",
+            "Reflection",
+            "Digestion"
+          ],
+          "answer_index": 0,
+          "answer": "Respiration",
+          "explanation": "Respiration powers all living cells day and night.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s02_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Why is personal hygiene especially important during adolescence?",
+          "options": [
+            "Sweat and oil glands become more active during adolescence, so daily hygiene prevents body odor, acne, and skin infections",
+            "Soap makes bones grow faster",
+            "Hygiene matters only in summer",
+            "Glands stop working during adolescence"
+          ],
+          "answer_index": 0,
+          "answer": "Sweat and oil glands become more active during adolescence, so daily hygiene prevents body odor, acne, and skin infections",
+          "explanation": "Biological gland changes make daily hygiene essential.",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s02_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Why is a balanced diet rich in proteins, calcium, and iron critical during adolescence?",
+          "options": [
+            "Junk food provides all needed calcium",
+            "Rapid growth of muscles, bones, and blood volume requires extra nutrients for healthy development",
+            "Adolescents stop growing at age 10",
+            "Only water is needed"
+          ],
+          "answer_index": 1,
+          "answer": "Rapid growth of muscles, bones, and blood volume requires extra nutrients for healthy development",
+          "explanation": "Rapid adolescent growth increases nutritional demand.",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s02_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why do we see a sharp reflection of our face in a polished mirror, but NOT in a rough brick wall?",
+          "options": [
+            "Light cannot hit rough walls",
+            "A smooth mirror reflects light rays neatly in one regular direction, whereas a rough wall scatters light randomly in all directions",
+            "Brick walls absorb 100% of light",
+            "Mirrors emit their own light"
+          ],
+          "answer_index": 1,
+          "answer": "A smooth mirror reflects light rays neatly in one regular direction, whereas a rough wall scatters light randomly in all directions",
+          "explanation": "Regular vs. diffused reflection.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s02_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Why should you NEVER look directly at a solar eclipse with naked eyes?",
+          "options": [
+            "Because the Moon shoots rays",
+            "Intense sunlight can permanently burn the eye's retina—always use certified solar filters or indirect pinhole projection",
+            "Because eclipses freeze eyes",
+            "Eclipses happen only at midnight"
+          ],
+          "answer_index": 1,
+          "answer": "Intense sunlight can permanently burn the eye's retina—always use certified solar filters or indirect pinhole projection",
+          "explanation": "Crucial eye-safety rule for viewing solar eclipses.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s02_q25",
+          "question_number": 25
+        },
+        {
+          "question": "What is the difference between Earth's ROTATION and Earth's REVOLUTION?",
+          "options": [
+            "Rotation takes 365 days; revolution takes 24 hours",
+            "Rotation is spinning on its own axis (~24 h, causing day/night); revolution is orbiting the Sun (~365 days, causing seasons with a tilted axis)",
+            "Both mean the exact same thing",
+            "Revolution causes day and night"
+          ],
+          "answer_index": 1,
+          "answer": "Rotation is spinning on its own axis (~24 h, causing day/night); revolution is orbiting the Sun (~365 days, causing seasons with a tilted axis)",
+          "explanation": "Two distinct planetary motions with distinct effects.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s02_q26",
+          "question_number": 26
+        },
+        {
+          "question": "How are a classroom hand shadow and a solar eclipse scientifically related?",
+          "options": [
+            "Eclipses are caused by clouds",
+            "Hand shadows are caused by gravity",
+            "Both are formed by the exact same principle: straight-line light blocked by an opaque object casting a shadow!",
+            "They are completely unrelated"
+          ],
+          "answer_index": 2,
+          "answer": "Both are formed by the exact same principle: straight-line light blocked by an opaque object casting a shadow!",
+          "explanation": "Unity of physical laws from classroom to cosmos!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s02_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a PHYSICAL change?",
+          "options": [
+            "Rusting of iron",
+            "Folding of paper",
+            "Melting of ice",
+            "Boiling of water"
+          ],
+          "answer_index": 0,
+          "answer": "Rusting of iron",
+          "explanation": "Rusting is a chemical change; the other three are physical changes.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s02_q28",
+          "question_number": 28
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a METAL?",
+          "options": [
+            "Sulphur",
+            "Aluminum",
+            "Copper",
+            "Iron"
+          ],
+          "answer_index": 0,
+          "answer": "Sulphur",
+          "explanation": "Sulphur is a non-metal; iron, copper, and aluminum are metals.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s02_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being an ACIDIC substance?",
+          "options": [
+            "Vinegar",
+            "Tamarind juice",
+            "Soap solution",
+            "Lemon juice"
+          ],
+          "answer_index": 2,
+          "answer": "Soap solution",
+          "explanation": "Soap solution is basic; the other three are acidic.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s02_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a LIFE PROCESS?",
+          "options": [
+            "Nutrition",
+            "Rusting",
+            "Excretion",
+            "Respiration"
+          ],
+          "answer_index": 1,
+          "answer": "Rusting",
+          "explanation": "Rusting is a non-living chemical corrosion of iron, not a life process.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s02_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Which modern clock technology uses tiny vibrating quartz crystals to keep ultra-accurate time?",
+          "options": [
+            "Quartz clocks and digital watches",
+            "Sundials",
+            "Water clocks",
+            "Sandglasses"
+          ],
+          "answer_index": 0,
+          "answer": "Quartz clocks and digital watches",
+          "explanation": "Quartz oscillations provide high precision in modern timekeepers.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s02_q32",
+          "question_number": 32
+        },
+        {
+          "question": "How do plants and animals depend on each other's life processes?",
+          "options": [
+            "They never interact",
+            "Plants eat animals only",
+            "Animals supply sunlight to plants",
+            "Plants supply food and oxygen via photosynthesis, while animals release carbon dioxide used by plants"
+          ],
+          "answer_index": 3,
+          "answer": "Plants supply food and oxygen via photosynthesis, while animals release carbon dioxide used by plants",
+          "explanation": "Mutual interdependence sustains Earth's biosphere.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s02_q33",
+          "question_number": 33
+        },
+        {
+          "question": "If an adolescent notices their growth spurt starting a year earlier or later than a friend's, what does science tell us?",
+          "options": [
+            "Everyone must grow on the exact same date",
+            "Growth stops at age 11",
+            "Something must be wrong",
+            "It is completely normal—every individual grows and matures at their own unique healthy pace"
+          ],
+          "answer_index": 3,
+          "answer": "It is completely normal—every individual grows and matures at their own unique healthy pace",
+          "explanation": "Normalizes natural individual timelines during adolescence.",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s02_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Why is collaborating and discussing ideas with classmates valuable in science?",
+          "options": [
+            "So nobody has to do experiments",
+            "Peers help spot details we missed, suggest new hypotheses, and improve experimental designs",
+            "So everyone guesses blindly",
+            "Collaboration is discouraged in science"
+          ],
+          "answer_index": 1,
+          "answer": "Peers help spot details we missed, suggest new hypotheses, and improve experimental designs",
+          "explanation": "Scientific progress thrives on peer collaboration.",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s02_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Which mode of heat transfer drives warm air rising and cool air rushing in to create winds in nature?",
+          "options": [
+            "Convection",
+            "Conduction through rocks only",
+            "Reflection",
+            "Photosynthesis"
+          ],
+          "answer_index": 0,
+          "answer": "Convection",
+          "explanation": "Convection currents in fluids (air and water) drive winds and ocean currents.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s02_q36",
+          "question_number": 36
+        },
+        {
+          "question": "What happens to an opaque object's shadow if you turn OFF the light source completely in a dark room?",
+          "options": [
+            "The shadow turns white",
+            "The shadow disappears completely because a shadow needs a light source to exist!",
+            "The shadow becomes darker and stays forever",
+            "Nothing changes"
+          ],
+          "answer_index": 1,
+          "answer": "The shadow disappears completely because a shadow needs a light source to exist!",
+          "explanation": "Three essentials for a shadow: light source, opaque object, and screen.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s02_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Which of the following is a TRUE statement about scientific knowledge?",
+          "options": [
+            "It never changes after Grade 6",
+            "It relies on rumors",
+            "It only applies inside schools",
+            "It evolves as new tools and experiments provide better evidence"
+          ],
+          "answer_index": 3,
+          "answer": "It evolves as new tools and experiments provide better evidence",
+          "explanation": "Ever-evolving nature of science.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s02_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Why does Chapter 1 say that scientific knowledge comes with RESPONSIBILITY?",
+          "options": [
+            "Because science should be kept secret",
+            "Because understanding how human actions affect air, water, climate, and ecosystems helps us protect nature and make wise choices",
+            "Because only scientists use water",
+            "Because technology has no impact"
+          ],
+          "answer_index": 1,
+          "answer": "Because understanding how human actions affect air, water, climate, and ecosystems helps us protect nature and make wise choices",
+          "explanation": "Connects science to ethical and environmental stewardship.",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s02_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Which everyday device uses reflection from TWO angled mirrors to see over walls or around corners?",
+          "options": [
+            "A thermometer",
+            "A sundial",
+            "A periscope",
+            "A battery"
+          ],
+          "answer_index": 2,
+          "answer": "A periscope",
+          "explanation": "Periscopes apply reflection of light.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s02_q40",
+          "question_number": 40
+        },
+        {
+          "question": "Which of the following shows a correct pairing of a Grade 7 topic and an everyday example?",
+          "options": [
+            "Physical change — Ripening of mango",
+            "Acid–base indicator — Turmeric turning reddish-brown in soap",
+            "Non-metal — Copper wire",
+            "Solar eclipse — Earth between Sun and Moon"
+          ],
+          "answer_index": 1,
+          "answer": "Acid–base indicator — Turmeric turning reddish-brown in soap",
+          "explanation": "Turmeric + soap is the signature indicator example in Chapter 1.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s02_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Why is avoiding tobacco, alcohol, and addictive drugs especially crucial during adolescence?",
+          "options": [
+            "They improve memory",
+            "They harm developing brains, lungs, and organs and can cause lifelong addiction",
+            "They make bones taller",
+            "They provide calcium"
+          ],
+          "answer_index": 1,
+          "answer": "They harm developing brains, lungs, and organs and can cause lifelong addiction",
+          "explanation": "Protecting growing adolescent bodies and minds.",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s02_q42",
+          "question_number": 42
+        },
+        {
+          "question": "If you place a metal spoon and a plastic spoon in hot tea, which handle warms up faster and why?",
+          "options": [
+            "Both warm up identically",
+            "The metal spoon, because metals are good conductors of heat while plastic is an insulator",
+            "Neither warms up",
+            "The plastic spoon, because plastic conducts heat best"
+          ],
+          "answer_index": 1,
+          "answer": "The metal spoon, because metals are good conductors of heat while plastic is an insulator",
+          "explanation": "Conduction comparison between metal and plastic.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s02_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which step comes RIGHT AFTER running a fair experiment and recording data?",
+          "options": [
+            "Changing the data to match the guess",
+            "Throwing away the notebook",
+            "Analyzing the data and drawing an evidence-based conclusion",
+            "Never looking at the results"
+          ],
+          "answer_index": 2,
+          "answer": "Analyzing the data and drawing an evidence-based conclusion",
+          "explanation": "Data analysis leads to evidence-based conclusions.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s02_q44",
+          "question_number": 44
+        },
+        {
+          "question": "What does a 'closed circuit' mean in electricity?",
+          "options": [
+            "A circuit locked inside a box",
+            "A complete, unbroken loop connecting the power source, wires, switch (ON), and device so current flows",
+            "A broken wire with a gap",
+            "A switch turned OFF"
+          ],
+          "answer_index": 1,
+          "answer": "A complete, unbroken loop connecting the power source, wires, switch (ON), and device so current flows",
+          "explanation": "Closed = complete path; Open = broken path.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s02_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Which of the following is a chemical change that happens inside our OWN bodies every day?",
+          "options": [
+            "Walking across a room",
+            "Digestion of food and cellular respiration",
+            "Combing hair",
+            "Cutting fingernails"
+          ],
+          "answer_index": 1,
+          "answer": "Digestion of food and cellular respiration",
+          "explanation": "Digestion and respiration chemically transform nutrients.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s02_q46",
+          "question_number": 46
+        },
+        {
+          "question": "What is the exact alignment of Sun, Earth, and Moon during a LUNAR eclipse?",
+          "options": [
+            "Sun — Earth — Moon (Earth casts its shadow on the Moon)",
+            "Moon — Sun — Earth",
+            "Earth — Sun — Moon",
+            "Sun — Moon — Earth"
+          ],
+          "answer_index": 0,
+          "answer": "Sun — Earth — Moon (Earth casts its shadow on the Moon)",
+          "explanation": "Earth blocks sunlight from reaching the Moon.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s02_q47",
+          "question_number": 47
+        },
+        {
+          "question": "What is the exact alignment of Sun, Earth, and Moon during a SOLAR eclipse?",
+          "options": [
+            "Earth — Sun — Moon",
+            "Sun — Moon — Earth (Moon casts its shadow on Earth)",
+            "Sun — Earth — Moon",
+            "Moon — Sun — Earth"
+          ],
+          "answer_index": 1,
+          "answer": "Sun — Moon — Earth (Moon casts its shadow on Earth)",
+          "explanation": "The Moon blocks sunlight from reaching a region on Earth.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s02_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Why is recording unexpected or 'failed' results honestly considered a sign of a GREAT scientist?",
+          "options": [
+            "Because experiments never fail",
+            "Unexpected results often reveal hidden flaws or brand-new discoveries—honesty is the backbone of science!",
+            "So they get lower marks",
+            "Because fake data is always better"
+          ],
+          "answer_index": 1,
+          "answer": "Unexpected results often reveal hidden flaws or brand-new discoveries—honesty is the backbone of science!",
+          "explanation": "Scientific integrity drives real discovery.",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s02_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Which sentence BEST describes how the chapters of Grade 7 Curiosity fit together?",
+          "options": [
+            "Chemistry, physics, biology, and astronomy are interconnected parts of one unified scientific exploration of nature",
+            "Every chapter is completely unrelated to the others",
+            "Only physics matters in Grade 7",
+            "Science is purely memorization"
+          ],
+          "answer_index": 0,
+          "answer": "Chemistry, physics, biology, and astronomy are interconnected parts of one unified scientific exploration of nature",
+          "explanation": "Highlights the unified theme of Grade 7 Chapter 1.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s02_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "level": 3,
+      "title": "Level 3: Intermediate — Motion, Life Processes, Adolescence & Eclipses",
+      "difficulty": "Medium",
+      "recommended_time_minutes": 35,
+      "passing_score_percent": 70,
+      "questions": [
+        {
+          "question": "A student spills yellow turmeric curry on a white shirt, scrubs it with soap (turning it reddish-brown), and then rubs fresh lemon juice on the reddish-brown spot. What happens, and why?",
+          "options": [
+            "The spot turns back to YELLOW because acidic lemon juice neutralizes the basic soap!",
+            "The cloth dissolves instantly",
+            "The spot turns pitch black",
+            "Nothing happens"
+          ],
+          "answer_index": 0,
+          "answer": "The spot turns back to YELLOW because acidic lemon juice neutralizes the basic soap!",
+          "explanation": "Acidic lemon juice reverses the basic soap color change on turmeric!",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s03_q01",
+          "question_number": 1
+        },
+        {
+          "question": "A student tests whether salt water conducts electricity better than pure distilled water using a battery, wires, and an LED bulb. Which factor MUST stay identical in both beakers for a fair test?",
+          "options": [
+            "Different volumes of water",
+            "Same volume of water, same battery/LED, and same spacing and depth of the two wire tips dipped in the liquid",
+            "Different batteries",
+            "Different LEDs"
+          ],
+          "answer_index": 1,
+          "answer": "Same volume of water, same battery/LED, and same spacing and depth of the two wire tips dipped in the liquid",
+          "explanation": "Controlling apparatus and geometry isolates the effect of dissolved salt.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s03_q02",
+          "question_number": 2
+        },
+        {
+          "question": "A student wants to check if a metal spoon and a wooden spoon sitting on a desk for 3 hours are at the same temperature. Touching them makes the metal spoon feel colder! What happens when they measure BOTH with a thermometer?",
+          "options": [
+            "Wood reads 10 °C hotter than room air",
+            "Thermometers cannot measure wood",
+            "BOTH read the exact same room temperature—metal only FEELS colder because it conducts heat away from your warm hand faster than wood!",
+            "Metal reads 10 °C colder than wood"
+          ],
+          "answer_index": 2,
+          "answer": "BOTH read the exact same room temperature—metal only FEELS colder because it conducts heat away from your warm hand faster than wood!",
+          "explanation": "Classic Grade 7 demonstration of why thermometers beat bare touch!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s03_q03",
+          "question_number": 3
+        },
+        {
+          "question": "A cyclist rides 150 m in 30 s, rests for 10 s, and then rides another 250 m in 40 s. What is the cyclist's AVERAGE speed for the entire 80-second trip?",
+          "options": [
+            "5.71 m/s",
+            "6.25 m/s",
+            "10 m/s",
+            "5 m/s (Total distance = 400 m; Total time = 80 s → 400 ÷ 80 = 5 m/s)"
+          ],
+          "answer_index": 3,
+          "answer": "5 m/s (Total distance = 400 m; Total time = 80 s → 400 ÷ 80 = 5 m/s)",
+          "explanation": "Average speed = Total Distance ÷ Total Time = (150 + 250) ÷ (30 + 10 + 40) = 400 ÷ 80 = 5 m/s!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s03_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Why does a pendulum clock keep steady time even if the swing becomes slightly smaller over time (as long as the pendulum's LENGTH stays fixed)?",
+          "options": [
+            "Because the time period of a simple pendulum depends mainly on its LENGTH (and gravity), not on small changes in swing size or bob mass!",
+            "Because air speeds it up",
+            "Because pendulums have batteries inside the bob",
+            "Because gravity turns off"
+          ],
+          "answer_index": 0,
+          "answer": "Because the time period of a simple pendulum depends mainly on its LENGTH (and gravity), not on small changes in swing size or bob mass!",
+          "explanation": "Previews Galileo's pendulum discovery in Chapter 8!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s03_q05",
+          "question_number": 5
+        },
+        {
+          "question": "A student compares two changes:\n• Change 1: Dissolving 2 spoons of salt in water.\n• Change 2: Mixing baking soda with vinegar (which fizzes vigorously releasing gas bubbles).\nWhich is physical and which is chemical?",
+          "options": [
+            "Change 1 = Chemical; Change 2 = Physical",
+            "Both are chemical",
+            "Both are physical",
+            "Change 1 = Physical (salt can be recovered by evaporation); Change 2 = Chemical (new gas CO₂ is formed!)"
+          ],
+          "answer_index": 3,
+          "answer": "Change 1 = Physical (salt can be recovered by evaporation); Change 2 = Chemical (new gas CO₂ is formed!)",
+          "explanation": "Fizzing gas production is a classic clue of a chemical reaction.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s03_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Why does coating an iron bridge with paint or zinc (galvanization) prevent rusting?",
+          "options": [
+            "Paint turns iron into plastic",
+            "Paint makes iron magnetic",
+            "It creates a barrier blocking moist air (oxygen and water) from contacting the iron surface, stopping the rusting chemical reaction!",
+            "Paint cools iron to 0 °C"
+          ],
+          "answer_index": 2,
+          "answer": "It creates a barrier blocking moist air (oxygen and water) from contacting the iron surface, stopping the rusting chemical reaction!",
+          "explanation": "Preventing contact with air + moisture halts rusting.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s03_q07",
+          "question_number": 7
+        },
+        {
+          "question": "When you blow out a candle, a thin trail of white smoke rises. If you bring a lit match near that smoke trail (without touching the wick), the flame jumps down the smoke and relights the candle! What does this prove?",
+          "options": [
+            "Smoke is made of pure oxygen",
+            "The white trail contains unburnt WAX VAPOUR—showing that wax melts (physical), vaporizes (physical), and burns as vapour (chemical)!",
+            "Matches have magnets",
+            "Wicks are made of petrol"
+          ],
+          "answer_index": 1,
+          "answer": "The white trail contains unburnt WAX VAPOUR—showing that wax melts (physical), vaporizes (physical), and burns as vapour (chemical)!",
+          "explanation": "Fun hands-on inquiry experiment showing wax combustion!",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s03_q08",
+          "question_number": 8
+        },
+        {
+          "question": "A student places a potted green plant in bright sunlight and another identical plant in a dark closet for 3 days. Which leaf will test positive for STARCH (made by photosynthesis)?",
+          "options": [
+            "The leaf from the sunlit plant only, because sunlight is required for photosynthesis to produce starch!",
+            "The dark-closet plant only",
+            "Both equally",
+            "Neither"
+          ],
+          "answer_index": 0,
+          "answer": "The leaf from the sunlit plant only, because sunlight is required for photosynthesis to produce starch!",
+          "explanation": "Directly proves sunlight's essential role in plant food-making.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s03_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Why does your heartbeat rate AND breathing rate both increase together when you climb 4 flights of stairs quickly?",
+          "options": [
+            "Stairs have less oxygen",
+            "Active leg muscles need more oxygen and glucose for faster respiration, so lungs breathe faster to take in O₂ and the heart pumps blood faster to deliver it!",
+            "Climbing shrinks lungs",
+            "The heart stops working on flat ground"
+          ],
+          "answer_index": 1,
+          "answer": "Active leg muscles need more oxygen and glucose for faster respiration, so lungs breathe faster to take in O₂ and the heart pumps blood faster to deliver it!",
+          "explanation": "Integrates animal respiration and circulation seamlessly!",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s03_q10",
+          "question_number": 10
+        },
+        {
+          "question": "During adolescence, why is it healthier to eat roasted chana, fruits, milk, and spinach rather than packaged chips and sugary sodas?",
+          "options": [
+            "Whole foods have zero energy",
+            "Chips have too much calcium",
+            "Sodas contain too much iron",
+            "Whole foods supply real proteins, calcium, iron, and vitamins for growing tissues, whereas chips and sodas add empty calories, excess sugar, and salt without building nutrients"
+          ],
+          "answer_index": 3,
+          "answer": "Whole foods supply real proteins, calcium, iron, and vitamins for growing tissues, whereas chips and sodas add empty calories, excess sugar, and salt without building nutrients",
+          "explanation": "Connects adolescent biology to smart nutrition.",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s03_q11",
+          "question_number": 11
+        },
+        {
+          "question": "A student shines a torch at a wooden ball in a dark room and sees a round shadow on the wall behind it. If the student moves the ball CLOSER to the torch (farther from the wall), how does the shadow change?",
+          "options": [
+            "The shadow turns square",
+            "The shadow becomes LARGER on the wall!",
+            "The shadow disappears",
+            "The shadow becomes smaller"
+          ],
+          "answer_index": 1,
+          "answer": "The shadow becomes LARGER on the wall!",
+          "explanation": "Closer to the light source blocks a wider cone of straight-line rays, enlarging the shadow!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s03_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Why does a total SOLAR eclipse occur ONLY on a New Moon day, and a LUNAR eclipse occur ONLY on a Full Moon night?",
+          "options": [
+            "Solar eclipse requires Moon between Sun and Earth (New Moon position); Lunar eclipse requires Earth between Sun and Moon (Full Moon position)!",
+            "Solar eclipses happen only on Full Moon nights",
+            "Lunar eclipses happen only on New Moon days",
+            "Eclipses happen randomly on any day"
+          ],
+          "answer_index": 0,
+          "answer": "Solar eclipse requires Moon between Sun and Earth (New Moon position); Lunar eclipse requires Earth between Sun and Moon (Full Moon position)!",
+          "explanation": "Connects orbital alignment directly to lunar phases!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s03_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Why don't we get a solar eclipse EVERY single New Moon and a lunar eclipse EVERY single Full Moon?",
+          "options": [
+            "Because clouds block eclipses",
+            "Because the Sun moves away every second month",
+            "Because the Moon stops orbiting",
+            "Because the Moon's orbit is slightly tilted (~5°) relative to Earth's orbit, so most months the Moon's shadow misses slightly above or below Earth!"
+          ],
+          "answer_index": 3,
+          "answer": "Because the Moon's orbit is slightly tilted (~5°) relative to Earth's orbit, so most months the Moon's shadow misses slightly above or below Earth!",
+          "explanation": "Classic astronomy insight explaining eclipse rarity!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s03_q14",
+          "question_number": 14
+        },
+        {
+          "question": "A student builds a simple circuit with 1 battery, 2 wires, and 1 bulb, and inserts different test objects into a gap:\n• Iron nail → Bulb glows\n• Graphite pencil lead → Bulb glows\n• Plastic ruler → Bulb stays OFF\n• Wooden stick → Bulb stays OFF\nWhat surprising non-metal conductor did this experiment reveal?",
+          "options": [
+            "Graphite (carbon inside pencil lead) conducts electricity even though it is a non-metal!",
+            "Wood conducts electricity",
+            "Plastic is a metal",
+            "Iron is an insulator"
+          ],
+          "answer_index": 0,
+          "answer": "Graphite (carbon inside pencil lead) conducts electricity even though it is a non-metal!",
+          "explanation": "Previews the famous graphite exception in Chapter 4 (Metals and Non-metals)!",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s03_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Why do farmers add slaked lime (a base) to overly ACIDIC farm soil?",
+          "options": [
+            "To neutralize excess acidity so crops can grow healthily—an everyday real-world application of acid–base neutralization!",
+            "To turn soil into marble",
+            "To make soil even more acidic",
+            "To stop rainwater from soaking in"
+          ],
+          "answer_index": 0,
+          "answer": "To neutralize excess acidity so crops can grow healthily—an everyday real-world application of acid–base neutralization!",
+          "explanation": "Real-world agricultural chemistry.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s03_q16",
+          "question_number": 16
+        },
+        {
+          "question": "Similarly, why does rubbing a mild base like baking soda paste on a painful ant sting bring quick relief?",
+          "options": [
+            "Ant stings are made of soap",
+            "Ant stings inject acidic formic acid into skin; mild basic baking soda neutralizes the acid!",
+            "Baking soda dissolves the skin",
+            "Baking soda freezes skin"
+          ],
+          "answer_index": 1,
+          "answer": "Ant stings inject acidic formic acid into skin; mild basic baking soda neutralizes the acid!",
+          "explanation": "Connects acid–base neutralization to everyday first aid!",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s03_q17",
+          "question_number": 17
+        },
+        {
+          "question": "In a coastal town, why does a cool SEA BREEZE blow from the ocean toward the land during hot sunny afternoons?",
+          "options": [
+            "Water heats up faster than land",
+            "Land heats up faster than water under sunlight; warm air over land rises, and cooler denser air from the sea rushes in to take its place (convection)!",
+            "Ocean fish push the air",
+            "Land freezes in the afternoon"
+          ],
+          "answer_index": 1,
+          "answer": "Land heats up faster than water under sunlight; warm air over land rises, and cooler denser air from the sea rushes in to take its place (convection)!",
+          "explanation": "Previews natural convection in Chapter 7 (Heat Transfer in Nature)!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s03_q18",
+          "question_number": 18
+        },
+        {
+          "question": "Why do people prefer wearing light-colored or white cotton clothes in hot Indian summers, and dark woollen clothes in cold winters?",
+          "options": [
+            "White clothes generate ice",
+            "Light colors reflect most solar radiation (keeping us cooler), while dark colors absorb more solar radiation (keeping us warmer)!",
+            "Dark clothes reflect 100% of sunlight",
+            "Color has no effect on heat absorption"
+          ],
+          "answer_index": 1,
+          "answer": "Light colors reflect most solar radiation (keeping us cooler), while dark colors absorb more solar radiation (keeping us warmer)!",
+          "explanation": "Connects radiation heat transfer to everyday clothing choices.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s03_q19",
+          "question_number": 19
+        },
+        {
+          "question": "A student runs an experiment testing how fast 3 liquids evaporate: water, rubbing alcohol, and mustard oil. To make it a FAIR test, what must stay identical?",
+          "options": [
+            "Same number of drops (volume), same flat plate surface, same room temperature, and same airflow for all three liquids",
+            "Different temperatures for each",
+            "Different volumes",
+            "One in sunlight and two in a fridge"
+          ],
+          "answer_index": 0,
+          "answer": "Same number of drops (volume), same flat plate surface, same room temperature, and same airflow for all three liquids",
+          "explanation": "Core controlled-variable experimental design.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s03_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Why is a scientific GRAPH (like a distance-vs.-time graph) often even more helpful than a long table of numbers?",
+          "options": [
+            "Graphs never need numbers",
+            "A graph lets you instantly see trends, patterns, and speeds visually—a steeper straight line immediately shows faster motion!",
+            "Tables are always wrong",
+            "Graphs only work in math"
+          ],
+          "answer_index": 1,
+          "answer": "A graph lets you instantly see trends, patterns, and speeds visually—a steeper straight line immediately shows faster motion!",
+          "explanation": "Connects data visualization to Chapter 8 motion graphs.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s03_q21",
+          "question_number": 21
+        },
+        {
+          "question": "On a distance-vs.-time graph, what does a completely FLAT (horizontal) straight line mean?",
+          "options": [
+            "The object is moving infinitely fast",
+            "The object is stationary (at REST—distance is not changing as time passes!)",
+            "Time has stopped",
+            "The object is accelerating"
+          ],
+          "answer_index": 1,
+          "answer": "The object is stationary (at REST—distance is not changing as time passes!)",
+          "explanation": "Key motion-graph interpretation.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s03_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Which branch(es) of science are involved when a solar panel on a school roof powers an electric classroom fan?",
+          "options": [
+            "Only history",
+            "Physics (light → electricity → motion in circuits) AND Materials/Chemistry (silicon semiconductors and copper wiring)!",
+            "Only biology",
+            "None of the sciences"
+          ],
+          "answer_index": 1,
+          "answer": "Physics (light → electricity → motion in circuits) AND Materials/Chemistry (silicon semiconductors and copper wiring)!",
+          "explanation": "Reinforces the interconnectedness of science.",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s03_q23",
+          "question_number": 23
+        },
+        {
+          "question": "A student reads a viral social-media post claiming 'Drinking a magic colored potion cures every illness overnight!' How would a student with strong SCIENTIFIC TEMPER respond?",
+          "options": [
+            "Drink it without checking",
+            "Believe it because it has many likes",
+            "Question the claim calmly, check for reliable scientific/medical evidence from trusted experts, and avoid sharing unproven rumors!",
+            "Share it immediately to 100 friends"
+          ],
+          "answer_index": 2,
+          "answer": "Question the claim calmly, check for reliable scientific/medical evidence from trusted experts, and avoid sharing unproven rumors!",
+          "explanation": "Practical 21st-century scientific temper!",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s03_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Why does a plane mirror make your raised RIGHT hand appear as the image's LEFT hand?",
+          "options": [
+            "Because a plane mirror causes LATERAL INVERSION (left–right reversal of the image)!",
+            "Because light curves sideways",
+            "Because mirrors flip upside down",
+            "Because your eyes swap hands"
+          ],
+          "answer_index": 0,
+          "answer": "Because a plane mirror causes LATERAL INVERSION (left–right reversal of the image)!",
+          "explanation": "Previews lateral inversion in Chapter 11 (Light: Shadows and Reflections)!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s03_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Why is the word 'AMBULANCE' painted laterally inverted (mirror-written) on the front hood of emergency ambulances?",
+          "options": [
+            "So it glows in the dark",
+            "To confuse pedestrians",
+            "Because painters made a mistake",
+            "So drivers ahead looking in their rear-view mirror see the reflected word reading right-way-round as 'AMBULANCE' and immediately give way!"
+          ],
+          "answer_index": 3,
+          "answer": "So drivers ahead looking in their rear-view mirror see the reflected word reading right-way-round as 'AMBULANCE' and immediately give way!",
+          "explanation": "Brilliant everyday safety application of plane-mirror lateral inversion!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s03_q26",
+          "question_number": 26
+        },
+        {
+          "question": "If you heat one end of a copper rod, an iron rod, and a glass rod of the exact same size with small wax balls stuck along them, which rod's wax balls drop off FIRST?",
+          "options": [
+            "Glass rod",
+            "All three drop at the exact same second",
+            "None of them drop",
+            "Copper rod (copper is an excellent thermal conductor, faster than iron and far faster than insulating glass!)"
+          ],
+          "answer_index": 3,
+          "answer": "Copper rod (copper is an excellent thermal conductor, faster than iron and far faster than insulating glass!)",
+          "explanation": "Classic conduction lab comparing metals and non-metals.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s03_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Why do birds puff up their feathers on freezing winter mornings, and why do people wear two thin sweaters instead of one thick sweater?",
+          "options": [
+            "Air conducts heat very fast",
+            "Trapped layers of still AIR (a poor conductor of heat!) act as thermal insulation, slowing down body heat loss to the cold surroundings!",
+            "Two sweaters are heavier so gravity warms you",
+            "Feathers generate electricity"
+          ],
+          "answer_index": 1,
+          "answer": "Trapped layers of still AIR (a poor conductor of heat!) act as thermal insulation, slowing down body heat loss to the cold surroundings!",
+          "explanation": "Air as a thermal insulator connects biology and physics!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s03_q28",
+          "question_number": 28
+        },
+        {
+          "question": "A student places a white flower with its freshly cut stem into a glass of red food-colored water. By the next morning, red streaks appear in the white petals! What life process did this prove?",
+          "options": [
+            "Photosynthesis turning petals red",
+            "Water transport upward through internal conducting tubes (xylem) from the stem all the way to the petals!",
+            "Rusting of stems",
+            "Digestion in flowers"
+          ],
+          "answer_index": 1,
+          "answer": "Water transport upward through internal conducting tubes (xylem) from the stem all the way to the petals!",
+          "explanation": "Simple visual proof of internal water transport in plants!",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s03_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Why does an athlete breathe more deeply and rapidly for a couple of minutes EVEN AFTER finishing a hard sprint?",
+          "options": [
+            "To repay the oxygen demand built up in muscles during the sprint and clear excess carbon dioxide!",
+            "Because they forgot to stop breathing",
+            "Because lungs expand permanently",
+            "Because air has less nitrogen after running"
+          ],
+          "answer_index": 0,
+          "answer": "To repay the oxygen demand built up in muscles during the sprint and clear excess carbon dioxide!",
+          "explanation": "Connects respiration physiology to everyday sports.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s03_q30",
+          "question_number": 30
+        },
+        {
+          "question": "Which statement accurately distinguishes a SCIENTIFIC THEORY from a casual everyday 'guess'?",
+          "options": [
+            "A scientific theory is a well-tested explanation supported by extensive repeatable experimental evidence, not a random guess",
+            "Both mean the exact same thing",
+            "A theory has zero evidence",
+            "A guess is always more accurate than a theory"
+          ],
+          "answer_index": 0,
+          "answer": "A scientific theory is a well-tested explanation supported by extensive repeatable experimental evidence, not a random guess",
+          "explanation": "Builds accurate scientific vocabulary.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s03_q31",
+          "question_number": 31
+        },
+        {
+          "question": "When you dissolve sugar in warm water vs. burn sugar in a dry spoon until it turns black carbon, how do these two changes compare?",
+          "options": [
+            "Dissolving is chemical; burning is physical",
+            "Dissolving sugar is a reversible physical change (sugar stays sugar); burning sugar into black carbon is an irreversible chemical change!",
+            "Both are physical changes",
+            "Both are chemical changes"
+          ],
+          "answer_index": 1,
+          "answer": "Dissolving sugar is a reversible physical change (sugar stays sugar); burning sugar into black carbon is an irreversible chemical change!",
+          "explanation": "Sharpens physical vs. chemical distinction on the same substance!",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s03_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Why do iron ships in salty ocean water rust MUCH faster than iron tools kept inside a dry desert house?",
+          "options": [
+            "Ocean water has no oxygen",
+            "Iron melts in oceans",
+            "Rusting requires BOTH oxygen and moisture—and dissolved sea salt speeds up the chemical rusting reaction dramatically!",
+            "Desert houses have too much water"
+          ],
+          "answer_index": 2,
+          "answer": "Rusting requires BOTH oxygen and moisture—and dissolved sea salt speeds up the chemical rusting reaction dramatically!",
+          "explanation": "Links environmental factors to chemical reaction speed.",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s03_q33",
+          "question_number": 33
+        },
+        {
+          "question": "Which of the following is an example of TRADITIONAL INDIAN KNOWLEDGE that aligns closely with modern science?",
+          "options": [
+            "Believing eclipses are caused by monsters swallowing the Sun",
+            "Ignoring hand hygiene",
+            "Jantar Mantar stone sundials, turmeric as a natural indicator, Bawadi/Vav rainwater harvesting, and Ayurvedic awareness of seasonal nutrition",
+            "Burning plastic waste"
+          ],
+          "answer_index": 2,
+          "answer": "Jantar Mantar stone sundials, turmeric as a natural indicator, Bawadi/Vav rainwater harvesting, and Ayurvedic awareness of seasonal nutrition",
+          "explanation": "Honors evidence-backed Indian heritage while rejecting superstition.",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s03_q34",
+          "question_number": 34
+        },
+        {
+          "question": "In an electric circuit, why does a bulb glow BRIGHTER when you connect two cells properly in series (positive of one to negative of the next) compared to one cell?",
+          "options": [
+            "Wires get shorter",
+            "Two cells connected properly in series supply double the electrical push (voltage), driving more current through the bulb!",
+            "Two cells block each other",
+            "One cell has no electricity"
+          ],
+          "answer_index": 1,
+          "answer": "Two cells connected properly in series supply double the electrical push (voltage), driving more current through the bulb!",
+          "explanation": "Previews multi-cell batteries in Chapter 3!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s03_q35",
+          "question_number": 35
+        },
+        {
+          "question": "What happens if you connect two cells in a torch with BOTH positive (+) terminals touching each other?",
+          "options": [
+            "They oppose each other and cancel out, so the torch bulb does NOT glow!",
+            "The bulb glows twice as brightly",
+            "The switch melts",
+            "The bulb turns blue"
+          ],
+          "answer_index": 0,
+          "answer": "They oppose each other and cancel out, so the torch bulb does NOT glow!",
+          "explanation": "Practical battery-polarity rule for circuits.",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s03_q36",
+          "question_number": 36
+        },
+        {
+          "question": "A train moves at a constant speed of 72 km/h. How many metres does it travel in 1 second (hint: 72 km = 72,000 m and 1 h = 3,600 s)?",
+          "options": [
+            "72 m/s",
+            "20 m/s (72,000 ÷ 3,600 = 20 m/s!)",
+            "2 m/s",
+            "36 m/s"
+          ],
+          "answer_index": 1,
+          "answer": "20 m/s (72,000 ÷ 3,600 = 20 m/s!)",
+          "explanation": "Converting km/h to m/s: divide by 3.6 → 72 ÷ 3.6 = 20 m/s!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s03_q37",
+          "question_number": 37
+        },
+        {
+          "question": "Why do doctors advise adolescents to get 8–9 hours of sleep every night instead of staying up late on screens?",
+          "options": [
+            "Sleep makes bones shrink",
+            "During deep sleep, the brain consolidates learning/memory and the body releases growth hormones essential for physical and mental development!",
+            "Adolescents need only 3 hours of sleep",
+            "Screens give calcium"
+          ],
+          "answer_index": 1,
+          "answer": "During deep sleep, the brain consolidates learning/memory and the body releases growth hormones essential for physical and mental development!",
+          "explanation": "Biological basis of healthy adolescent sleep.",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s03_q38",
+          "question_number": 38
+        },
+        {
+          "question": "What happens to the shadow of a vertical flagpole outdoors between 9:00 AM and 3:00 PM?",
+          "options": [
+            "It starts pointing West (long), shrinks shortest around noon, and then lengthens pointing East in the afternoon!",
+            "It points East all day",
+            "It disappears at 3:00 PM",
+            "It stays pointing straight North at 10 m length all day"
+          ],
+          "answer_index": 0,
+          "answer": "It starts pointing West (long), shrinks shortest around noon, and then lengthens pointing East in the afternoon!",
+          "explanation": "Shadows always point opposite to the Sun's position (Sun in East → shadow in West!).",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s03_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Why does a pinhole camera form an UPSIDE-DOWN (inverted) image of a bright tree outside?",
+          "options": [
+            "Because air twists images",
+            "Because light travels in straight lines—rays from the top of the tree pass straight through the tiny pinhole to the bottom of the screen, and rays from the bottom go to the top!",
+            "Because gravity flips light",
+            "Because the pinhole contains a lens"
+          ],
+          "answer_index": 1,
+          "answer": "Because light travels in straight lines—rays from the top of the tree pass straight through the tiny pinhole to the bottom of the screen, and rays from the bottom go to the top!",
+          "explanation": "Classic straight-line light proof in Chapter 11!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s03_q40",
+          "question_number": 40
+        },
+        {
+          "question": "If you test 4 liquids with blue litmus paper and red litmus paper, and Liquid X turns NEITHER blue litmus red NOR red litmus blue, what is Liquid X?",
+          "options": [
+            "A neutral liquid (like pure water or sugar solution)",
+            "Liquid iron",
+            "A strong base",
+            "A strong acid"
+          ],
+          "answer_index": 0,
+          "answer": "A neutral liquid (like pure water or sugar solution)",
+          "explanation": "Neutral liquids cause zero color change on either litmus paper.",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s03_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Why do scientists publish their experimental procedures and data openly so other scientists around the world can repeat them?",
+          "options": [
+            "Just to fill magazines",
+            "To hide their methods",
+            "So nobody else can test it",
+            "Independent verification by others catches errors, prevents bias, and confirms whether a discovery is truly reliable!"
+          ],
+          "answer_index": 3,
+          "answer": "Independent verification by others catches errors, prevents bias, and confirms whether a discovery is truly reliable!",
+          "explanation": "Peer review and reproducibility are pillars of modern science.",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s03_q42",
+          "question_number": 42
+        },
+        {
+          "question": "Which of the following is an example of a reversible physical change that is ALSO useful in recycling?",
+          "options": [
+            "Souring of milk",
+            "Burning paper into ash",
+            "Melting scrap aluminum cans and casting them into new cans",
+            "Rusting of an old car"
+          ],
+          "answer_index": 2,
+          "answer": "Melting scrap aluminum cans and casting them into new cans",
+          "explanation": "Melting and resolidifying metals preserves the metal chemically for recycling!",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s03_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Why does a copper vessel left in damp air slowly develop a dull greenish coating over months?",
+          "options": [
+            "It is just dry dust",
+            "Copper reacts slowly with moist air and carbon dioxide—a chemical change (corrosion) forming a new greenish compound on its surface!",
+            "Copper melts at room temperature",
+            "Green paint falls from the sky"
+          ],
+          "answer_index": 1,
+          "answer": "Copper reacts slowly with moist air and carbon dioxide—a chemical change (corrosion) forming a new greenish compound on its surface!",
+          "explanation": "Previews chemical corrosion of metals in Chapter 4!",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s03_q44",
+          "question_number": 44
+        },
+        {
+          "question": "How does a simple glass-prism or water-spray rainbow show that 'white' sunlight is actually more complex than it looks?",
+          "options": [
+            "Glass creates colors out of nothing",
+            "Sunlight splits into a spectrum of seven colors (VIBGYOR), proving white light is a mixture of colors!",
+            "Water paints sunlight",
+            "Rainbows happen only at night"
+          ],
+          "answer_index": 1,
+          "answer": "Sunlight splits into a spectrum of seven colors (VIBGYOR), proving white light is a mixture of colors!",
+          "explanation": "Shows how careful observation reveals hidden structure in nature.",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s03_q45",
+          "question_number": 45
+        },
+        {
+          "question": "When a seed germinates into a tree, which TWO major categories of changes occur inside it?",
+          "options": [
+            "Neither",
+            "Both physical growth in size AND countless chemical/biological changes converting water, CO₂, and minerals into living wood and leaves!",
+            "Only melting",
+            "Only physical changes"
+          ],
+          "answer_index": 1,
+          "answer": "Both physical growth in size AND countless chemical/biological changes converting water, CO₂, and minerals into living wood and leaves!",
+          "explanation": "Living growth integrates physics, chemistry, and biology.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s03_q46",
+          "question_number": 46
+        },
+        {
+          "question": "A student tests two paper airplanes of different wing shapes by throwing Plane A softly indoors and Plane B hard outdoors in wind. Why is this experiment UNFAIR?",
+          "options": [
+            "Wing shape never matters",
+            "Paper airplanes cannot fly indoors",
+            "It is completely fair",
+            "They changed THREE things at once (wing shape, throwing force, and wind/location), so they cannot tell if wing shape actually made the difference!"
+          ],
+          "answer_index": 3,
+          "answer": "They changed THREE things at once (wing shape, throwing force, and wind/location), so they cannot tell if wing shape actually made the difference!",
+          "explanation": "Classic experimental-flaw diagnosis!",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s03_q47",
+          "question_number": 47
+        },
+        {
+          "question": "How should that student fix the paper-airplane experiment to make it a FAIR test of wing shape?",
+          "options": [
+            "Use identical paper, throw both planes in the SAME calm indoor hall with the SAME throwing force/angle, and repeat 5 times each!",
+            "Throw both in a cyclone",
+            "Guess without throwing",
+            "Use cardboard for one and tissue for the other"
+          ],
+          "answer_index": 0,
+          "answer": "Use identical paper, throw both planes in the SAME calm indoor hall with the SAME throwing force/angle, and repeat 5 times each!",
+          "explanation": "Controls all extraneous variables cleanly.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s03_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Why is asking 'What if we change X?' the hallmark of a creative young experimenter?",
+          "options": [
+            "Changing one variable systematically lets you discover cause-and-effect laws rather than just passively watching!",
+            "It replaces evidence",
+            "It breaks the lab",
+            "It avoids observation"
+          ],
+          "answer_index": 0,
+          "answer": "Changing one variable systematically lets you discover cause-and-effect laws rather than just passively watching!",
+          "explanation": "Encourages active experimental curiosity.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s03_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Which statement BEST captures the transition from Grade 6 Curiosity to Grade 7 Curiosity?",
+          "options": [
+            "Grade 7 studies only astronomy",
+            "Grade 6 sparked wonder by observing the world around us; Grade 7 deepens that wonder by asking 'How?' and 'Why?' and testing mechanisms through structured inquiry across all branches of science!",
+            "Grade 6 and Grade 7 are unrelated",
+            "Grade 7 drops all experiments"
+          ],
+          "answer_index": 1,
+          "answer": "Grade 6 sparked wonder by observing the world around us; Grade 7 deepens that wonder by asking 'How?' and 'Why?' and testing mechanisms through structured inquiry across all branches of science!",
+          "explanation": "Bridges Grade 6 and Grade 7 seamlessly.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s03_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "level": 4,
+      "title": "Level 4: Proficient — Experimental Design, Quantitative Reasoning & Connections",
+      "difficulty": "Medium-Hard",
+      "recommended_time_minutes": 40,
+      "passing_score_percent": 75,
+      "questions": [
+        {
+          "question": "A student designs an experiment to test how pendulum length affects its swing time (time period):\n• Pendulum 1: 25 cm string, 50 g bob → 20 swings in 20 s (1.0 s/swing)\n• Pendulum 2: 100 cm string, 50 g bob → 20 swings in 40 s (2.0 s/swing)\nWhat pattern does this data reveal, and why did the student time 20 swings instead of just 1 swing?",
+          "options": [
+            "Longer string = longer time period (4× length doubled the period!); timing 20 swings and dividing by 20 greatly reduces human stopwatch reaction-time error!",
+            "Length has no effect on swing time",
+            "Mass caused the change",
+            "Shorter string = slower swing; timing 1 swing is always more accurate"
+          ],
+          "answer_index": 0,
+          "answer": "Longer string = longer time period (4× length doubled the period!); timing 20 swings and dividing by 20 greatly reduces human stopwatch reaction-time error!",
+          "explanation": "Combines pendulum physics with smart experimental error-reduction!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s04_q01",
+          "question_number": 1
+        },
+        {
+          "question": "A student records the distance travelled by a toy car every 2 seconds:\n• 0 s → 0 m | 2 s → 6 m | 4 s → 12 m | 6 s → 18 m | 8 s → 18 m | 10 s → 18 m\nDescribe the toy car's motion from 0–6 s and from 6–10 s:",
+          "options": [
+            "Moving at 6 m/s the entire time",
+            "0–6 s: Constant uniform speed of 3 m/s | 6–10 s: Completely at rest (0 m/s)!",
+            "0–6 s: At rest | 6–10 s: Moving at 18 m/s",
+            "Moving backwards from 6–10 s"
+          ],
+          "answer_index": 1,
+          "answer": "0–6 s: Constant uniform speed of 3 m/s | 6–10 s: Completely at rest (0 m/s)!",
+          "explanation": "0–6 s increases steadily by 6 m every 2 s (3 m/s); 6–10 s stays flat at 18 m (at rest)!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s04_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Four unknown household liquids (P, Q, R, S) are tested with turmeric paper (yellow) and blue litmus paper:\n• Liquid P: Turmeric stays yellow | Blue litmus turns red\n• Liquid Q: Turmeric turns reddish-brown | Blue litmus stays blue\n• Liquid R: Turmeric stays yellow | Blue litmus stays blue (red litmus also stays red)\nIdentify P, Q, and R:",
+          "options": [
+            "P = Acidic (e.g., lemon juice); Q = Basic (e.g., soap); R = Neutral (e.g., pure water)",
+            "All three are acids",
+            "P = Neutral; Q = Acidic; R = Basic",
+            "P = Basic; Q = Acidic; R = Neutral"
+          ],
+          "answer_index": 0,
+          "answer": "P = Acidic (e.g., lemon juice); Q = Basic (e.g., soap); R = Neutral (e.g., pure water)",
+          "explanation": "Acid turns blue litmus red; Base turns turmeric reddish-brown; Neutral changes neither!",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s04_q03",
+          "question_number": 3
+        },
+        {
+          "question": "A student mixes 20 mL of dilute acid with 20 mL of dilute base in a beaker and notices the beaker feels slightly WARM to the touch! What kind of change occurred?",
+          "options": [
+            "Evaporation cooling",
+            "A simple physical mixing",
+            "A chemical change (neutralization reaction) that formed new substances (salt + water) and released heat energy!",
+            "Magnetic attraction"
+          ],
+          "answer_index": 2,
+          "answer": "A chemical change (neutralization reaction) that formed new substances (salt + water) and released heat energy!",
+          "explanation": "Neutralization is an exothermic chemical reaction!",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s04_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Why do modern spacecraft and homes use vacuum-insulated thermos flasks (with shiny silvered inner walls and a vacuum gap) to keep hot tea hot AND cold water cold?",
+          "options": [
+            "Glass freezes the tea",
+            "The vacuum gap stops heat transfer by conduction AND convection (both need matter!), while shiny silvered walls reflect away heat radiation!",
+            "Silver conducts heat out rapidly",
+            "Vacuum creates heat inside"
+          ],
+          "answer_index": 1,
+          "answer": "The vacuum gap stops heat transfer by conduction AND convection (both need matter!), while shiny silvered walls reflect away heat radiation!",
+          "explanation": "Brilliant engineering application blocking ALL THREE modes of heat transfer!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s04_q05",
+          "question_number": 5
+        },
+        {
+          "question": "In a dark room, a student places an opaque 10 cm tall toy 20 cm in front of a point-source LED, and places a white screen 40 cm from the LED (20 cm behind the toy). By straight-line light geometry (similar triangles), how tall is the shadow on the screen?",
+          "options": [
+            "40 cm tall",
+            "5 cm tall",
+            "20 cm tall (screen is twice as far from the LED as the toy: 40 ÷ 20 = 2 → 2 × 10 cm = 20 cm!)",
+            "10 cm tall"
+          ],
+          "answer_index": 2,
+          "answer": "20 cm tall (screen is twice as far from the LED as the toy: 40 ÷ 20 = 2 → 2 × 10 cm = 20 cm!)",
+          "explanation": "Rectilinear propagation creates similar triangles: Shadow Height = 10 × (40/20) = 20 cm!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s04_q06",
+          "question_number": 6
+        },
+        {
+          "question": "A student stands 2 metres in front of a large flat plane mirror. How far away from the STUDENT does their reflected image appear to be?",
+          "options": [
+            "0 metres away",
+            "4 metres away (2 m to the mirror + 2 m seemingly behind the mirror!)",
+            "2 metres away",
+            "1 metre away"
+          ],
+          "answer_index": 1,
+          "answer": "4 metres away (2 m to the mirror + 2 m seemingly behind the mirror!)",
+          "explanation": "Plane mirror image distance behind mirror equals object distance in front → total = 2 + 2 = 4 m!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s04_q07",
+          "question_number": 7
+        },
+        {
+          "question": "If that student walks 0.5 metres CLOSER to the mirror (now 1.5 m from the mirror), how much closer does their image move toward them?",
+          "options": [
+            "1.0 metre closer (new total distance = 1.5 + 1.5 = 3.0 m, down from 4.0 m!)",
+            "The image stays fixed",
+            "2.0 metres closer",
+            "0.5 metres closer"
+          ],
+          "answer_index": 0,
+          "answer": "1.0 metre closer (new total distance = 1.5 + 1.5 = 3.0 m, down from 4.0 m!)",
+          "explanation": "Both object and image move 0.5 m closer to the mirror → 1.0 m closer to each other!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s04_q08",
+          "question_number": 8
+        },
+        {
+          "question": "A student tests 3 rods of identical dimensions (Copper, Steel, Glass) by placing one end in 90 °C water and measuring the temperature at the far end after 3 minutes:\n• Copper far end = 68 °C\n• Steel far end = 42 °C\n• Glass far end = 29 °C (room temp = 28 °C)\nRank the three materials from BEST thermal conductor to WORST thermal conductor:",
+          "options": [
+            "All three conduct equally",
+            "Copper > Steel > Glass",
+            "Steel > Copper > Glass",
+            "Glass > Steel > Copper"
+          ],
+          "answer_index": 1,
+          "answer": "Copper > Steel > Glass",
+          "explanation": "Higher far-end temperature rise = faster heat conduction!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s04_q09",
+          "question_number": 9
+        },
+        {
+          "question": "A student sets up a closed electric circuit with a cell, switch, copper wires, and a glowing bulb. Then they wrap a section of the wire neatly around an iron nail. When the switch is closed, tiny steel paperclips jump onto the nail! What phenomenon did the student discover?",
+          "options": [
+            "Iron nails melt in circuits",
+            "Paperclips generate electricity",
+            "Electric current flowing through a coiled wire produces a magnetic effect (an electromagnet)!",
+            "Copper is permanently magnetic"
+          ],
+          "answer_index": 2,
+          "answer": "Electric current flowing through a coiled wire produces a magnetic effect (an electromagnet)!",
+          "explanation": "Previews the magnetic effect of electric current in Chapter 3!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s04_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Why does a fuse (or miniature circuit breaker, MCB) in a home's main electrical board protect appliances and prevent fires?",
+          "options": [
+            "It cools down the wires with water",
+            "It turns plastic into copper",
+            "If too much dangerous current flows (short circuit or overload), the fuse melts or MCB trips—immediately OPENING the circuit to stop the current!",
+            "It doubles the electricity"
+          ],
+          "answer_index": 2,
+          "answer": "If too much dangerous current flows (short circuit or overload), the fuse melts or MCB trips—immediately OPENING the circuit to stop the current!",
+          "explanation": "Safety application of opening an electric circuit automatically!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s04_q11",
+          "question_number": 11
+        },
+        {
+          "question": "A runner covers the first 100 m of a track in 15 s and the next 100 m in 25 s. A classmate says: 'Their average speed is (100/15 + 100/25) ÷ 2.' Another says: 'Average speed is Total Distance ÷ Total Time = 200 ÷ 40 = 5.0 m/s.' Who is RIGHT?",
+          "options": [
+            "The first classmate",
+            "Neither is right",
+            "Both give the exact same answer",
+            "The second classmate (5.0 m/s)—average speed is ALWAYS Total Distance ÷ Total Time, not the simple average of two speeds over unequal times!"
+          ],
+          "answer_index": 3,
+          "answer": "The second classmate (5.0 m/s)—average speed is ALWAYS Total Distance ÷ Total Time, not the simple average of two speeds over unequal times!",
+          "explanation": "Crucial physics distinction: 200 m ÷ 40 s = 5.0 m/s (whereas averaging 6.67 and 4.0 gives 5.33 m/s—wrong!).",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s04_q12",
+          "question_number": 12
+        },
+        {
+          "question": "In a biology lab, a student exhales gently through a straw into a test tube of clear limewater, and the limewater turns MILKY white! What does this prove about human respiration?",
+          "options": [
+            "Exhaled breath is rich in CARBON DIOXIDE (CO₂) produced by cellular respiration inside our body!",
+            "Limewater turns milky in pure nitrogen",
+            "Exhaled breath is 100% oxygen",
+            "Straw dissolves in water"
+          ],
+          "answer_index": 0,
+          "answer": "Exhaled breath is rich in CARBON DIOXIDE (CO₂) produced by cellular respiration inside our body!",
+          "explanation": "Classic Grade 7 respiration evidence test!",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s04_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Why does a freshly cut apple slice turn brown after sitting in open air for 15 minutes, while an apple slice brushed with lemon juice stays pale much longer?",
+          "options": [
+            "Air paints the apple brown physically",
+            "Enzymes in the apple react chemically with oxygen in air (oxidation, a chemical change); acidic lemon juice slows down that chemical reaction!",
+            "Apple slices rust like iron",
+            "Lemon juice freezes the apple"
+          ],
+          "answer_index": 1,
+          "answer": "Enzymes in the apple react chemically with oxygen in air (oxidation, a chemical change); acidic lemon juice slows down that chemical reaction!",
+          "explanation": "Everyday kitchen chemistry + scientific observation!",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s04_q14",
+          "question_number": 14
+        },
+        {
+          "question": "A student places a burning candle in a dish of water and covers it with an inverted glass jar. The candle goes out in 8 seconds and water rises slightly inside the jar. Which TWO scientific concepts are connected here?",
+          "options": [
+            "Candles burn nitrogen",
+            "Combustion (chemical change) consumes OXYGEN from trapped air, and cooling/pressure drop inside the jar allows outside atmospheric pressure to push water upward!",
+            "Water creates oxygen",
+            "Glass freezes the flame"
+          ],
+          "answer_index": 1,
+          "answer": "Combustion (chemical change) consumes OXYGEN from trapped air, and cooling/pressure drop inside the jar allows outside atmospheric pressure to push water upward!",
+          "explanation": "Classic multi-concept physics + chemistry experiment!",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s04_q15",
+          "question_number": 15
+        },
+        {
+          "question": "Why does a green leaf boiled in alcohol (water bath) and tested with iodine solution turn BLUE-BLACK only on the parts that were exposed to sunlight (not the parts covered with black paper)?",
+          "options": [
+            "Alcohol creates starch",
+            "Only sunlit parts performed photosynthesis to make STARCH, and iodine turns blue-black in the presence of starch (connecting Grade 6 Ch 3 + Grade 7 Ch 10)!",
+            "Sunlight turns iodine blue directly",
+            "Black paper absorbs iodine"
+          ],
+          "answer_index": 1,
+          "answer": "Only sunlit parts performed photosynthesis to make STARCH, and iodine turns blue-black in the presence of starch (connecting Grade 6 Ch 3 + Grade 7 Ch 10)!",
+          "explanation": "Cross-grade experimental mastery!",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s04_q16",
+          "question_number": 16
+        },
+        {
+          "question": "During a total lunar eclipse, why does the Moon often turn a dim coppery-RED ('Blood Moon') instead of disappearing completely into pitch black?",
+          "options": [
+            "The Sun turns red",
+            "Mars reflects red light onto the Moon",
+            "The Moon catches fire",
+            "Earth's atmosphere bends (refracts) long-wavelength red sunlight slightly into Earth's shadow cone onto the Moon!"
+          ],
+          "answer_index": 3,
+          "answer": "Earth's atmosphere bends (refracts) long-wavelength red sunlight slightly into Earth's shadow cone onto the Moon!",
+          "explanation": "Combines atmospheric optics with lunar eclipse geometry!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s04_q17",
+          "question_number": 17
+        },
+        {
+          "question": "Why is a 'control group' (an unchanged comparison setup) essential in a well-designed scientific experiment?",
+          "options": [
+            "Without a control group, you have no baseline to compare against—so you cannot prove that the variable you changed actually caused the observed effect!",
+            "To change extra variables",
+            "Control groups are only for biology",
+            "Control groups make experiments harder for no reason"
+          ],
+          "answer_index": 0,
+          "answer": "Without a control group, you have no baseline to compare against—so you cannot prove that the variable you changed actually caused the observed effect!",
+          "explanation": "Core foundation of experimental science.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s04_q18",
+          "question_number": 18
+        },
+        {
+          "question": "A student hypothesizes that 'music makes bean plants grow faster' and plays classical music to Plant A (in bright sun with daily water) while keeping Plant B in a silent dark cupboard with no water. Plant A grows tall and Plant B dies. Does this PROVE music helps plants grow?",
+          "options": [
+            "NO! The experiment is completely unfair because sunlight and water were also different—Plant A thrived because of sun and water, not proven by music!",
+            "Yes, because Plant A grew taller",
+            "It proves dark cupboards play music",
+            "Yes, it proves music is essential"
+          ],
+          "answer_index": 0,
+          "answer": "NO! The experiment is completely unfair because sunlight and water were also different—Plant A thrived because of sun and water, not proven by music!",
+          "explanation": "Sharpens critical evaluation of flawed experimental claims!",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s04_q19",
+          "question_number": 19
+        },
+        {
+          "question": "How do veins and arteries in the human body show a brilliant division of labour in animal transport?",
+          "options": [
+            "Only veins carry blood",
+            "Arteries carry air bubbles",
+            "Arteries carry oxygen-rich blood away from the heart to body cells, while veins return oxygen-poor blood back to the heart and lungs!",
+            "Both carry blood in random directions"
+          ],
+          "answer_index": 2,
+          "answer": "Arteries carry oxygen-rich blood away from the heart to body cells, while veins return oxygen-poor blood back to the heart and lungs!",
+          "explanation": "Previews human circulation in Chapter 9.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s04_q20",
+          "question_number": 20
+        },
+        {
+          "question": "Why do adolescents sometimes experience sudden mood swings or heightened sensitivity alongside physical height spurts?",
+          "options": [
+            "Because they forgot to drink water",
+            "Because bones stop growing",
+            "Natural chemical messengers called HORMONES surge during adolescence, guiding both physical maturation and brain/emotional development!",
+            "Only because of school exams"
+          ],
+          "answer_index": 2,
+          "answer": "Natural chemical messengers called HORMONES surge during adolescence, guiding both physical maturation and brain/emotional development!",
+          "explanation": "Introduces the biological role of hormones in adolescence (Ch 6).",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s04_q21",
+          "question_number": 21
+        },
+        {
+          "question": "Which of the following is an example of a scientific idea that EVOLVED over history as better tools and evidence arrived?",
+          "options": [
+            "Fire is always cold",
+            "Water never freezes",
+            "Humans once thought Earth was flat and the Sun revolved around Earth; telescopes and space exploration proved Earth is spherical and orbits the Sun!",
+            "Gravity was invented in 2020"
+          ],
+          "answer_index": 2,
+          "answer": "Humans once thought Earth was flat and the Sun revolved around Earth; telescopes and space exploration proved Earth is spherical and orbits the Sun!",
+          "explanation": "Classic historical proof of the 'ever-evolving' nature of science!",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s04_q22",
+          "question_number": 22
+        },
+        {
+          "question": "A train travels 90 km in 1.5 hours, and a car travels 100 km in 2 hours. Which vehicle has the higher average speed, and by how much?",
+          "options": [
+            "Both have 50 km/h",
+            "Train is faster by 10 km/h (Train = 90 ÷ 1.5 = 60 km/h; Car = 100 ÷ 2 = 50 km/h!)",
+            "Car is faster by 10 km/h",
+            "Train is faster by 40 km/h"
+          ],
+          "answer_index": 1,
+          "answer": "Train is faster by 10 km/h (Train = 90 ÷ 1.5 = 60 km/h; Car = 100 ÷ 2 = 50 km/h!)",
+          "explanation": "Train = 60 km/h; Car = 50 km/h → difference = 10 km/h!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s04_q23",
+          "question_number": 23
+        },
+        {
+          "question": "Why do metal railway tracks have tiny expansion gaps left between adjacent steel rails?",
+          "options": [
+            "To save steel",
+            "Because iron shrinks in summer",
+            "Metals expand when heated by hot summer sun—expansion gaps prevent the steel rails from buckling and bending out of shape!",
+            "To make trains click loudly"
+          ],
+          "answer_index": 2,
+          "answer": "Metals expand when heated by hot summer sun—expansion gaps prevent the steel rails from buckling and bending out of shape!",
+          "explanation": "Physical thermal expansion of metals in real engineering!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s04_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Similarly, why are overhead electrical power cables strung slightly LOOSE (sagging) in summer rather than pulled drum-tight?",
+          "options": [
+            "To catch birds",
+            "So wind blows them away",
+            "So that when the metal cables contract (shrink) in freezing winter nights, they do not snap under tension!",
+            "Because cables are heavy"
+          ],
+          "answer_index": 2,
+          "answer": "So that when the metal cables contract (shrink) in freezing winter nights, they do not snap under tension!",
+          "explanation": "Thermal contraction engineering!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s04_q25",
+          "question_number": 25
+        },
+        {
+          "question": "Which of the following is a chemical change that is DESIRABLE and useful to humans?",
+          "options": [
+            "Acid rain eroding marble monuments",
+            "Rusting of an iron bridge",
+            "Setting of milk into curd by helpful bacteria, baking bread, and digestion of food",
+            "Spoiling of cooked food in summer"
+          ],
+          "answer_index": 2,
+          "answer": "Setting of milk into curd by helpful bacteria, baking bread, and digestion of food",
+          "explanation": "Not all chemical changes are harmful—many are essential and beneficial!",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s04_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Why does a concave mirror (curved inward like the inside of a shiny spoon) work great as a solar-cooker reflector or dentist's mirror?",
+          "options": [
+            "It absorbs all light",
+            "A concave mirror focuses parallel sunlight to a hot point (solar reflector) and shows a magnified upright image of close teeth (dentist's mirror)!",
+            "It is opaque plastic",
+            "It scatters light randomly"
+          ],
+          "answer_index": 1,
+          "answer": "A concave mirror focuses parallel sunlight to a hot point (solar reflector) and shows a magnified upright image of close teeth (dentist's mirror)!",
+          "explanation": "Previews curved mirrors in Chapter 11!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s04_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Why do vehicle side-view mirrors use CONVEX mirrors (curved outward) with the warning 'Objects in mirror are closer than they appear'?",
+          "options": [
+            "They flip cars upside down",
+            "They work only at night",
+            "Convex mirrors always form smaller, upright images that give drivers a much WIDER field of view of traffic behind them!",
+            "They magnify cars 10 times"
+          ],
+          "answer_index": 2,
+          "answer": "Convex mirrors always form smaller, upright images that give drivers a much WIDER field of view of traffic behind them!",
+          "explanation": "Real-world road-safety optics!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s04_q28",
+          "question_number": 28
+        },
+        {
+          "question": "A student notices that when they drop a piece of zinc metal into dilute acid in a teacher-supervised lab, bubbles of a light gas rise rapidly. What does this show?",
+          "options": [
+            "A chemical reaction occurred between the metal and the acid, producing a new gas (hydrogen)!",
+            "Zinc melted physically",
+            "Acid froze",
+            "No change occurred"
+          ],
+          "answer_index": 0,
+          "answer": "A chemical reaction occurred between the metal and the acid, producing a new gas (hydrogen)!",
+          "explanation": "Previews metal + acid chemical reactions (Ch 4 & Ch 5)!",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s04_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Why is it important to distinguish between CORRELATION (two things happening together) and CAUSATION (one actually causing the other) in science?",
+          "options": [
+            "Science ignores cause and effect",
+            "Ice cream definitely causes sunburns",
+            "Correlation always proves causation",
+            "Just because ice-cream sales and sunburns both rise in May does NOT mean ice cream causes sunburns—hot summer sunlight causes BOTH!"
+          ],
+          "answer_index": 3,
+          "answer": "Just because ice-cream sales and sunburns both rise in May does NOT mean ice cream causes sunburns—hot summer sunlight causes BOTH!",
+          "explanation": "Essential critical-thinking skill for young scientists!",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s04_q30",
+          "question_number": 30
+        },
+        {
+          "question": "How does India's Jantar Mantar sundial in Jaipur tell local solar time accurately down to 2 seconds?",
+          "options": [
+            "Its giant angled triangular gnomon (aligned with Earth's rotation axis!) casts a razor-sharp Sun shadow across huge finely marked marble scales!",
+            "It uses internet clocks",
+            "It uses hidden quartz batteries",
+            "It uses magnets"
+          ],
+          "answer_index": 0,
+          "answer": "Its giant angled triangular gnomon (aligned with Earth's rotation axis!) casts a razor-sharp Sun shadow across huge finely marked marble scales!",
+          "explanation": "Celebrates Indian astronomical engineering precision!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s04_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why does a piece of burning magnesium ribbon produce a dazzling white flame and leave behind white powdery ash whose properties are completely different from shiny magnesium metal?",
+          "options": [
+            "Because magnesium is a non-metal",
+            "Because ash is shiny metal",
+            "Because magnesium just melted",
+            "Because burning magnesium is a chemical change combining magnesium with oxygen to form a brand-new substance (magnesium oxide)!"
+          ],
+          "answer_index": 3,
+          "answer": "Because burning magnesium is a chemical change combining magnesium with oxygen to form a brand-new substance (magnesium oxide)!",
+          "explanation": "Classic Grade 7 chemical-change demonstration (Ch 5)!",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s04_q32",
+          "question_number": 32
+        },
+        {
+          "question": "In a healthy ecosystem, why is soil NOT just 'dead dirt', even though it is made of weathered rock particles?",
+          "options": [
+            "Because living soil teems with earthworms, bacteria, fungi, and plant roots carrying out respiration, decomposition, and nutrient cycling!",
+            "Because rocks are alive",
+            "Actually soil is 100% non-living",
+            "Because soil has no minerals"
+          ],
+          "answer_index": 0,
+          "answer": "Because living soil teems with earthworms, bacteria, fungi, and plant roots carrying out respiration, decomposition, and nutrient cycling!",
+          "explanation": "Connects earth science and biology.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s04_q33",
+          "question_number": 33
+        },
+        {
+          "question": "If you test a mystery solid and find it is shiny, can be hammered into thin sheets (malleable), rings like a bell when struck (sonorous), and conducts electricity, how should you classify it?",
+          "options": [
+            "As a non-metal gas",
+            "As an acid",
+            "As an insulator",
+            "As a METAL!"
+          ],
+          "answer_index": 3,
+          "answer": "As a METAL!",
+          "explanation": "Combines four signature physical properties of metals!",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s04_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Why do scuba divers carry compressed air tanks and astronauts carry oxygen tanks, whereas fish live comfortably underwater without tanks?",
+          "options": [
+            "Fish do not respire",
+            "Humans have gills too",
+            "Fish have gills specialized to extract dissolved oxygen directly from water, whereas human lungs can only breathe gaseous air!",
+            "Water contains zero oxygen"
+          ],
+          "answer_index": 2,
+          "answer": "Fish have gills specialized to extract dissolved oxygen directly from water, whereas human lungs can only breathe gaseous air!",
+          "explanation": "Connects animal respiratory adaptations to Chapter 9!",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s04_q35",
+          "question_number": 35
+        },
+        {
+          "question": "A student wants to measure the exact thickness of ONE single sheet of textbook paper using an ordinary 1 mm ruler. What smart scientific trick solves this?",
+          "options": [
+            "It is impossible without a laser",
+            "Measure the thickness of a stack of 100 sheets (e.g., 10 mm) and divide by 100 → 0.1 mm per sheet!",
+            "Fold the ruler",
+            "Guess by squeezing one sheet"
+          ],
+          "answer_index": 1,
+          "answer": "Measure the thickness of a stack of 100 sheets (e.g., 10 mm) and divide by 100 → 0.1 mm per sheet!",
+          "explanation": "Clever indirect measurement method—classic Olympiad lab skill!",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s04_q36",
+          "question_number": 36
+        },
+        {
+          "question": "Why do leaves of most plants have a broad, flat, thin green shape?",
+          "options": [
+            "To catch rainwater like buckets",
+            "To make trees heavier",
+            "A broad, flat surface maximizes sunlight capture, and thinness lets CO₂ diffuse quickly to chlorophyll cells for efficient photosynthesis!",
+            "For decoration only"
+          ],
+          "answer_index": 2,
+          "answer": "A broad, flat surface maximizes sunlight capture, and thinness lets CO₂ diffuse quickly to chlorophyll cells for efficient photosynthesis!",
+          "explanation": "Form-follows-function biology in Chapter 10.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s04_q37",
+          "question_number": 37
+        },
+        {
+          "question": "If you place a thermometer bulb wrapped in wet cotton in front of a spinning fan, why does its reading drop below room temperature?",
+          "options": [
+            "Moving air speeds up evaporation from the wet cotton, and evaporation absorbs heat from the thermometer bulb (evaporative cooling)!",
+            "The fan blows cold ice",
+            "Air has no heat",
+            "Cotton is naturally frozen"
+          ],
+          "answer_index": 0,
+          "answer": "Moving air speeds up evaporation from the wet cotton, and evaporation absorbs heat from the thermometer bulb (evaporative cooling)!",
+          "explanation": "Integrates Grade 6 evaporation with Grade 7 heat transfer!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s04_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Which of the following is an example of an IRREVERSIBLE physical change (tricky edge case!)?",
+          "options": [
+            "Burning wood into ash",
+            "Shattering a glass tumbler into tiny pieces or cutting a wooden log into sawdust—no new chemical substance forms, yet you cannot easily put it back together!",
+            "Melting of ice",
+            "Rusting of iron"
+          ],
+          "answer_index": 1,
+          "answer": "Shattering a glass tumbler into tiny pieces or cutting a wooden log into sawdust—no new chemical substance forms, yet you cannot easily put it back together!",
+          "explanation": "Brilliant Grade 7 nuance: most physical changes are reversible, but mechanical breaking/cutting is physical yet irreversible!",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s04_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Why do astronauts on the International Space Station float effortlessly even though Earth's gravity at 400 km altitude is STILL about 90% as strong as on the ground?",
+          "options": [
+            "Because space has helium",
+            "Because gravity disappears completely at 400 km",
+            "Because the Space Station and astronauts are continuously falling around Earth in orbit together (free fall / microgravity)!",
+            "Because astronauts wear magnetic boots"
+          ],
+          "answer_index": 2,
+          "answer": "Because the Space Station and astronauts are continuously falling around Earth in orbit together (free fall / microgravity)!",
+          "explanation": "Dispels the 'zero gravity in orbit' myth!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s04_q40",
+          "question_number": 40
+        },
+        {
+          "question": "A student notices that dark tarmac roads feel scorching hot on bare feet at 2 PM while adjacent grassy lawns feel cool under the EXACT same Sun. Why?",
+          "options": [
+            "Grass is at 0 °C",
+            "Roads burn coal",
+            "Sunlight hits only roads",
+            "Dark asphalt absorbs intense solar radiation and stores heat, whereas green grass reflects more light, shades the soil, and cools itself via water transpiration!"
+          ],
+          "answer_index": 3,
+          "answer": "Dark asphalt absorbs intense solar radiation and stores heat, whereas green grass reflects more light, shades the soil, and cools itself via water transpiration!",
+          "explanation": "Connects physics (radiation) and biology (transpiration)!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s04_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Why is it important to check the UNITS of every number in a science problem (e.g., km/h vs. m/s, or minutes vs. seconds)?",
+          "options": [
+            "Only math uses units",
+            "Units are optional decorations",
+            "All units are equal",
+            "Mixing incompatible units (like dividing kilometres by seconds without converting) produces completely wrong answers!"
+          ],
+          "answer_index": 3,
+          "answer": "Mixing incompatible units (like dividing kilometres by seconds without converting) produces completely wrong answers!",
+          "explanation": "Essential quantitative discipline for Grade 7 physics!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s04_q42",
+          "question_number": 42
+        },
+        {
+          "question": "If a car's odometer reads 12,450 km at 9:00 AM and 12,600 km at 11:30 AM, what was the car's average speed?",
+          "options": [
+            "150 km/h",
+            "50 km/h",
+            "60 km/h (Distance = 150 km; Time = 2.5 h → 150 ÷ 2.5 = 60 km/h!)",
+            "75 km/h"
+          ],
+          "answer_index": 2,
+          "answer": "60 km/h (Distance = 150 km; Time = 2.5 h → 150 ÷ 2.5 = 60 km/h!)",
+          "explanation": "12,600 − 12,450 = 150 km in 2.5 hours → 150 ÷ 2.5 = 60 km/h!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s04_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Which of the following best explains why science is a COLLABORATIVE global enterprise?",
+          "options": [
+            "Only one country does science",
+            "Science started 10 years ago",
+            "Scientists never read each other's work",
+            "Discoveries by scientists across countries and centuries build on each other—from Indian astronomers and Jagadish Chandra Bose to Galileo, Newton, and modern ISRO teams!"
+          ],
+          "answer_index": 3,
+          "answer": "Discoveries by scientists across countries and centuries build on each other—from Indian astronomers and Jagadish Chandra Bose to Galileo, Newton, and modern ISRO teams!",
+          "explanation": "Celebrates the global, cumulative nature of scientific progress.",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s04_q44",
+          "question_number": 44
+        },
+        {
+          "question": "A student tests two identical metal cans—one painted matte black, one wrapped in shiny aluminum foil—filled with equal 25 °C water and placed in bright noon sun for 30 minutes. Which can's water gets HOTTER?",
+          "options": [
+            "Both freeze",
+            "The shiny foil can",
+            "Both reach the exact same temperature",
+            "The matte-black can (dark matte surfaces absorb far more solar radiation than shiny reflective foil!)"
+          ],
+          "answer_index": 3,
+          "answer": "The matte-black can (dark matte surfaces absorb far more solar radiation than shiny reflective foil!)",
+          "explanation": "Classic radiation-absorption fair experiment!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s04_q45",
+          "question_number": 45
+        },
+        {
+          "question": "Why do doctors use a stethoscope and check your pulse at your wrist?",
+          "options": [
+            "To listen to digestion only",
+            "To check skin color",
+            "Each pulse beat corresponds to your heart contracting and pumping a wave of blood through arteries—measuring heart rate reveals circulatory health!",
+            "To measure bone length"
+          ],
+          "answer_index": 2,
+          "answer": "Each pulse beat corresponds to your heart contracting and pumping a wave of blood through arteries—measuring heart rate reveals circulatory health!",
+          "explanation": "Connects heart pumping to pulse measurement (Ch 9).",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s04_q46",
+          "question_number": 46
+        },
+        {
+          "question": "When you see lightning flash in a distant storm and hear thunder 6 seconds later (speed of sound ≈ 340 m/s), roughly how far away was the lightning strike?",
+          "options": [
+            "6 metres away",
+            "340 metres away",
+            "60 km away",
+            "About 2,040 metres (≈ 2 km! Light arrives nearly instantly; sound travels 340 × 6 = 2,040 m!)"
+          ],
+          "answer_index": 3,
+          "answer": "About 2,040 metres (≈ 2 km! Light arrives nearly instantly; sound travels 340 × 6 = 2,040 m!)",
+          "explanation": "Applies Distance = Speed × Time to real thunderstorms!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s04_q47",
+          "question_number": 47
+        },
+        {
+          "question": "Why does Chapter 1 say that 'not knowing the answer yet' is actually the MOST exciting place to be in science?",
+          "options": [
+            "Because guessing is better than testing",
+            "Because science has no answers",
+            "So you never have to study",
+            "Because an unanswered question is the starting spark of every new experiment, invention, and discovery!"
+          ],
+          "answer_index": 3,
+          "answer": "Because an unanswered question is the starting spark of every new experiment, invention, and discovery!",
+          "explanation": "Cultivates a growth mindset and genuine curiosity.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s04_q48",
+          "question_number": 48
+        },
+        {
+          "question": "In a science fair, Team A builds a working water-purifying solar still and tests its water clarity and salt content quantitatively; Team B only draws a colorful poster without testing anything. Which team better demonstrates Grade 7 scientific inquiry?",
+          "options": [
+            "Both equally",
+            "Team B",
+            "Team A—because building, testing, and measuring observable evidence turns an idea into real science!",
+            "Neither"
+          ],
+          "answer_index": 2,
+          "answer": "Team A—because building, testing, and measuring observable evidence turns an idea into real science!",
+          "explanation": "Highlights hands-on testing and evidence.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s04_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Which single mindset will help you succeed most across all 12 chapters of Grade 7 Science?",
+          "options": [
+            "Stay curious, ask 'How?' and 'Why?', design fair tests, look for connections across topics, and let evidence guide your thinking!",
+            "Skip all activities and diagrams",
+            "Treat every chapter as totally separate",
+            "Memorize pages without asking questions"
+          ],
+          "answer_index": 0,
+          "answer": "Stay curious, ask 'How?' and 'Why?', design fair tests, look for connections across topics, and let evidence guide your thinking!",
+          "explanation": "Sets the tone for the entire Grade 7 journey!",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s04_q50",
+          "question_number": 50
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "level": 5,
+      "title": "Level 5: Mastery — Assertion-Reason, Scientific Method & HOTS",
+      "difficulty": "Hard",
+      "recommended_time_minutes": 45,
+      "passing_score_percent": 80,
+      "questions": [
+        {
+          "question": "Assertion (A): Science is described as an ever-evolving process rather than a fixed collection of finished facts.\nReason (R): New observations, improved instruments, and repeated experiments continually refine existing explanations and uncover fresh questions.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Continuous refinement from new evidence is precisely why science is ever-evolving.",
+          "topic_tag": "assertion_reason",
+          "id": "g7_ch01_qz_s05_q01",
+          "question_number": 1
+        },
+        {
+          "question": "Assertion (A): A yellow turmeric (haldi) stain on a white shirt turns reddish-brown when rubbed with soap, and turns yellow again when lemon juice is applied.\nReason (R): Turmeric is a natural indicator that turns reddish-brown in basic solutions (soap) and returns to yellow when acidic lemon juice neutralizes the base.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Exact acid–base indicator and neutralization mechanism.",
+          "topic_tag": "assertion_reason",
+          "id": "g7_ch01_qz_s05_q02",
+          "question_number": 2
+        },
+        {
+          "question": "Assertion (A): In a fair scientific experiment, you should change three or four variables at the same time to finish faster.\nReason (R): Changing only one variable at a time while keeping all other conditions constant lets you identify the exact cause of any observed change.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is FALSE (changing multiple variables ruins a fair test!); R is true and explains why A is false!",
+          "topic_tag": "assertion_reason",
+          "id": "g7_ch01_qz_s05_q03",
+          "question_number": 3
+        },
+        {
+          "question": "Assertion (A): A metal spoon sitting in a room feels colder to the touch than a wooden spoon in the same room because the metal spoon is at a lower temperature.\nReason (R): Both spoons are at the exact same room temperature; metal simply conducts heat away from your warm hand much faster than insulating wood.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 3,
+          "answer": "A is false, but R is true",
+          "explanation": "A is FALSE (both are at the same room temperature!); R is true and explains the sensation!",
+          "topic_tag": "assertion_reason",
+          "id": "g7_ch01_qz_s05_q04",
+          "question_number": 4
+        },
+        {
+          "question": "Assertion (A): Solar eclipses happen only on New Moon days and lunar eclipses happen only on Full Moon nights.\nReason (R): A solar eclipse requires the Moon between the Sun and Earth, while a lunar eclipse requires Earth between the Sun and the Moon.",
+          "options": [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is NOT the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both A and R are true, and R is the correct explanation of A",
+          "explanation": "Orbital alignment directly ties solar eclipses to New Moon and lunar eclipses to Full Moon.",
+          "topic_tag": "assertion_reason",
+          "id": "g7_ch01_qz_s05_q05",
+          "question_number": 5
+        },
+        {
+          "question": "Statement I: Melting of ice is a reversible physical change, whereas burning of paper and ripening of fruit are irreversible chemical changes.\nStatement II: Shattering a glass bottle into fragments is an example of an irreversible physical change (no new substance is formed).",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both statements accurately capture the nuance of physical vs. chemical changes.",
+          "topic_tag": "statement_based",
+          "id": "g7_ch01_qz_s05_q06",
+          "question_number": 6
+        },
+        {
+          "question": "Statement I: Graphite (carbon in pencil lead) conducts electricity even though it is a non-metal.\nStatement II: Dry plastic and rubber are good conductors of electricity used inside wires.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 2,
+          "answer": "Statement I is true, but Statement II is false",
+          "explanation": "Statement I is true; Statement II is FALSE (dry plastic and rubber are electrical INSULATORS!).",
+          "topic_tag": "statement_based",
+          "id": "g7_ch01_qz_s05_q07",
+          "question_number": 7
+        },
+        {
+          "question": "Statement I: Heat from the Sun reaches Earth across empty space via radiation.\nStatement II: A vacuum gap inside a thermos flask stops heat transfer by conduction and convection because both require a material medium.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both heat-transfer principles are completely accurate.",
+          "topic_tag": "statement_based",
+          "id": "g7_ch01_qz_s05_q08",
+          "question_number": 8
+        },
+        {
+          "question": "Statement I: On a distance-vs.-time graph, a horizontal flat line represents an object moving at maximum constant speed.\nStatement II: The SI unit of time is the second (s) and speed equals Distance ÷ Time.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 3,
+          "answer": "Statement I is false, but Statement II is true",
+          "explanation": "Statement I is FALSE (a horizontal line on a distance–time graph means the object is AT REST!); Statement II is true.",
+          "topic_tag": "statement_based",
+          "id": "g7_ch01_qz_s05_q09",
+          "question_number": 9
+        },
+        {
+          "question": "Statement I: Green plants perform photosynthesis in sunlight using chlorophyll and release oxygen.\nStatement II: Both plants and animals respire continuously to release energy from food.",
+          "options": [
+            "Both Statement I and Statement II are true",
+            "Both Statement I and Statement II are false",
+            "Statement I is true, but Statement II is false",
+            "Statement I is false, but Statement II is true"
+          ],
+          "answer_index": 0,
+          "answer": "Both Statement I and Statement II are true",
+          "explanation": "Both core life-process statements are true.",
+          "topic_tag": "statement_based",
+          "id": "g7_ch01_qz_s05_q10",
+          "question_number": 10
+        },
+        {
+          "question": "Match Column I (Scientific Term) with Column II (Meaning / Example):\n(P) Hypothesis — (1) Unchanged baseline setup used for comparison\n(Q) Control group — (2) Testable proposed explanation made before experimenting\n(R) Indicator — (3) Rational, curious, evidence-based attitude\n(S) Scientific temper — (4) Substance like turmeric/litmus changing color in acids or bases",
+          "options": [
+            "P-1, Q-2, R-4, S-3",
+            "P-3, Q-1, R-4, S-2",
+            "P-2, Q-1, R-4, S-3",
+            "P-2, Q-4, R-1, S-3"
+          ],
+          "answer_index": 2,
+          "answer": "P-2, Q-1, R-4, S-3",
+          "explanation": "Hypothesis (2), Control group (1), Indicator (4), Scientific temper (3).",
+          "topic_tag": "matching",
+          "id": "g7_ch01_qz_s05_q11",
+          "question_number": 11
+        },
+        {
+          "question": "Match Column I (Everyday Phenomenon) with Column II (Grade 7 Science Concept):\n(P) 'AMBULANCE' mirror-written on hood — (1) Acid–base neutralization\n(Q) Baking soda paste on an ant sting — (2) Thermal expansion of metals\n(R) Small gaps between railway rails — (3) Lateral inversion in a plane mirror\n(S) Cool sea breeze on sunny afternoons — (4) Convection current from uneven solar heating",
+          "options": [
+            "P-4, Q-1, R-2, S-3",
+            "P-3, Q-1, R-2, S-4",
+            "P-3, Q-2, R-1, S-4",
+            "P-1, Q-3, R-2, S-4"
+          ],
+          "answer_index": 1,
+          "answer": "P-3, Q-1, R-2, S-4",
+          "explanation": "Ambulance (3), Ant sting (1), Railway gaps (2), Sea breeze (4).",
+          "topic_tag": "matching",
+          "id": "g7_ch01_qz_s05_q12",
+          "question_number": 12
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on being a CHEMICAL change?",
+          "options": [
+            "Burning of candle wick",
+            "Melting of candle wax",
+            "Rusting of an iron gate",
+            "Baking of a cake"
+          ],
+          "answer_index": 1,
+          "answer": "Melting of candle wax",
+          "explanation": "Melting wax is a physical change; the other three are chemical changes.",
+          "topic_tag": "odd_one_out",
+          "id": "g7_ch01_qz_s05_q13",
+          "question_number": 13
+        },
+        {
+          "question": "Which of the following is an ODD ONE OUT based on requiring a material medium (solid, liquid, or gas) to transfer heat?",
+          "options": [
+            "Convection",
+            "Radiation",
+            "Both conduction and convection",
+            "Conduction"
+          ],
+          "answer_index": 1,
+          "answer": "Radiation",
+          "explanation": "Radiation travels even across empty space (vacuum); conduction and convection require matter.",
+          "topic_tag": "odd_one_out",
+          "id": "g7_ch01_qz_s05_q14",
+          "question_number": 14
+        },
+        {
+          "question": "A bus covers the first 30 km in 30 minutes (0.5 h) and the next 60 km in 1.5 hours. What is the bus's AVERAGE speed for the entire 90 km journey?",
+          "options": [
+            "50 km/h",
+            "45 km/h (Total distance = 90 km; Total time = 2.0 h → 90 ÷ 2 = 45 km/h!)",
+            "40 km/h",
+            "60 km/h"
+          ],
+          "answer_index": 1,
+          "answer": "45 km/h (Total distance = 90 km; Total time = 2.0 h → 90 ÷ 2 = 45 km/h!)",
+          "explanation": "Average speed = Total Distance ÷ Total Time = 90 km ÷ (0.5 + 1.5) h = 45 km/h!",
+          "topic_tag": "hots_application",
+          "id": "g7_ch01_qz_s05_q15",
+          "question_number": 15
+        },
+        {
+          "question": "A student wants to measure the thickness of 1 sheet of thin foil using a 1 mm scale. A stack of 200 tightly pressed sheets measures 4 mm thick. What is the thickness of ONE sheet?",
+          "options": [
+            "50 mm",
+            "0.002 mm",
+            "0.2 mm",
+            "0.02 mm (4 mm ÷ 200 = 0.02 mm!)"
+          ],
+          "answer_index": 3,
+          "answer": "0.02 mm (4 mm ÷ 200 = 0.02 mm!)",
+          "explanation": "4 ÷ 200 = 0.02 mm—classic indirect precision measurement!",
+          "topic_tag": "hots_application",
+          "id": "g7_ch01_qz_s05_q16",
+          "question_number": 16
+        },
+        {
+          "question": "A student stands 3.0 m in front of a plane mirror and walks 1.0 m straight toward the mirror. What is the NEW distance between the student and their reflected image?",
+          "options": [
+            "2.0 m",
+            "6.0 m",
+            "5.0 m",
+            "4.0 m (new object distance = 2.0 m → image is 2.0 m behind mirror → 2.0 + 2.0 = 4.0 m!)"
+          ],
+          "answer_index": 3,
+          "answer": "4.0 m (new object distance = 2.0 m → image is 2.0 m behind mirror → 2.0 + 2.0 = 4.0 m!)",
+          "explanation": "Object at 2.0 m in front + image at 2.0 m behind = 4.0 m apart!",
+          "topic_tag": "hots_application",
+          "id": "g7_ch01_qz_s05_q17",
+          "question_number": 17
+        },
+        {
+          "question": "An opaque 15 cm tall bottle is placed 30 cm from a point light source, and a screen is placed 90 cm from the light source (60 cm behind the bottle). How tall is the bottle's shadow on the screen?",
+          "options": [
+            "45 cm tall (90 ÷ 30 = 3× distance → 3 × 15 cm = 45 cm!)",
+            "15 cm tall",
+            "30 cm tall",
+            "5 cm tall"
+          ],
+          "answer_index": 0,
+          "answer": "45 cm tall (90 ÷ 30 = 3× distance → 3 × 15 cm = 45 cm!)",
+          "explanation": "Straight-line light rays scale shadow size by 90/30 = 3 → 45 cm!",
+          "topic_tag": "hots_application",
+          "id": "g7_ch01_qz_s05_q18",
+          "question_number": 18
+        },
+        {
+          "question": "A student tests 4 unknown substances (W, X, Y, Z):\n• W: Turns blue litmus red, tastes sour (edible)\n• X: Shiny solid, conducts electricity, forms rust in moist air\n• Y: Turns turmeric reddish-brown, feels slippery\n• Z: Melts at 0 °C, boils at 100 °C, neutral to litmus\nIdentify W, X, Y, and Z:",
+          "options": [
+            "W = Lemon juice (acid); X = Iron (metal); Y = Soap solution (base); Z = Pure water (neutral)",
+            "W = Soap; X = Wood; Y = Vinegar; Z = Salt",
+            "W = Iron; X = Lemon; Y = Water; Z = Soap",
+            "W = Pure water; X = Copper; Y = Lemon; Z = Iron"
+          ],
+          "answer_index": 0,
+          "answer": "W = Lemon juice (acid); X = Iron (metal); Y = Soap solution (base); Z = Pure water (neutral)",
+          "explanation": "Integrates acid/base indicators, metals, rusting, and states of water!",
+          "topic_tag": "identification_puzzle",
+          "id": "g7_ch01_qz_s05_q19",
+          "question_number": 19
+        },
+        {
+          "question": "Why does a car parked in the hot noon sun with all windows rolled up get MUCH hotter inside than the outside air?",
+          "options": [
+            "Car seats burn petrol",
+            "Glass generates electricity",
+            "Closed windows create wind",
+            "Sunlight passes easily through transparent glass windows, warms the dark seats/dashboard, and the trapped infrared heat cannot easily escape back out through the glass (greenhouse effect)!"
+          ],
+          "answer_index": 3,
+          "answer": "Sunlight passes easily through transparent glass windows, warms the dark seats/dashboard, and the trapped infrared heat cannot easily escape back out through the glass (greenhouse effect)!",
+          "explanation": "Same radiation-trapping physics as a box solar cooker!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s05_q20",
+          "question_number": 20
+        },
+        {
+          "question": "A student tests whether 'fertilizer X' makes tomato plants grow taller. They give Fertilizer X to 10 potted tomato plants in a sunny garden, and NO fertilizer to 10 identical tomato plants in the SAME sunny garden with the SAME water. After 4 weeks, the fertilized group averages 32 cm vs. 24 cm for the unfertilized group. Why is using 10 plants per group better than 1 plant per group?",
+          "options": [
+            "It makes the experiment unfair",
+            "Just to use more pots",
+            "Using 10 plants per group averages out individual natural variation between seeds, making the experimental conclusion far more reliable!",
+            "Because 1 plant cannot grow in soil"
+          ],
+          "answer_index": 2,
+          "answer": "Using 10 plants per group averages out individual natural variation between seeds, making the experimental conclusion far more reliable!",
+          "explanation": "Sample size and averaging strengthen scientific evidence!",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s05_q21",
+          "question_number": 21
+        },
+        {
+          "question": "In that tomato experiment, what was the CONTROL group, the INDEPENDENT variable (changed), and the DEPENDENT variable (measured)?",
+          "options": [
+            "Control = Sunlight | Independent = Height | Dependent = Fertilizer X",
+            "Control = 10 unfertilized plants | Independent = Fertilizer X | Dependent = Plant height (cm)",
+            "Control = 10 fertilized plants | Independent = Water | Dependent = Soil",
+            "There was no control group"
+          ],
+          "answer_index": 1,
+          "answer": "Control = 10 unfertilized plants | Independent = Fertilizer X | Dependent = Plant height (cm)",
+          "explanation": "Introduces exact Olympiad experimental-design vocabulary!",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s05_q22",
+          "question_number": 22
+        },
+        {
+          "question": "Why does an electric iron (press) have a heating coil made of high-resistance metal alloy (nichrome) inside, a smooth metal soleplate underneath, and a thick plastic handle on top?",
+          "options": [
+            "Copper melts at 50 °C",
+            "Plastic heats up to iron clothes",
+            "All three parts are insulators",
+            "Nichrome heats up when current flows (heating effect of current), metal soleplate conducts heat smoothly to clothes, and plastic handle insulates your hand from both heat and electric shock!"
+          ],
+          "answer_index": 3,
+          "answer": "Nichrome heats up when current flows (heating effect of current), metal soleplate conducts heat smoothly to clothes, and plastic handle insulates your hand from both heat and electric shock!",
+          "explanation": "Masterclass in connecting electricity, conductors, insulators, and heat transfer!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s05_q23",
+          "question_number": 23
+        },
+        {
+          "question": "A lightning bolt flashes in the sky, and a student counts 9 seconds before hearing the thunder (speed of sound ≈ 340 m/s). Approximately how far away was the lightning?",
+          "options": [
+            "900 m",
+            "30 km",
+            "340 m",
+            "About 3,060 m (≈ 3.1 km away!)"
+          ],
+          "answer_index": 3,
+          "answer": "About 3,060 m (≈ 3.1 km away!)",
+          "explanation": "Distance = 340 m/s × 9 s = 3,060 m ≈ 3.1 km!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s05_q24",
+          "question_number": 24
+        },
+        {
+          "question": "Why do coastal cities like Mumbai and Chennai have milder temperatures year-round (not too scorching in summer, not freezing in winter) compared to inland Delhi?",
+          "options": [
+            "Coastal cities get no sunlight",
+            "Water heats up and cools down much more slowly than land, so sea and land breezes moderate coastal temperatures!",
+            "Oceans freeze in summer",
+            "Delhi has no air"
+          ],
+          "answer_index": 1,
+          "answer": "Water heats up and cools down much more slowly than land, so sea and land breezes moderate coastal temperatures!",
+          "explanation": "Links thermal properties of water/land to regional Indian climate!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s05_q25",
+          "question_number": 25
+        },
+        {
+          "question": "A student places a drop of phenolphthalein or turmeric on soap solution and sees a color change, then adds vinegar drop by drop until the original color returns. What happened to the soap solution?",
+          "options": [
+            "Nothing changed chemically",
+            "The acidic vinegar completely neutralized the basic soap solution!",
+            "The vinegar froze",
+            "The soap turned into pure iron"
+          ],
+          "answer_index": 1,
+          "answer": "The acidic vinegar completely neutralized the basic soap solution!",
+          "explanation": "Visual titration preview of neutralization!",
+          "topic_tag": "acids_bases_metals",
+          "id": "g7_ch01_qz_s05_q26",
+          "question_number": 26
+        },
+        {
+          "question": "Why does chewing a piece of plain chapati or boiled rice slowly for 2 minutes make it start tasting slightly SWEET?",
+          "options": [
+            "Teeth add sugar",
+            "Water tastes sweet",
+            "Air turns rice into honey",
+            "Saliva in the mouth contains an enzyme (amylase) that chemically begins breaking down tasteless starch into sweet-tasting simple sugars (digestion starts right in the mouth!)"
+          ],
+          "answer_index": 3,
+          "answer": "Saliva in the mouth contains an enzyme (amylase) that chemically begins breaking down tasteless starch into sweet-tasting simple sugars (digestion starts right in the mouth!)",
+          "explanation": "Classic Grade 7 biology inquiry (Ch 9: Life Processes in Animals)!",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s05_q27",
+          "question_number": 27
+        },
+        {
+          "question": "Why do farmers leave spaces between crops AND weed out unwanted wild weeds?",
+          "options": [
+            "Just to make neat rows",
+            "Weeds attract sundials",
+            "To prevent weeds from competing with crop plants for sunlight, soil water, and mineral nutrients!",
+            "Weeds produce too much oxygen"
+          ],
+          "answer_index": 2,
+          "answer": "To prevent weeds from competing with crop plants for sunlight, soil water, and mineral nutrients!",
+          "explanation": "Ecological competition and plant nutrition.",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s05_q28",
+          "question_number": 28
+        },
+        {
+          "question": "A student builds a simple electromagnet by coiling insulated wire around an iron nail and connecting it to a battery. How can they make the electromagnet STRONGER without buying a bigger nail?",
+          "options": [
+            "Disconnect one wire",
+            "Replace the iron nail with a plastic pencil",
+            "Increase the number of wire coils around the nail OR connect two batteries in series to increase the electric current!",
+            "Use fewer coils"
+          ],
+          "answer_index": 2,
+          "answer": "Increase the number of wire coils around the nail OR connect two batteries in series to increase the electric current!",
+          "explanation": "Previews electromagnet strength factors in Chapter 3!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s05_q29",
+          "question_number": 29
+        },
+        {
+          "question": "Why does a sundial's shadow move clockwise in the Northern Hemisphere (like India) from morning to evening?",
+          "options": [
+            "Because clocks invented the Sun",
+            "Because wind spins the shadow",
+            "As Earth rotates West to East, the Sun appears to move from East → South → West across our sky, pushing the shadow from West → North → East (clockwise)!",
+            "Shadows move randomly"
+          ],
+          "answer_index": 2,
+          "answer": "As Earth rotates West to East, the Sun appears to move from East → South → West across our sky, pushing the shadow from West → North → East (clockwise)!",
+          "explanation": "Even the direction 'clockwise' came from Northern-Hemisphere sundial shadows!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s05_q30",
+          "question_number": 30
+        },
+        {
+          "question": "A student compares two mirrors:\n• Mirror A always shows an upright image the EXACT same size as the object.\n• Mirror B always shows an upright, SMALLER image with a wide field of view.\nIdentify Mirror A and Mirror B:",
+          "options": [
+            "Mirror A = Plane mirror; Mirror B = Convex mirror (used in vehicle side mirrors)",
+            "Mirror A = Convex mirror; Mirror B = Plane mirror",
+            "Both are concave mirrors",
+            "Neither reflects light"
+          ],
+          "answer_index": 0,
+          "answer": "Mirror A = Plane mirror; Mirror B = Convex mirror (used in vehicle side mirrors)",
+          "explanation": "Distinguishes plane and convex mirror image properties!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s05_q31",
+          "question_number": 31
+        },
+        {
+          "question": "Why does a plant's rate of photosynthesis slow down sharply if its leaves are covered in thick city highway dust?",
+          "options": [
+            "Dust gives too much oxygen",
+            "Plants eat dust",
+            "Dust blocks sunlight from reaching chlorophyll AND clogs microscopic stomata needed to take in CO₂!",
+            "Dust turns leaves into metal"
+          ],
+          "answer_index": 2,
+          "answer": "Dust blocks sunlight from reaching chlorophyll AND clogs microscopic stomata needed to take in CO₂!",
+          "explanation": "Connects environmental pollution to plant life processes!",
+          "topic_tag": "life_processes",
+          "id": "g7_ch01_qz_s05_q32",
+          "question_number": 32
+        },
+        {
+          "question": "Which of the following is a FALSE statement about adolescents and nutrition?",
+          "options": [
+            "Calcium strengthens rapidly growing bones",
+            "Proteins help build growing muscles and tissues",
+            "Iron helps prevent anaemia and fatigue",
+            "Skipping breakfast and eating only fried packaged snacks is ideal for fast adolescent growth"
+          ],
+          "answer_index": 3,
+          "answer": "Skipping breakfast and eating only fried packaged snacks is ideal for fast adolescent growth",
+          "explanation": "Balanced whole-food nutrition—never skipping meals for junk food—supports adolescent health.",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s05_q33",
+          "question_number": 33
+        },
+        {
+          "question": "A car travels at 54 km/h. What is its speed in metres per second (m/s)?",
+          "options": [
+            "20 m/s",
+            "54 m/s",
+            "10 m/s",
+            "15 m/s (54 ÷ 3.6 = 15 m/s!)"
+          ],
+          "answer_index": 3,
+          "answer": "15 m/s (54 ÷ 3.6 = 15 m/s!)",
+          "explanation": "54,000 m ÷ 3,600 s = 15 m/s!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s05_q34",
+          "question_number": 34
+        },
+        {
+          "question": "Why do iron nails rust rapidly when placed in a test tube with BOTH water and air, yet barely rust when placed in boiled water sealed with an oil layer OR in a dry tube with calcium chloride (moisture absorber)?",
+          "options": [
+            "Because iron only rusts in sunlight",
+            "Because rusting is a chemical reaction that strictly requires BOTH oxygen (air) AND water (moisture) together—removing either one stops rusting!",
+            "Because dry air causes rusting alone",
+            "Because oil dissolves iron"
+          ],
+          "answer_index": 1,
+          "answer": "Because rusting is a chemical reaction that strictly requires BOTH oxygen (air) AND water (moisture) together—removing either one stops rusting!",
+          "explanation": "Classic Grade 7 controlled experiment proving both O₂ and H₂O are needed for rusting!",
+          "topic_tag": "physical_chemical",
+          "id": "g7_ch01_qz_s05_q35",
+          "question_number": 35
+        },
+        {
+          "question": "Why is it scientifically wrong to say 'A hypothesis is a failure if the experiment disproves it'?",
+          "options": [
+            "Disproving a hypothesis is a HUGE success in science—it eliminates a wrong idea and points scientists directly toward the true explanation!",
+            "Real scientists are never wrong",
+            "Only confirmed hypotheses count",
+            "Disproved hypotheses must be hidden"
+          ],
+          "answer_index": 0,
+          "answer": "Disproving a hypothesis is a HUGE success in science—it eliminates a wrong idea and points scientists directly toward the true explanation!",
+          "explanation": "True scientific attitude toward disproved hypotheses!",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s05_q36",
+          "question_number": 36
+        },
+        {
+          "question": "In a lunar eclipse, why can everyone on the entire NIGHT side of Earth see the eclipse at the same time, whereas a total solar eclipse is visible only along a narrow ~150 km strip on Earth?",
+          "options": [
+            "The Moon is bigger than Earth",
+            "Lunar eclipses happen inside clouds",
+            "Earth is much bigger than the Moon, so Earth's giant shadow completely engulfs the small Moon (visible from half of Earth), whereas the small Moon's narrow shadow tip sweeps across only a thin strip of Earth!",
+            "Solar eclipses happen only in India"
+          ],
+          "answer_index": 2,
+          "answer": "Earth is much bigger than the Moon, so Earth's giant shadow completely engulfs the small Moon (visible from half of Earth), whereas the small Moon's narrow shadow tip sweeps across only a thin strip of Earth!",
+          "explanation": "Brilliant geometric explanation of solar vs. lunar eclipse visibility!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s05_q37",
+          "question_number": 37
+        },
+        {
+          "question": "A student notices that warm air rises above a glowing room heater while cool air stays near the floor. Why are air conditioners (ACs) mounted HIGH near the ceiling, while room heaters are placed LOW near the floor?",
+          "options": [
+            "Warm air sinks",
+            "ACs are heavier than heaters",
+            "Just to look neat",
+            "Cool dense air from a high AC sinks downward to cool the whole room, while warm light air from a low heater rises upward to warm the whole room (convection currents)!"
+          ],
+          "answer_index": 3,
+          "answer": "Cool dense air from a high AC sinks downward to cool the whole room, while warm light air from a low heater rises upward to warm the whole room (convection currents)!",
+          "explanation": "Everyday convection engineering in every home!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s05_q38",
+          "question_number": 38
+        },
+        {
+          "question": "Why does a white-painted roof keep a house noticeably cooler in Bengaluru or Rajasthan summers than a dark black tar roof?",
+          "options": [
+            "White paint reflects most incoming solar radiation instead of absorbing it, reducing heat conducted into the house!",
+            "Black tar reflects all sunlight",
+            "White paint creates cold wind",
+            "Paint stops gravity"
+          ],
+          "answer_index": 0,
+          "answer": "White paint reflects most incoming solar radiation instead of absorbing it, reducing heat conducted into the house!",
+          "explanation": "Connects solar radiation to sustainable green building design!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s05_q39",
+          "question_number": 39
+        },
+        {
+          "question": "Which of the following is an example of a SINGLE phenomenon uniting chemistry, physics, and biology?",
+          "options": [
+            "Human digestion (chemistry) + heart pumping blood (physics/fluid flow) + living cells growing (biology)—OR a tree using sunlight (physics) for photosynthesis (chemistry) in living leaves (biology)!",
+            "A rock sitting in a box",
+            "Counting from 1 to 10",
+            "None of these"
+          ],
+          "answer_index": 0,
+          "answer": "Human digestion (chemistry) + heart pumping blood (physics/fluid flow) + living cells growing (biology)—OR a tree using sunlight (physics) for photosynthesis (chemistry) in living leaves (biology)!",
+          "explanation": "Unites all three core sciences naturally.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s05_q40",
+          "question_number": 40
+        },
+        {
+          "question": "A student measures the boiling point of pure water at sea level (100 °C) and at a high hill station like Leh, Ladakh (around 88 °C). Instead of saying 'the thermometer is broken', what should a curious Grade 7 scientist ask?",
+          "options": [
+            "Insist Leh water must be 100 °C",
+            "'How does lower atmospheric air pressure at high altitude change the boiling point of water?'—and test or research it!",
+            "Stop doing experiments",
+            "Throw the thermometer away"
+          ],
+          "answer_index": 1,
+          "answer": "'How does lower atmospheric air pressure at high altitude change the boiling point of water?'—and test or research it!",
+          "explanation": "Models curiosity and evidence-based inquiry when data surprises us!",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s05_q41",
+          "question_number": 41
+        },
+        {
+          "question": "Why does adding salt to water make it conduct electricity much better than pure distilled water?",
+          "options": [
+            "Dissolved salt splits into charged particles (ions) that carry electric current smoothly through the water!",
+            "Salt is magnetic",
+            "Pure water is solid",
+            "Salt turns water into copper"
+          ],
+          "answer_index": 0,
+          "answer": "Dissolved salt splits into charged particles (ions) that carry electric current smoothly through the water!",
+          "explanation": "Links chemistry (solutions) with physics (electrical conductivity)!",
+          "topic_tag": "electricity_heat",
+          "id": "g7_ch01_qz_s05_q42",
+          "question_number": 42
+        },
+        {
+          "question": "If you test a battery-powered torch and it does NOT turn on, what is the smartest systematic scientific troubleshooting sequence?",
+          "options": [
+            "Throw the torch away immediately",
+            "Hit the torch with a hammer",
+            "Test ONE component at a time (e.g., check battery orientation/charge first, then check bulb filament, then check switch/wire contacts) rather than throwing the whole torch away!",
+            "Replace everything blindly without checking"
+          ],
+          "answer_index": 2,
+          "answer": "Test ONE component at a time (e.g., check battery orientation/charge first, then check bulb filament, then check switch/wire contacts) rather than throwing the whole torch away!",
+          "explanation": "Applies single-variable scientific thinking to everyday troubleshooting!",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s05_q43",
+          "question_number": 43
+        },
+        {
+          "question": "Why do scientists prefer SI units (metre, kilogram, second, kelvin) globally when sharing research?",
+          "options": [
+            "Universal SI units ensure that a measurement made in Bengaluru means the exact same quantity in Tokyo, London, or NASA without conversion confusion!",
+            "Because India invented all of them",
+            "Just for textbooks",
+            "Because other units are illegal"
+          ],
+          "answer_index": 0,
+          "answer": "Universal SI units ensure that a measurement made in Bengaluru means the exact same quantity in Tokyo, London, or NASA without conversion confusion!",
+          "explanation": "Standardization enables global scientific collaboration.",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s05_q44",
+          "question_number": 44
+        },
+        {
+          "question": "During adolescence, why is open, respectful communication with parents, teachers, and doctors far better than relying on anonymous social-media advice?",
+          "options": [
+            "Trusted adults and medical experts provide accurate, evidence-based, compassionate guidance tailored to your health, whereas online myths can be misleading or harmful!",
+            "Social media never has any text",
+            "Doctors only treat adults",
+            "Parents don't use phones"
+          ],
+          "answer_index": 0,
+          "answer": "Trusted adults and medical experts provide accurate, evidence-based, compassionate guidance tailored to your health, whereas online myths can be misleading or harmful!",
+          "explanation": "Connects scientific temper to adolescent well-being.",
+          "topic_tag": "adolescence",
+          "id": "g7_ch01_qz_s05_q45",
+          "question_number": 45
+        },
+        {
+          "question": "A pendulum completes 30 full swings in 45 seconds. What is its time period (time for 1 full swing)?",
+          "options": [
+            "1.5 seconds (45 s ÷ 30 = 1.5 s!)",
+            "75 seconds",
+            "15 seconds",
+            "0.67 seconds"
+          ],
+          "answer_index": 0,
+          "answer": "1.5 seconds (45 s ÷ 30 = 1.5 s!)",
+          "explanation": "Time period T = Total time ÷ Number of oscillations = 45 ÷ 30 = 1.5 s!",
+          "topic_tag": "time_motion",
+          "id": "g7_ch01_qz_s05_q46",
+          "question_number": 46
+        },
+        {
+          "question": "Which statement accurately distinguishes OBSERVATION from INFERENCE?",
+          "options": [
+            "Both mean the exact same thing",
+            "Inference is measured with a ruler",
+            "Observation is always a wild guess",
+            "Observation is what you directly detect/measure (e.g., 'the turmeric stain turned reddish-brown'); Inference is the logical conclusion you draw from it (e.g., 'the soap is basic')!"
+          ],
+          "answer_index": 3,
+          "answer": "Observation is what you directly detect/measure (e.g., 'the turmeric stain turned reddish-brown'); Inference is the logical conclusion you draw from it (e.g., 'the soap is basic')!",
+          "explanation": "Sharpening observation vs. inference is a classic Olympiad skill!",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s05_q47",
+          "question_number": 47
+        },
+        {
+          "question": "In a dark room, a student places a red apple under pure blue light (no white light). Why does the red apple look nearly BLACK?",
+          "options": [
+            "Blue light melts red paint",
+            "Apples emit their own light",
+            "The apple turned rotten instantly",
+            "A red apple reflects only red light and absorbs other colors—since pure blue light contains no red light to reflect, almost no light bounces to your eyes!"
+          ],
+          "answer_index": 3,
+          "answer": "A red apple reflects only red light and absorbs other colors—since pure blue light contains no red light to reflect, almost no light bounces to your eyes!",
+          "explanation": "Fascinating optics extension of light and color!",
+          "topic_tag": "light_eclipses",
+          "id": "g7_ch01_qz_s05_q48",
+          "question_number": 48
+        },
+        {
+          "question": "Why does Chapter 1 remind us that even great scientists started with simple childhood curiosities—like watching an apple fall, a pendulum lamp swing, or a plant bend toward a window?",
+          "options": [
+            "Because extraordinary discoveries grow out of ordinary everyday curiosity combined with patience, observation, and fair experimentation!",
+            "Because only children can do science",
+            "Because apples are magical",
+            "Because labs are not needed"
+          ],
+          "answer_index": 0,
+          "answer": "Because extraordinary discoveries grow out of ordinary everyday curiosity combined with patience, observation, and fair experimentation!",
+          "explanation": "Inspires students to trust their own curiosity.",
+          "topic_tag": "scientific_temper",
+          "id": "g7_ch01_qz_s05_q49",
+          "question_number": 49
+        },
+        {
+          "question": "Looking ahead across all 12 chapters of Grade 7 Curiosity Science, what makes the world of science truly 'ever-evolving'?",
+          "options": [
+            "Only memorizing formulas matters",
+            "Science stops changing after Grade 7",
+            "All scientific mysteries are already solved",
+            "Every experiment we run and every question we answer reveals deeper connections across matter, energy, life, and the cosmos—inviting our generation to keep exploring and protecting our planet!"
+          ],
+          "answer_index": 3,
+          "answer": "Every experiment we run and every question we answer reveals deeper connections across matter, energy, life, and the cosmos—inviting our generation to keep exploring and protecting our planet!",
+          "explanation": "Synthesizes the full vision of Chapter 1.",
+          "topic_tag": "scientific_inquiry",
+          "id": "g7_ch01_qz_s05_q50",
+          "question_number": 50
+        }
+      ]
+    }
+  ]
+}

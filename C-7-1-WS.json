@@ -1,0 +1,2786 @@
+{
+  "metadata": {
+    "grade": 7,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 1,
+    "chapter_title": "The Ever-Evolving World of Science",
+    "section": "worksheets",
+    "file_code": "C-7-1-WS",
+    "total_sets": 10,
+    "questions_per_set": 25,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "worksheets": [
+    {
+      "set_number": 1,
+      "title": "Science as an Ever-Evolving Process of Inquiry",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Why is science described as 'ever-evolving' in Chapter 1 of Grade 7 Curiosity?",
+          "options": [
+            "Because scientists stop asking questions once they find one answer",
+            "Because every discovery opens new questions, and scientific ideas are refined whenever new evidence appears",
+            "Because science is a fixed list of facts that never changes",
+            "Because textbooks never get updated"
+          ],
+          "answer_index": 1,
+          "answer": "Because every discovery opens new questions, and scientific ideas are refined whenever new evidence appears",
+          "explanation": "Science continuously grows and refines itself through new observations and experiments.",
+          "id": "g7_ch01_ws_s01_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which two questions sit at the heart of deeper scientific inquiry in Grade 7?",
+          "options": [
+            "'How?' and 'Why?'",
+            "'Who won?' and 'How much does it cost?'",
+            "'Guess!' and 'Forget!'",
+            "None of these"
+          ],
+          "answer_index": 0,
+          "answer": "'How?' and 'Why?'",
+          "explanation": "Asking 'How do things work?' and 'Why do events happen?' drives scientific investigation.",
+          "id": "g7_ch01_ws_s01_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which quality is the most important starting point for any young scientist?",
+          "options": [
+            "Memorizing answers without understanding",
+            "Avoiding hands-on experiments",
+            "Never questioning anything",
+            "Curiosity and careful observation"
+          ],
+          "answer_index": 3,
+          "answer": "Curiosity and careful observation",
+          "explanation": "Curiosity sparks the questions that lead to experiments and discoveries.",
+          "id": "g7_ch01_ws_s01_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How did observing bird wings in nature eventually inspire human technology?",
+          "options": [
+            "It helped humans invent bicycles",
+            "It helped humans understand flight and eventually engineer modern airplanes",
+            "It had no effect on technology",
+            "It taught humans how to mine coal"
+          ],
+          "answer_index": 1,
+          "answer": "It helped humans understand flight and eventually engineer modern airplanes",
+          "explanation": "Observing natural phenomena often inspires major engineering breakthroughs.",
+          "id": "g7_ch01_ws_s01_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What is the active process of asking questions, observing carefully, designing experiments, and drawing evidence-based conclusions called?",
+          "options": [
+            "Guesswork",
+            "Rote learning",
+            "Scientific inquiry",
+            "Superstition"
+          ],
+          "answer_index": 2,
+          "answer": "Scientific inquiry",
+          "explanation": "Scientific inquiry relies on systematic observation and testing.",
+          "id": "g7_ch01_ws_s01_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Where does real science happen?",
+          "options": [
+            "Everywhere—in kitchens, gardens, skies, playgrounds, and laboratories",
+            "Only on other planets",
+            "Only inside textbooks",
+            "Only inside locked university laboratories"
+          ],
+          "answer_index": 0,
+          "answer": "Everywhere—in kitchens, gardens, skies, playgrounds, and laboratories",
+          "explanation": "Everyday surroundings are full of scientific phenomena waiting to be explored.",
+          "id": "g7_ch01_ws_s01_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What should a scientist do if a carefully repeated experiment gives results that disagree with their original guess?",
+          "options": [
+            "Change the numbers to match the guess",
+            "Stop doing science forever",
+            "Hide the results and keep the old guess",
+            "Revise their idea based on the new experimental evidence"
+          ],
+          "answer_index": 3,
+          "answer": "Revise their idea based on the new experimental evidence",
+          "explanation": "Evidence always guides scientific conclusions, even when it surprises us.",
+          "id": "g7_ch01_ws_s01_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following BEST describes science?",
+          "options": [
+            "A dynamic way of thinking, questioning, and testing ideas about the world around us",
+            "A subject unrelated to daily life",
+            "A collection of unchanging rules memorized by heart",
+            "A list of names of famous people only"
+          ],
+          "answer_index": 0,
+          "answer": "A dynamic way of thinking, questioning, and testing ideas about the world around us",
+          "explanation": "Science is both a body of knowledge and an active method of discovery.",
+          "id": "g7_ch01_ws_s01_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why does Chapter 1 encourage stepping beyond the classroom with hands-on activities?",
+          "options": [
+            "Experiments never require thinking",
+            "Classrooms have no air",
+            "Doing experiments and observing real objects directly builds deeper understanding than only reading about them",
+            "Reading is not useful at all"
+          ],
+          "answer_index": 2,
+          "answer": "Doing experiments and observing real objects directly builds deeper understanding than only reading about them",
+          "explanation": "Hands-on exploration connects theory to observable reality.",
+          "id": "g7_ch01_ws_s01_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "When one scientific mystery is solved, what usually happens next?",
+          "options": [
+            "Everything becomes non-living",
+            "It opens doors to even more interesting new questions to explore",
+            "Scientists stop observing nature",
+            "All science comes to an end"
+          ],
+          "answer_index": 1,
+          "answer": "It opens doors to even more interesting new questions to explore",
+          "explanation": "Every answer in science leads to deeper questions.",
+          "id": "g7_ch01_ws_s01_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Science is an ever-______ process of questioning, observing, and experimenting.",
+          "answer": "evolving",
+          "explanation": "Ideas grow and improve with new evidence.",
+          "id": "g7_ch01_ws_s01_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The active process of asking questions and testing ideas with evidence is called scientific ______.",
+          "answer": "inquiry",
+          "explanation": "Core method of science.",
+          "id": "g7_ch01_ws_s01_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Asking '______?' and 'Why?' helps us understand how the natural world works.",
+          "answer": "How",
+          "explanation": "Key inquiry questions.",
+          "id": "g7_ch01_ws_s01_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Observing the wings of ______ inspired humans to understand flight and build airplanes.",
+          "answer": "birds",
+          "explanation": "Classic example of nature inspiring science.",
+          "id": "g7_ch01_ws_s01_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In science, conclusions must always be supported by observable ______.",
+          "answer": "evidence",
+          "explanation": "Also acceptable: data or observations.",
+          "id": "g7_ch01_ws_s01_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Science is simply memorizing a fixed list of facts that never change.",
+          "answer": false,
+          "explanation": "Science is an active, ever-evolving process of inquiry.",
+          "id": "g7_ch01_ws_s01_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Everyday surroundings like a kitchen or garden are great places to observe science in action.",
+          "answer": true,
+          "explanation": "Science happens all around us every day.",
+          "id": "g7_ch01_ws_s01_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Every scientific discovery often leads to new questions.",
+          "answer": true,
+          "explanation": "This is why science keeps evolving.",
+          "id": "g7_ch01_ws_s01_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "If an experiment contradicts a guess, a scientist should ignore the experiment.",
+          "answer": false,
+          "explanation": "Scientists revise their ideas based on reliable evidence.",
+          "id": "g7_ch01_ws_s01_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Curiosity is the foundation of scientific discovery.",
+          "answer": true,
+          "explanation": "Curiosity drives questioning and exploration.",
+          "id": "g7_ch01_ws_s01_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is Chapter 1 titled 'The Ever-Evolving World of Science'?",
+          "model_answer": "Because science is never finished—new observations, technologies, and experiments continually refine our understanding and open up fresh questions about nature.",
+          "explanation": "Captures the central theme of Chapter 1.",
+          "id": "g7_ch01_ws_s01_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "How is scientific inquiry different from simply memorizing textbook definitions?",
+          "model_answer": "Scientific inquiry involves actively asking 'How?' and 'Why?', observing carefully, testing ideas through hands-on experiments, and drawing conclusions from evidence rather than blindly memorizing words.",
+          "explanation": "Contrasts active inquiry with rote learning.",
+          "id": "g7_ch01_ws_s01_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Give two examples of everyday questions from your home or school that can start a scientific investigation.",
+          "model_answer": "1. Why does a yellow haldi stain turn reddish-brown when washed with soap? 2. Why does ice melt faster in a metal bowl than in a plastic cup? (Any sensible everyday 'How/Why' questions.)",
+          "explanation": "Connects science to daily curiosity.",
+          "id": "g7_ch01_ws_s01_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "What should you do when an experiment gives an unexpected result?",
+          "model_answer": "Check your setup carefully, repeat the experiment to make sure the result is reliable, and then revise your original guess to match the evidence.",
+          "explanation": "Models authentic scientific practice.",
+          "id": "g7_ch01_ws_s01_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain how observing nature can lead to useful human inventions, using one example.",
+          "model_answer": "By studying how birds glide and flap their wings in air, humans learned principles of aerodynamics and eventually designed modern airplanes.",
+          "explanation": "Links observation to engineering.",
+          "id": "g7_ch01_ws_s01_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "title": "Observation, Hypothesis & Designing Fair Experiments",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is a testable scientific guess or proposed explanation made BEFORE running an experiment called?",
+          "options": [
+            "Measurement",
+            "Hypothesis",
+            "Conclusion",
+            "Equipment"
+          ],
+          "answer_index": 1,
+          "answer": "Hypothesis",
+          "explanation": "A hypothesis is a proposed explanation that can be tested experimentally.",
+          "id": "g7_ch01_ws_s02_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What is noticing and recording details carefully using our senses or measuring instruments called?",
+          "options": [
+            "Guessing",
+            "Observation",
+            "Ignoring",
+            "Imagining"
+          ],
+          "answer_index": 1,
+          "answer": "Observation",
+          "explanation": "Accurate observation is the foundation of experimental evidence.",
+          "id": "g7_ch01_ws_s02_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What is a carefully planned hands-on test carried out to check a question or hypothesis called?",
+          "options": [
+            "Story",
+            "Rumor",
+            "Experiment",
+            "Opinion"
+          ],
+          "answer_index": 2,
+          "answer": "Experiment",
+          "explanation": "Experiments generate observable evidence to test hypotheses.",
+          "id": "g7_ch01_ws_s02_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "In a FAIR experiment, how many factors (variables) should you intentionally change at one time?",
+          "options": [
+            "All factors at once",
+            "Randomly as many as possible",
+            "Zero factors",
+            "Only ONE factor at a time, while keeping all other conditions constant"
+          ],
+          "answer_index": 3,
+          "answer": "Only ONE factor at a time, while keeping all other conditions constant",
+          "explanation": "Changing only one variable isolates its exact cause-and-effect impact.",
+          "id": "g7_ch01_ws_s02_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why do scientists repeat an experiment more than once before announcing a conclusion?",
+          "options": [
+            "Because experiments only work on Tuesdays",
+            "Because they forgot the first answer",
+            "To check that the results are consistent and reliable, not just a one-time accident",
+            "To waste lab materials"
+          ],
+          "answer_index": 2,
+          "answer": "To check that the results are consistent and reliable, not just a one-time accident",
+          "explanation": "Repeatability confirms that experimental findings are trustworthy.",
+          "id": "g7_ch01_ws_s02_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which step comes FIRST in a typical scientific investigation?",
+          "options": [
+            "Writing the final conclusion immediately",
+            "Making an observation and asking a clear question",
+            "Throwing away the data",
+            "Skipping the experiment"
+          ],
+          "answer_index": 1,
+          "answer": "Making an observation and asking a clear question",
+          "explanation": "Investigations begin with curiosity, observation, and questioning.",
+          "id": "g7_ch01_ws_s02_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why are measuring instruments (like thermometers, rulers, and stopwatches) better than rough guesses in an experiment?",
+          "options": [
+            "Instruments work without thinking",
+            "They look colorful",
+            "Our senses never make mistakes",
+            "They give accurate, objective, repeatable numerical data that anyone can verify"
+          ],
+          "answer_index": 3,
+          "answer": "They give accurate, objective, repeatable numerical data that anyone can verify",
+          "explanation": "Quantitative measurements reduce human error and bias.",
+          "id": "g7_ch01_ws_s02_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "A student wants to test if warm water dissolves sugar faster than cold water. Which of the following must they keep the SAME in both cups?",
+          "options": [
+            "Different liquids (water vs. oil)",
+            "Nothing needs to stay the same",
+            "Different amounts of sugar",
+            "Same amount of water, same amount of sugar, and same stirring speed"
+          ],
+          "answer_index": 3,
+          "answer": "Same amount of water, same amount of sugar, and same stirring speed",
+          "explanation": "Controlling water volume, sugar mass, and stirring ensures a fair test of temperature.",
+          "id": "g7_ch01_ws_s02_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "What is a recorded collection of measurements and observations from an experiment called?",
+          "options": [
+            "Legend",
+            "Guess",
+            "Fiction",
+            "Data (evidence)"
+          ],
+          "answer_index": 3,
+          "answer": "Data (evidence)",
+          "explanation": "Scientists analyze data to draw evidence-based conclusions.",
+          "id": "g7_ch01_ws_s02_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which sequence shows a logical flow of scientific inquiry?",
+          "options": [
+            "Observe & Question → Form Hypothesis → Run Fair Experiment → Record Data → Draw Conclusion",
+            "Draw Conclusion → Never Test → Ignore Data",
+            "Memorize → Never Question",
+            "Run Experiment → Skip Observation → Guess Randomly"
+          ],
+          "answer_index": 0,
+          "answer": "Observe & Question → Form Hypothesis → Run Fair Experiment → Record Data → Draw Conclusion",
+          "explanation": "Traces the core steps of scientific methodology.",
+          "id": "g7_ch01_ws_s02_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A testable scientific guess made before an experiment is called a ______.",
+          "answer": "hypothesis",
+          "explanation": "Tested through experimentation.",
+          "id": "g7_ch01_ws_s02_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Noticing and recording details carefully using senses or instruments is called ______.",
+          "answer": "observation",
+          "explanation": "First step of scientific inquiry.",
+          "id": "g7_ch01_ws_s02_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In a fair test, we change only ______ variable at a time while keeping other conditions constant.",
+          "answer": "one",
+          "explanation": "Isolates cause and effect.",
+          "id": "g7_ch01_ws_s02_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Scientists ______ experiments to ensure their results are reliable and consistent.",
+          "answer": "repeat",
+          "explanation": "Also acceptable: verify.",
+          "id": "g7_ch01_ws_s02_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A carefully planned hands-on test to check a hypothesis is called an ______.",
+          "answer": "experiment",
+          "explanation": "Generates objective evidence.",
+          "id": "g7_ch01_ws_s02_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "A hypothesis is a final proven fact that never needs testing.",
+          "answer": false,
+          "explanation": "A hypothesis is a testable proposed explanation that MUST be tested.",
+          "id": "g7_ch01_ws_s02_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "In a fair experiment, changing three variables at once makes it easy to know which one caused the result.",
+          "answer": false,
+          "explanation": "Changing multiple variables at once makes results ambiguous.",
+          "id": "g7_ch01_ws_s02_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Recording observations honestly—even when they surprise you—is essential in science.",
+          "answer": true,
+          "explanation": "Honesty and objectivity are core scientific values.",
+          "id": "g7_ch01_ws_s02_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Using a stopwatch or thermometer makes experimental observations more accurate.",
+          "answer": true,
+          "explanation": "Measuring tools provide precise quantitative data.",
+          "id": "g7_ch01_ws_s02_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Scientific inquiry always stops after a single experiment.",
+          "answer": false,
+          "explanation": "Results are verified and often lead to new follow-up questions.",
+          "id": "g7_ch01_ws_s02_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define 'hypothesis' and 'experiment' in simple words.",
+          "model_answer": "A hypothesis is a testable proposed explanation or educated guess made before testing. An experiment is a carefully planned hands-on test designed to check whether the hypothesis is supported by evidence.",
+          "explanation": "Clear pair of core definitions.",
+          "id": "g7_ch01_ws_s02_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why must we change only ONE variable at a time in a fair experiment?",
+          "model_answer": "If we change more than one factor at the same time, we cannot tell which factor actually caused the observed change in the result.",
+          "explanation": "Explains fair-testing logic.",
+          "id": "g7_ch01_ws_s02_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "A student wants to test whether plants grow faster in sunlight or shade. Name one factor they should change and two factors they should keep constant.",
+          "model_answer": "Change: amount of sunlight (sunny spot vs. shady spot). Keep constant: same type/size of plant, same amount of water, same soil and pot size.",
+          "explanation": "Practical experimental design.",
+          "id": "g7_ch01_ws_s02_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is recording data carefully in a table helpful during a science activity?",
+          "model_answer": "Organizing measurements in a table makes it easy to spot patterns, compare results accurately, and share findings clearly with others.",
+          "explanation": "Connects data recording to pattern recognition.",
+          "id": "g7_ch01_ws_s02_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is repeating an experiment important before drawing a final conclusion?",
+          "model_answer": "Repeating confirms that the observation was not caused by a measurement mistake or random accident, making the conclusion trustworthy.",
+          "explanation": "Reinforces reliability.",
+          "id": "g7_ch01_ws_s02_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "title": "Everyday Chemistry: Acids, Bases, Indicators & Metals",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Why do lemons, tamarind, and vinegar taste sour?",
+          "options": [
+            "Because they contain acidic substances (acids)",
+            "Because they are made of iron",
+            "Because they are neutral water",
+            "Because they contain soap"
+          ],
+          "answer_index": 0,
+          "answer": "Because they contain acidic substances (acids)",
+          "explanation": "Natural acids give citrus fruits and vinegar their sour taste.",
+          "id": "g7_ch01_ws_s03_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What surprising color change happens when a yellow turmeric (haldi) stain on a white shirt is rubbed with soap?",
+          "options": [
+            "It turns bright blue",
+            "It turns glowing green",
+            "It turns reddish-brown, because turmeric acts as a natural indicator reacting with basic soap!",
+            "It vanishes into solid ice"
+          ],
+          "answer_index": 2,
+          "answer": "It turns reddish-brown, because turmeric acts as a natural indicator reacting with basic soap!",
+          "explanation": "A classic everyday chemistry mystery highlighted in Grade 7 Curiosity Chapter 1!",
+          "id": "g7_ch01_ws_s03_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What is a substance like turmeric or litmus that changes color to show whether another substance is acidic or basic called?",
+          "options": [
+            "A magnet",
+            "A conductor",
+            "An indicator",
+            "A shadow"
+          ],
+          "answer_index": 2,
+          "answer": "An indicator",
+          "explanation": "Indicators visually distinguish acids from bases without unsafe tasting.",
+          "id": "g7_ch01_ws_s03_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following household substances is typically BASIC and feels slippery to the touch?",
+          "options": [
+            "Lemon juice",
+            "Vinegar",
+            "Soap solution (or baking soda solution)",
+            "Tamarind juice"
+          ],
+          "answer_index": 2,
+          "answer": "Soap solution (or baking soda solution)",
+          "explanation": "Soaps and baking soda are common everyday bases.",
+          "id": "g7_ch01_ws_s03_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why should you NEVER taste unknown substances in a science laboratory to find out if they are acidic or basic?",
+          "options": [
+            "Because indicators don't work in labs",
+            "Many lab acids and bases are corrosive or toxic—we must use safe indicators instead!",
+            "Because tasting changes their mass",
+            "Because all chemicals taste sweet"
+          ],
+          "answer_index": 1,
+          "answer": "Many lab acids and bases are corrosive or toxic—we must use safe indicators instead!",
+          "explanation": "Essential chemistry lab safety rule.",
+          "id": "g7_ch01_ws_s03_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which group contains ONLY METALS commonly explored in Grade 7?",
+          "options": [
+            "Oxygen, nitrogen, carbon, and sulphur",
+            "Wood, plastic, glass, and rubber",
+            "Water, oil, vinegar, and milk",
+            "Iron, copper, aluminum, and gold"
+          ],
+          "answer_index": 3,
+          "answer": "Iron, copper, aluminum, and gold",
+          "explanation": "Iron, copper, aluminum, and gold are classic metals.",
+          "id": "g7_ch01_ws_s03_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which property is typical of METALS like copper and aluminum?",
+          "options": [
+            "They shatter like dry chalk",
+            "They are dull gases",
+            "They never conduct electricity",
+            "They are lustrous (shiny), malleable, and conduct heat and electricity well"
+          ],
+          "answer_index": 3,
+          "answer": "They are lustrous (shiny), malleable, and conduct heat and electricity well",
+          "explanation": "Metals have characteristic lustre and high conductivity.",
+          "id": "g7_ch01_ws_s03_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is a NON-METAL essential for breathing?",
+          "options": [
+            "Oxygen",
+            "Iron",
+            "Aluminum",
+            "Copper"
+          ],
+          "answer_index": 0,
+          "answer": "Oxygen",
+          "explanation": "Oxygen is a non-metallic gas vital for respiration.",
+          "id": "g7_ch01_ws_s03_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why are electrical wires inside homes made of COPPER coated with PLASTIC?",
+          "options": [
+            "Just for decoration",
+            "Copper is cheaper than air",
+            "Plastic conducts electricity better than copper",
+            "Copper (a metal) conducts electricity efficiently, while plastic (an insulator) protects us from electric shocks"
+          ],
+          "answer_index": 3,
+          "answer": "Copper (a metal) conducts electricity efficiently, while plastic (an insulator) protects us from electric shocks",
+          "explanation": "Matches metal conductivity with non-metal insulation.",
+          "id": "g7_ch01_ws_s03_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Pure distilled water is neither acidic nor basic—what is it called?",
+          "options": [
+            "Metallic",
+            "Basic",
+            "Corrosive",
+            "Neutral"
+          ],
+          "answer_index": 3,
+          "answer": "Neutral",
+          "explanation": "Neutral substances show neither acidic nor basic properties.",
+          "id": "g7_ch01_ws_s03_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Lemons and vinegar taste sour because they contain ______.",
+          "answer": "acids",
+          "explanation": "Natural edible acids.",
+          "id": "g7_ch01_ws_s03_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A yellow turmeric (haldi) stain turns ______-brown when washed with basic soap.",
+          "answer": "reddish",
+          "explanation": "Classic natural indicator reaction.",
+          "id": "g7_ch01_ws_s03_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A substance that changes color to test whether something is acidic or basic is called an ______.",
+          "answer": "indicator",
+          "explanation": "Examples: turmeric, litmus.",
+          "id": "g7_ch01_ws_s03_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Copper and aluminum are examples of ______ that conduct electricity well.",
+          "answer": "metals",
+          "explanation": "Used in wires and utensils.",
+          "id": "g7_ch01_ws_s03_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Pure water is neither acidic nor basic; it is ______.",
+          "answer": "neutral",
+          "explanation": "Middle of the acid–base scale.",
+          "id": "g7_ch01_ws_s03_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Soap solution is acidic and tastes sour like lemon.",
+          "answer": false,
+          "explanation": "Soap solution is basic and feels slippery (and should never be tasted!).",
+          "id": "g7_ch01_ws_s03_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Turmeric (haldi) can act as a natural indicator that changes color in soap solution.",
+          "answer": true,
+          "explanation": "Turns reddish-brown in bases.",
+          "id": "g7_ch01_ws_s03_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "It is completely safe to taste every unknown liquid in a chemistry lab.",
+          "answer": false,
+          "explanation": "Never taste unknown chemicals; always use indicators.",
+          "id": "g7_ch01_ws_s03_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Metals like iron and copper are good conductors of heat and electricity.",
+          "answer": true,
+          "explanation": "Key physical property of metals.",
+          "id": "g7_ch01_ws_s03_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Oxygen and sulphur are examples of non-metals.",
+          "answer": true,
+          "explanation": "They lack metallic lustre and conductivity.",
+          "id": "g7_ch01_ws_s03_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does a yellow curry (haldi) stain on a white school uniform turn reddish-brown when rubbed with soap?",
+          "model_answer": "Turmeric (haldi) is a natural indicator that stays yellow in neutral or acidic conditions, but turns reddish-brown when it reacts with basic substances like soap.",
+          "explanation": "Direct Chapter 1 curiosity question.",
+          "id": "g7_ch01_ws_s03_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What is an indicator, and why do we use indicators instead of tasting substances in a science lab?",
+          "model_answer": "An indicator is a substance (like turmeric or litmus) that changes color in acidic or basic solutions. We use indicators because tasting unknown lab chemicals is dangerous—many are poisonous or corrosive.",
+          "explanation": "Combines definition with safety.",
+          "id": "g7_ch01_ws_s03_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Give two examples each of acidic substances, basic substances, and metals you see in daily life.",
+          "model_answer": "Acidic: lemon juice, vinegar (or curd/tamarind). Basic: soap solution, baking soda. Metals: iron, copper (or aluminum/gold).",
+          "explanation": "Everyday chemistry examples.",
+          "id": "g7_ch01_ws_s03_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "State two physical properties that distinguish metals from non-metals.",
+          "model_answer": "1. Metals are generally shiny (lustrous), whereas most non-metals are dull. 2. Metals are good conductors of heat and electricity, whereas most non-metals are poor conductors.",
+          "explanation": "Previews Chapter 4 cleanly.",
+          "id": "g7_ch01_ws_s03_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are cooking pans made of metals like steel or aluminum, while their handles are covered with wood or plastic?",
+          "model_answer": "Metals conduct heat quickly from the stove to cook food, while wood and plastic are poor conductors (insulators) that keep our hands safe from burns.",
+          "explanation": "Practical heat-conduction link.",
+          "id": "g7_ch01_ws_s03_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "title": "Physical & Chemical Changes Around Us",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which of the following is an example of a REVERSIBLE (physical) change?",
+          "options": [
+            "Curdling of milk into paneer",
+            "Melting of ice into liquid water",
+            "Ripening of a raw mango into a sweet yellow mango",
+            "Burning a sheet of paper into ash"
+          ],
+          "answer_index": 1,
+          "answer": "Melting of ice into liquid water",
+          "explanation": "Melted water can be frozen back into solid ice—no new substance forms.",
+          "id": "g7_ch01_ws_s04_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an example of an IRREVERSIBLE (chemical) change that forms new substances?",
+          "options": [
+            "Dissolving salt in water",
+            "Ripening of fruit or burning of wood into ash",
+            "Folding a sheet of paper",
+            "Melting of candle wax"
+          ],
+          "answer_index": 1,
+          "answer": "Ripening of fruit or burning of wood into ash",
+          "explanation": "Ripening and burning create new substances that cannot be turned back easily.",
+          "id": "g7_ch01_ws_s04_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "When a wet cloth dries in the Sun, liquid water turns into water vapour. Is this a physical or chemical change?",
+          "options": [
+            "Chemical change",
+            "Permanent destruction of water",
+            "Nuclear change",
+            "Physical change (only the state of water changed; no new substance was formed)"
+          ],
+          "answer_index": 3,
+          "answer": "Physical change (only the state of water changed; no new substance was formed)",
+          "explanation": "State changes of water are reversible physical changes.",
+          "id": "g7_ch01_ws_s04_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "When an iron gate is left outdoors in moist rainy air, a reddish-brown flaky layer forms on it. What is this chemical change called?",
+          "options": [
+            "Melting",
+            "Evaporation",
+            "Rusting",
+            "Sieving"
+          ],
+          "answer_index": 2,
+          "answer": "Rusting",
+          "explanation": "Rusting forms a new substance (iron oxide) and weakens iron.",
+          "id": "g7_ch01_ws_s04_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why can't you turn a burnt piece of ash back into the original sheet of white paper?",
+          "options": [
+            "Because ash is too cold",
+            "Because burning is an irreversible chemical change that formed completely new substances (ash, smoke, gases)",
+            "Because ash dissolves in air",
+            "Because paper is magnetic"
+          ],
+          "answer_index": 1,
+          "answer": "Because burning is an irreversible chemical change that formed completely new substances (ash, smoke, gases)",
+          "explanation": "Chemical changes alter the identity of the substance.",
+          "id": "g7_ch01_ws_s04_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "When a dry battery cell inside a wall clock completely runs out after a year, what kind of change took place inside it?",
+          "options": [
+            "The battery melted into water",
+            "The battery evaporated",
+            "Chemical changes inside the cell used up the chemicals that generated electricity",
+            "Only its color changed"
+          ],
+          "answer_index": 2,
+          "answer": "Chemical changes inside the cell used up the chemicals that generated electricity",
+          "explanation": "Highlighted in Chapter 1: batteries work through internal chemical changes!",
+          "id": "g7_ch01_ws_s04_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Folding a square sheet of paper into a paper airplane is a:",
+          "options": [
+            "Chemical change",
+            "Irreversible burning",
+            "Physical, reversible change (you can unfold it back into a flat sheet of paper)",
+            "Biological growth"
+          ],
+          "answer_index": 2,
+          "answer": "Physical, reversible change (you can unfold it back into a flat sheet of paper)",
+          "explanation": "Only shape changed; the material is still paper.",
+          "id": "g7_ch01_ws_s04_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Cooking raw rice into soft boiled rice is a:",
+          "options": [
+            "Reversible physical change",
+            "Irreversible chemical change (you cannot turn cooked rice back into hard raw rice)",
+            "Simple evaporation",
+            "Magnetic change"
+          ],
+          "answer_index": 1,
+          "answer": "Irreversible chemical change (you cannot turn cooked rice back into hard raw rice)",
+          "explanation": "Cooking alters starch and structure permanently.",
+          "id": "g7_ch01_ws_s04_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which pair contains ONE physical change and ONE chemical change?",
+          "options": [
+            "Melting wax and freezing water",
+            "Burning paper and ripening fruit",
+            "Melting ice (physical) and rusting iron (chemical)",
+            "Cutting paper and folding cloth"
+          ],
+          "answer_index": 2,
+          "answer": "Melting ice (physical) and rusting iron (chemical)",
+          "explanation": "Melting ice is physical; rusting iron forms a new substance (chemical).",
+          "id": "g7_ch01_ws_s04_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "What is the KEY clue that a CHEMICAL change has taken place?",
+          "options": [
+            "One or more completely NEW substances with different properties are formed",
+            "Only the shape changed",
+            "The object moved to another table",
+            "Only the size changed"
+          ],
+          "answer_index": 0,
+          "answer": "One or more completely NEW substances with different properties are formed",
+          "explanation": "Formation of a new substance defines a chemical change.",
+          "id": "g7_ch01_ws_s04_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A change that can be undone back to the original state (like melting ice) is called a ______ change.",
+          "answer": "reversible",
+          "explanation": "Most physical changes are reversible.",
+          "id": "g7_ch01_ws_s04_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A change in which one or more NEW substances are formed is called a ______ change.",
+          "answer": "chemical",
+          "explanation": "Examples: rusting, burning, ripening.",
+          "id": "g7_ch01_ws_s04_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A change in which no new substance is formed (like folding paper or melting ice) is called a ______ change.",
+          "answer": "physical",
+          "explanation": "Only shape, size, or state changes.",
+          "id": "g7_ch01_ws_s04_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The reddish-brown flaky coating formed on iron in moist air is called ______.",
+          "answer": "rust",
+          "explanation": "Common everyday chemical change.",
+          "id": "g7_ch01_ws_s04_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Ripening of a fruit and burning of paper are examples of ______ changes.",
+          "answer": "irreversible",
+          "explanation": "Also acceptable: chemical.",
+          "id": "g7_ch01_ws_s04_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Melting of ice into liquid water is an irreversible chemical change.",
+          "answer": false,
+          "explanation": "It is a reversible physical change.",
+          "id": "g7_ch01_ws_s04_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Burning wood into ash and smoke is a chemical change.",
+          "answer": true,
+          "explanation": "New substances (ash, CO₂, smoke) are formed.",
+          "id": "g7_ch01_ws_s04_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "In a physical change, no new chemical substance is formed.",
+          "answer": true,
+          "explanation": "Only physical properties like shape or state change.",
+          "id": "g7_ch01_ws_s04_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Rusting of iron is a reversible physical change.",
+          "answer": false,
+          "explanation": "Rusting is a chemical change forming iron oxide.",
+          "id": "g7_ch01_ws_s04_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A battery running out of power involves chemical changes inside the cell.",
+          "answer": true,
+          "explanation": "Mentioned in Grade 7 Curiosity Chapter 1.",
+          "id": "g7_ch01_ws_s04_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Differentiate between a physical change and a chemical change with one everyday example of each.",
+          "model_answer": "In a physical change, only physical properties (shape, size, or state) change and no new substance is formed (e.g., melting ice, folding paper). In a chemical change, one or more new substances with different properties are formed (e.g., rusting of iron, burning paper, ripening fruit).",
+          "explanation": "Clear foundational contrast.",
+          "id": "g7_ch01_ws_s04_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is melting of ice reversible, whereas ripening of a banana is irreversible?",
+          "model_answer": "Melted water can simply be cooled in a freezer to become ice again (same substance: water). A ripe banana has undergone chemical changes turning starch into sugars and softening its tissues, which cannot be reversed back into a raw green banana.",
+          "explanation": "Direct Chapter 1 example.",
+          "id": "g7_ch01_ws_s04_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Classify the following as physical or chemical changes: (a) Tearing a newspaper, (b) Burning a candle wick, (c) Freezing water, (d) Curdling milk.",
+          "model_answer": "(a) Physical, (b) Chemical, (c) Physical, (d) Chemical.",
+          "explanation": "Tests classification accuracy.",
+          "id": "g7_ch01_ws_s04_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How does a burning candle show BOTH a physical change and a chemical change at the same time?",
+          "model_answer": "Melting of solid candle wax into liquid wax is a physical change, while burning of the wax vapour and wick into light, heat, CO₂, and soot is a chemical change.",
+          "explanation": "Classic Grade 7 science insight!",
+          "id": "g7_ch01_ws_s04_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is observing whether a new substance formed better than just checking if a change is 'fast or slow'?",
+          "model_answer": "Because both physical and chemical changes can be fast or slow (rusting is a slow chemical change; tearing paper is a fast physical change)—new substance formation is the true test.",
+          "explanation": "Sharpens conceptual accuracy.",
+          "id": "g7_ch01_ws_s04_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "title": "Electricity, Circuits & Heat Transfer in Daily Life",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is a complete, unbroken closed path along which electric current flows to light a bulb called?",
+          "options": [
+            "An electric circuit",
+            "A shadow",
+            "A constellation",
+            "An indicator"
+          ],
+          "answer_index": 0,
+          "answer": "An electric circuit",
+          "explanation": "Current flows only when an electric circuit is complete (closed).",
+          "id": "g7_ch01_ws_s05_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What is the role of a SWITCH in an electric circuit?",
+          "options": [
+            "To make wires longer",
+            "To produce electricity like a battery",
+            "To cool the room",
+            "To safely open (break) or close (complete) the circuit so a device can be turned OFF or ON"
+          ],
+          "answer_index": 3,
+          "answer": "To safely open (break) or close (complete) the circuit so a device can be turned OFF or ON",
+          "explanation": "A switch controls whether electric current flows.",
+          "id": "g7_ch01_ws_s05_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "In which direction does HEAT always flow naturally between two touching objects?",
+          "options": [
+            "Heat never flows",
+            "Only upward",
+            "From the cooler object to the hotter object",
+            "From the hotter object to the cooler object"
+          ],
+          "answer_index": 3,
+          "answer": "From the hotter object to the cooler object",
+          "explanation": "Heat flows naturally down a temperature gradient (hot → cold).",
+          "id": "g7_ch01_ws_s05_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Why does an ice cube melt when dropped into a glass of warm water?",
+          "options": [
+            "Water turns ice into salt",
+            "Cold flows out of the glass into space",
+            "Heat flows from the warmer water into the colder ice cube, melting it",
+            "Ice creates its own heat"
+          ],
+          "answer_index": 2,
+          "answer": "Heat flows from the warmer water into the colder ice cube, melting it",
+          "explanation": "Heat transfer from warm water to cold ice causes melting.",
+          "id": "g7_ch01_ws_s05_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "If you leave a metal spoon standing inside a cup of hot tea, the handle soon feels warm. Which mode of heat transfer carried heat along the solid metal spoon?",
+          "options": [
+            "Conduction",
+            "Photosynthesis",
+            "Magnetic separation",
+            "Evaporation"
+          ],
+          "answer_index": 0,
+          "answer": "Conduction",
+          "explanation": "Conduction transfers heat through solids from hot end to cool end.",
+          "id": "g7_ch01_ws_s05_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "How does heat from the Sun reach Earth across millions of kilometres of empty outer space (vacuum)?",
+          "options": [
+            "By radiation (which needs no medium like air or water!)",
+            "By rivers",
+            "By conduction through solid rocks",
+            "By wind blowing from the Sun"
+          ],
+          "answer_index": 0,
+          "answer": "By radiation (which needs no medium like air or water!)",
+          "explanation": "Radiation transfers heat even across empty space.",
+          "id": "g7_ch01_ws_s05_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why does a torch bulb NOT glow if one of the two wires connecting it to the battery is disconnected?",
+          "options": [
+            "Because the bulb lost its glass",
+            "Because electricity jumps across the room",
+            "Because batteries only work in daylight",
+            "Because disconnecting a wire breaks (opens) the electric circuit, stopping electric current from flowing"
+          ],
+          "answer_index": 3,
+          "answer": "Because disconnecting a wire breaks (opens) the electric circuit, stopping electric current from flowing",
+          "explanation": "An open circuit stops current flow immediately.",
+          "id": "g7_ch01_ws_s05_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which material allows electric current to pass through it easily (a good conductor)?",
+          "options": [
+            "Dry rubber",
+            "Dry plastic",
+            "Dry wood",
+            "Copper wire (or aluminum / steel)"
+          ],
+          "answer_index": 3,
+          "answer": "Copper wire (or aluminum / steel)",
+          "explanation": "Metals are good conductors of electricity; rubber, plastic, and dry wood are insulators.",
+          "id": "g7_ch01_ws_s05_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "How does heat transfer in nature help create winds and the water cycle?",
+          "options": [
+            "Heat freezes oceans",
+            "Heat stops air from moving",
+            "Solar heat warms oceans and land unevenly, driving evaporation (water cycle) and rising warm air currents (convection/winds)!",
+            "Heat only works inside kitchens"
+          ],
+          "answer_index": 2,
+          "answer": "Solar heat warms oceans and land unevenly, driving evaporation (water cycle) and rising warm air currents (convection/winds)!",
+          "explanation": "Connects heat transfer to global weather systems!",
+          "id": "g7_ch01_ws_s05_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why do electricians wear rubber gloves and stand on dry wooden or rubber mats when repairing electrical lines?",
+          "options": [
+            "Because rubber conducts electricity faster",
+            "Because dry rubber and wood are electrical insulators that block dangerous electric current from passing through their bodies",
+            "To keep their hands warm only",
+            "Because rubber is magnetic"
+          ],
+          "answer_index": 1,
+          "answer": "Because dry rubber and wood are electrical insulators that block dangerous electric current from passing through their bodies",
+          "explanation": "Crucial electrical safety application.",
+          "id": "g7_ch01_ws_s05_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A complete, closed path through which electric current flows is called an electric ______.",
+          "answer": "circuit",
+          "explanation": "Required for bulbs and fans to work.",
+          "id": "g7_ch01_ws_s05_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ is used to turn an electric circuit ON (closed) or OFF (open).",
+          "answer": "switch",
+          "explanation": "Controls current flow safely.",
+          "id": "g7_ch01_ws_s05_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Heat always flows naturally from a ______ object to a cooler object.",
+          "answer": "hotter",
+          "explanation": "Also acceptable: warmer.",
+          "id": "g7_ch01_ws_s05_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Heat from the Sun reaches Earth across empty space through ______.",
+          "answer": "radiation",
+          "explanation": "Needs no material medium.",
+          "id": "g7_ch01_ws_s05_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Materials like copper that allow electricity to flow easily are called ______.",
+          "answer": "conductors",
+          "explanation": "Metals are good conductors.",
+          "id": "g7_ch01_ws_s05_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "An electric bulb glows brightly even when the circuit is broken (open).",
+          "answer": false,
+          "explanation": "Current requires a complete, closed circuit to flow.",
+          "id": "g7_ch01_ws_s05_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Heat flows naturally from a cold ice cube into hot tea.",
+          "answer": false,
+          "explanation": "Heat flows from hot tea into the cold ice cube.",
+          "id": "g7_ch01_ws_s05_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Metals like copper and aluminum are good conductors of both heat and electricity.",
+          "answer": true,
+          "explanation": "Shared metallic property.",
+          "id": "g7_ch01_ws_s05_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Dry plastic and rubber are electrical insulators.",
+          "answer": true,
+          "explanation": "Used to coat wires and protect people from shocks.",
+          "id": "g7_ch01_ws_s05_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Heat transfer in nature plays a major role in creating winds and driving the water cycle.",
+          "answer": true,
+          "explanation": "Previewed in Grade 7 Curiosity Chapter 1.",
+          "id": "g7_ch01_ws_s05_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is an electric circuit, and why does a bulb stop glowing when the switch is turned OFF?",
+          "model_answer": "An electric circuit is a complete closed path along which electric current flows from a cell/battery through a device and back. Turning a switch OFF creates a gap (opens the circuit), stopping the flow of current so the bulb goes out.",
+          "explanation": "Clear circuit explanation.",
+          "id": "g7_ch01_ws_s05_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why a steel spoon placed in hot soup gets warm at its handle, whereas a wooden spoon stays cool.",
+          "model_answer": "Heat flows from the hot soup to the cooler handle by conduction. Steel is a metal (good conductor of heat) so heat travels quickly up the handle, whereas wood is a poor conductor (insulator).",
+          "explanation": "Contrasts conductors and insulators.",
+          "id": "g7_ch01_ws_s05_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "In which direction does heat flow when you hold an ice cube in your warm palm? What happens as a result?",
+          "model_answer": "Heat flows from your warmer palm into the colder ice cube. As a result, your palm feels cold (losing heat) and the ice cube melts (gaining heat).",
+          "explanation": "Relatable daily-life heat flow.",
+          "id": "g7_ch01_ws_s05_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Name the three modes of heat transfer that you will explore in Grade 7 Science.",
+          "model_answer": "1. Conduction (mainly in solids), 2. Convection (in liquids and gases), and 3. Radiation (even across empty space, like sunlight).",
+          "explanation": "Previews Chapter 7 cleanly.",
+          "id": "g7_ch01_ws_s05_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Give one reason why understanding electricity and heat is important for safety at home.",
+          "model_answer": "Knowing conductors vs. insulators prevents electric shocks (never touch switches with wet hands) and prevents kitchen burns (using insulated handles on hot pans).",
+          "explanation": "Connects physics to daily safety.",
+          "id": "g7_ch01_ws_s05_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 6,
+      "title": "Measurement of Time, Motion & Shadows",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "How did ancient civilizations measure time during sunny days BEFORE mechanical or digital clocks existed?",
+          "options": [
+            "Using smartphone timers",
+            "Using thermometers",
+            "Using sundials that tracked the changing length and direction of shadows cast by the Sun",
+            "Using bar magnets"
+          ],
+          "answer_index": 2,
+          "answer": "Using sundials that tracked the changing length and direction of shadows cast by the Sun",
+          "explanation": "Sundials (like India's Jantar Mantar) used Sun shadows to tell time!",
+          "id": "g7_ch01_ws_s06_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which famous historic Indian observatory in Jaipur and Delhi features giant stone sundials that measure time using shadows?",
+          "options": [
+            "Taj Mahal",
+            "Jantar Mantar",
+            "Red Fort",
+            "Rani ki Vav"
+          ],
+          "answer_index": 1,
+          "answer": "Jantar Mantar",
+          "explanation": "Jantar Mantar showcases India's extraordinary astronomical timekeeping heritage.",
+          "id": "g7_ch01_ws_s06_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What is the standard SI unit of TIME used worldwide in science?",
+          "options": [
+            "Day",
+            "Minute (min)",
+            "Second (s)",
+            "Hour (h)"
+          ],
+          "answer_index": 2,
+          "answer": "Second (s)",
+          "explanation": "The second (s) is the SI base unit of time.",
+          "id": "g7_ch01_ws_s06_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "If a cyclist travels 100 metres in 20 seconds, what is their speed?",
+          "options": [
+            "2000 m/s",
+            "5 m/s (100 m ÷ 20 s)",
+            "80 m/s",
+            "120 m/s"
+          ],
+          "answer_index": 1,
+          "answer": "5 m/s (100 m ÷ 20 s)",
+          "explanation": "Speed = Distance ÷ Time = 100 ÷ 20 = 5 m/s.",
+          "id": "g7_ch01_ws_s06_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What two measurements do you need to calculate how fast an object is moving (its speed)?",
+          "options": [
+            "Distance travelled AND time taken",
+            "Volume and lustre",
+            "Mass and temperature",
+            "Color and shape"
+          ],
+          "answer_index": 0,
+          "answer": "Distance travelled AND time taken",
+          "explanation": "Speed = Distance ÷ Time.",
+          "id": "g7_ch01_ws_s06_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What repeating motion made pendulum clocks reliable timekeepers for centuries?",
+          "options": [
+            "Random wind gusts",
+            "The regular, periodic back-and-forth swing of a pendulum",
+            "Rusting of iron",
+            "Melting of ice"
+          ],
+          "answer_index": 1,
+          "answer": "The regular, periodic back-and-forth swing of a pendulum",
+          "explanation": "Periodic motion repeats in equal intervals of time.",
+          "id": "g7_ch01_ws_s06_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "How does the length of a stick's shadow outdoors change from 8:00 AM morning to 12:00 PM noon?",
+          "options": [
+            "The shadow becomes SHORTER as the Sun climbs higher in the sky, reaching its shortest length around noon",
+            "Shadows disappear completely at 8:00 AM",
+            "The shadow stays identical all day",
+            "The shadow becomes 10 times longer at noon"
+          ],
+          "answer_index": 0,
+          "answer": "The shadow becomes SHORTER as the Sun climbs higher in the sky, reaching its shortest length around noon",
+          "explanation": "Sun's elevation angle directly controls shadow length.",
+          "id": "g7_ch01_ws_s06_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which modern device in watches and clocks uses tiny crystal vibrations to keep ultra-accurate time?",
+          "options": [
+            "Sundial",
+            "Candle clock",
+            "Quartz crystal (quartz clocks/watches)",
+            "Sandglass"
+          ],
+          "answer_index": 2,
+          "answer": "Quartz crystal (quartz clocks/watches)",
+          "explanation": "Quartz watches vibrate steadily thousands of times per second.",
+          "id": "g7_ch01_ws_s06_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why did ancient people also invent water clocks and sandglasses (hourglasses) in addition to sundials?",
+          "options": [
+            "Because sundials could NOT tell time at night or on cloudy rainy days when there was no sunlight!",
+            "Because sundials only worked in winter",
+            "Because water clocks were faster than light",
+            "Because sandglasses glowed in the dark"
+          ],
+          "answer_index": 0,
+          "answer": "Because sundials could NOT tell time at night or on cloudy rainy days when there was no sunlight!",
+          "explanation": "Non-solar clocks solved nighttime and cloudy-day timekeeping.",
+          "id": "g7_ch01_ws_s06_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "If Runner A runs 100 m in 12 seconds and Runner B runs 100 m in 15 seconds, who is FASTER?",
+          "options": [
+            "Runner B",
+            "Cannot be determined",
+            "Both have identical speed",
+            "Runner A (covers the same distance in LESS time!)"
+          ],
+          "answer_index": 3,
+          "answer": "Runner A (covers the same distance in LESS time!)",
+          "explanation": "Less time for the same distance means higher speed.",
+          "id": "g7_ch01_ws_s06_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Ancient ______ used the Sun's shadow to tell the time of day.",
+          "answer": "sundials",
+          "explanation": "Example: Jantar Mantar.",
+          "id": "g7_ch01_ws_s06_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The standard SI unit of time is the ______.",
+          "answer": "second",
+          "explanation": "Symbol: s.",
+          "id": "g7_ch01_ws_s06_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Speed is calculated by dividing ______ travelled by time taken.",
+          "answer": "distance",
+          "explanation": "Speed = Distance ÷ Time.",
+          "id": "g7_ch01_ws_s06_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A swinging ______ shows regular periodic motion used in traditional wall clocks.",
+          "answer": "pendulum",
+          "explanation": "Swings back and forth in equal time intervals.",
+          "id": "g7_ch01_ws_s06_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "An object's outdoor shadow is shortest around ______ when the Sun is highest in the sky.",
+          "answer": "noon",
+          "explanation": "Also acceptable: midday.",
+          "id": "g7_ch01_ws_s06_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Sundials work accurately at midnight when there is no sunlight.",
+          "answer": false,
+          "explanation": "Sundials require sunlight to cast a shadow.",
+          "id": "g7_ch01_ws_s06_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Speed equals Distance divided by Time.",
+          "answer": true,
+          "explanation": "Core formula for motion.",
+          "id": "g7_ch01_ws_s06_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A bus that covers 60 km in 1 hour is faster than a bus that covers 60 km in 2 hours.",
+          "answer": true,
+          "explanation": "60 km/h > 30 km/h.",
+          "id": "g7_ch01_ws_s06_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "The SI unit of time is the hour.",
+          "answer": false,
+          "explanation": "The SI unit of time is the second (s).",
+          "id": "g7_ch01_ws_s06_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Measuring time accurately helps us schedule daily life and calculate speeds in science.",
+          "answer": true,
+          "explanation": "Time measurement is foundational in physics.",
+          "id": "g7_ch01_ws_s06_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Why could ancient sundials not be used at night or on cloudy days, and what alternatives did people use?",
+          "model_answer": "Sundials depend on direct sunlight to cast a shadow. At night or on cloudy days, people used water clocks, sandglasses (hourglasses), or candle clocks.",
+          "explanation": "Connects limitations to historical inventions.",
+          "id": "g7_ch01_ws_s06_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Write the formula for speed and calculate the speed of a train that covers 180 km in 3 hours.",
+          "model_answer": "Speed = Distance ÷ Time = 180 km ÷ 3 hours = 60 km/h.",
+          "explanation": "Simple quantitative calculation.",
+          "id": "g7_ch01_ws_s06_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "How does the length of a tree's shadow change from morning to noon to evening?",
+          "model_answer": "The shadow is long in the morning (low Sun), becomes shortest around noon (high Sun), and grows long again in the evening (low Sun in the West).",
+          "explanation": "Links shadows to the Sun's daily path.",
+          "id": "g7_ch01_ws_s06_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "What is periodic motion? Give one example used to measure time.",
+          "model_answer": "Periodic motion is motion that repeats itself in equal intervals of time. Example: the regular back-and-forth swing of a clock pendulum (or Earth's rotation/revolution).",
+          "explanation": "Previews Chapter 8 cleanly.",
+          "id": "g7_ch01_ws_s06_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is measuring both distance and time accurately important in sports and transport?",
+          "model_answer": "It allows us to compare speeds fairly in races, plan safe travel schedules, and enforce highway speed limits.",
+          "explanation": "Real-world relevance.",
+          "id": "g7_ch01_ws_s06_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "title": "Life Processes in Animals & Plants",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What are the essential biological functions—such as nutrition, respiration, and transport—that keep every living organism alive called?",
+          "options": [
+            "Life processes",
+            "Physical changes",
+            "Eclipses",
+            "Electric circuits"
+          ],
+          "answer_index": 0,
+          "answer": "Life processes",
+          "explanation": "Life processes sustain growth, energy, and survival in plants and animals.",
+          "id": "g7_ch01_ws_s07_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which process breaks down complex food eaten by animals into simpler, absorbable nutrients?",
+          "options": [
+            "Evaporation",
+            "Digestion",
+            "Reflection",
+            "Photosynthesis"
+          ],
+          "answer_index": 1,
+          "answer": "Digestion",
+          "explanation": "Digestion turns food into usable nutrients inside the digestive tract.",
+          "id": "g7_ch01_ws_s07_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "How are digested nutrients and oxygen transported to every cell inside the human body?",
+          "options": [
+            "Through leaf stomata",
+            "By gravity alone",
+            "Through the circulatory system (blood pumped by the heart through blood vessels)",
+            "By wind"
+          ],
+          "answer_index": 2,
+          "answer": "Through the circulatory system (blood pumped by the heart through blood vessels)",
+          "explanation": "Blood carries oxygen and nutrients throughout an animal's body.",
+          "id": "g7_ch01_ws_s07_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "By which process do green plants prepare their own food using sunlight, water, and carbon dioxide?",
+          "options": [
+            "Condensation",
+            "Photosynthesis",
+            "Digestion",
+            "Rusting"
+          ],
+          "answer_index": 1,
+          "answer": "Photosynthesis",
+          "explanation": "Photosynthesis converts solar energy into chemical food energy.",
+          "id": "g7_ch01_ws_s07_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which green pigment in plant leaves captures sunlight for photosynthesis?",
+          "options": [
+            "Haemoglobin",
+            "Humus",
+            "Turmeric",
+            "Chlorophyll"
+          ],
+          "answer_index": 3,
+          "answer": "Chlorophyll",
+          "explanation": "Chlorophyll gives leaves their green color and absorbs sunlight.",
+          "id": "g7_ch01_ws_s07_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "How do tall trees transport water from underground roots all the way up to leaves at the treetop?",
+          "options": [
+            "Through specialized internal pipe-like transport tissues (xylem) inside roots and stems",
+            "Through electric wires",
+            "Only by raindrops falling on leaves",
+            "By pumping blood with a heart"
+          ],
+          "answer_index": 0,
+          "answer": "Through specialized internal pipe-like transport tissues (xylem) inside roots and stems",
+          "explanation": "Plants have dedicated vascular tissues to transport water and food.",
+          "id": "g7_ch01_ws_s07_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which life process releases usable ENERGY from food inside both animal cells and plant cells?",
+          "options": [
+            "Magnetism",
+            "Respiration",
+            "Sieving",
+            "Reflection"
+          ],
+          "answer_index": 1,
+          "answer": "Respiration",
+          "explanation": "Both animals and plants respire continuously to release energy.",
+          "id": "g7_ch01_ws_s07_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why do animals need to eat plants or other animals, whereas green plants do not?",
+          "options": [
+            "Plants have stomachs",
+            "Plants do not need any energy",
+            "Green plants can make their own food via photosynthesis, whereas animals lack chlorophyll and must obtain food from outside",
+            "Animals cannot digest plants"
+          ],
+          "answer_index": 2,
+          "answer": "Green plants can make their own food via photosynthesis, whereas animals lack chlorophyll and must obtain food from outside",
+          "explanation": "Autotrophic vs. heterotrophic nutrition.",
+          "id": "g7_ch01_ws_s07_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "During daytime photosynthesis, which life-supporting gas do green plants release into the air?",
+          "options": [
+            "Smoke",
+            "Argon",
+            "Nitrogen",
+            "Oxygen"
+          ],
+          "answer_index": 3,
+          "answer": "Oxygen",
+          "explanation": "Photosynthesis replenishes Earth's atmospheric oxygen.",
+          "id": "g7_ch01_ws_s07_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why are life processes in plants and animals deeply linked to each other in nature?",
+          "options": [
+            "They never interact",
+            "Animals make sunlight for plants",
+            "Plants eat animals only",
+            "Plants produce food and oxygen that animals need to eat and breathe, while animals release carbon dioxide that plants use for photosynthesis!"
+          ],
+          "answer_index": 3,
+          "answer": "Plants produce food and oxygen that animals need to eat and breathe, while animals release carbon dioxide that plants use for photosynthesis!",
+          "explanation": "Beautiful biological interdependence in ecosystems.",
+          "id": "g7_ch01_ws_s07_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Green plants prepare their own food using sunlight, water, and carbon dioxide through ______.",
+          "answer": "photosynthesis",
+          "explanation": "Core plant nutrition process.",
+          "id": "g7_ch01_ws_s07_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The green pigment in leaves that captures sunlight is called ______.",
+          "answer": "chlorophyll",
+          "explanation": "Essential for photosynthesis.",
+          "id": "g7_ch01_ws_s07_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The breakdown of complex food into simpler absorbable nutrients in animals is called ______.",
+          "answer": "digestion",
+          "explanation": "Part of animal nutrition.",
+          "id": "g7_ch01_ws_s07_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In humans, ______ pumped by the heart transports oxygen and nutrients to all body parts.",
+          "answer": "blood",
+          "explanation": "Circulatory system transport medium.",
+          "id": "g7_ch01_ws_s07_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Both plants and animals perform ______ continuously to release energy from food.",
+          "answer": "respiration",
+          "explanation": "Universal energy-releasing life process.",
+          "id": "g7_ch01_ws_s07_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Only animals need life processes like respiration and transport; plants do not.",
+          "answer": false,
+          "explanation": "Both plants and animals carry out respiration, nutrition, and transport.",
+          "id": "g7_ch01_ws_s07_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Digestion breaks down complex food into simpler substances our body can absorb.",
+          "answer": true,
+          "explanation": "Essential step in animal nutrition.",
+          "id": "g7_ch01_ws_s07_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Green plants release oxygen into the air during photosynthesis.",
+          "answer": true,
+          "explanation": "Replenishes atmospheric oxygen.",
+          "id": "g7_ch01_ws_s07_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Plants have a beating heart like humans to pump water up to their leaves.",
+          "answer": false,
+          "explanation": "Plants transport water through specialized vascular tissues, not a heart.",
+          "id": "g7_ch01_ws_s07_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Chlorophyll is the green pigment in leaves that absorbs sunlight.",
+          "answer": true,
+          "explanation": "Powers photosynthesis.",
+          "id": "g7_ch01_ws_s07_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Name three essential life processes shared by both plants and animals.",
+          "model_answer": "1. Nutrition (obtaining or making food), 2. Respiration (releasing energy from food), and 3. Transport of water/nutrients (plus excretion and growth).",
+          "explanation": "Previews Chapters 9 and 10.",
+          "id": "g7_ch01_ws_s07_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "How do plants obtain food differently from animals?",
+          "model_answer": "Green plants are autotrophs that make their own food from sunlight, water, and carbon dioxide via photosynthesis, whereas animals are heterotrophs that must eat plants or other animals and digest that food.",
+          "explanation": "Clear contrast.",
+          "id": "g7_ch01_ws_s07_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "What is the role of blood in the human body?",
+          "model_answer": "Pumped by the heart, blood circulates throughout the body to carry digested nutrients and oxygen to every cell and carry away waste products like carbon dioxide.",
+          "explanation": "Core circulatory function.",
+          "id": "g7_ch01_ws_s07_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why could animals and humans not survive on Earth if all green plants suddenly disappeared?",
+          "model_answer": "Because green plants are the primary source of food for all food chains AND replenish the oxygen we breathe via photosynthesis.",
+          "explanation": "Highlights ecological interdependence.",
+          "id": "g7_ch01_ws_s07_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does water travel from soil to the top leaves of a 10-metre-tall mango tree?",
+          "model_answer": "Roots absorb water and minerals from soil, and specialized internal pipe-like transport tissues carry that water upward through the trunk and branches to every leaf.",
+          "explanation": "Previews plant transport in Ch 10.",
+          "id": "g7_ch01_ws_s07_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "title": "Adolescence, Growth & Healthy Habits",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the natural transitional stage of rapid physical, emotional, and mental growth between childhood and adulthood called?",
+          "options": [
+            "Hibernation",
+            "Adolescence",
+            "Evaporation",
+            "Germination"
+          ],
+          "answer_index": 1,
+          "answer": "Adolescence",
+          "explanation": "Adolescence (roughly ages 10–19) is a vital phase of human development.",
+          "id": "g7_ch01_ws_s08_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Why do adolescents need a well-balanced, nutritious diet rich in proteins, calcium, iron, vitamins, and minerals?",
+          "options": [
+            "Because rapid physical growth of bones, muscles, and body systems during adolescence requires extra building blocks and energy!",
+            "Only to taste junk food",
+            "Because adolescents stop growing",
+            "Because water alone provides protein"
+          ],
+          "answer_index": 0,
+          "answer": "Because rapid physical growth of bones, muscles, and body systems during adolescence requires extra building blocks and energy!",
+          "explanation": "Balanced nutrition fuels healthy adolescent growth.",
+          "id": "g7_ch01_ws_s08_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Besides physical height and body changes, what OTHER changes happen naturally during adolescence?",
+          "options": [
+            "Respiration stops",
+            "Only hair color changes",
+            "Emotional, social, and mental changes—such as growing independence and deeper thinking",
+            "Bones shrink"
+          ],
+          "answer_index": 2,
+          "answer": "Emotional, social, and mental changes—such as growing independence and deeper thinking",
+          "explanation": "Adolescence involves holistic physical, emotional, and cognitive growth.",
+          "id": "g7_ch01_ws_s08_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Why is personal hygiene (regular bathing, clean clothes, oral care, and menstrual hygiene) especially important during adolescence?",
+          "options": [
+            "Sweat and oil glands become more active during adolescence, so good hygiene prevents skin infections and keeps the body healthy and confident",
+            "Only during winter",
+            "Hygiene does not matter",
+            "Because soap makes people taller"
+          ],
+          "answer_index": 0,
+          "answer": "Sweat and oil glands become more active during adolescence, so good hygiene prevents skin infections and keeps the body healthy and confident",
+          "explanation": "Increased gland activity makes daily hygiene vital.",
+          "id": "g7_ch01_ws_s08_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which daily lifestyle habit supports BOTH physical fitness AND emotional well-being during adolescence?",
+          "options": [
+            "Skipping sleep to scroll screens all night",
+            "Eating only sugary snacks",
+            "Regular outdoor exercise/sports, adequate sleep, balanced meals, and open communication with trusted adults",
+            "Never exercising"
+          ],
+          "answer_index": 2,
+          "answer": "Regular outdoor exercise/sports, adequate sleep, balanced meals, and open communication with trusted adults",
+          "explanation": "Healthy habits build lifelong physical and mental resilience.",
+          "id": "g7_ch01_ws_s08_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which mineral is especially important during adolescence for building strong, growing bones and teeth?",
+          "options": [
+            "Copper wire",
+            "Mercury",
+            "Calcium (found in milk, curd, ragi, and leafy greens)",
+            "Iron nails"
+          ],
+          "answer_index": 2,
+          "answer": "Calcium (found in milk, curd, ragi, and leafy greens)",
+          "explanation": "Calcium supports rapid bone growth.",
+          "id": "g7_ch01_ws_s08_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which mineral is especially important during adolescence for making healthy blood and preventing anaemia (fatigue)?",
+          "options": [
+            "Iron (found in spinach, jaggery, pulses, and dates)",
+            "Argon",
+            "Plastic",
+            "Granite"
+          ],
+          "answer_index": 0,
+          "answer": "Iron (found in spinach, jaggery, pulses, and dates)",
+          "explanation": "Iron builds haemoglobin to carry oxygen in blood.",
+          "id": "g7_ch01_ws_s08_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "If an adolescent feels confused or worried about natural body or emotional changes, what is the healthiest thing to do?",
+          "options": [
+            "Hide all questions",
+            "Skip meals",
+            "Talk openly with parents, teachers, or a doctor and learn accurate scientific facts",
+            "Believe scary rumors online"
+          ],
+          "answer_index": 2,
+          "answer": "Talk openly with parents, teachers, or a doctor and learn accurate scientific facts",
+          "explanation": "Scientific awareness and trusted adult guidance replace anxiety with confidence.",
+          "id": "g7_ch01_ws_s08_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why should adolescents avoid harmful substances like tobacco, alcohol, or addictive drugs?",
+          "options": [
+            "They are nutritious",
+            "They damage growing brains, lungs, and organs and can cause lifelong addiction",
+            "They improve sports speed",
+            "They make bones stronger"
+          ],
+          "answer_index": 1,
+          "answer": "They damage growing brains, lungs, and organs and can cause lifelong addiction",
+          "explanation": "Protecting a developing body and brain is essential.",
+          "id": "g7_ch01_ws_s08_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Is experiencing changes at slightly different ages than your classmates during adolescence completely normal?",
+          "options": [
+            "Only tall people grow",
+            "Yes—every individual grows and matures at their own unique healthy pace!",
+            "No—everyone must grow on the exact same day",
+            "Changes happen in 1 week"
+          ],
+          "answer_index": 1,
+          "answer": "Yes—every individual grows and matures at their own unique healthy pace!",
+          "explanation": "Normalizes natural individual variation during adolescence.",
+          "id": "g7_ch01_ws_s08_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The transitional stage of rapid physical and emotional growth between childhood and adulthood is called ______.",
+          "answer": "adolescence",
+          "explanation": "Previewed in Chapter 1, explored in Chapter 6.",
+          "id": "g7_ch01_ws_s08_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ diet rich in proteins, iron, calcium, and vitamins supports healthy adolescent growth.",
+          "answer": "balanced",
+          "explanation": "Essential during rapid growth spurts.",
+          "id": "g7_ch01_ws_s08_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Regular physical ______ and adequate sleep keep both the body and mind healthy.",
+          "answer": "exercise",
+          "explanation": "Also acceptable: activity or sports.",
+          "id": "g7_ch01_ws_s08_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Increased activity of sweat glands during adolescence makes daily personal ______ very important.",
+          "answer": "hygiene",
+          "explanation": "Prevents infections and maintains health.",
+          "id": "g7_ch01_ws_s08_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "______ is a key mineral needed for building strong growing bones and teeth.",
+          "answer": "Calcium",
+          "explanation": "Found in milk, curd, and ragi.",
+          "id": "g7_ch01_ws_s08_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Adolescence involves only physical height changes and no emotional or mental changes.",
+          "answer": false,
+          "explanation": "It involves physical, emotional, social, and mental growth.",
+          "id": "g7_ch01_ws_s08_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Eating a balanced diet with proteins, iron, and calcium is especially important during adolescence.",
+          "answer": true,
+          "explanation": "Fuels rapid body development.",
+          "id": "g7_ch01_ws_s08_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Every teenager experiences growth spurts at the exact same age to the exact day.",
+          "answer": false,
+          "explanation": "Each individual matures at their own unique healthy pace.",
+          "id": "g7_ch01_ws_s08_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Regular outdoor sports and enough sleep support healthy adolescent growth.",
+          "answer": true,
+          "explanation": "Essential wellness pillars.",
+          "id": "g7_ch01_ws_s08_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Learning accurate scientific facts about adolescence helps replace myths and confusion with confidence.",
+          "answer": true,
+          "explanation": "Core purpose of Chapter 6 in Grade 7 Curiosity.",
+          "id": "g7_ch01_ws_s08_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is adolescence, and what three kinds of changes take place during this stage?",
+          "model_answer": "Adolescence is the natural transitional stage between childhood and adulthood. It involves (1) physical growth and body changes, (2) emotional and social changes, and (3) mental/cognitive development.",
+          "explanation": "Holistic definition.",
+          "id": "g7_ch01_ws_s08_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is a balanced diet—including proteins, calcium, and iron—especially important for adolescents?",
+          "model_answer": "Because adolescents undergo rapid growth of muscles, bones, and blood volume; proteins build tissues, calcium strengthens growing bones, and iron prevents anaemia.",
+          "explanation": "Links nutrition directly to growth.",
+          "id": "g7_ch01_ws_s08_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "State three healthy daily habits every adolescent should follow.",
+          "model_answer": "1. Eat fresh, balanced meals (avoiding excess junk food). 2. Practice regular physical exercise and get 8–9 hours of sleep. 3. Maintain good personal hygiene and talk openly with trusted adults when in doubt.",
+          "explanation": "Actionable wellness guide.",
+          "id": "g7_ch01_ws_s08_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should personal hygiene receive extra attention during adolescence?",
+          "model_answer": "During adolescence, sweat and oil glands become more active, so daily bathing, clean clothes, and proper hygiene prevent body odor, acne, and skin infections.",
+          "explanation": "Clear biological reason.",
+          "id": "g7_ch01_ws_s08_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does scientific awareness help young people navigate adolescence positively?",
+          "model_answer": "Understanding that physical and emotional changes are completely normal biological processes removes fear and myths, encouraging healthy choices and self-respect.",
+          "explanation": "Connects science to well-being.",
+          "id": "g7_ch01_ws_s08_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "title": "Light, Mirrors, Shadows & Eclipses",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "How does light travel through a uniform transparent medium like air?",
+          "options": [
+            "In zig-zag circles",
+            "In straight lines",
+            "Only around corners",
+            "Backwards only"
+          ],
+          "answer_index": 1,
+          "answer": "In straight lines",
+          "explanation": "Rectilinear propagation of light explains shadows and pinhole images.",
+          "id": "g7_ch01_ws_s09_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What happens when an OPAQUE object (like a wooden board or your hand) blocks the path of light?",
+          "options": [
+            "No shadow forms",
+            "Light bends 180° through it",
+            "It turns into a mirror",
+            "It casts a dark shadow behind it because light cannot pass through opaque objects"
+          ],
+          "answer_index": 3,
+          "answer": "It casts a dark shadow behind it because light cannot pass through opaque objects",
+          "explanation": "Opaque objects block straight-line light rays to form shadows.",
+          "id": "g7_ch01_ws_s09_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What is the bouncing back of light rays when they strike a smooth, shiny surface like a mirror called?",
+          "options": [
+            "Reflection",
+            "Evaporation",
+            "Digestion",
+            "Respiration"
+          ],
+          "answer_index": 0,
+          "answer": "Reflection",
+          "explanation": "Reflection lets us see our image in mirrors and makes periscopes work.",
+          "id": "g7_ch01_ws_s09_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Shadows are NOT limited to objects on Earth—what gigantic celestial event occurs when the Moon or Earth casts its shadow on the other?",
+          "options": [
+            "Rusting",
+            "An earthquake",
+            "A rainbow",
+            "An eclipse (solar eclipse or lunar eclipse)"
+          ],
+          "answer_index": 3,
+          "answer": "An eclipse (solar eclipse or lunar eclipse)",
+          "explanation": "Eclipses are giant cosmic shadows in space!",
+          "id": "g7_ch01_ws_s09_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "During a SOLAR ECLIPSE, which celestial body moves directly between the Sun and Earth, casting its shadow onto Earth?",
+          "options": [
+            "Mars",
+            "Jupiter",
+            "The Moon",
+            "Venus"
+          ],
+          "answer_index": 2,
+          "answer": "The Moon",
+          "explanation": "Alignment: Sun — Moon — Earth (Moon's shadow falls on Earth).",
+          "id": "g7_ch01_ws_s09_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "During a LUNAR ECLIPSE, which celestial body moves directly between the Sun and the Moon, casting its shadow onto the Moon?",
+          "options": [
+            "A comet",
+            "Saturn",
+            "Mercury",
+            "Earth"
+          ],
+          "answer_index": 3,
+          "answer": "Earth",
+          "explanation": "Alignment: Sun — Earth — Moon (Earth's shadow falls on the Moon).",
+          "id": "g7_ch01_ws_s09_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which motion of Earth causes DAY and NIGHT every 24 hours?",
+          "options": [
+            "Wind blowing",
+            "Earth's revolution around the Sun",
+            "Earth's rotation (spinning) on its own axis",
+            "The Moon's orbit"
+          ],
+          "answer_index": 2,
+          "answer": "Earth's rotation (spinning) on its own axis",
+          "explanation": "Rotation turns each side of Earth into and out of sunlight every 24 hours.",
+          "id": "g7_ch01_ws_s09_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which motion of Earth (combined with its tilted axis) causes the cycle of SEASONS over a year?",
+          "options": [
+            "Earth's 24-hour rotation alone",
+            "Earth's revolution around the Sun (~365 days) with a tilted axis",
+            "Clouds moving",
+            "The Moon's phases"
+          ],
+          "answer_index": 1,
+          "answer": "Earth's revolution around the Sun (~365 days) with a tilted axis",
+          "explanation": "Tilted axis + yearly revolution produce summer, winter, spring, and autumn.",
+          "id": "g7_ch01_ws_s09_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why do we see our reflection clearly in a polished plane mirror, but NOT in a rough brick wall?",
+          "options": [
+            "A smooth mirror reflects light rays neatly in one regular direction, whereas a rough brick wall scatters light rays in all random directions",
+            "Mirrors generate their own light",
+            "Brick walls absorb 100% of all light",
+            "Light stops at walls"
+          ],
+          "answer_index": 0,
+          "answer": "A smooth mirror reflects light rays neatly in one regular direction, whereas a rough brick wall scatters light rays in all random directions",
+          "explanation": "Regular vs. diffused reflection.",
+          "id": "g7_ch01_ws_s09_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why should you NEVER look directly at a solar eclipse with naked eyes?",
+          "options": [
+            "Eclipses happen only at midnight",
+            "Because eclipses freeze eyes",
+            "Intense solar radiation can permanently burn your retina—always use certified solar eclipse glasses or indirect pinhole projection!",
+            "Because the Moon emits lasers"
+          ],
+          "answer_index": 2,
+          "answer": "Intense solar radiation can permanently burn your retina—always use certified solar eclipse glasses or indirect pinhole projection!",
+          "explanation": "Essential astronomy safety rule.",
+          "id": "g7_ch01_ws_s09_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Light travels in ______ lines.",
+          "answer": "straight",
+          "explanation": "Causes sharp shadows.",
+          "id": "g7_ch01_ws_s09_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The bouncing back of light from a smooth shiny surface like a mirror is called ______.",
+          "answer": "reflection",
+          "explanation": "Basis of mirrors and periscopes.",
+          "id": "g7_ch01_ws_s09_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ eclipse occurs when the Moon comes between the Sun and Earth, casting its shadow on Earth.",
+          "answer": "solar",
+          "explanation": "Alignment: Sun–Moon–Earth.",
+          "id": "g7_ch01_ws_s09_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A ______ eclipse occurs when Earth comes between the Sun and the Moon, casting its shadow on the Moon.",
+          "answer": "lunar",
+          "explanation": "Alignment: Sun–Earth–Moon.",
+          "id": "g7_ch01_ws_s09_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Day and night on Earth are caused by Earth's ______ on its own axis.",
+          "answer": "rotation",
+          "explanation": "Takes ~24 hours.",
+          "id": "g7_ch01_ws_s09_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Transparent glass casts the darkest, sharpest shadow of all materials.",
+          "answer": false,
+          "explanation": "Opaque objects cast dark shadows; transparent glass lets light pass through.",
+          "id": "g7_ch01_ws_s09_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Reflection of light from a smooth mirror allows us to see our image.",
+          "answer": true,
+          "explanation": "Core property of mirrors.",
+          "id": "g7_ch01_ws_s09_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "A solar eclipse happens when Earth comes between the Sun and the Moon.",
+          "answer": false,
+          "explanation": "That is a LUNAR eclipse; in a solar eclipse, the MOON is between the Sun and Earth.",
+          "id": "g7_ch01_ws_s09_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Earth's rotation on its axis causes day and night.",
+          "answer": true,
+          "explanation": "24-hour cycle of day and night.",
+          "id": "g7_ch01_ws_s09_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Shadows in space caused by Earth and the Moon produce eclipses.",
+          "answer": true,
+          "explanation": "Highlighted in Grade 7 Curiosity Chapter 1!",
+          "id": "g7_ch01_ws_s09_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "How is a shadow formed, and what three things are needed to form a shadow?",
+          "model_answer": "A shadow is formed when an opaque object blocks straight-line rays of light. Three things are needed: (1) a source of light, (2) an opaque object, and (3) a screen/surface behind the object.",
+          "explanation": "Complete shadow fundamentals.",
+          "id": "g7_ch01_ws_s09_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Distinguish between a solar eclipse and a lunar eclipse by stating the exact alignment of Sun, Earth, and Moon.",
+          "model_answer": "Solar eclipse: Sun — Moon — Earth (the Moon blocks sunlight and casts its shadow on Earth). Lunar eclipse: Sun — Earth — Moon (Earth blocks sunlight and casts its shadow on the Moon).",
+          "explanation": "Crisp side-by-side astronomy contrast.",
+          "id": "g7_ch01_ws_s09_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "What is reflection of light? Give two everyday devices that use reflection from mirrors.",
+          "model_answer": "Reflection is the bouncing back of light rays when they strike a shiny surface. Everyday uses: dressing mirrors, vehicle rear-view mirrors, periscopes, and kaleidoscopes.",
+          "explanation": "Connects optics to daily life.",
+          "id": "g7_ch01_ws_s09_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain the difference between Earth's rotation and Earth's revolution, and state what each causes.",
+          "model_answer": "Rotation is Earth spinning on its own axis once every ~24 hours, causing day and night. Revolution is Earth orbiting around the Sun once every ~365 days (with a tilted axis), causing the yearly cycle of seasons.",
+          "explanation": "Core Earth–Sun dynamics.",
+          "id": "g7_ch01_ws_s09_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does Chapter 1 connect simple classroom shadow play to grand cosmic events?",
+          "model_answer": "The exact same straight-line light behavior that makes your hand cast a shadow on a classroom wall also makes Earth and the Moon cast giant shadows across space during eclipses!",
+          "explanation": "Shows unity of physical laws.",
+          "id": "g7_ch01_ws_s09_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "title": "Interconnected Science, Scientific Temper & Comprehensive Review",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is 'scientific temper'?",
+          "options": [
+            "A rational, curious, open-minded attitude that questions, tests ideas with evidence, and avoids blind guesswork",
+            "Ignoring experimental data",
+            "Getting angry during experiments",
+            "Memorizing answers without asking why"
+          ],
+          "answer_index": 0,
+          "answer": "A rational, curious, open-minded attitude that questions, tests ideas with evidence, and avoids blind guesswork",
+          "explanation": "Scientific temper is a foundational value of Indian science education.",
+          "id": "g7_ch01_ws_s10_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "How are physics, chemistry, biology, and astronomy interconnected in a single everyday event like a GREEN PLANT growing in sunlight?",
+          "options": [
+            "Branches of science never overlap",
+            "Only chemistry is involved",
+            "Sunlight (physics/astronomy) powers photosynthesis (chemistry) inside living leaf cells (biology) to produce food and oxygen!",
+            "Only biology is involved"
+          ],
+          "answer_index": 2,
+          "answer": "Sunlight (physics/astronomy) powers photosynthesis (chemistry) inside living leaf cells (biology) to produce food and oxygen!",
+          "explanation": "Nature does not separate into isolated textbook chapters—all sciences work together!",
+          "id": "g7_ch01_ws_s10_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an INCORRECT match between a Grade 7 topic previewed in Chapter 1 and its example?",
+          "options": [
+            "Cosmic shadow — Solar or lunar eclipse",
+            "Reversible physical change — Burning wood into ash",
+            "Ancient timekeeper — Sundial using Sun shadows",
+            "Natural indicator — Turmeric (haldi) turning reddish-brown in soap"
+          ],
+          "answer_index": 1,
+          "answer": "Reversible physical change — Burning wood into ash",
+          "explanation": "Burning wood is an IRREVERSIBLE chemical change, not a reversible physical change!",
+          "id": "g7_ch01_ws_s10_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "A student notices ice melts faster on a metal plate than on a wooden board, hypothesizes that metal conducts heat faster, and tests two identical ice cubes side-by-side on metal and wood at the same room temperature. Which scientific habit is the student practicing?",
+          "options": [
+            "Guessing without testing",
+            "Ignoring evidence",
+            "Changing all variables at once",
+            "Fair experimental inquiry (controlling ice size and room temperature while testing only plate material)"
+          ],
+          "answer_index": 3,
+          "answer": "Fair experimental inquiry (controlling ice size and room temperature while testing only plate material)",
+          "explanation": "Exemplifies Grade 7 scientific method.",
+          "id": "g7_ch01_ws_s10_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why does Chapter 1 emphasize that scientific knowledge brings RESPONSIBILITY?",
+          "options": [
+            "Because technology never affects nature",
+            "Only scientists have responsibility",
+            "Because science should stay hidden",
+            "Because understanding how human actions affect air, water, climate, and ecosystems empowers us to protect the environment and solve real-world problems wisely"
+          ],
+          "answer_index": 3,
+          "answer": "Because understanding how human actions affect air, water, climate, and ecosystems empowers us to protect the environment and solve real-world problems wisely",
+          "explanation": "Connects science to environmental and social responsibility.",
+          "id": "g7_ch01_ws_s10_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which Grade 7 Curiosity chapter previewed in Chapter 1 explains why a turmeric stain turns reddish-brown in soap?",
+          "options": [
+            "Adolescence (Chapter 6)",
+            "Earth, Moon, and the Sun (Chapter 12)",
+            "Measurement of Time and Motion (Chapter 8)",
+            "Exploring Substances: Acidic, Basic, and Neutral (Chapter 2)"
+          ],
+          "answer_index": 3,
+          "answer": "Exploring Substances: Acidic, Basic, and Neutral (Chapter 2)",
+          "explanation": "Acid–base indicators explain the haldi–soap color change.",
+          "id": "g7_ch01_ws_s10_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which Grade 7 Curiosity chapter previewed in Chapter 1 explains how a battery powers a torch bulb through wires and a switch?",
+          "options": [
+            "Life Processes in Plants (Chapter 10)",
+            "Electricity: Circuits and their Components (Chapter 3)",
+            "The World of Metals and Non-metals (Chapter 4)",
+            "Adolescence (Chapter 6)"
+          ],
+          "answer_index": 1,
+          "answer": "Electricity: Circuits and their Components (Chapter 3)",
+          "explanation": "Electric circuits and components.",
+          "id": "g7_ch01_ws_s10_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which Grade 7 Curiosity chapter previewed in Chapter 1 explains how shadows in space cause solar and lunar eclipses?",
+          "options": [
+            "Life Processes in Animals (Ch 9)",
+            "Changes Around Us (Ch 5)",
+            "Light: Shadows and Reflections (Ch 11) and Earth, Moon, and the Sun (Ch 12)",
+            "Exploring Substances (Ch 2)"
+          ],
+          "answer_index": 2,
+          "answer": "Light: Shadows and Reflections (Ch 11) and Earth, Moon, and the Sun (Ch 12)",
+          "explanation": "Connects optics (Ch 11) with celestial mechanics (Ch 12).",
+          "id": "g7_ch01_ws_s10_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "When working on a group science project, why is collaborating with classmates and listening to different viewpoints helpful?",
+          "options": [
+            "Collaboration is not allowed in science",
+            "So one person does all the work",
+            "Peers notice details we might miss, suggest new hypotheses, and help spot flaws in experimental design!",
+            "So nobody tests anything"
+          ],
+          "answer_index": 2,
+          "answer": "Peers notice details we might miss, suggest new hypotheses, and help spot flaws in experimental design!",
+          "explanation": "Science thrives on peer collaboration and open discussion.",
+          "id": "g7_ch01_ws_s10_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which single sentence BEST summarizes Grade 7 Chapter 1: 'The Ever-Evolving World of Science'?",
+          "options": [
+            "Only memorizing definitions matters in Grade 7",
+            "Science is an ever-evolving, interconnected adventure of curiosity, questioning, fair experimentation, and responsible problem-solving across matter, energy, life, and the cosmos",
+            "Science is finished and all questions are already answered",
+            "Chemistry, physics, and biology are completely unrelated"
+          ],
+          "answer_index": 1,
+          "answer": "Science is an ever-evolving, interconnected adventure of curiosity, questioning, fair experimentation, and responsible problem-solving across matter, energy, life, and the cosmos",
+          "explanation": "Captures the entire spirit of Chapter 1.",
+          "id": "g7_ch01_ws_s10_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "A rational, curious, evidence-based attitude toward understanding the world is called scientific ______.",
+          "answer": "temper",
+          "explanation": "Key attitude encouraged in Chapter 1.",
+          "id": "g7_ch01_ws_s10_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In a fair experiment, we test a ______ by changing only one variable at a time.",
+          "answer": "hypothesis",
+          "explanation": "Core experimental principle.",
+          "id": "g7_ch01_ws_s10_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Physics, chemistry, biology, and astronomy are all ______ across nature.",
+          "answer": "interconnected",
+          "explanation": "Nature works as one unified system.",
+          "id": "g7_ch01_ws_s10_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Sunlight powering photosynthesis inside green leaves connects physics, chemistry, and ______.",
+          "answer": "biology",
+          "explanation": "Cross-disciplinary example.",
+          "id": "g7_ch01_ws_s10_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Using science wisely to protect water, air, and ecosystems shows scientific ______.",
+          "answer": "responsibility",
+          "explanation": "Ethics and sustainability in science.",
+          "id": "g7_ch01_ws_s10_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Physics, chemistry, biology, and astronomy are completely separate and never connect in real life.",
+          "answer": false,
+          "explanation": "They are deeply interconnected in almost every natural phenomenon.",
+          "id": "g7_ch01_ws_s10_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Scientific temper encourages asking questions and testing claims with evidence.",
+          "answer": true,
+          "explanation": "Core definition of scientific temper.",
+          "id": "g7_ch01_ws_s10_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Collaborating with classmates and discussing observations strengthens scientific learning.",
+          "answer": true,
+          "explanation": "Peer discussion improves inquiry.",
+          "id": "g7_ch01_ws_s10_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Science has already answered every question in the Universe, so nothing new will ever be discovered.",
+          "answer": false,
+          "explanation": "Science is ever-evolving with endless new frontiers.",
+          "id": "g7_ch01_ws_s10_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Understanding science helps us make healthier personal choices and protect the environment.",
+          "answer": true,
+          "explanation": "Practical value of scientific literacy.",
+          "id": "g7_ch01_ws_s10_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is 'scientific temper', and why is it valuable in everyday life?",
+          "model_answer": "Scientific temper is an open-minded, rational attitude of asking questions, checking evidence, and testing claims logically rather than accepting rumors blindly. In everyday life, it helps us make smart health, safety, and environmental decisions.",
+          "explanation": "Clear definition + daily value.",
+          "id": "g7_ch01_ws_s10_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Give one example showing how physics, chemistry, and biology all work together in a single everyday phenomenon.",
+          "model_answer": "Example: A green plant growing—sunlight (physics) drives photosynthesis (chemistry) inside living leaf cells (biology) to produce food and oxygen! (Or cooking food / human breathing.)",
+          "explanation": "Demonstrates interconnected science.",
+          "id": "g7_ch01_ws_s10_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "A student claims: 'A metal spoon feels colder than a wooden spoon in the same room because the metal spoon is at a lower temperature.' How would you test this claim scientifically?",
+          "model_answer": "Measure the exact temperature of BOTH spoons using a thermometer—both will read the same room temperature! This proves metal only FEELS colder because it conducts heat away from your warm hand faster than wood.",
+          "explanation": "Applies fair experimental testing to a classic misconception!",
+          "id": "g7_ch01_ws_s10_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "List four major themes you will explore across Grade 7 Curiosity Science.",
+          "model_answer": "1. Acids, bases, metals, and physical/chemical changes. 2. Electricity, heat transfer, time, and motion. 3. Life processes in plants and animals, plus adolescence. 4. Light, shadows, reflections, and Earth–Moon–Sun rhythms.",
+          "explanation": "Complete Grade 7 roadmap.",
+          "id": "g7_ch01_ws_s10_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should scientific progress always be guided by responsibility toward nature and society?",
+          "model_answer": "Because powerful technologies can either harm or heal our planet—responsible science uses knowledge to conserve resources, reduce pollution, improve health, and build a sustainable future.",
+          "explanation": "Closes Chapter 1 thoughtfully.",
+          "id": "g7_ch01_ws_s10_q25",
+          "question_number": 25
+        }
+      ]
+    }
+  ]
+}
