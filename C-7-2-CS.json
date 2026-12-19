@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "grade": 7,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 2,
+    "chapter_title": "Exploring Substances: Acidic, Basic, and Neutral",
+    "section": "chapter_summary",
+    "file_code": "C-7-2-CS",
+    "version": "1.0"
+  },
+  "overview": "This chapter explores how everyday substances around us—from lemon juice and vinegar to soap, baking soda, and pure water—can be classified as acidic, basic, or neutral. Students learn why tasting unknown substances is unsafe and master testing them with natural acid–base indicators (litmus from lichens, red rose extract, turmeric paper, and olfactory indicators like onion). Finally, students investigate the neutralization reaction between acids and bases and see how it solves real-world challenges such as ant stings, soil treatment, indigestion, and factory waste management.",
+  "subtopics": [
+    {
+      "id": "sub_2_1",
+      "title": "Acidic, Basic & Neutral Substances Around Us",
+      "content": "Many edible substances we use daily—such as lemon juice, orange juice, tamarind (imli), curd, amla, and vinegar—taste sour because they contain acids and are called acidic substances. Other household substances—such as baking soda solution, soap solution, washing powder, and lime water—are generally bitter and feel soapy or slippery to touch; they contain bases and are called basic substances. Substances like pure water, sugar solution, and common salt solution are neither acidic nor basic and are called neutral substances. Because many laboratory and household chemicals are corrosive or poisonous, we must NEVER taste or touch unknown substances to identify them—instead, we use safe acid–base indicators.",
+      "key_takeaways": [
+        "Acidic substances (lemon, vinegar, curd, tamarind) are sour and contain acids.",
+        "Basic substances (soap, baking soda, lime water) feel slippery/soapy and contain bases.",
+        "Neutral substances (pure water, sugar/salt solutions) are neither acidic nor basic.",
+        "Never taste or touch unknown substances—always test safely using indicators."
+      ]
+    },
+    {
+      "id": "sub_2_2",
+      "title": "Litmus: Nature's Most Common Indicator",
+      "content": "An acid–base indicator is a special substance that shows a distinct color change when added to an acidic or basic solution. Litmus is the most widely used natural indicator in science laboratories, extracted from living organisms called lichens (found growing on rocks and trees in cool, unpolluted regions). Litmus is available as a purple solution or as red and blue litmus paper strips. Acidic solutions turn BLUE litmus paper RED (and leave red litmus unchanged). Basic solutions turn RED litmus paper BLUE (and leave blue litmus unchanged). Neutral solutions cause NO color change in either red or blue litmus paper.",
+      "key_takeaways": [
+        "Litmus is a natural dye extracted from lichens.",
+        "Acidic solutions turn blue litmus paper RED.",
+        "Basic solutions turn red litmus paper BLUE.",
+        "Neutral solutions do not change the color of either red or blue litmus paper."
+      ]
+    },
+    {
+      "id": "sub_2_3",
+      "title": "Natural Indicators: Red Rose Extract, Turmeric & Olfactory Indicators",
+      "content": "Nature offers many colorful indicators right in our gardens and kitchens. Red rose extract (prepared by soaking crushed red rose petals in hot water—similar to China rose / hibiscus extract) turns bright RED or dark pink in acidic solutions and GREEN in basic solutions, while showing no color change in neutral solutions. Turmeric (haldi) paper is another easy natural indicator: it stays YELLOW in both acidic and neutral solutions, but turns REDDISH-BROWN in basic solutions (which is why a yellow curry stain on a white shirt turns reddish-brown when rubbed with soap, and can be used to paint 'secret messages' with soap water!). Besides color indicators, olfactory indicators—such as finely chopped onion, vanilla essence, or clove oil—change or lose their characteristic odor in basic solutions while retaining it in acidic ones, making acid–base testing accessible to visually impaired learners as well.",
+      "key_takeaways": [
+        "Red rose extract turns RED/pink in acidic solutions and GREEN in basic solutions.",
+        "Turmeric (haldi) paper stays yellow in acids/neutral solutions and turns REDDISH-BROWN in bases.",
+        "Turmeric alone cannot distinguish an acidic substance from a neutral substance (both stay yellow).",
+        "Olfactory indicators (like onion or clove oil) signal acids and bases through a change in smell."
+      ]
+    },
+    {
+      "id": "sub_2_4",
+      "title": "Common Naturally Occurring Acids & Everyday Bases",
+      "content": "Many mild organic acids occur naturally in foods and organisms: citric acid in lemons and oranges, acetic acid in vinegar, tartaric acid in tamarind and unripe grapes, lactic acid in curd, oxalic acid in spinach and tomatoes, ascorbic acid (Vitamin C) in amla and citrus fruits, and formic acid in ant stings. Common bases encountered in daily life and labs include calcium hydroxide in lime water (slaked lime), sodium hydrogen carbonate (sodium bicarbonate) in baking soda, magnesium hydroxide in milk of magnesia (antacid), sodium or potassium hydroxide used in making soaps, and ammonium hydroxide in window cleaners.",
+      "key_takeaways": [
+        "Natural acids: citric (lemon), acetic (vinegar), tartaric (tamarind), lactic (curd), oxalic (spinach), formic (ant sting).",
+        "Common bases: lime water (calcium hydroxide), baking soda (sodium hydrogen carbonate), milk of magnesia (magnesium hydroxide).",
+        "Edible natural acids are weak, whereas strong lab acids and bases are corrosive and require strict safety care."
+      ]
+    },
+    {
+      "id": "sub_2_5",
+      "title": "Neutralization: When an Acid Meets a Base",
+      "content": "When an acidic solution and a basic solution are mixed in the right proportions, they react chemically to cancel out each other's acidic and basic nature. This chemical reaction is called neutralization. In a neutralization reaction, an acid reacts with a base to produce a new substance called a SALT along with WATER, and HEAT is always evolved (making the test tube or beaker feel noticeably warm!). General word equation: Acid + Base → Salt + Water + Heat. Note that in chemistry, 'salt' does not mean only table salt—it refers to the whole family of ionic compounds formed during neutralization.",
+      "key_takeaways": [
+        "Neutralization is the chemical reaction between an acid and a base to form salt and water.",
+        "Word equation: Acid + Base → Salt + Water + Heat.",
+        "Neutralization always evolves heat (exothermic), making the container feel warm.",
+        "The resulting neutralized mixture does not change the color of red or blue litmus paper."
+      ]
+    },
+    {
+      "id": "sub_2_6",
+      "title": "Neutralization in Everyday Life",
+      "content": "Neutralization is not just a classroom experiment—it solves important everyday problems in health, agriculture, and environmental protection. (1) Ant Bites: When an ant bites, it injects acidic formic acid into the skin; rubbing moist baking soda or calamine solution (basic) neutralizes the acid and relieves pain. (2) Soil Treatment: Overuse of chemical fertilizers can make farm soil too acidic for healthy crops, so farmers add basic quick lime or slaked lime to neutralize it; conversely, overly basic soil is treated with organic matter (compost/manure), which releases natural acids. (3) Factory Waste: Acidic chemical waste from factories can kill fish and aquatic life if dumped directly into rivers, so it must be neutralized with basic substances before disposal. (4) Indigestion (Acidity): Excess acid in the stomach causes discomfort, which is relieved by taking a mild basic antacid such as milk of magnesia.",
+      "key_takeaways": [
+        "Ant sting (formic acid) is neutralized by rubbing moist baking soda or calamine solution.",
+        "Acidic soil is treated with quick lime/slaked lime (bases); basic soil is treated with organic compost (releases acids).",
+        "Acidic factory waste is neutralized with bases before releasing into water bodies to protect aquatic life.",
+        "Stomach acidity is relieved by mild basic antacids like milk of magnesia."
+      ]
+    }
+  ],
+  "chapter_glossary": [
+    {
+      "term": "Acidic Substance",
+      "definition": "A substance that contains an acid, generally tastes sour (if edible), and turns blue litmus paper red (e.g., lemon juice, vinegar, curd)."
+    },
+    {
+      "term": "Basic Substance",
+      "definition": "A substance that contains a base, feels soapy/slippery to touch, turns red litmus paper blue, and turns turmeric paper reddish-brown (e.g., soap, baking soda, lime water)."
+    },
+    {
+      "term": "Neutral Substance",
+      "definition": "A substance that is neither acidic nor basic and causes no color change in either red or blue litmus paper (e.g., pure water, sugar solution, common salt solution)."
+    },
+    {
+      "term": "Indicator",
+      "definition": "A special substance that changes color (or odor) in acidic or basic solutions to help identify them safely (e.g., litmus, red rose extract, turmeric)."
+    },
+    {
+      "term": "Litmus",
+      "definition": "A widely used natural acid–base indicator extracted from lichens; turns red in acids and blue in bases."
+    },
+    {
+      "term": "Red Rose Extract",
+      "definition": "A natural floral indicator that turns red/pink in acidic solutions and green in basic solutions."
+    },
+    {
+      "term": "Turmeric (Haldi) Indicator",
+      "definition": "A natural kitchen indicator that stays yellow in acidic and neutral solutions but turns reddish-brown in basic solutions."
+    },
+    {
+      "term": "Olfactory Indicator",
+      "definition": "A substance whose smell (odor) changes in acidic or basic solutions (e.g., onion, clove oil, vanilla), useful for visually impaired learners."
+    },
+    {
+      "term": "Neutralization",
+      "definition": "The chemical reaction between an acid and a base in which both cancel out each other's nature to produce salt, water, and heat."
+    },
+    {
+      "term": "Salt",
+      "definition": "A new chemical substance formed (along with water) when an acid neutralizes a base; salts may be neutral, slightly acidic, or slightly basic."
+    }
+  ]
+}

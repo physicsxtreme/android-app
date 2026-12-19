@@ -1,0 +1,949 @@
+{
+  "metadata": {
+    "grade": 7,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 2,
+    "chapter_title": "Exploring Substances: Acidic, Basic, and Neutral",
+    "section": "foundation_olympiad",
+    "file_code": "C-7-2-FO",
+    "target_exams": [
+      "NSO",
+      "NSEJS_Foundation",
+      "IIT_NEET_Foundation",
+      "CBSE_HOTS"
+    ],
+    "counts": {
+      "foundation_concepts": 6,
+      "hots_questions": 10,
+      "nso_olympiad_mcqs": 30,
+      "case_studies": 3,
+      "case_study_questions": 9,
+      "total_practice_items": 49
+    },
+    "version": "1.0"
+  },
+  "foundation_concepts": [
+    {
+      "id": "fo_c2_01",
+      "title": "Ionic Nature of Acids & Bases: Why Water Is Essential",
+      "summary": "Beyond sour taste and soapy touch, acids and bases behave chemically because of the specific ions they release when dissolved in water (Arrhenius concept).",
+      "detailed_notes": [
+        {
+          "term": "Acids (H⁺ Donors) & Bases/Alkalis (OH⁻ Donors)",
+          "explanation": "When dissolved in water, acids release hydrogen ions (H⁺), while water-soluble bases—called ALKALIS (like NaOH, KOH, Ca(OH)₂)—release hydroxide ions (OH⁻). Remember: all alkalis are bases, but not all bases are alkalis (insoluble bases like copper oxide are not alkalis)."
+        },
+        {
+          "term": "Why Dry Acid Crystals Don't Turn Dry Litmus Red",
+          "explanation": "Dry solid citric acid crystals or dry HCl gas contain no free H⁺ ions, so they leave DRY blue litmus paper unchanged. Adding a drop of water allows ionization into H⁺ ions, immediately turning the litmus red!"
+        },
+        {
+          "term": "Organic (Weak) vs. Mineral (Strong) Acids",
+          "explanation": "Edible organic acids (citric, acetic, tartaric, lactic, oxalic, ascorbic) ionize only partially in water (weak acids). Laboratory mineral acids (HCl, H₂SO₄, HNO₃) ionize completely (strong, highly corrosive acids)."
+        }
+      ],
+      "olympiad_key_point": "Classic NSO Trap: Dry HCl gas or dry citric acid powder does NOT change dry blue litmus paper—moisture is strictly required for ionization!"
+    },
+    {
+      "id": "fo_c2_02",
+      "title": "The pH Scale (0–14), Universal Indicator & Dilution vs. Neutralization",
+      "summary": "The pH scale quantifies exactly how strongly acidic or basic a solution is, and reveals why adding pure water only dilutes an acid or base without ever neutralizing it.",
+      "detailed_notes": [
+        {
+          "term": "Reading the pH Scale (0 to 14)",
+          "explanation": "pH < 7 = Acidic (lower number = stronger acid: e.g., HCl ≈ pH 1, lemon ≈ pH 2, vinegar ≈ pH 3, clean rain ≈ pH 5.6). pH = 7 = Neutral (pure water, NaCl solution). pH > 7 = Basic (higher number = stronger base: e.g., baking soda ≈ pH 8.5, milk of magnesia ≈ pH 10.5, NaOH ≈ pH 14)."
+        },
+        {
+          "term": "Universal Indicator vs. Simple Litmus",
+          "explanation": "Litmus only shows acidic vs. basic, whereas Universal Indicator displays a rainbow spectrum (Dark Red pH 1 → Orange pH 3 → Yellow pH 5 → Green pH 7 → Blue pH 10 → Deep Violet pH 14) measuring both nature and strength!"
+        },
+        {
+          "term": "Dilution ≠ Neutralization",
+          "explanation": "Adding pure water (pH 7) to an acid (pH 2) dilutes it, nudging its pH slightly upward toward 7 (e.g., pH 2.3), but NEVER reaching or crossing 7! Likewise, diluting a base lowers its pH toward 7 without crossing 7. Only an opposite base or acid neutralizes!"
+        }
+      ],
+      "olympiad_key_point": "Both ends of the pH scale (pH 1 strong acid AND pH 14 strong base) are fiercely corrosive! And diluting an acid with water never makes it basic."
+    },
+    {
+      "id": "fo_c2_03",
+      "title": "Complete Indicator Matrix: Visual, Synthetic & Olfactory Logic",
+      "summary": "Mastering color and odor shifts across six classic indicators—and knowing how to solve single-strip deduction puzzles—is an Olympiad superpower.",
+      "detailed_notes": [
+        {
+          "term": "Full Color-Shift Reference",
+          "explanation": "Litmus: Red (acid) | Purple (neutral) | Blue (base). Red Rose / China Rose / Red Cabbage (anthocyanins): Red/Pink (acid) | Unchanged/Purple (neutral) | Green (base). Turmeric (curcumin): Yellow (acid) | Yellow (neutral) | Reddish-brown (base). Phenolphthalein: Colorless (acid) | Colorless (neutral) | Pink (base). Methyl Orange: Red (acid) | Orange (neutral) | Yellow (base)."
+        },
+        {
+          "term": "Single-Strip Deduction Strategy",
+          "explanation": "With ONLY red litmus (or ONLY turmeric paper) and 3 bottles (acid, base, neutral): first identify the BASE (turns red litmus blue / turmeric reddish-brown). Then test the remaining 2 bottles on that newly changed strip—the ACID reverses it back to red/yellow, while NEUTRAL leaves it unchanged!"
+        },
+        {
+          "term": "Olfactory Indicators & Rinsing Technique",
+          "explanation": "Onion, vanilla essence, and clove oil retain their odor in acids but lose/change odor in bases. Rinsing tested onion-cloth strips briefly with water removes strong vinegar odor so visually impaired learners clearly detect the underlying onion smell."
+        }
+      ],
+      "olympiad_key_point": "Turmeric and Phenolphthalein alone cannot separate an ACID from a NEUTRAL liquid unless you first convert them using a base!"
+    },
+    {
+      "id": "fo_c2_04",
+      "title": "Thermometric Neutralization, Salt Families & Carbonate Fizzing",
+      "summary": "Neutralization combines H⁺ and OH⁻ into water while releasing heat—and understanding hydroxide vs. carbonate bases explains when CO₂ gas bubbles appear.",
+      "detailed_notes": [
+        {
+          "term": "Exothermic Neutralization & Peak Temperature",
+          "explanation": "Acid + Base → Salt + Water + Heat (H⁺ + OH⁻ → H₂O + Heat). When adding NaOH gradually to HCl, temperature rises steadily until 100% of the acid is neutralized (peak temperature!), and then cools slightly if excess room-temperature NaOH is added afterward."
+        },
+        {
+          "term": "Hydroxide vs. Carbonate/Bicarbonate Neutralization",
+          "explanation": "Acid + Hydroxide Base (e.g., HCl + NaOH) → Salt + Water (NO gas bubbles). Acid + Carbonate/Bicarbonate (e.g., Vinegar + Baking Soda or Marble/Eggshell) → Salt + Water + CO₂ gas (vigorous fizzing that extinguishes a burning matchstick!)."
+        },
+        {
+          "term": "Not All Salts Are Strictly Neutral (pH 7)",
+          "explanation": "Strong Acid + Strong Base (HCl + NaOH → NaCl) gives a neutral salt (pH 7). Strong Base + Weak Acid (like baking soda, NaHCO₃) gives a mildly BASIC salt (pH ~8.5)!"
+        }
+      ],
+      "olympiad_key_point": "Equal volumes of acid and base do NOT always neutralize each other—only equal chemical strengths/amounts do! And baking soda + vinegar produces CO₂ gas."
+    },
+    {
+      "id": "fo_c2_05",
+      "title": "Acids with Metals & Carbonates: Kitchen Safety & Acid Rain",
+      "summary": "Knowing how acids react with metals and calcium carbonate explains Indian kitchen wisdom (kalai tinning), marble corrosion, and acid rain.",
+      "detailed_notes": [
+        {
+          "term": "Acid + Reactive Metal → Salt + Hydrogen Gas",
+          "explanation": "Reactive metals like zinc, magnesium, and aluminum react with acids to release flammable hydrogen gas (burns with a 'pop' sound) and metallic salts. That is why pickles, curd, and tamarind sambar should NEVER be stored in bare aluminum, brass, or un-tinned copper vessels (use glass, ceramic, stainless steel, or tin-coated 'kalai' pots)."
+        },
+        {
+          "term": "Acid Rain & Marble Cancer (Taj Mahal)",
+          "explanation": "Clean rain is slightly acidic (pH ~5.6) from dissolved natural CO₂. Industrial SO₂ and NO₂ gases dissolve in rain to form strong sulphuric and nitric acids (Acid Rain, pH < 5.0), which chemically react with calcium carbonate marble monuments and acidify lakes."
+        },
+        {
+          "term": "Lichens: Double Gift to Environmental Science",
+          "explanation": "Lichens (a symbiotic partnership of fungus + alga) not only yield natural litmus dye, but also act as living bio-indicators—dying out in areas with acidic SO₂ air pollution!"
+        }
+      ],
+      "olympiad_key_point": "Acid + Metal → Salt + H₂ ('pop' test). Acid + Carbonate (marble/eggshell/baking soda) → Salt + H₂O + CO₂ (limewater turns milky!)."
+    },
+    {
+      "id": "fo_c2_06",
+      "title": "Applied Neutralization: Health, Agriculture & Industry",
+      "summary": "Real-world neutralization balances safety, reaction speed, and ecological targets across medicine, dairy transport, farming, and wastewater plants.",
+      "detailed_notes": [
+        {
+          "term": "Targeted Biological Neutralization",
+          "explanation": "Stomach acidity (excess HCl) → mild sparingly soluble Mg(OH)₂ (milk of magnesia) neutralizes only excess acid safely without burning the throat. Tooth decay starts below pH 5.5 → mildly basic toothpaste neutralizes mouth acids. Bee/ant sting (acidic formic acid) → moist baking soda/calamine; Wasp sting (basic) → dilute vinegar!"
+        },
+        {
+          "term": "Summer Milk & Baking Soda Trick",
+          "explanation": "Milkmen sometimes add a tiny pinch of basic baking soda to fresh milk in hot summers to neutralize lactic acid formed by bacteria, delaying curdling—which also makes that milk take longer to set into curd later."
+        },
+        {
+          "term": "Soil pH & Effluent Control",
+          "explanation": "Acidic soil (pH < 6) → quick lime (CaO) or slaked lime (Ca(OH)₂). Basic soil (pH > 8) → organic compost (releases mild natural acids without harming earthworms). Factory effluents must be neutralized carefully to ~pH 7 (neither too acidic nor over-limed too basic!)."
+        }
+      ],
+      "olympiad_key_point": "Always check BOTH sides of neutrality: dumping huge excess lime into an acidic factory pond swings it to strongly basic (pH 12), which ALSO kills fish!"
+    }
+  ],
+  "hots_questions": [
+    {
+      "id": "g7_ch02_fo_hots_01",
+      "question_number": 1,
+      "topic": "Single-Indicator Deduction Puzzles (Turmeric & Red Litmus)",
+      "difficulty": "High",
+      "question": "You are handed three unlabeled clear test tubes containing: (1) Dilute Hydrochloric Acid, (2) Dilute Sodium Hydroxide, and (3) Sugar Solution. (a) Explain step-by-step how you can identify ALL THREE using ONLY a single strip of yellow TURMERIC paper (no litmus allowed!). (b) Explain why you could NOT identify all three if you had ONLY dilute HCl and sugar water (no NaOH) with that turmeric paper.",
+      "hint": "Turn turmeric reddish-brown with the base first, then use that reddish-brown strip to test the remaining two liquids!",
+      "model_answer": "(a) Step 1: Put one drop from each tube onto separate spots of the yellow turmeric paper. The liquid that turns the spot REDDISH-BROWN is Dilute Sodium Hydroxide (base). Step 2: Now place one drop of each of the remaining two liquids onto two separate spots of that newly-turned REDDISH-BROWN area. The liquid that neutralizes the base and turns the spot back to YELLOW is Dilute Hydrochloric Acid; the liquid that leaves the reddish-brown color unchanged is Sugar Solution (neutral)! (b) Without any base to create a reddish-brown reference spot first, both HCl (acidic) and sugar water (neutral) leave yellow turmeric paper completely yellow, making them indistinguishable."
+    },
+    {
+      "id": "g7_ch02_fo_hots_02",
+      "question_number": 2,
+      "topic": "Thermometric Titration & Peak-Temperature Analysis",
+      "difficulty": "High",
+      "question": "A student starts with 25 mL of dilute HCl at 24.0 °C in an insulated cup and adds dilute NaOH (also at 24.0 °C) in 5 mL portions, recording temperature after each addition:\n• 0 mL NaOH → 24.0 °C | 10 mL → 26.5 °C | 20 mL → 29.0 °C | 25 mL → 30.2 °C | 35 mL → 28.8 °C | 45 mL → 27.6 °C\n(a) At what volume of NaOH was neutralization COMPLETE? (b) Why did the temperature DROP after 25 mL even though NaOH was still being added? (c) What color would phenolphthalein show at 10 mL vs. 35 mL?",
+      "hint": "Neutralization releases heat until all acid is used up; extra cool liquid afterward simply dilutes the warm solution.",
+      "model_answer": "(a) Neutralization was complete at 25 mL of NaOH, where the temperature reached its exact maximum (30.2 °C). (b) Once all 25 mL of HCl had completely reacted at 25 mL NaOH, adding extra 24.0 °C NaOH caused NO further exothermic reaction—it simply mixed cooler 24.0 °C liquid into the 30.2 °C solution, lowering its temperature! (c) At 10 mL (excess acid): phenolphthalein is COLORLESS. At 35 mL (excess base): phenolphthalein is bright PINK."
+    },
+    {
+      "id": "g7_ch02_fo_hots_03",
+      "question_number": 3,
+      "topic": "Why Dry Acids & Bases Need Water for Indicator Tests",
+      "difficulty": "Medium-High",
+      "question": "A student presses a completely DRY blue litmus strip onto DRY solid citric acid crystals—no color change occurs. They also press a DRY red litmus strip onto DRY baking soda powder—no color change occurs. The instant they add 2 drops of pure distilled water to each, the blue strip turns bright red and the red strip turns bright blue! Explain this scientifically, and connect it to why MOIST baking soda works better than dry powder on an ant sting.",
+      "hint": "Think about ionization (H⁺ and OH⁻ ions) in water vs. dry solids.",
+      "model_answer": "Acids release H⁺ ions and bases release OH⁻ (basic) ions ONLY when dissolved in water. Dry solid crystals have their particles locked in place and cannot ionize to react with litmus dye. Adding neutral distilled water dissolves the crystals and frees the ions so they immediately shift litmus color. Similarly, moistening baking soda dissolves it so basic ions can penetrate skin pores and rapidly neutralize the ant's formic acid."
+    },
+    {
+      "id": "g7_ch02_fo_hots_04",
+      "question_number": 4,
+      "topic": "Dilution vs. Neutralization on the pH Scale",
+      "difficulty": "High",
+      "question": "A student has 10 mL of dilute vinegar (pH 3) and wants to bring it to exactly pH 7 (neutral). Their friend suggests: 'Just pour 10 litres of pure distilled water (pH 7) into it—that will neutralize it to pH 7!' (a) Explain scientifically why adding even 10 litres of pure water can NEVER truly neutralize the acid to pH 7 (and can never make it basic). (b) What MUST be added instead to truly neutralize vinegar to pH 7?",
+      "hint": "Distinguish reducing concentration (dilution) from chemically consuming H⁺ ions (neutralization).",
+      "model_answer": "(a) Adding pure water only DILUTES the vinegar—spreading the same acidic H⁺ ions into a larger volume so pH creeps closer to 7 (e.g., pH 5.5 or 6.5), but H⁺ ions are still in excess so the solution stays slightly acidic (< pH 7) and can never reach or cross 7 into basic territory. (b) To truly neutralize vinegar, a BASE (such as lime water or baking soda solution) must be added in the right proportion so OH⁻/basic ions chemically react with H⁺ ions to form salt and water."
+    },
+    {
+      "id": "g7_ch02_fo_hots_05",
+      "question_number": 5,
+      "topic": "The Milkman's Baking Soda Trick (Board Classic)",
+      "difficulty": "High",
+      "question": "During a scorching 42 °C Indian summer, a milkman adds a tiny pinch of baking soda to fresh milk (pH ~6.6) before transporting it to town, slightly raising its pH to ~7.5. (a) Why does this tiny pinch of baking soda prevent the milk from turning sour during transport? (b) When a customer later adds a spoon of yogurt starter to this milk to set curd at home, why does it take noticeably LONGER to set into curd than untreated milk?",
+      "hint": "Lactic acid bacteria must first neutralize the extra baking soda before milk pH can drop to curdling level (~4.5).",
+      "model_answer": "(a) In hot weather, bacteria multiply rapidly and convert milk sugar into lactic acid, which normally sours and curdles milk. The mild basic baking soda neutralizes the initial lactic acid as it forms, keeping the milk fresh longer. (b) To set into curd, milk's pH must drop into the acidic range (~pH 4.5). Because the milkman's milk starts slightly basic (pH 7.5), the curd bacteria must produce EXTRA lactic acid first just to neutralize the baking soda before the milk can finally acidify and curdle—taking longer!"
+    },
+    {
+      "id": "g7_ch02_fo_hots_06",
+      "question_number": 6,
+      "topic": "Hydroxide vs. Carbonate Neutralization & The Naked Egg",
+      "difficulty": "Medium-High",
+      "question": "A student runs two acid–base reactions using vinegar (acetic acid):\n• Reaction 1: Vinegar + Dilute Sodium Hydroxide (NaOH)\n• Reaction 2: Vinegar + A raw eggshell (calcium carbonate, CaCO₃)\n(a) State ONE visible difference between Reaction 1 and Reaction 2. (b) How can the student prove the identity of the gas released in Reaction 2 using another Chapter 2 reagent (lime water)?",
+      "hint": "Carbonates fizz releasing CO₂; what does CO₂ do to clear lime water?",
+      "model_answer": "(a) Reaction 1 (hydroxide neutralization) proceeds silently producing only soluble salt + water + heat with NO gas bubbles, whereas Reaction 2 (carbonate neutralization) fizzes vigorously, dissolving the hard eggshell while releasing bubbles of carbon dioxide (CO₂) gas! (b) Pass the released gas into clear basic lime water (calcium hydroxide)—the lime water turns MILKY white (forming insoluble calcium carbonate), confirming the gas is CO₂!"
+    },
+    {
+      "id": "g7_ch02_fo_hots_07",
+      "question_number": 7,
+      "topic": "Proportional Neutralization Math & Effluent Safety",
+      "difficulty": "High",
+      "question": "A textile factory's wastewater tank holds 4,000 L of acidic effluent (pH 3.0). Lab testing shows that 2.5 kg of slaked lime (calcium hydroxide) cleanly neutralizes 1,000 L of this effluent to exact pH 7.0. (a) Calculate the exact mass of slaked lime needed to neutralize the entire 4,000 L tank. (b) Explain why dumping 25 kg of slaked lime 'just to be extra safe' would STILL cause an ecological disaster in the river.",
+      "hint": "Multiply 2.5 kg by (4,000 ÷ 1,000); think about what happens when excess base swings pH to 11–12.",
+      "model_answer": "(a) Slaked lime needed = 2.5 kg × (4,000 L ÷ 1,000 L) = 2.5 × 4 = 10.0 kg of slaked lime. (b) Dumping 25 kg (2.5× too much!) leaves 15 kg of unreacted strong basic calcium hydroxide in the water, swinging the discharged effluent from acidic (pH 3) to strongly BASIC (pH 11–12)—which is just as deadly to river fish and aquatic plants as acid!"
+    },
+    {
+      "id": "g7_ch02_fo_hots_08",
+      "question_number": 8,
+      "topic": "Kitchen Metallurgy (Kalai Tinning) & Acid Rain on Marble",
+      "difficulty": "Medium-High",
+      "question": "(a) Why did Indian households traditionally coat the inside of copper and brass cooking pots with a thin layer of tin (kalai) before cooking tamarind sambar or tomato curry? (b) Explain why acid rain (pH < 5.0) causes far more damage to white marble monuments like the Taj Mahal than clean forest rain (pH ~5.6).",
+      "hint": "Connect food acids + reactive metals (toxic salts), and sulphuric/nitric acid rain + calcium carbonate marble.",
+      "model_answer": "(a) Sour ingredients like tamarind (tartaric acid) and tomato (oxalic/citric acid) react chemically with bare copper and brass to form toxic greenish copper salts that spoil food and harm health. A non-reactive tin (kalai) lining acts as a protective barrier. (b) Clean rain contains only very weak carbonic acid (pH ~5.6). Acid rain contains much stronger sulphuric and nitric acids from industrial smoke (pH < 5.0), which chemically react with and corrode basic calcium carbonate (marble), dulling and pitting historic carvings."
+    },
+    {
+      "id": "g7_ch02_fo_hots_09",
+      "question_number": 9,
+      "topic": "Sting Specificity & Chewable Antacid Kinetics",
+      "difficulty": "Medium-High",
+      "question": "(a) Two friends get stung during a picnic: Friend 1 by a honeybee (acidic sting) and Friend 2 by a wasp (basic sting). You have moist baking soda and dilute vinegar in the picnic kit. Which remedy goes to which friend, and why? (b) Why does chewing a magnesium-hydroxide antacid tablet thoroughly before swallowing relieve stomach acidity faster than swallowing it whole?",
+      "hint": "Match opposite nature for neutralization; think about exposed surface area when chewing.",
+      "model_answer": "(a) Friend 1 (acidic honeybee sting) → apply moist BAKING SODA (mild base) to neutralize the acidic venom. Friend 2 (basic wasp sting) → apply dilute VINEGAR (mild acetic acid) to neutralize the basic venom. (b) Chewing breaks the solid tablet into thousands of tiny powder particles with a huge total surface area, allowing the mild magnesium hydroxide base to react with and neutralize excess stomach HCl much more rapidly!"
+    },
+    {
+      "id": "g7_ch02_fo_hots_10",
+      "question_number": 10,
+      "topic": "Designing an Inclusive Acid–Base Practical for Visually Impaired Learners",
+      "difficulty": "Medium-High",
+      "question": "Your school is hosting an inclusive Grade 7 science practical where visually impaired students will test three unlabeled kitchen liquids: Tamarind water, Baking soda solution, and Pure water. (a) Which indicator from Chapter 2 should you prepare for them, and how do you prepare it? (b) Why should students briefly rinse the tested strips with water before smelling? (c) Explain clearly what they will observe for tamarind water vs. baking soda solution.",
+      "hint": "Use onion-soaked cloth strips (olfactory indicator) and explain why rinsing removes distracting vinegar/tamarind scent.",
+      "model_answer": "(a) Prepare OLFACTORY indicator strips by sealing clean cotton cloth strips overnight in a plastic bag with finely chopped onions so they absorb the pungent onion odor. (b) Rinsing briefly with plain water washes away any strong smell of the test liquid itself (like tamarind or vinegar), leaving only the underlying onion odor on the cloth to be judged accurately. (c) Strip tested with tamarind water (acidic): the pungent onion odor REMAINS clearly noticeable. Strip tested with baking soda solution (basic): the onion odor FADES/DISAPPEARS noticeably!"
+    }
+  ],
+  "nso_olympiad_mcqs": [
+    {
+      "category": "Ionic Acid–Base Theory",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Why do DRY solid citric acid crystals fail to turn a completely DRY blue litmus strip red, yet immediately turn it red when 2 drops of distilled water are added?",
+      "options": [
+        "Distilled water is a strong acid",
+        "Dry citric acid is actually basic",
+        "Blue litmus dissolves in water",
+        "Acids release hydrogen ions (H⁺) and show acidic behavior on indicators ONLY in the presence of water"
+      ],
+      "answer_index": 3,
+      "answer": "Acids release hydrogen ions (H⁺) and show acidic behavior on indicators ONLY in the presence of water",
+      "explanation": "Ionization into free H⁺ ions requires water.",
+      "id": "g7_ch02_fo_nso_q01",
+      "question_number": 1
+    },
+    {
+      "category": "Alkalis vs Bases",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Which statement correctly expresses the relationship between BASES and ALKALIS?",
+      "options": [
+        "Alkalis are insoluble in water",
+        "All bases are alkalis and all alkalis are acids",
+        "All alkalis are bases (specifically water-soluble bases like NaOH and KOH), but not all bases are alkalis",
+        "Bases and alkalis are completely unrelated"
+      ],
+      "answer_index": 2,
+      "answer": "All alkalis are bases (specifically water-soluble bases like NaOH and KOH), but not all bases are alkalis",
+      "explanation": "Water-soluble bases are alkalis; insoluble metal oxides/hydroxides are bases but not alkalis.",
+      "id": "g7_ch02_fo_nso_q02",
+      "question_number": 2
+    },
+    {
+      "category": "pH Scale",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Four solutions have the following pH values: P = 1.5, Q = 6.2, R = 7.0, S = 13.5. Which pair represents the STRONGEST ACID and the STRONGEST BASE respectively?",
+      "options": [
+        "Strongest acid = P (1.5) | Strongest base = S (13.5)",
+        "Strongest acid = S (13.5) | Strongest base = P (1.5)",
+        "Strongest acid = Q (6.2) | Strongest base = R (7.0)",
+        "Strongest acid = R (7.0) | Strongest base = Q (6.2)"
+      ],
+      "answer_index": 0,
+      "answer": "Strongest acid = P (1.5) | Strongest base = S (13.5)",
+      "explanation": "Lower pH below 7 = stronger acid; higher pH above 7 = stronger base.",
+      "id": "g7_ch02_fo_nso_q03",
+      "question_number": 3
+    },
+    {
+      "category": "Dilution vs Neutralization",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A student adds 500 mL of pure distilled water (pH 7) to 50 mL of dilute HCl (pH 2). What happens to the pH of the acid?",
+      "options": [
+        "It jumps to pH 10 (basic)",
+        "It drops to pH 0",
+        "It becomes exactly pH 7 (neutralized)",
+        "The pH increases slightly (e.g., toward pH 3) due to dilution, but stays strictly BELOW 7 (still acidic!)"
+      ],
+      "answer_index": 3,
+      "answer": "The pH increases slightly (e.g., toward pH 3) due to dilution, but stays strictly BELOW 7 (still acidic!)",
+      "explanation": "Dilution weakens an acid toward pH 7, but can never neutralize it to 7 or make it basic!",
+      "id": "g7_ch02_fo_nso_q04",
+      "question_number": 4
+    },
+    {
+      "category": "Thermometric Titration",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "20 mL of dilute HCl (25 °C) is neutralized by adding dilute NaOH (25 °C) in 5 mL steps: +10 mL → 28 °C | +20 mL → 31 °C | +30 mL → 29 °C. Why did temperature PEAK at 20 mL and then drop at 30 mL?",
+      "options": [
+        "NaOH absorbs heat after 20 mL",
+        "No reaction occurred at 20 mL",
+        "Neutralization finished at 20 mL (maximum heat released); extra 25 °C NaOH added afterward caused no reaction and simply cooled the warm mixture",
+        "HCl evaporated at 30 mL"
+      ],
+      "answer_index": 2,
+      "answer": "Neutralization finished at 20 mL (maximum heat released); extra 25 °C NaOH added afterward caused no reaction and simply cooled the warm mixture",
+      "explanation": "Peak temperature pinpoints complete exothermic neutralization.",
+      "id": "g7_ch02_fo_nso_q05",
+      "question_number": 5
+    },
+    {
+      "category": "Single-Strip Puzzle",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "You have ONLY ONE strip of yellow turmeric paper and 3 unlabeled bottles: Dilute HCl, Dilute NaOH, and Sugar water. How do you identify Dilute HCl after first finding Dilute NaOH (which turns turmeric reddish-brown)?",
+      "options": [
+        "Dip fresh yellow turmeric in HCl to turn it green",
+        "Dip fresh yellow turmeric in Sugar water to turn it blue",
+        "It is impossible without litmus",
+        "Put drops of the remaining two liquids on separate spots of that reddish-brown paper: Dilute HCl neutralizes it back to YELLOW, while Sugar water leaves it reddish-brown!"
+      ],
+      "answer_index": 3,
+      "answer": "Put drops of the remaining two liquids on separate spots of that reddish-brown paper: Dilute HCl neutralizes it back to YELLOW, while Sugar water leaves it reddish-brown!",
+      "explanation": "Using the base-converted reddish-brown turmeric paper lets you distinguish acid from neutral!",
+      "id": "g7_ch02_fo_nso_q06",
+      "question_number": 6
+    },
+    {
+      "category": "Indicator Matrix",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Methyl Orange is a synthetic lab indicator that turns RED in acids, ORANGE in neutral solutions, and YELLOW in bases. What colors will it show in (1) Vinegar, (2) Pure water, and (3) Lime water?",
+      "options": [
+        "(1) Red, (2) Orange, (3) Yellow",
+        "(1) Pink, (2) Colorless, (3) Green",
+        "(1) Yellow, (2) Orange, (3) Red",
+        "(1) Blue, (2) Purple, (3) Red"
+      ],
+      "answer_index": 0,
+      "answer": "(1) Red, (2) Orange, (3) Yellow",
+      "explanation": "Vinegar (acid → red), Pure water (neutral → orange), Lime water (base → yellow).",
+      "id": "g7_ch02_fo_nso_q07",
+      "question_number": 7
+    },
+    {
+      "category": "Carbonate vs Hydroxide",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Which of the following acid–base reactions releases fizzing CARBON DIOXIDE (CO₂) gas bubbles that turn lime water milky?",
+      "options": [
+        "Nitric acid + Lime water",
+        "Sulphuric acid + Potassium hydroxide",
+        "Hydrochloric acid + Sodium hydroxide",
+        "Vinegar + Baking soda (or Marble / Eggshell)"
+      ],
+      "answer_index": 3,
+      "answer": "Vinegar + Baking soda (or Marble / Eggshell)",
+      "explanation": "Carbonates and bicarbonates release CO₂ with acids; simple hydroxides produce only salt + water!",
+      "id": "g7_ch02_fo_nso_q08",
+      "question_number": 8
+    },
+    {
+      "category": "Proportional Neutralization",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "In a lab, 16 drops of lime water exactly neutralize 10 drops of lemon juice. How many drops of the SAME lime water are needed to neutralize 35 drops of the SAME lemon juice?",
+      "options": [
+        "35 drops",
+        "32 drops",
+        "56 drops (3.5 × 16 = 56)",
+        "48 drops"
+      ],
+      "answer_index": 2,
+      "answer": "56 drops (3.5 × 16 = 56)",
+      "explanation": "35 ÷ 10 = 3.5× as much acid → 3.5 × 16 = 56 drops of lime water!",
+      "id": "g7_ch02_fo_nso_q09",
+      "question_number": 9
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Phenolphthalein indicator alone cannot distinguish between vinegar (acidic) and pure water (neutral).\nReason (R): Phenolphthalein remains colorless in BOTH acidic and neutral solutions, turning pink only in basic solutions.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Staying colorless in both acidic and neutral media prevents distinguishing them with phenolphthalein alone.",
+      "id": "g7_ch02_fo_nso_q10",
+      "question_number": 10
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Adding a tiny pinch of baking soda to fresh milk in hot summer delays curdling, yet makes the milk take LONGER to set into curd later.\nReason (R): Basic baking soda raises the milk's pH slightly, so lactic acid bacteria must first neutralize the baking soda before milk pH can drop enough to curdle.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Classic CBSE Board HOTS neutralization mechanism.",
+      "id": "g7_ch02_fo_nso_q11",
+      "question_number": 11
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Dumping 5 times too much slaked lime into an acidic factory wastewater pond is a great safety practice.\nReason (R): Excess slaked lime swings the pond water to strongly basic (pH 11–12), which also kills river fish and aquatic organisms.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 3,
+      "answer": "A is false, but R is true",
+      "explanation": "A is FALSE (over-liming creates toxic basic pollution!); R is true and explains why A is false!",
+      "id": "g7_ch02_fo_nso_q12",
+      "question_number": 12
+    },
+    {
+      "category": "Assertion-Reason",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "Foundation_IIT_NEET",
+      "question": "Assertion (A): Sour pickles and tamarind sambar should not be stored in bare aluminum or un-tinned brass vessels.\nReason (R): Acids in pickles and tamarind react chemically with reactive metals like aluminum and copper/brass, forming harmful metallic salts.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both A and R are true, and R is the correct explanation of A",
+      "explanation": "Acid + metal corrosion explains kitchen storage safety and traditional kalai tinning.",
+      "id": "g7_ch02_fo_nso_q13",
+      "question_number": 13
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Lichens (the source of natural litmus) are symbiotic organisms of fungus and alga that also act as bio-indicators of clean, SO₂-free air.\nStatement II: Clean rainwater in unpolluted forests has a slightly acidic pH of ~5.6 due to dissolved natural CO₂, whereas acid rain has pH below 5.0.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 0,
+      "answer": "Both Statement I and Statement II are true",
+      "explanation": "Both environmental-chemistry statements are completely accurate.",
+      "id": "g7_ch02_fo_nso_q14",
+      "question_number": 14
+    },
+    {
+      "category": "Statement-Based",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Read the two statements and choose the correct option:\nStatement I: Tooth enamel (calcium phosphate) begins decaying rapidly when mouth pH drops below 5.5 due to bacterial fermentation of sugars into acids.\nStatement II: Every salt formed in a neutralization reaction has a pH of strictly 7.0.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "answer_index": 2,
+      "answer": "Statement I is true, but Statement II is false",
+      "explanation": "Statement I is true; Statement II is FALSE (salts like baking soda are mildly basic, pH ~8.5!).",
+      "id": "g7_ch02_fo_nso_q15",
+      "question_number": 15
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Indicator) with Column II (Color in ACID / Color in BASE):\n(P) Litmus — (1) Colorless / Pink\n(Q) Red rose / Red cabbage — (2) Yellow / Reddish-brown\n(R) Turmeric — (3) Red / Blue\n(S) Phenolphthalein — (4) Red-Pink / Green",
+      "options": [
+        "P-3, Q-4, R-1, S-2",
+        "P-1, Q-4, R-2, S-3",
+        "P-4, Q-3, R-2, S-1",
+        "P-3, Q-4, R-2, S-1"
+      ],
+      "answer_index": 3,
+      "answer": "P-3, Q-4, R-2, S-1",
+      "explanation": "Litmus (3), Red rose/cabbage (4), Turmeric (2), Phenolphthalein (1).",
+      "id": "g7_ch02_fo_nso_q16",
+      "question_number": 16
+    },
+    {
+      "category": "Match the Following",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Match Column I (Real-Life Problem) with Column II (Correct Neutralizing Agent):\n(P) Acidic bee/ant sting (formic acid) — (1) Organic compost / manure\n(Q) Basic wasp sting — (2) Milk of magnesia (magnesium hydroxide)\n(R) Overly basic farm soil (pH 9.2) — (3) Moist baking soda or calamine\n(S) Stomach acidity (excess HCl) — (4) Dilute vinegar (mild acetic acid)",
+      "options": [
+        "P-3, Q-4, R-1, S-2",
+        "P-1, Q-4, R-3, S-2",
+        "P-4, Q-3, R-1, S-2",
+        "P-3, Q-4, R-2, S-1"
+      ],
+      "answer_index": 0,
+      "answer": "P-3, Q-4, R-1, S-2",
+      "explanation": "Bee/ant sting (3), Wasp sting (4), Basic soil (1), Stomach acidity (2).",
+      "id": "g7_ch02_fo_nso_q17",
+      "question_number": 17
+    },
+    {
+      "category": "Acid Rain Chemistry",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "Which two acidic gases emitted by coal-burning power plants and vehicle exhaust dissolve in rain clouds to create ACID RAIN?",
+      "options": [
+        "Pure water vapour only",
+        "Helium and argon",
+        "Sulphur dioxide (SO₂) and nitrogen oxides (NO₂)",
+        "Oxygen (O₂) and nitrogen (N₂)"
+      ],
+      "answer_index": 2,
+      "answer": "Sulphur dioxide (SO₂) and nitrogen oxides (NO₂)",
+      "explanation": "SO₂ and NO₂ form sulphuric and nitric acids in acid rain.",
+      "id": "g7_ch02_fo_nso_q18",
+      "question_number": 18
+    },
+    {
+      "category": "Lab Safety",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "When diluting a concentrated laboratory acid (performed only by teachers), what is the mandatory safety rule?",
+      "options": [
+        "Heat the acid to boiling first",
+        "Pour water quickly into concentrated acid",
+        "Always add ACID slowly to WATER with constant stirring (never pour water into concentrated acid!)",
+        "Hold the beaker with bare hands over a flame"
+      ],
+      "answer_index": 2,
+      "answer": "Always add ACID slowly to WATER with constant stirring (never pour water into concentrated acid!)",
+      "explanation": "Adding acid slowly to water safely disperses the large heat of dilution.",
+      "id": "g7_ch02_fo_nso_q19",
+      "question_number": 19
+    },
+    {
+      "category": "Acid + Metal Reaction",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "When a strip of magnesium or zinc metal is dropped into dilute hydrochloric acid, bubbles of a colorless gas rise and burn with a sharp 'pop' sound near a lit splint. Which gas is it?",
+      "options": [
+        "Oxygen gas (O₂)",
+        "Hydrogen gas (H₂)",
+        "Nitrogen gas (N₂)",
+        "Carbon dioxide (CO₂)"
+      ],
+      "answer_index": 1,
+      "answer": "Hydrogen gas (H₂)",
+      "explanation": "Reactive metal + dilute acid → Salt + Hydrogen gas ('pop' test)!",
+      "id": "g7_ch02_fo_nso_q20",
+      "question_number": 20
+    },
+    {
+      "category": "Naked Egg Experiment",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Soaking a raw egg overnight in vinegar dissolves the hard white eggshell completely with fizzing bubbles. What chemical compound makes up the eggshell?",
+      "options": [
+        "Sodium chloride (NaCl)",
+        "Calcium carbonate (CaCO₃)",
+        "Magnesium hydroxide",
+        "Pure plastic"
+      ],
+      "answer_index": 1,
+      "answer": "Calcium carbonate (CaCO₃)",
+      "explanation": "Acetic acid reacts with calcium carbonate eggshell to release CO₂ bubbles.",
+      "id": "g7_ch02_fo_nso_q21",
+      "question_number": 21
+    },
+    {
+      "category": "Anthocyanin Indicators",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which group of natural plant indicators ALL contain anthocyanin pigments that turn red/pink in acids and green in bases?",
+      "options": [
+        "Onion and clove oil",
+        "Turmeric and curry leaves",
+        "Common salt and sugar",
+        "Red rose petals, China rose (hibiscus) petals, and red cabbage leaves"
+      ],
+      "answer_index": 3,
+      "answer": "Red rose petals, China rose (hibiscus) petals, and red cabbage leaves",
+      "explanation": "Anthocyanins give red/purple plants their pH-sensitive color shifts.",
+      "id": "g7_ch02_fo_nso_q22",
+      "question_number": 22
+    },
+    {
+      "category": "Soil pH Math",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A farmer's soil tests at pH 4.5. To raise it to the ideal pH 7.0, they spread slaked lime (Ca(OH)₂). Why is it better to mix slaked lime BEFORE a light rain rather than during a dry dust storm?",
+      "options": [
+        "Rain stops neutralization",
+        "Dry lime turns into glass",
+        "Rain turns slaked lime into hydrochloric acid",
+        "Light rain dissolves and carries the basic lime down into soil pores to neutralize soil acids evenly without wind blowing it away"
+      ],
+      "answer_index": 3,
+      "answer": "Light rain dissolves and carries the basic lime down into soil pores to neutralize soil acids evenly without wind blowing it away",
+      "explanation": "Moisture enables ionic contact and prevents wind loss.",
+      "id": "g7_ch02_fo_nso_q23",
+      "question_number": 23
+    },
+    {
+      "category": "Olfactory Technique",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Why do visually impaired students briefly rinse onion-soaked cloth strips with plain water after dipping them in vinegar or baking soda before smelling?",
+      "options": [
+        "To change the color of the cloth",
+        "To freeze the strip",
+        "To wash away the strong scent of vinegar itself so they can clearly detect whether the underlying onion odor stayed (acid) or faded (base)",
+        "To add extra onion scent"
+      ],
+      "answer_index": 2,
+      "answer": "To wash away the strong scent of vinegar itself so they can clearly detect whether the underlying onion odor stayed (acid) or faded (base)",
+      "explanation": "Prevents vinegar's own pungent odor from masking the olfactory test.",
+      "id": "g7_ch02_fo_nso_q24",
+      "question_number": 24
+    },
+    {
+      "category": "Antacid Chemistry",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "When dilute hydrochloric acid (HCl) in the stomach is neutralized by milk of magnesia (Mg(OH)₂), which salt is formed along with water?",
+      "options": [
+        "Calcium carbonate (CaCO₃)",
+        "Sodium chloride (NaCl)",
+        "Zinc carbonate (ZnCO₃)",
+        "Magnesium chloride (MgCl₂)"
+      ],
+      "answer_index": 3,
+      "answer": "Magnesium chloride (MgCl₂)",
+      "explanation": "Hydrochloric acid + Magnesium hydroxide → Magnesium chloride + Water!",
+      "id": "g7_ch02_fo_nso_q25",
+      "question_number": 25
+    },
+    {
+      "category": "Botanical Indicators",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Hydrangea garden bushes bloom BLUE in acidic soil and PINK in basic soil. If a gardener wants their pink hydrangeas to bloom BLUE next season, how should they shift the soil pH?",
+      "options": [
+        "Make the soil slightly more ACIDIC (lower the pH)",
+        "Add lots of quick lime to raise pH to 10",
+        "Paint the flowers blue",
+        "Pour soap water on the roots"
+      ],
+      "answer_index": 0,
+      "answer": "Make the soil slightly more ACIDIC (lower the pH)",
+      "explanation": "Lowering soil pH into the acidic range shifts hydrangea petals from pink to blue!",
+      "id": "g7_ch02_fo_nso_q26",
+      "question_number": 26
+    },
+    {
+      "category": "Skin pH",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Human skin has a natural slightly acidic protective barrier (~pH 5.5). Why does harsh laundry detergent (pH 11) irritate bare hands more than mild bath soap (pH 7.5)?",
+      "options": [
+        "Strongly basic detergent (pH 11) disrupts the skin's natural acidic mantle and strips protective oils far more aggressively",
+        "Skin is made of metal",
+        "Baby soap is pH 14",
+        "Laundry detergent is strongly acidic (pH 1)"
+      ],
+      "answer_index": 0,
+      "answer": "Strongly basic detergent (pH 11) disrupts the skin's natural acidic mantle and strips protective oils far more aggressively",
+      "explanation": "Connects pH scale directly to everyday personal care.",
+      "id": "g7_ch02_fo_nso_q27",
+      "question_number": 27
+    },
+    {
+      "category": "Neutralization Salt",
+      "difficulty": "Medium",
+      "exam_tag": "NSO_Level_1",
+      "question": "Which acid and base must react together to form common table salt (sodium chloride) and water?",
+      "options": [
+        "Citric acid + Magnesium hydroxide",
+        "Hydrochloric acid + Sodium hydroxide",
+        "Acetic acid + Calcium hydroxide",
+        "Formic acid + Ammonium hydroxide"
+      ],
+      "answer_index": 1,
+      "answer": "Hydrochloric acid + Sodium hydroxide",
+      "explanation": "HCl + NaOH → NaCl + H₂O + Heat.",
+      "id": "g7_ch02_fo_nso_q28",
+      "question_number": 28
+    },
+    {
+      "category": "Testing Limit",
+      "difficulty": "Medium-Hard",
+      "exam_tag": "NSO_Level_2",
+      "question": "A student is given ONLY two colorless liquids—Dilute Vinegar and Pure Distilled Water—and ONLY a strip of RED litmus paper (no base available). Can they tell them apart using ONLY that red litmus paper?",
+      "options": [
+        "No—both acidic vinegar and neutral water leave red litmus paper unchanged (red)!",
+        "Yes—vinegar turns red litmus green",
+        "Yes—water turns red litmus blue",
+        "Yes—vinegar turns red litmus blue"
+      ],
+      "answer_index": 0,
+      "answer": "No—both acidic vinegar and neutral water leave red litmus paper unchanged (red)!",
+      "explanation": "Without a base to turn red litmus blue first, red litmus cannot separate an acid from a neutral liquid!",
+      "id": "g7_ch02_fo_nso_q29",
+      "question_number": 29
+    },
+    {
+      "category": "Achievers Section",
+      "difficulty": "Hard",
+      "exam_tag": "NSO_Achievers",
+      "question": "A factory's 6,000 L wastewater tank has pH 3.0 (acidic). Lab trials show 3.0 kg of slaked lime neutralizes 1,500 L of this effluent to exact pH 7.0. What exact mass of slaked lime is required to neutralize all 6,000 L without over-liming?",
+      "options": [
+        "12.0 kg (6,000 ÷ 1,500 = 4 → 4 × 3.0 kg = 12.0 kg)",
+        "9.0 kg",
+        "6.0 kg",
+        "18.0 kg"
+      ],
+      "answer_index": 0,
+      "answer": "12.0 kg (6,000 ÷ 1,500 = 4 → 4 × 3.0 kg = 12.0 kg)",
+      "explanation": "4 × 3.0 kg = 12.0 kg brings all 6,000 L cleanly to pH 7.0!",
+      "id": "g7_ch02_fo_nso_q30",
+      "question_number": 30
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "g7_ch02_fo_cs_01",
+      "title": "Case Study 1: The Thermometric Neutralization Curve",
+      "scenario": "A Grade 7 lab team poured 20 mL of dilute hydrochloric acid (25.0 °C) into an insulated foam cup with 2 drops of phenolphthalein and added dilute sodium hydroxide (25.0 °C) in 5 mL steps, recording both color and temperature:\n\n• 0 mL NaOH added → Colorless | 25.0 °C\n• 10 mL NaOH added → Colorless | 28.0 °C\n• 20 mL NaOH added → Faint Pink | 31.0 °C\n• 30 mL NaOH added → Deep Pink | 29.5 °C\n• 40 mL NaOH added → Deep Pink | 28.4 °C",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "At what exact volume of added NaOH did complete neutralization occur, and what TWO pieces of data in the table prove it?",
+          "options": [
+            "At 20 mL NaOH—proved by BOTH the peak temperature (31.0 °C) AND phenolphthalein's transition to faint pink!",
+            "At 10 mL NaOH",
+            "At 40 mL NaOH",
+            "At 0 mL NaOH"
+          ],
+          "answer_index": 0,
+          "answer": "At 20 mL NaOH—proved by BOTH the peak temperature (31.0 °C) AND phenolphthalein's transition to faint pink!",
+          "explanation": "Both the indicator endpoint (faint pink) and maximum exothermic temperature (31.0 °C) align at 20 mL!",
+          "id": "g7_ch02_fo_cs01_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Hard",
+          "exam_tag": "NSO_Achievers",
+          "question": "Why did the temperature DROP from 31.0 °C at 20 mL down to 28.4 °C at 40 mL even though NaOH was still being added?",
+          "options": [
+            "Phenolphthalein froze the solution",
+            "The thermometer broke",
+            "Neutralization becomes endothermic after 20 mL",
+            "All HCl was already used up at 20 mL, so adding extra room-temperature (25.0 °C) NaOH produced no further heat and simply diluted/cooled the warm salt water!"
+          ],
+          "answer_index": 3,
+          "answer": "All HCl was already used up at 20 mL, so adding extra room-temperature (25.0 °C) NaOH produced no further heat and simply diluted/cooled the warm salt water!",
+          "explanation": "No further acid remained to react after 20 mL.",
+          "id": "g7_ch02_fo_cs01_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "If the team evaporates the completely neutralized 20 mL + 20 mL mixture (without phenolphthalein) to dryness, what white solid remains in the dish?",
+          "options": [
+            "Sugar",
+            "Solid calcium oxide",
+            "Sodium chloride (common salt, NaCl)",
+            "Magnesium hydroxide"
+          ],
+          "answer_index": 2,
+          "answer": "Sodium chloride (common salt, NaCl)",
+          "explanation": "HCl + NaOH → NaCl + H₂O + Heat.",
+          "id": "g7_ch02_fo_cs01_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g7_ch02_fo_cs_02",
+      "title": "Case Study 2: Soil pH Audit Across Three Farms",
+      "scenario": "An agricultural scientist tested wet soil extracts from three farms using Universal Indicator (pH 1–14) and Red Rose Extract:\n\n• Farm 1 (heavy chemical fertilizer use for 10 years): pH = 4.6 | Red rose → Bright Red\n• Farm 2 (arid alkaline soil): pH = 9.0 | Red rose → Bright Green\n• Farm 3 (organic composted vegetable farm): pH = 6.9 | Red rose → Unchanged",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which farm has overly ACIDIC soil, and what should its farmer add to restore soil pH toward 7.0?",
+          "options": [
+            "Farm 3 (pH 6.9); add vinegar",
+            "Farm 1 (pH 4.6); add basic quick lime (CaO) or slaked lime (Ca(OH)₂)",
+            "Farm 2 (pH 9.0); add quick lime",
+            "Farm 1; add more chemical acid"
+          ],
+          "answer_index": 1,
+          "answer": "Farm 1 (pH 4.6); add basic quick lime (CaO) or slaked lime (Ca(OH)₂)",
+          "explanation": "pH 4.6 and bright red rose extract confirm acidic soil → neutralize with lime.",
+          "id": "g7_ch02_fo_cs02_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "What should the farmer of Farm 2 (pH 9.0, green in red rose extract) add to improve crop growth, and why?",
+          "options": [
+            "Soap solution",
+            "Concentrated hydrochloric acid",
+            "Organic matter (compost / cow-dung manure), which decays to release mild natural acids that lower pH toward 7 while adding fertile humus!",
+            "Quick lime"
+          ],
+          "answer_index": 2,
+          "answer": "Organic matter (compost / cow-dung manure), which decays to release mild natural acids that lower pH toward 7 while adding fertile humus!",
+          "explanation": "Organic matter gently neutralizes basic soil and improves soil health.",
+          "id": "g7_ch02_fo_cs02_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "If yellow turmeric paper is dipped into the soil extracts of Farm 1, Farm 2, and Farm 3, which farm's extract will turn turmeric REDDISH-BROWN?",
+          "options": [
+            "All three farms",
+            "Farm 3 only",
+            "Farm 1 only",
+            "Farm 2 only (basic, pH 9.0)"
+          ],
+          "answer_index": 3,
+          "answer": "Farm 2 only (basic, pH 9.0)",
+          "explanation": "Turmeric turns reddish-brown ONLY in basic solutions (Farm 2).",
+          "id": "g7_ch02_fo_cs02_q03",
+          "question_number": 3
+        }
+      ]
+    },
+    {
+      "id": "g7_ch02_fo_cs_03",
+      "title": "Case Study 3: Four-Bottle Mystery with Two Indicators",
+      "scenario": "During an NSO practical, a student is given four unlabeled colorless liquids (A, B, C, D) and tests each with ONLY Blue Litmus Paper, Turmeric Paper, and a small marble chip (CaCO₃):\n\n• Liquid A: Blue litmus → Red | Turmeric → Yellow | Marble chip → Vigorous fizzing bubbles!\n• Liquid B: Blue litmus → Blue | Turmeric → Reddish-brown | Marble chip → No bubbles\n• Liquid C: Blue litmus → Blue | Turmeric → Yellow | Marble chip → No bubbles\n• Liquid D (made by mixing exact amounts of A + B): Blue litmus → Blue | Turmeric → Yellow | Felt warm right after mixing!",
+      "questions": [
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Identify the nature of Liquids A, B, and C correctly:",
+          "options": [
+            "A = Neutral; B = Basic; C = Acidic",
+            "A = Acidic; B = Basic; C = Neutral",
+            "A = Basic; B = Acidic; C = Neutral",
+            "All three are neutral"
+          ],
+          "answer_index": 1,
+          "answer": "A = Acidic; B = Basic; C = Neutral",
+          "explanation": "A turns blue litmus red & fizzes with marble (acid); B turns turmeric reddish-brown (base); C changes nothing (neutral).",
+          "id": "g7_ch02_fo_cs03_q01",
+          "question_number": 1
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium-Hard",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Which gas caused the vigorous fizzing bubbles when Liquid A touched the marble chip (calcium carbonate), and how would you confirm it?",
+          "options": [
+            "Oxygen gas",
+            "Nitrogen gas",
+            "Hydrogen gas",
+            "Carbon dioxide (CO₂)—confirmed by bubbling it through clear lime water, which turns milky white!"
+          ],
+          "answer_index": 3,
+          "answer": "Carbon dioxide (CO₂)—confirmed by bubbling it through clear lime water, which turns milky white!",
+          "explanation": "Acid + calcium carbonate → salt + water + CO₂ (turns lime water milky).",
+          "id": "g7_ch02_fo_cs03_q02",
+          "question_number": 2
+        },
+        {
+          "category": "Case Study",
+          "difficulty": "Medium",
+          "exam_tag": "NSO_Case_Study",
+          "question": "Why did Liquid D (exact mixture of A + B) feel warm right after mixing and cause ZERO color change on both blue litmus and turmeric paper?",
+          "options": [
+            "Because Liquid B was actually water",
+            "Because turmeric stopped working",
+            "Because Liquid D froze",
+            "Because Liquid A (acid) and Liquid B (base) underwent exothermic NEUTRALIZATION, forming a neutral salt-and-water solution!"
+          ],
+          "answer_index": 3,
+          "answer": "Because Liquid A (acid) and Liquid B (base) underwent exothermic NEUTRALIZATION, forming a neutral salt-and-water solution!",
+          "explanation": "Complete neutralization produces neutral salt + water + heat.",
+          "id": "g7_ch02_fo_cs03_q03",
+          "question_number": 3
+        }
+      ]
+    }
+  ],
+  "olympiad_tips_and_common_traps": [
+    {
+      "trap": "Confusing 'Lime Water' (Basic) with 'Lime Juice' (Acidic)",
+      "how_to_avoid": "Lime JUICE comes from green citrus fruit (citric acid → ACIDIC). Lime WATER is dissolved slaked lime / calcium hydroxide (Ca(OH)₂ → BASIC)!"
+    },
+    {
+      "trap": "Thinking Turmeric Paper or Phenolphthalein Alone Can Separate Acids from Neutral Water",
+      "how_to_avoid": "Turmeric stays YELLOW in both acids and neutral water; Phenolphthalein stays COLORLESS in both. You need litmus/red rose extract—or a base-converted strip!"
+    },
+    {
+      "trap": "Thinking Adding Lots of Pure Water 'Neutralizes' an Acid to pH 7",
+      "how_to_avoid": "Water only DILUTES an acid (pH creeps toward 7, never reaching/crossing 7). Only an opposite BASE chemically neutralizes an acid!"
+    },
+    {
+      "trap": "Assuming Dry Solid Acid Crystals Turn Dry Blue Litmus Paper Red",
+      "how_to_avoid": "Acids and bases need WATER to ionize (H⁺ / OH⁻) before they can react with indicators—dry solid crystals leave dry litmus unchanged!"
+    },
+    {
+      "trap": "Forgetting Which Soil Treatment Goes With Acidic vs. Basic Soil",
+      "how_to_avoid": "Match the OPPOSITE! Acidic soil → add BASIC quick/slaked lime. Basic soil → add ORGANIC COMPOST (releases mild natural acids)."
+    }
+  ]
+}

@@ -1,0 +1,2786 @@
+{
+  "metadata": {
+    "grade": 7,
+    "curriculum": "CBSE_NCERT_Curiosity",
+    "chapter_number": 2,
+    "chapter_title": "Exploring Substances: Acidic, Basic, and Neutral",
+    "section": "worksheets",
+    "file_code": "C-7-2-WS",
+    "total_sets": 10,
+    "questions_per_set": 25,
+    "total_questions": 250,
+    "version": "1.0"
+  },
+  "worksheets": [
+    {
+      "set_number": 1,
+      "title": "Acidic, Basic & Neutral Substances Around Us",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Why do lemon juice, tamarind (imli), curd, and vinegar taste sour?",
+          "options": [
+            "Because they contain soap",
+            "Because they are neutral water",
+            "Because they are made of sugar",
+            "Because they contain acidic substances (acids)"
+          ],
+          "answer_index": 3,
+          "answer": "Because they contain acidic substances (acids)",
+          "explanation": "Edible acidic substances taste sour because they contain natural acids.",
+          "id": "g7_ch02_ws_s01_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "How do basic substances like soap solution or baking soda solution generally feel when rubbed gently between wet fingers?",
+          "options": [
+            "Hard like rock",
+            "Rough like sandpaper",
+            "Soapy and slippery",
+            "Sticky like honey"
+          ],
+          "answer_index": 2,
+          "answer": "Soapy and slippery",
+          "explanation": "A soapy or slippery touch is a characteristic property of basic solutions.",
+          "id": "g7_ch02_ws_s01_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What are substances like pure distilled water, sugar solution, and common salt solution—which are neither acidic nor basic—called?",
+          "options": [
+            "Neutral substances",
+            "Corrosive acids",
+            "Strong bases",
+            "Indicators"
+          ],
+          "answer_index": 0,
+          "answer": "Neutral substances",
+          "explanation": "Neutral substances show neither acidic nor basic properties.",
+          "id": "g7_ch02_ws_s01_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which group contains ONLY acidic household substances?",
+          "options": [
+            "Pure water, sugar solution, and salt solution",
+            "Washing powder, toothpaste, and chalk",
+            "Soap solution, lime water, and baking soda",
+            "Lemon juice, vinegar, curd, and amla"
+          ],
+          "answer_index": 3,
+          "answer": "Lemon juice, vinegar, curd, and amla",
+          "explanation": "Lemon, vinegar, curd, and amla all contain natural acids.",
+          "id": "g7_ch02_ws_s01_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which group contains ONLY basic household substances?",
+          "options": [
+            "Sugar water, tap water, and salt water",
+            "Soap solution, baking soda solution, and lime water",
+            "Curd, tomato juice, and lemon juice",
+            "Orange juice, tamarind, and vinegar"
+          ],
+          "answer_index": 1,
+          "answer": "Soap solution, baking soda solution, and lime water",
+          "explanation": "Soap, baking soda, and lime water are common everyday bases.",
+          "id": "g7_ch02_ws_s01_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why must we NEVER taste unknown chemicals in a science laboratory to check if they are acidic or basic?",
+          "options": [
+            "Because acids are always solid",
+            "Because tasting destroys indicators",
+            "Because all lab liquids taste identical",
+            "Because many acids and bases are corrosive or poisonous and can cause severe burns or illness"
+          ],
+          "answer_index": 3,
+          "answer": "Because many acids and bases are corrosive or poisonous and can cause severe burns or illness",
+          "explanation": "Safe indicators must always be used instead of tasting unknown substances.",
+          "id": "g7_ch02_ws_s01_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What is a special substance that changes color (or smell) to help us safely identify whether a solution is acidic or basic called?",
+          "options": [
+            "A solvent",
+            "A conductor",
+            "An indicator",
+            "A mineral"
+          ],
+          "answer_index": 2,
+          "answer": "An indicator",
+          "explanation": "Acid–base indicators give safe, visible (or olfactory) clues.",
+          "id": "g7_ch02_ws_s01_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an example of a NEUTRAL substance?",
+          "options": [
+            "Washing soda solution",
+            "Lime water",
+            "Sugar dissolved in pure water",
+            "Lemon juice"
+          ],
+          "answer_index": 2,
+          "answer": "Sugar dissolved in pure water",
+          "explanation": "Sugar solution is neither acidic nor basic.",
+          "id": "g7_ch02_ws_s01_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "What taste is generally associated with mild edible bases like baking soda (though unknown bases must never be tasted)?",
+          "options": [
+            "Bitter",
+            "Sour",
+            "Salty",
+            "Sweet"
+          ],
+          "answer_index": 0,
+          "answer": "Bitter",
+          "explanation": "Acids are generally sour; bases are generally bitter and soapy.",
+          "id": "g7_ch02_ws_s01_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Why is rubbing an unknown liquid on your bare skin to check if it feels soapy NOT a safe lab test?",
+          "options": [
+            "Because all liquids feel soapy",
+            "Because soap never feels slippery",
+            "Because skin has no nerves",
+            "Strong bases and strong acids can burn or irritate skin severely—always use indicators!"
+          ],
+          "answer_index": 3,
+          "answer": "Strong bases and strong acids can burn or irritate skin severely—always use indicators!",
+          "explanation": "Never touch or taste unknown laboratory chemicals.",
+          "id": "g7_ch02_ws_s01_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Substances that contain acids and generally taste sour (if edible) are called ______ substances.",
+          "answer": "acidic",
+          "explanation": "Examples: lemon juice, vinegar, curd.",
+          "id": "g7_ch02_ws_s01_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Basic substances generally feel ______ or slippery to the touch.",
+          "answer": "soapy",
+          "explanation": "Example: soap solution.",
+          "id": "g7_ch02_ws_s01_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Pure water and sugar solution are neither acidic nor basic; they are ______ substances.",
+          "answer": "neutral",
+          "explanation": "Show no color change with litmus.",
+          "id": "g7_ch02_ws_s01_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "We should never ______ or touch unknown chemicals to test whether they are acidic or basic.",
+          "answer": "taste",
+          "explanation": "Use safe indicators instead.",
+          "id": "g7_ch02_ws_s01_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Special substances that change color to test whether a solution is acidic or basic are called ______.",
+          "answer": "indicators",
+          "explanation": "Examples: litmus, turmeric, red rose extract.",
+          "id": "g7_ch02_ws_s01_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "All acidic substances are completely safe to taste.",
+          "answer": false,
+          "explanation": "Strong laboratory acids are highly corrosive and dangerous to taste.",
+          "id": "g7_ch02_ws_s01_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Soap solution and baking soda solution are basic substances.",
+          "answer": true,
+          "explanation": "Both are common household bases.",
+          "id": "g7_ch02_ws_s01_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Common salt solution and sugar solution are neutral substances.",
+          "answer": true,
+          "explanation": "Neither acidic nor basic.",
+          "id": "g7_ch02_ws_s01_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Tamarind (imli) and curd are basic substances.",
+          "answer": false,
+          "explanation": "Tamarind and curd are acidic substances.",
+          "id": "g7_ch02_ws_s01_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Indicators allow us to test acids and bases safely without tasting them.",
+          "answer": true,
+          "explanation": "Core purpose of acid–base indicators.",
+          "id": "g7_ch02_ws_s01_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define acidic, basic, and neutral substances with one everyday example of each.",
+          "model_answer": "Acidic substances contain acids and are generally sour (e.g., lemon juice, vinegar). Basic substances contain bases and feel soapy/slippery (e.g., soap solution, baking soda). Neutral substances are neither acidic nor basic (e.g., pure water, sugar solution).",
+          "explanation": "Core three-way classification.",
+          "id": "g7_ch02_ws_s01_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is tasting or touching unknown substances discouraged in a science lab? What should we use instead?",
+          "model_answer": "Many acids and bases are corrosive or poisonous and can burn our mouth or skin. Instead, we must test unknown solutions safely using acid–base indicators like litmus, red rose extract, or turmeric paper.",
+          "explanation": "Essential lab safety principle.",
+          "id": "g7_ch02_ws_s01_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Classify the following into acidic, basic, and neutral: Curd, baking soda solution, sugar solution, vinegar, lime water, pure water.",
+          "model_answer": "Acidic: Curd, vinegar. Basic: Baking soda solution, lime water. Neutral: Sugar solution, pure water.",
+          "explanation": "Direct everyday classification.",
+          "id": "g7_ch02_ws_s01_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "State two general physical properties of edible acidic substances and two of household basic substances.",
+          "model_answer": "Acidic: taste sour, turn blue litmus red. Basic: taste bitter (if edible like baking soda) and feel soapy/slippery, turn red litmus blue.",
+          "explanation": "Clear comparative properties.",
+          "id": "g7_ch02_ws_s01_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "What is an acid–base indicator? Name two natural indicators you will use in Chapter 2.",
+          "model_answer": "An acid–base indicator is a substance that shows a distinct color (or odor) change when mixed with an acidic or basic solution. Examples: litmus, red rose extract, turmeric (haldi) paper.",
+          "explanation": "Introduces Chapter 2 indicators.",
+          "id": "g7_ch02_ws_s01_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "title": "Litmus: Extraction from Lichens & Litmus Paper Tests",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "From which living organisms is the natural dye LITMUS extracted?",
+          "options": [
+            "Rose petals",
+            "Lichens",
+            "Spinach leaves",
+            "Turmeric roots"
+          ],
+          "answer_index": 1,
+          "answer": "Lichens",
+          "explanation": "Litmus is extracted from lichens growing on rocks and trees in clean, cool regions.",
+          "id": "g7_ch02_ws_s02_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What color is a natural litmus solution in pure distilled (neutral) water?",
+          "options": [
+            "Pitch black",
+            "Bright green",
+            "Bright yellow",
+            "Purple (mauve)"
+          ],
+          "answer_index": 3,
+          "answer": "Purple (mauve)",
+          "explanation": "Neutral litmus solution has a purple/mauve color.",
+          "id": "g7_ch02_ws_s02_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What color change happens when you put a drop of LEMON JUICE (acidic) onto BLUE litmus paper?",
+          "options": [
+            "Blue litmus paper stays blue",
+            "Blue litmus paper turns green",
+            "Blue litmus paper turns RED",
+            "Blue litmus paper turns yellow"
+          ],
+          "answer_index": 2,
+          "answer": "Blue litmus paper turns RED",
+          "explanation": "Memory trick: Acid → Red (ABR: Acid turns Blue to Red)!",
+          "id": "g7_ch02_ws_s02_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "What color change happens when you put a drop of SOAP SOLUTION (basic) onto RED litmus paper?",
+          "options": [
+            "Red litmus paper turns BLUE",
+            "Red litmus paper turns yellow",
+            "Red litmus paper stays red",
+            "Red litmus paper turns black"
+          ],
+          "answer_index": 0,
+          "answer": "Red litmus paper turns BLUE",
+          "explanation": "Memory trick: Base → Blue (BRB: Base turns Red to Blue)!",
+          "id": "g7_ch02_ws_s02_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What happens when you dip BOTH a red litmus strip and a blue litmus strip into PURE WATER (neutral)?",
+          "options": [
+            "Both turn green",
+            "Red turns blue and blue turns red",
+            "Neither strip changes color—red stays red and blue stays blue!",
+            "Both turn yellow"
+          ],
+          "answer_index": 2,
+          "answer": "Neither strip changes color—red stays red and blue stays blue!",
+          "explanation": "Neutral solutions produce zero color change on either litmus paper.",
+          "id": "g7_ch02_ws_s02_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What happens when you put a drop of VINEGAR (acidic) onto RED litmus paper?",
+          "options": [
+            "Red litmus paper turns purple",
+            "Red litmus paper turns blue",
+            "Red litmus paper turns green",
+            "Red litmus paper stays RED (no change)"
+          ],
+          "answer_index": 3,
+          "answer": "Red litmus paper stays RED (no change)",
+          "explanation": "Acids turn blue litmus red; red litmus is already red so it stays unchanged!",
+          "id": "g7_ch02_ws_s02_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "What happens when you put a drop of LIME WATER (basic) onto BLUE litmus paper?",
+          "options": [
+            "Blue litmus paper stays BLUE (no change)",
+            "Blue litmus paper turns red",
+            "Blue litmus paper dissolves",
+            "Blue litmus paper turns yellow"
+          ],
+          "answer_index": 0,
+          "answer": "Blue litmus paper stays BLUE (no change)",
+          "explanation": "Bases turn red litmus blue; blue litmus stays blue.",
+          "id": "g7_ch02_ws_s02_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "A student dips ONLY a blue litmus paper into an unknown liquid, and it stays BLUE. Can the student be 100% sure the liquid is BASIC?",
+          "options": [
+            "No—because BOTH basic AND neutral liquids leave blue litmus paper blue! They must also test with red litmus paper.",
+            "Yes, it is definitely basic",
+            "Yes, it is definitely vinegar",
+            "Yes, it is definitely acidic"
+          ],
+          "answer_index": 0,
+          "answer": "No—because BOTH basic AND neutral liquids leave blue litmus paper blue! They must also test with red litmus paper.",
+          "explanation": "Classic lab logic: always check both red and blue litmus to rule out neutral!",
+          "id": "g7_ch02_ws_s02_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "In which two convenient forms is litmus commonly available in school science labs?",
+          "options": [
+            "Only as green gas",
+            "As a metal wire and a magnet",
+            "As a purple solution AND as red and blue litmus paper strips",
+            "As white powder and oil"
+          ],
+          "answer_index": 2,
+          "answer": "As a purple solution AND as red and blue litmus paper strips",
+          "explanation": "Litmus paper strips make quick drop-by-drop testing easy.",
+          "id": "g7_ch02_ws_s02_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "A drop of an unknown clear liquid turns RED litmus paper BLUE. What is the nature of the liquid?",
+          "options": [
+            "Cannot be determined",
+            "Basic",
+            "Neutral",
+            "Acidic"
+          ],
+          "answer_index": 1,
+          "answer": "Basic",
+          "explanation": "Only basic solutions turn red litmus paper blue.",
+          "id": "g7_ch02_ws_s02_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Litmus is a natural indicator extracted from living organisms called ______.",
+          "answer": "lichens",
+          "explanation": "Symbiotic organisms growing on rocks and trees.",
+          "id": "g7_ch02_ws_s02_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Acidic solutions turn blue litmus paper ______.",
+          "answer": "red",
+          "explanation": "Remember: Acid → Red.",
+          "id": "g7_ch02_ws_s02_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Basic solutions turn red litmus paper ______.",
+          "answer": "blue",
+          "explanation": "Remember: Base → Blue.",
+          "id": "g7_ch02_ws_s02_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Neutral solutions cause ______ color change in either red or blue litmus paper.",
+          "answer": "no",
+          "explanation": "Red stays red; blue stays blue.",
+          "id": "g7_ch02_ws_s02_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In distilled (neutral) water, litmus solution has a ______ color.",
+          "answer": "purple",
+          "explanation": "Also acceptable: mauve.",
+          "id": "g7_ch02_ws_s02_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Litmus is an artificial plastic dye manufactured only from petroleum.",
+          "answer": false,
+          "explanation": "Litmus is a natural dye extracted from lichens.",
+          "id": "g7_ch02_ws_s02_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Lemon juice and vinegar turn blue litmus paper red.",
+          "answer": true,
+          "explanation": "Both are acidic solutions.",
+          "id": "g7_ch02_ws_s02_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Soap solution turns red litmus paper blue.",
+          "answer": true,
+          "explanation": "Soap solution is basic.",
+          "id": "g7_ch02_ws_s02_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Sugar solution turns red litmus paper blue.",
+          "answer": false,
+          "explanation": "Sugar solution is neutral and causes no color change.",
+          "id": "g7_ch02_ws_s02_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "If a liquid does not change the color of red litmus paper, it could be either acidic or neutral.",
+          "answer": true,
+          "explanation": "You must test with blue litmus paper too to distinguish acidic from neutral.",
+          "id": "g7_ch02_ws_s02_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What is litmus, and where is it obtained from?",
+          "model_answer": "Litmus is the most commonly used natural acid–base indicator in science labs. It is extracted from lichens (organisms growing on rocks and trees) and is used as purple litmus solution or as red and blue litmus paper strips.",
+          "explanation": "Clear definition + source.",
+          "id": "g7_ch02_ws_s02_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "State the effect of (a) an acidic solution, (b) a basic solution, and (c) a neutral solution on red and blue litmus paper.",
+          "model_answer": "(a) Acidic: turns blue litmus red; red litmus stays red. (b) Basic: turns red litmus blue; blue litmus stays blue. (c) Neutral: no change on either red or blue litmus paper.",
+          "explanation": "Complete litmus test summary.",
+          "id": "g7_ch02_ws_s02_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "A student tests Liquid X with red litmus paper and sees NO color change. Explain why they still need to test Liquid X with blue litmus paper.",
+          "model_answer": "Because both acidic solutions AND neutral solutions leave red litmus paper unchanged. Testing with blue litmus paper will distinguish them: if blue turns red, X is acidic; if blue stays blue, X is neutral.",
+          "explanation": "Sharpens logical testing skills.",
+          "id": "g7_ch02_ws_s02_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "How would you use litmus papers to identify three unlabeled test tubes containing lemon juice, lime water, and pure water?",
+          "model_answer": "Test each with blue and red litmus strips: the tube that turns blue litmus red is lemon juice (acidic); the tube that turns red litmus blue is lime water (basic); the tube that changes neither strip is pure water (neutral).",
+          "explanation": "Standard practical lab task.",
+          "id": "g7_ch02_ws_s02_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should you use a clean, separate dropper for each solution when performing litmus tests?",
+          "model_answer": "Using the same unwashed dropper mixes acids and bases together, contaminating the test solutions and giving false color readings.",
+          "explanation": "Good laboratory hygiene.",
+          "id": "g7_ch02_ws_s02_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "title": "Red Rose Extract & Turmeric (Haldi) as Natural Indicators",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "How do you prepare RED ROSE EXTRACT as a natural indicator at home or in a school lab?",
+          "options": [
+            "Burn dry petals into black ash",
+            "Freeze petals in solid ice",
+            "Crush fresh red rose petals and soak them in hot water until the water turns colored, then filter out the petals",
+            "Mix petals with sand"
+          ],
+          "answer_index": 2,
+          "answer": "Crush fresh red rose petals and soak them in hot water until the water turns colored, then filter out the petals",
+          "explanation": "Warm water extracts the natural pigment cleanly from red rose petals.",
+          "id": "g7_ch02_ws_s03_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What color does RED ROSE EXTRACT turn when added to an ACIDIC solution (like lemon juice or vinegar)?",
+          "options": [
+            "Green",
+            "Yellow",
+            "Bright red (or dark pink)",
+            "Black"
+          ],
+          "answer_index": 2,
+          "answer": "Bright red (or dark pink)",
+          "explanation": "Red rose extract turns bright red/pink in acids!",
+          "id": "g7_ch02_ws_s03_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What color does RED ROSE EXTRACT turn when added to a BASIC solution (like soap water or baking soda solution)?",
+          "options": [
+            "Green",
+            "Orange",
+            "Bright red",
+            "Purple"
+          ],
+          "answer_index": 0,
+          "answer": "Green",
+          "explanation": "Red rose extract turns green in basic solutions!",
+          "id": "g7_ch02_ws_s03_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "What happens to the color of RED ROSE EXTRACT in a NEUTRAL solution (like pure water)?",
+          "options": [
+            "No significant color change",
+            "It turns bright yellow",
+            "It turns pitch black",
+            "It turns bright green"
+          ],
+          "answer_index": 0,
+          "answer": "No significant color change",
+          "explanation": "Neutral solutions do not shift the indicator's color.",
+          "id": "g7_ch02_ws_s03_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What color does yellow TURMERIC (haldi) paper turn when dipped in a BASIC solution like soap water?",
+          "options": [
+            "Green",
+            "Bright blue",
+            "Colorless",
+            "Reddish-brown"
+          ],
+          "answer_index": 3,
+          "answer": "Reddish-brown",
+          "explanation": "Turmeric turns reddish-brown in basic solutions.",
+          "id": "g7_ch02_ws_s03_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What color does yellow TURMERIC (haldi) paper show in an ACIDIC solution (like lemon juice) and in a NEUTRAL solution (like pure water)?",
+          "options": [
+            "It stays YELLOW in both acidic and neutral solutions!",
+            "It turns green in acids and blue in water",
+            "It turns reddish-brown in acids",
+            "It turns purple in water"
+          ],
+          "answer_index": 0,
+          "answer": "It stays YELLOW in both acidic and neutral solutions!",
+          "explanation": "Turmeric stays yellow in both acidic and neutral solutions.",
+          "id": "g7_ch02_ws_s03_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why can TURMERIC paper ALONE NOT distinguish between lemon juice (acidic) and pure water (neutral)?",
+          "options": [
+            "Because lemon juice is basic",
+            "Because water turns turmeric green",
+            "Because turmeric stays yellow in BOTH acidic and neutral solutions—it only changes color (to reddish-brown) in bases!",
+            "Because turmeric dissolves in lemon juice"
+          ],
+          "answer_index": 2,
+          "answer": "Because turmeric stays yellow in BOTH acidic and neutral solutions—it only changes color (to reddish-brown) in bases!",
+          "explanation": "Important limitation of turmeric indicator!",
+          "id": "g7_ch02_ws_s03_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "How can you paint a fun 'secret message' on yellow turmeric paper using a cotton bud and a household liquid?",
+          "options": [
+            "Dip the cotton bud in lemon juice",
+            "Dip the cotton bud in sugar water",
+            "Dip the cotton bud in basic SOAP SOLUTION (or baking soda solution) to write—the letters magically appear in REDDISH-BROWN!",
+            "Dip the cotton bud in pure water"
+          ],
+          "answer_index": 2,
+          "answer": "Dip the cotton bud in basic SOAP SOLUTION (or baking soda solution) to write—the letters magically appear in REDDISH-BROWN!",
+          "explanation": "Classic NCERT Curiosity Chapter 2 activity!",
+          "id": "g7_ch02_ws_s03_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "If you rub lemon juice over a reddish-brown soap stain on yellow turmeric paper, what happens?",
+          "options": [
+            "Nothing happens",
+            "The reddish-brown color disappears and turns back to YELLOW because acidic lemon juice neutralizes the basic soap!",
+            "It turns pitch black",
+            "It turns bright green"
+          ],
+          "answer_index": 1,
+          "answer": "The reddish-brown color disappears and turns back to YELLOW because acidic lemon juice neutralizes the basic soap!",
+          "explanation": "Demonstrates reversible indicator color change via neutralization!",
+          "id": "g7_ch02_ws_s03_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which natural indicator can distinguish ALL THREE—acidic, basic, AND neutral solutions—using two distinct color changes?",
+          "options": [
+            "Pure water",
+            "Common salt",
+            "Red rose extract (red in acid, green in base, unchanged in neutral) or litmus!",
+            "Turmeric paper alone"
+          ],
+          "answer_index": 2,
+          "answer": "Red rose extract (red in acid, green in base, unchanged in neutral) or litmus!",
+          "explanation": "Red rose extract gives separate colors for acids (red) and bases (green).",
+          "id": "g7_ch02_ws_s03_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Red rose extract turns ______ (or dark pink) in acidic solutions.",
+          "answer": "red",
+          "explanation": "Acidic color shift of red rose extract.",
+          "id": "g7_ch02_ws_s03_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Red rose extract turns ______ in basic solutions.",
+          "answer": "green",
+          "explanation": "Basic color shift of red rose extract.",
+          "id": "g7_ch02_ws_s03_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Yellow turmeric paper turns ______-brown in basic solutions.",
+          "answer": "reddish",
+          "explanation": "Why haldi stains turn reddish-brown with soap.",
+          "id": "g7_ch02_ws_s03_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Turmeric paper stays ______ in both acidic and neutral solutions.",
+          "answer": "yellow",
+          "explanation": "Does not change color in acids or neutral water.",
+          "id": "g7_ch02_ws_s03_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Writing with soap solution on yellow turmeric paper creates ______-brown letters.",
+          "answer": "reddish",
+          "explanation": "Fun classroom indicator activity.",
+          "id": "g7_ch02_ws_s03_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Red rose extract turns green in lemon juice.",
+          "answer": false,
+          "explanation": "Lemon juice is acidic, so red rose extract turns bright RED/pink, not green.",
+          "id": "g7_ch02_ws_s03_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Red rose extract turns green in soap solution and baking soda solution.",
+          "answer": true,
+          "explanation": "Both are basic solutions.",
+          "id": "g7_ch02_ws_s03_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Turmeric paper turns reddish-brown in vinegar.",
+          "answer": false,
+          "explanation": "Vinegar is acidic, so turmeric paper stays yellow.",
+          "id": "g7_ch02_ws_s03_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Turmeric paper alone can easily distinguish between pure water and vinegar.",
+          "answer": false,
+          "explanation": "Both pure water (neutral) and vinegar (acidic) leave turmeric yellow.",
+          "id": "g7_ch02_ws_s03_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Rubbing basic soap on a yellow haldi stain on a shirt turns it reddish-brown.",
+          "answer": true,
+          "explanation": "Classic everyday indicator observation.",
+          "id": "g7_ch02_ws_s03_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "State the color changes of red rose extract in (a) acidic, (b) basic, and (c) neutral solutions.",
+          "model_answer": "(a) Acidic: turns bright red (or dark pink). (b) Basic: turns green. (c) Neutral: shows no color change.",
+          "explanation": "Complete red rose extract color chart.",
+          "id": "g7_ch02_ws_s03_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why turmeric paper is great for detecting bases, yet cannot tell an acid apart from a neutral substance.",
+          "model_answer": "Turmeric turns reddish-brown only in basic solutions, whereas it stays yellow in BOTH acidic and neutral solutions—so staying yellow does not tell you whether a liquid is acidic or neutral.",
+          "explanation": "Tests deep understanding of turmeric's limitation.",
+          "id": "g7_ch02_ws_s03_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "How do you prepare turmeric (haldi) indicator paper strips at home?",
+          "model_answer": "Mix a spoonful of turmeric powder with a little water to make a smooth paste, spread it evenly on white blotting/filter paper, let it dry completely, and cut it into thin yellow strips.",
+          "explanation": "Direct NCERT Curiosity hands-on activity.",
+          "id": "g7_ch02_ws_s03_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does a yellow turmeric curry stain on a white shirt turn reddish-brown when washed with soap, and turn yellow again when rinsed thoroughly with lots of water or lemon juice?",
+          "model_answer": "Soap is basic, so it reacts with the natural turmeric indicator to turn it reddish-brown. Rinsing away the soap with plenty of water (or neutralizing it with acidic lemon juice) restores the original yellow color.",
+          "explanation": "Complete everyday explanation.",
+          "id": "g7_ch02_ws_s03_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Compare red rose extract and turmeric paper as indicators: which one gives more information on a single test, and why?",
+          "model_answer": "Red rose extract gives more information because it changes to RED in acids AND to GREEN in bases (while staying unchanged in neutral solutions), whereas turmeric only changes color in bases.",
+          "explanation": "Sharpens indicator comparison.",
+          "id": "g7_ch02_ws_s03_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "title": "Olfactory Indicators & Lab Safety Rules",
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is an OLFACTORY indicator?",
+          "options": [
+            "A substance that changes temperature only",
+            "A glowing electric bulb",
+            "A metal wire",
+            "A substance whose characteristic SMELL (odor) changes in acidic or basic solutions"
+          ],
+          "answer_index": 3,
+          "answer": "A substance whose characteristic SMELL (odor) changes in acidic or basic solutions",
+          "explanation": "'Olfactory' relates to the sense of smell.",
+          "id": "g7_ch02_ws_s04_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following are common examples of OLFACTORY indicators?",
+          "options": [
+            "Salt and sugar",
+            "Finely chopped onion, vanilla essence, and clove oil",
+            "Iron and copper",
+            "Blue litmus and red litmus"
+          ],
+          "answer_index": 1,
+          "answer": "Finely chopped onion, vanilla essence, and clove oil",
+          "explanation": "Onion, vanilla, and clove oil change odor in basic solutions.",
+          "id": "g7_ch02_ws_s04_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Who especially benefits from using OLFACTORY indicators to perform acid–base chemistry experiments independently?",
+          "options": [
+            "Only plants",
+            "Nobody",
+            "Only astronauts",
+            "Visually impaired (blind) students, because they can detect acids and bases by SMELL instead of sight!"
+          ],
+          "answer_index": 3,
+          "answer": "Visually impaired (blind) students, because they can detect acids and bases by SMELL instead of sight!",
+          "explanation": "Makes hands-on chemistry inclusive and accessible!",
+          "id": "g7_ch02_ws_s04_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "In the NCERT onion-cloth olfactory indicator activity, a clean cloth strip soaked with onion odor is tested with tamarind juice (acidic) and baking soda solution (basic). What happens to the onion smell?",
+          "options": [
+            "Nothing happens in either",
+            "The onion turns into solid salt",
+            "The strong onion smell REMAINS in acidic tamarind juice, but fades/changes noticeably in basic baking soda solution!",
+            "The onion smell disappears in tamarind juice"
+          ],
+          "answer_index": 2,
+          "answer": "The strong onion smell REMAINS in acidic tamarind juice, but fades/changes noticeably in basic baking soda solution!",
+          "explanation": "Bases neutralize/mask the pungent odor of onion strips, while acids preserve it.",
+          "id": "g7_ch02_ws_s04_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What happens to the pleasant smell of VANILLA essence or CLOVE OIL when mixed with a strong basic solution vs. an acidic solution?",
+          "options": [
+            "It smells stronger in soap",
+            "Its characteristic smell is retained in acidic solutions, but fades or changes in basic solutions",
+            "It turns into a solid rock",
+            "It explodes"
+          ],
+          "answer_index": 1,
+          "answer": "Its characteristic smell is retained in acidic solutions, but fades or changes in basic solutions",
+          "explanation": "Same olfactory behavior as onion!",
+          "id": "g7_ch02_ws_s04_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is the MOST important safety rule when handling acids or bases in a school science lab?",
+          "options": [
+            "Taste a tiny drop first",
+            "Never taste, touch directly, or sniff unknown chemicals deeply; handle bottles carefully under teacher supervision",
+            "Mix random bottles together for fun",
+            "Rub chemicals on your arm"
+          ],
+          "answer_index": 1,
+          "answer": "Never taste, touch directly, or sniff unknown chemicals deeply; handle bottles carefully under teacher supervision",
+          "explanation": "Safety first in every chemistry lab.",
+          "id": "g7_ch02_ws_s04_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "If a drop of dilute lab acid accidentally splashes onto your skin or desk, what should you do IMMEDIATELY?",
+          "options": [
+            "Wash the affected area immediately with plenty of clean running water and inform your teacher!",
+            "Pour concentrated soap directly on a burn",
+            "Wipe it with dry paper only and hide it",
+            "Ignore it"
+          ],
+          "answer_index": 0,
+          "answer": "Wash the affected area immediately with plenty of clean running water and inform your teacher!",
+          "explanation": "Copious running water dilutes and washes away chemical splashes safely.",
+          "id": "g7_ch02_ws_s04_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why should we label every beaker and dropper clearly during an indicator activity?",
+          "options": [
+            "Because clear liquids are always water",
+            "Because labels change color",
+            "To avoid confusing clear liquids (like water, vinegar, and lime water) and prevent accidental mixing or contamination",
+            "Just to make the table look busy"
+          ],
+          "answer_index": 2,
+          "answer": "To avoid confusing clear liquids (like water, vinegar, and lime water) and prevent accidental mixing or contamination",
+          "explanation": "Many acids, bases, and neutral solutions are completely colorless and look identical!",
+          "id": "g7_ch02_ws_s04_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Why does the onion-cloth activity keep the chopped onion and cloth strips sealed inside a plastic bag overnight?",
+          "options": [
+            "To freeze the onion",
+            "So the cloth strips thoroughly absorb the characteristic onion odor before testing",
+            "To dry out all smell",
+            "To turn the cloth blue"
+          ],
+          "answer_index": 1,
+          "answer": "So the cloth strips thoroughly absorb the characteristic onion odor before testing",
+          "explanation": "Allows uniform transfer of onion scent onto the test strips.",
+          "id": "g7_ch02_ws_s04_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which pair includes ONE visual (color) indicator and ONE olfactory (smell) indicator?",
+          "options": [
+            "Onion and clove oil",
+            "Red rose extract (visual) and onion-scented cloth (olfactory)",
+            "Litmus and turmeric",
+            "Water and salt"
+          ],
+          "answer_index": 1,
+          "answer": "Red rose extract (visual) and onion-scented cloth (olfactory)",
+          "explanation": "Contrasts sight-based and smell-based indicators.",
+          "id": "g7_ch02_ws_s04_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Substances whose smell (odor) changes in acidic or basic solutions are called ______ indicators.",
+          "answer": "olfactory",
+          "explanation": "Examples: onion, vanilla, clove oil.",
+          "id": "g7_ch02_ws_s04_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Finely chopped ______ can be used to prepare an olfactory indicator cloth strip.",
+          "answer": "onion",
+          "explanation": "Highlighted in NCERT Curiosity Chapter 2.",
+          "id": "g7_ch02_ws_s04_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Olfactory indicators are especially helpful for ______ impaired students to test acids and bases.",
+          "answer": "visually",
+          "explanation": "Inclusive science education.",
+          "id": "g7_ch02_ws_s04_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "In basic solutions like baking soda, the characteristic smell of onion ______ (or changes).",
+          "answer": "fades",
+          "explanation": "Also acceptable: disappears or diminishes.",
+          "id": "g7_ch02_ws_s04_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "If a lab chemical splashes on your skin, wash it immediately with plenty of clean ______ and tell your teacher.",
+          "answer": "water",
+          "explanation": "First-aid lab safety rule.",
+          "id": "g7_ch02_ws_s04_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Olfactory indicators work by changing color from red to blue.",
+          "answer": false,
+          "explanation": "Olfactory indicators work by changing SMELL (odor), not color.",
+          "id": "g7_ch02_ws_s04_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Onion, vanilla essence, and clove oil can act as olfactory indicators.",
+          "answer": true,
+          "explanation": "All three show odor changes in bases vs. acids.",
+          "id": "g7_ch02_ws_s04_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Visually impaired students can use olfactory indicators to test acidic and basic solutions.",
+          "answer": true,
+          "explanation": "Enables inclusive laboratory learning.",
+          "id": "g7_ch02_ws_s04_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Vinegar, lime water, and pure water all look colorless, so labeling beakers is very important.",
+          "answer": true,
+          "explanation": "Visual appearance alone cannot distinguish colorless solutions.",
+          "id": "g7_ch02_ws_s04_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "In acidic tamarind juice, the smell of an onion-soaked cloth strip stays clearly noticeable.",
+          "answer": true,
+          "explanation": "Acids do not destroy the onion odor; bases mask/fade it.",
+          "id": "g7_ch02_ws_s04_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "What are olfactory indicators? Give two examples.",
+          "model_answer": "Olfactory indicators are substances whose characteristic smell (odor) changes in acidic or basic solutions. Examples: finely chopped onion, vanilla essence, clove oil.",
+          "explanation": "Clear definition + examples.",
+          "id": "g7_ch02_ws_s04_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain briefly how you can test tamarind juice (acidic) and baking soda solution (basic) using onion-soaked cloth strips.",
+          "model_answer": "Keep clean cotton cloth strips sealed overnight with finely chopped onion so they absorb the onion smell. Put a few drops of tamarind juice on Strip 1 (the onion smell remains) and baking soda solution on Strip 2 (the onion smell fades/changes noticeably).",
+          "explanation": "Direct NCERT Curiosity activity.",
+          "id": "g7_ch02_ws_s04_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why are olfactory indicators an important tool for inclusive science classrooms?",
+          "model_answer": "Because visually impaired students cannot see color changes in litmus or turmeric paper, olfactory indicators let them independently detect acids and bases using their sense of smell.",
+          "explanation": "Highlights accessibility in science.",
+          "id": "g7_ch02_ws_s04_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "List three safety rules every Grade 7 student must follow when testing acids and bases in a science lab.",
+          "model_answer": "1. Never taste or touch unknown chemicals directly. 2. Label all beakers and use separate clean droppers to avoid contamination. 3. If any chemical spills on skin, wash immediately with plenty of running water and alert the teacher.",
+          "explanation": "Core lab safety checklist.",
+          "id": "g7_ch02_ws_s04_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why can we not tell vinegar, lime water, and distilled water apart just by looking at them in three clear glasses?",
+          "model_answer": "Because all three are clear, colorless liquids—only chemical indicators (like litmus, red rose extract, or olfactory indicators) can safely identify which is acidic, basic, or neutral.",
+          "explanation": "Reinforces need for indicators.",
+          "id": "g7_ch02_ws_s04_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "title": "Common Naturally Occurring Acids in Daily Life",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which natural acid is present in LEMONS and ORANGES?",
+          "options": [
+            "Lactic acid",
+            "Acetic acid",
+            "Citric acid",
+            "Formic acid"
+          ],
+          "answer_index": 2,
+          "answer": "Citric acid",
+          "explanation": "Citrus fruits like lemons and oranges are rich in citric acid.",
+          "id": "g7_ch02_ws_s05_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which acid is present in VINEGAR (used in pickles and cooking)?",
+          "options": [
+            "Tartaric acid",
+            "Citric acid",
+            "Oxalic acid",
+            "Acetic acid"
+          ],
+          "answer_index": 3,
+          "answer": "Acetic acid",
+          "explanation": "Vinegar is a dilute solution of acetic acid in water.",
+          "id": "g7_ch02_ws_s05_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which natural acid is present in TAMARIND (imli) and unripe grapes?",
+          "options": [
+            "Hydrochloric acid",
+            "Lactic acid",
+            "Tartaric acid",
+            "Formic acid"
+          ],
+          "answer_index": 2,
+          "answer": "Tartaric acid",
+          "explanation": "Tartaric acid gives tamarind its sharp tangy taste.",
+          "id": "g7_ch02_ws_s05_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which acid is present in CURD (dahi)?",
+          "options": [
+            "Acetic acid",
+            "Lactic acid",
+            "Oxalic acid",
+            "Citric acid"
+          ],
+          "answer_index": 1,
+          "answer": "Lactic acid",
+          "explanation": "Helpful bacteria convert milk sugar (lactose) into lactic acid when curd sets.",
+          "id": "g7_ch02_ws_s05_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which acid is present in SPINACH and TOMATOES?",
+          "options": [
+            "Formic acid",
+            "Lactic acid",
+            "Acetic acid",
+            "Oxalic acid"
+          ],
+          "answer_index": 3,
+          "answer": "Oxalic acid",
+          "explanation": "Spinach contains natural oxalic acid.",
+          "id": "g7_ch02_ws_s05_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Which acid is also known as Vitamin C and is abundant in AMLA (Indian gooseberry) and citrus fruits?",
+          "options": [
+            "Formic acid",
+            "Tartaric acid",
+            "Ascorbic acid",
+            "Acetic acid"
+          ],
+          "answer_index": 2,
+          "answer": "Ascorbic acid",
+          "explanation": "Ascorbic acid = Vitamin C (connecting Grade 6 Ch 3 + Grade 7 Ch 2!).",
+          "id": "g7_ch02_ws_s05_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which acid is injected into our skin when a red ANT bites/stings us?",
+          "options": [
+            "Lactic acid",
+            "Citric acid",
+            "Tartaric acid",
+            "Formic acid"
+          ],
+          "answer_index": 3,
+          "answer": "Formic acid",
+          "explanation": "Formic acid (methanoic acid) causes the burning sting of an ant bite.",
+          "id": "g7_ch02_ws_s05_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Why are natural organic acids found in fruits and curd safe to eat, whereas laboratory mineral acids (like hydrochloric acid or sulphuric acid) are dangerous?",
+          "options": [
+            "Lab acids are made of sugar",
+            "Both are equally safe to drink",
+            "Food acids are actually bases",
+            "Natural food acids are WEAK, dilute organic acids, whereas concentrated lab mineral acids are STRONG and highly corrosive!"
+          ],
+          "answer_index": 3,
+          "answer": "Natural food acids are WEAK, dilute organic acids, whereas concentrated lab mineral acids are STRONG and highly corrosive!",
+          "explanation": "Distinguishes weak edible organic acids from strong corrosive mineral acids.",
+          "id": "g7_ch02_ws_s05_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Which acid is produced naturally inside our OWN STOMACH to help digest food and kill harmful germs?",
+          "options": [
+            "Oxalic acid",
+            "Hydrochloric acid (dilute)",
+            "Tartaric acid",
+            "Citric acid"
+          ],
+          "answer_index": 1,
+          "answer": "Hydrochloric acid (dilute)",
+          "explanation": "Our stomach secretes dilute hydrochloric acid for digestion—too much causes acidity!",
+          "id": "g7_ch02_ws_s05_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following is an INCORRECT acid–source match?",
+          "options": [
+            "Tamarind — Tartaric acid",
+            "Ant sting — Formic acid",
+            "Curd — Citric acid",
+            "Vinegar — Acetic acid"
+          ],
+          "answer_index": 2,
+          "answer": "Curd — Citric acid",
+          "explanation": "Curd contains LACTIC acid, not citric acid!",
+          "id": "g7_ch02_ws_s05_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Lemons and oranges contain ______ acid.",
+          "answer": "citric",
+          "explanation": "Gives citrus fruits their sour taste.",
+          "id": "g7_ch02_ws_s05_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Vinegar contains ______ acid.",
+          "answer": "acetic",
+          "explanation": "Used in food preservation and cooking.",
+          "id": "g7_ch02_ws_s05_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Tamarind (imli) and unripe grapes contain ______ acid.",
+          "answer": "tartaric",
+          "explanation": "Classic NCERT acid table entry.",
+          "id": "g7_ch02_ws_s05_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Curd contains ______ acid.",
+          "answer": "lactic",
+          "explanation": "Formed when milk turns into curd.",
+          "id": "g7_ch02_ws_s05_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "An ant sting injects ______ acid into the skin.",
+          "answer": "formic",
+          "explanation": "Neutralized by moist baking soda.",
+          "id": "g7_ch02_ws_s05_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Vinegar contains citric acid.",
+          "answer": false,
+          "explanation": "Vinegar contains ACETIC acid.",
+          "id": "g7_ch02_ws_s05_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Spinach contains oxalic acid.",
+          "answer": true,
+          "explanation": "Standard NCERT natural-acid fact.",
+          "id": "g7_ch02_ws_s05_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Amla is rich in ascorbic acid (Vitamin C).",
+          "answer": true,
+          "explanation": "Connects nutrition and acids.",
+          "id": "g7_ch02_ws_s05_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "An ant bite injects lactic acid into the skin.",
+          "answer": false,
+          "explanation": "An ant bite injects FORMIC acid.",
+          "id": "g7_ch02_ws_s05_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "All acids found in nature—like those in oranges and curd—are weak organic acids.",
+          "answer": true,
+          "explanation": "Safe to consume in foods.",
+          "id": "g7_ch02_ws_s05_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Name the natural acid present in each of the following: (a) Lemon, (b) Vinegar, (c) Curd, (d) Tamarind, (e) Spinach.",
+          "model_answer": "(a) Citric acid, (b) Acetic acid, (c) Lactic acid, (d) Tartaric acid, (e) Oxalic acid.",
+          "explanation": "Essential NCERT table mastery.",
+          "id": "g7_ch02_ws_s05_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What acid is present in amla, and what vitamin is it commonly called?",
+          "model_answer": "Amla contains ascorbic acid, which is commonly known as Vitamin C (important for immunity and healthy gums).",
+          "explanation": "Links Grade 6 Ch 3 & Grade 7 Ch 2.",
+          "id": "g7_ch02_ws_s05_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does curd taste sourer than fresh milk?",
+          "model_answer": "Because as milk sets into curd, beneficial bacteria convert milk sugar into lactic acid, making curd mildly acidic and sour.",
+          "explanation": "Explains everyday kitchen microbiology.",
+          "id": "g7_ch02_ws_s05_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why can we drink lemon juice safely, yet must handle hydrochloric acid in the school lab with extreme caution?",
+          "model_answer": "Lemon juice contains weak, dilute citric acid that is edible and safe, whereas laboratory hydrochloric acid is a strong mineral acid that can cause severe chemical burns.",
+          "explanation": "Clarifies weak vs. strong acids.",
+          "id": "g7_ch02_ws_s05_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Which acid is injected by a stinging ant, and why does it hurt?",
+          "model_answer": "A stinging ant injects formic acid into the skin, which irritates nerve endings and causes burning pain and swelling.",
+          "explanation": "Sets up everyday neutralization.",
+          "id": "g7_ch02_ws_s05_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 6,
+      "title": "Common Everyday Bases & Neutral Solutions",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which base is present in LIME WATER (slaked lime solution)?",
+          "options": [
+            "Ammonium hydroxide",
+            "Calcium hydroxide",
+            "Sodium hydroxide",
+            "Magnesium hydroxide"
+          ],
+          "answer_index": 1,
+          "answer": "Calcium hydroxide",
+          "explanation": "Lime water is an aqueous solution of calcium hydroxide.",
+          "id": "g7_ch02_ws_s06_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Which mild base is present in MILK OF MAGNESIA (used as an antacid to relieve stomach acidity)?",
+          "options": [
+            "Potassium hydroxide",
+            "Magnesium hydroxide",
+            "Calcium hydroxide",
+            "Sodium hydroxide"
+          ],
+          "answer_index": 1,
+          "answer": "Magnesium hydroxide",
+          "explanation": "Magnesium hydroxide safely neutralizes excess stomach acid.",
+          "id": "g7_ch02_ws_s06_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Which bases are commonly used in manufacturing SOAPS?",
+          "options": [
+            "Pure sugar",
+            "Tartaric acid",
+            "Sodium hydroxide or potassium hydroxide",
+            "Citric acid and vinegar"
+          ],
+          "answer_index": 2,
+          "answer": "Sodium hydroxide or potassium hydroxide",
+          "explanation": "Soaps are made using sodium hydroxide (bar soaps) or potassium hydroxide (liquid soaps).",
+          "id": "g7_ch02_ws_s06_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which base is present in common household WINDOW CLEANERS?",
+          "options": [
+            "Magnesium hydroxide",
+            "Lactic acid",
+            "Oxalic acid",
+            "Ammonium hydroxide"
+          ],
+          "answer_index": 3,
+          "answer": "Ammonium hydroxide",
+          "explanation": "Ammonium hydroxide helps cut grease on glass windows cleanly.",
+          "id": "g7_ch02_ws_s06_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "What is the chemical name of BAKING SODA (a mild everyday base used in kitchens and for ant stings)?",
+          "options": [
+            "Sodium chloride",
+            "Calcium hydroxide",
+            "Acetic acid",
+            "Sodium hydrogen carbonate (sodium bicarbonate)"
+          ],
+          "answer_index": 3,
+          "answer": "Sodium hydrogen carbonate (sodium bicarbonate)",
+          "explanation": "Baking soda is sodium hydrogen carbonate.",
+          "id": "g7_ch02_ws_s06_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "How do you prepare LIME WATER safely in a school science lab?",
+          "options": [
+            "Dissolve a small amount of slaked lime (chuna / calcium hydroxide) in water in a bottle, stir, let it settle, and decant/filter the clear upper liquid",
+            "Boil soap",
+            "Mix salt and sugar",
+            "Squeeze fresh green limes into water"
+          ],
+          "answer_index": 0,
+          "answer": "Dissolve a small amount of slaked lime (chuna / calcium hydroxide) in water in a bottle, stir, let it settle, and decant/filter the clear upper liquid",
+          "explanation": "Watch the classic trap: LIME WATER is basic calcium hydroxide, NOT sour lime (lemon) juice!",
+          "id": "g7_ch02_ws_s06_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "A student confuses 'lime water' with 'lime juice' on a test! What is the exact chemical difference between the two?",
+          "options": [
+            "Lime juice (from citrus fruit) is ACIDIC (citric acid), whereas lime water (calcium hydroxide solution) is BASIC!",
+            "Both are acidic",
+            "Both are neutral",
+            "Both are basic"
+          ],
+          "answer_index": 0,
+          "answer": "Lime juice (from citrus fruit) is ACIDIC (citric acid), whereas lime water (calcium hydroxide solution) is BASIC!",
+          "explanation": "One of the #1 Grade 7 chemistry exam traps!",
+          "id": "g7_ch02_ws_s06_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following three solutions are ALL NEUTRAL (no color change on red litmus, blue litmus, turmeric, or red rose extract)?",
+          "options": [
+            "Baking soda, milk of magnesia, and soap",
+            "Lime water, soap solution, and window cleaner",
+            "Lemon juice, vinegar, and curd",
+            "Pure distilled water, sugar solution, and common salt solution"
+          ],
+          "answer_index": 3,
+          "answer": "Pure distilled water, sugar solution, and common salt solution",
+          "explanation": "Pure water, sugar water, and table salt water are neutral.",
+          "id": "g7_ch02_ws_s06_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "What color will WINDOW CLEANER (ammonium hydroxide) turn: (a) red litmus paper, (b) turmeric paper, and (c) red rose extract?",
+          "options": [
+            "(a) Green, (b) Blue, (c) Yellow",
+            "(a) Red, (b) Yellow, (c) Red",
+            "(a) Blue, (b) Reddish-brown, (c) Green",
+            "(a) No change, (b) Yellow, (c) No change"
+          ],
+          "answer_index": 2,
+          "answer": "(a) Blue, (b) Reddish-brown, (c) Green",
+          "explanation": "Window cleaner is basic, showing all three classic base color shifts!",
+          "id": "g7_ch02_ws_s06_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "What is a base that dissolves easily in water specifically called in chemistry?",
+          "options": [
+            "A lichen",
+            "An alkali",
+            "A crater",
+            "An acid"
+          ],
+          "answer_index": 1,
+          "answer": "An alkali",
+          "explanation": "Water-soluble bases (like sodium hydroxide) are called alkalis.",
+          "id": "g7_ch02_ws_s06_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Lime water contains the base calcium ______.",
+          "answer": "hydroxide",
+          "explanation": "Prepared from slaked lime (chuna).",
+          "id": "g7_ch02_ws_s06_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Milk of magnesia contains the mild base ______ hydroxide.",
+          "answer": "magnesium",
+          "explanation": "Used as an antacid.",
+          "id": "g7_ch02_ws_s06_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Window cleaners commonly contain ______ hydroxide.",
+          "answer": "ammonium",
+          "explanation": "A basic household cleaning solution.",
+          "id": "g7_ch02_ws_s06_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Baking soda's chemical name is sodium ______ carbonate (or sodium bicarbonate).",
+          "answer": "hydrogen",
+          "explanation": "Mild everyday base.",
+          "id": "g7_ch02_ws_s06_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Lime juice is acidic, whereas lime ______ is basic!",
+          "answer": "water",
+          "explanation": "Classic Grade 7 chemistry contrast.",
+          "id": "g7_ch02_ws_s06_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Lime water is made by squeezing fresh green lemons into water.",
+          "answer": false,
+          "explanation": "Lime water is a BASIC solution of calcium hydroxide (slaked lime), NOT lemon/lime juice!",
+          "id": "g7_ch02_ws_s06_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Milk of magnesia contains magnesium hydroxide and is basic in nature.",
+          "answer": true,
+          "explanation": "Relieves stomach acidity.",
+          "id": "g7_ch02_ws_s06_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Sodium hydroxide and potassium hydroxide are used in making soaps.",
+          "answer": true,
+          "explanation": "Core NCERT base table entry.",
+          "id": "g7_ch02_ws_s06_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Common salt solution turns red litmus paper blue.",
+          "answer": false,
+          "explanation": "Common salt (NaCl) solution is neutral and causes no color change.",
+          "id": "g7_ch02_ws_s06_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Window cleaner turns turmeric paper reddish-brown.",
+          "answer": true,
+          "explanation": "Window cleaner contains basic ammonium hydroxide.",
+          "id": "g7_ch02_ws_s06_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Name the base present in: (a) Lime water, (b) Milk of magnesia, (c) Window cleaner, (d) Soap.",
+          "model_answer": "(a) Calcium hydroxide, (b) Magnesium hydroxide, (c) Ammonium hydroxide, (d) Sodium hydroxide or potassium hydroxide.",
+          "explanation": "Essential NCERT base table.",
+          "id": "g7_ch02_ws_s06_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Clearly distinguish between 'lime juice' and 'lime water' in terms of their source and acidic/basic nature.",
+          "model_answer": "Lime juice is squeezed from citrus lime fruit and is ACIDIC (contains citric acid, turns blue litmus red). Lime water is prepared by dissolving slaked lime (calcium hydroxide) in water and is BASIC (turns red litmus blue and turmeric reddish-brown).",
+          "explanation": "Resolves a top student misconception.",
+          "id": "g7_ch02_ws_s06_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "How would you prepare a clear solution of lime water in the school laboratory?",
+          "model_answer": "Add a small spoonful of slaked lime (calcium hydroxide) to a bottle of water, shake well, let the undissolved solid settle undisturbed (sedimentation), and gently pour off (decant) or filter the clear upper liquid—that clear liquid is lime water.",
+          "explanation": "Connects Grade 6 Ch 9 separation + Grade 7 Ch 2!",
+          "id": "g7_ch02_ws_s06_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Give three examples of neutral solutions and explain how they behave with litmus, red rose extract, and turmeric paper.",
+          "model_answer": "Examples: pure distilled water, sugar solution, common salt solution. They cause NO color change in red litmus, blue litmus, red rose extract, or turmeric paper.",
+          "explanation": "Reinforces neutral behavior.",
+          "id": "g7_ch02_ws_s06_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is toothpaste mildly basic in nature?",
+          "model_answer": "Bacteria in our mouth break down leftover food sugars into acids that decay tooth enamel; mildly basic toothpaste neutralizes those mouth acids to protect our teeth!",
+          "explanation": "Everyday personal-hygiene chemistry!",
+          "id": "g7_ch02_ws_s06_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "title": "Neutralization Reaction (Acid + Base → Salt + Water + Heat)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "What is the chemical reaction in which an acid and a base react to cancel out each other's acidic and basic nature called?",
+          "options": [
+            "Evaporation",
+            "Photosynthesis",
+            "Filtration",
+            "Neutralization"
+          ],
+          "answer_index": 3,
+          "answer": "Neutralization",
+          "explanation": "Neutralization combines an acid and a base to form salt and water.",
+          "id": "g7_ch02_ws_s07_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What are the products formed during a NEUTRALIZATION reaction?",
+          "options": [
+            "Only solid metal",
+            "Salt and water (along with the evolution of heat)",
+            "Only oxygen gas",
+            "Acid and base unchanged"
+          ],
+          "answer_index": 1,
+          "answer": "Salt and water (along with the evolution of heat)",
+          "explanation": "Word equation: Acid + Base → Salt + Water + Heat.",
+          "id": "g7_ch02_ws_s07_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "When you mix dilute hydrochloric acid and dilute sodium hydroxide solution in a test tube and touch the bottom of the test tube immediately, how does it feel?",
+          "options": [
+            "It freezes solid",
+            "Completely unchanged at 0 °C",
+            "Icy cold like an ice cube",
+            "Noticeably WARM, because heat is always evolved during neutralization!"
+          ],
+          "answer_index": 3,
+          "answer": "Noticeably WARM, because heat is always evolved during neutralization!",
+          "explanation": "Neutralization is always an exothermic (heat-releasing) reaction.",
+          "id": "g7_ch02_ws_s07_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "In a school lab, a student adds a drop of phenolphthalein indicator to dilute hydrochloric acid (colorless), then adds dilute sodium hydroxide drop-by-drop until a faint PINK color just appears. What does that faint pink color indicate?",
+          "options": [
+            "All the acid has been neutralized and just one extra drop of base made the solution slightly basic!",
+            "Phenolphthalein turned into salt",
+            "The solution froze",
+            "The solution is still strongly acidic"
+          ],
+          "answer_index": 0,
+          "answer": "All the acid has been neutralized and just one extra drop of base made the solution slightly basic!",
+          "explanation": "Phenolphthalein is colorless in acidic/neutral solutions and pink in basic solutions.",
+          "id": "g7_ch02_ws_s07_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "In the lab experiment above, if the student now adds just ONE drop of dilute hydrochloric acid back into the faint pink solution, what happens?",
+          "options": [
+            "It turns dark green",
+            "The pink color disappears immediately and the solution becomes colorless again!",
+            "It explodes",
+            "It turns bright blue"
+          ],
+          "answer_index": 1,
+          "answer": "The pink color disappears immediately and the solution becomes colorless again!",
+          "explanation": "Demonstrates exact titration balancing of acid and base.",
+          "id": "g7_ch02_ws_s07_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "When dilute hydrochloric acid (HCl) neutralizes dilute sodium hydroxide (NaOH), which specific salt is formed along with water?",
+          "options": [
+            "Magnesium oxide",
+            "Sugar",
+            "Calcium carbonate",
+            "Sodium chloride (common table salt)!"
+          ],
+          "answer_index": 3,
+          "answer": "Sodium chloride (common table salt)!",
+          "explanation": "Hydrochloric acid + Sodium hydroxide → Sodium chloride + Water + Heat!",
+          "id": "g7_ch02_ws_s07_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Is neutralization a PHYSICAL change or a CHEMICAL change?",
+          "options": [
+            "A reversible physical change",
+            "A chemical change (because brand-new substances—salt and water—are formed with heat evolved!)",
+            "Simple evaporation",
+            "Magnetic separation"
+          ],
+          "answer_index": 1,
+          "answer": "A chemical change (because brand-new substances—salt and water—are formed with heat evolved!)",
+          "explanation": "New chemical substances form permanently.",
+          "id": "g7_ch02_ws_s07_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "In chemistry, does the word 'SALT' mean ONLY the white table salt we sprinkle on food?",
+          "options": [
+            "Yes, there is only one salt on Earth",
+            "No, salt means sugar",
+            "No, salt means any acid",
+            "No—in chemistry, 'salt' refers to ANY new ionic compound formed when an acid neutralizes a base (table salt is just one example!)"
+          ],
+          "answer_index": 3,
+          "answer": "No—in chemistry, 'salt' refers to ANY new ionic compound formed when an acid neutralizes a base (table salt is just one example!)",
+          "explanation": "Clarifies the broad chemical meaning of 'salt'.",
+          "id": "g7_ch02_ws_s07_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "What color change will a perfectly neutralized mixture of hydrochloric acid and sodium hydroxide cause on red and blue litmus paper?",
+          "options": [
+            "Red turns blue",
+            "Both turn green",
+            "NO color change on either red litmus or blue litmus!",
+            "Blue turns red"
+          ],
+          "answer_index": 2,
+          "answer": "NO color change on either red litmus or blue litmus!",
+          "explanation": "Neutral sodium chloride + water solution does not change litmus.",
+          "id": "g7_ch02_ws_s07_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "In the NCERT Curiosity activity, a student mixes lemon juice (acid) with blue litmus (turns red), then adds lime water (base) drop-by-drop until the red color JUST turns back to purple/blue. What process happened?",
+          "options": [
+            "Sublimation",
+            "Rusting",
+            "Neutralization of acidic lemon juice by basic lime water!",
+            "Boiling"
+          ],
+          "answer_index": 2,
+          "answer": "Neutralization of acidic lemon juice by basic lime water!",
+          "explanation": "Direct Grade 7 Curiosity Chapter 2 neutralization activity!",
+          "id": "g7_ch02_ws_s07_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "The chemical reaction between an acid and a base to form salt and water is called ______.",
+          "answer": "neutralization",
+          "explanation": "Cancels acidic and basic properties.",
+          "id": "g7_ch02_ws_s07_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Word equation: Acid + Base → ______ + Water + Heat.",
+          "answer": "Salt",
+          "explanation": "Always forms a salt and water.",
+          "id": "g7_ch02_ws_s07_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "During a neutralization reaction, ______ is always evolved, making the test tube feel warm.",
+          "answer": "heat",
+          "explanation": "Exothermic chemical reaction.",
+          "id": "g7_ch02_ws_s07_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Hydrochloric acid + Sodium hydroxide → ______ chloride + Water + Heat.",
+          "answer": "Sodium",
+          "explanation": "Forms common salt!",
+          "id": "g7_ch02_ws_s07_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Phenolphthalein indicator is colorless in acidic solutions and turns ______ in basic solutions.",
+          "answer": "pink",
+          "explanation": "Classic lab neutralization indicator.",
+          "id": "g7_ch02_ws_s07_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Neutralization is a physical change in which no new substance is formed.",
+          "answer": false,
+          "explanation": "Neutralization is a CHEMICAL change forming new substances (salt + water).",
+          "id": "g7_ch02_ws_s07_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Heat is always absorbed (making the test tube icy cold) during neutralization.",
+          "answer": false,
+          "explanation": "Heat is always EVOLVED, making the test tube feel warm.",
+          "id": "g7_ch02_ws_s07_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "When an acid and a base are mixed in the right proportions, they cancel out each other's acidic and basic nature.",
+          "answer": true,
+          "explanation": "Core definition of neutralization.",
+          "id": "g7_ch02_ws_s07_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Sodium chloride is formed when hydrochloric acid neutralizes sodium hydroxide.",
+          "answer": true,
+          "explanation": "Classic textbook neutralization reaction.",
+          "id": "g7_ch02_ws_s07_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "A completely neutralized solution of HCl and NaOH turns blue litmus paper red.",
+          "answer": false,
+          "explanation": "It is neutral and causes no color change on blue or red litmus.",
+          "id": "g7_ch02_ws_s07_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Define neutralization and write its general word equation.",
+          "model_answer": "Neutralization is the chemical reaction in which an acid and a base react in suitable proportions to cancel out each other's nature, forming salt and water with the release of heat. Word equation: Acid + Base → Salt + Water + Heat.",
+          "explanation": "Core definition + word equation.",
+          "id": "g7_ch02_ws_s07_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does a test tube feel noticeably warm right after mixing dilute hydrochloric acid with dilute sodium hydroxide?",
+          "model_answer": "Because neutralization is an exothermic chemical reaction in which heat energy is always evolved, warming the solution and the test tube.",
+          "explanation": "Explains thermal observation.",
+          "id": "g7_ch02_ws_s07_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Describe how you can observe neutralization using lemon juice, blue litmus solution (or red rose extract), and lime water.",
+          "model_answer": "Put a few drops of lemon juice in a test tube and add blue litmus—it turns red (acidic). Now add lime water (basic) drop-by-drop while swirling. Gradually the acidic lemon juice gets neutralized until the red color disappears and shifts back toward purple/blue, showing neutralization!",
+          "explanation": "Direct NCERT Curiosity activity.",
+          "id": "g7_ch02_ws_s07_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain what 'salt' means in chemistry and give one example formed by neutralization.",
+          "model_answer": "In chemistry, a salt is any new substance formed (along with water) when an acid neutralizes a base. Example: Sodium chloride (common salt) is formed when hydrochloric acid neutralizes sodium hydroxide.",
+          "explanation": "Broadens understanding of salts.",
+          "id": "g7_ch02_ws_s07_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is neutralization classified as a chemical change rather than a physical change?",
+          "model_answer": "Because the original acid and base disappear and brand-new substances (salt and water) with completely different properties are formed, accompanied by heat release.",
+          "explanation": "Connects Ch 2 to Ch 5.",
+          "id": "g7_ch02_ws_s07_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "title": "Neutralization in Daily Life: Ant Stings & Indigestion",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "When a red ant bites you, it injects acidic formic acid into your skin. What household substance should you rub on the bite for quick relief?",
+          "options": [
+            "Vinegar",
+            "Moist baking soda (sodium hydrogen carbonate) or calamine solution (basic)",
+            "Lemon juice",
+            "Pure sand"
+          ],
+          "answer_index": 1,
+          "answer": "Moist baking soda (sodium hydrogen carbonate) or calamine solution (basic)",
+          "explanation": "Basic baking soda or calamine neutralizes the acidic formic acid!",
+          "id": "g7_ch02_ws_s08_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "Why would rubbing LEMON JUICE or VINEGAR on an ant bite make the irritation WORSE instead of better?",
+          "options": [
+            "Because lemon juice and vinegar are also ACIDIC—adding more acid to formic acid will NOT neutralize it!",
+            "Because ant bites are basic",
+            "Because vinegar freezes skin",
+            "Because lemon juice is too basic"
+          ],
+          "answer_index": 0,
+          "answer": "Because lemon juice and vinegar are also ACIDIC—adding more acid to formic acid will NOT neutralize it!",
+          "explanation": "Only a base can neutralize an acidic ant sting.",
+          "id": "g7_ch02_ws_s08_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "What basic chemical is present in CALAMINE SOLUTION used to soothe ant stings?",
+          "options": [
+            "Hydrochloric acid",
+            "Citric acid",
+            "Sodium chloride",
+            "Zinc carbonate"
+          ],
+          "answer_index": 3,
+          "answer": "Zinc carbonate",
+          "explanation": "Calamine lotion contains basic zinc carbonate.",
+          "id": "g7_ch02_ws_s08_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "Which acid is naturally present inside the human stomach to aid food digestion?",
+          "options": [
+            "Tartaric acid",
+            "Hydrochloric acid",
+            "Formic acid",
+            "Oxalic acid"
+          ],
+          "answer_index": 1,
+          "answer": "Hydrochloric acid",
+          "explanation": "Our stomach lining secretes dilute hydrochloric acid.",
+          "id": "g7_ch02_ws_s08_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "When someone eats too much spicy food or skips meals, excess hydrochloric acid builds up in the stomach causing painful INDIGESTION (acidity). How does an ANTACID tablet or liquid relieve it?",
+          "options": [
+            "An antacid freezes the stomach",
+            "An antacid is pure sugar",
+            "An antacid adds more strong acid",
+            "An antacid contains a mild BASE (like magnesium hydroxide in milk of magnesia) that neutralizes the excess stomach acid!"
+          ],
+          "answer_index": 3,
+          "answer": "An antacid contains a mild BASE (like magnesium hydroxide in milk of magnesia) that neutralizes the excess stomach acid!",
+          "explanation": "Everyday medical application of neutralization!",
+          "id": "g7_ch02_ws_s08_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What mild base is the active ingredient in MILK OF MAGNESIA?",
+          "options": [
+            "Magnesium hydroxide",
+            "Sodium hydroxide",
+            "Acetic acid",
+            "Sulphuric acid"
+          ],
+          "answer_index": 0,
+          "answer": "Magnesium hydroxide",
+          "explanation": "Magnesium hydroxide is a gentle, safe antacid base.",
+          "id": "g7_ch02_ws_s08_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Why can't you drink strong SODIUM HYDROXIDE (caustic soda) to relieve stomach acidity even though it is a base?",
+          "options": [
+            "Because sodium hydroxide is an acid",
+            "Because sodium hydroxide is a STRONG, fiercely corrosive base that would severely burn your mouth and stomach—only MILD bases like milk of magnesia are safe!",
+            "Because it tastes sour",
+            "Because sodium hydroxide is neutral"
+          ],
+          "answer_index": 1,
+          "answer": "Because sodium hydroxide is a STRONG, fiercely corrosive base that would severely burn your mouth and stomach—only MILD bases like milk of magnesia are safe!",
+          "explanation": "Crucial safety distinction between mild bases and strong corrosive bases!",
+          "id": "g7_ch02_ws_s08_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "A bee sting is acidic (similar to an ant sting), whereas a WASP sting is mildly BASIC. What mild household kitchen liquid could help soothe a basic wasp sting?",
+          "options": [
+            "Lime water",
+            "Dilute vinegar (mild acetic acid) to neutralize the basic wasp sting!",
+            "Baking soda",
+            "Soap solution"
+          ],
+          "answer_index": 1,
+          "answer": "Dilute vinegar (mild acetic acid) to neutralize the basic wasp sting!",
+          "explanation": "Smart reversal of neutralization: mild acid neutralizes a basic sting!",
+          "id": "g7_ch02_ws_s08_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "How does brushing twice a day with mildly BASIC toothpaste protect our teeth from cavities?",
+          "options": [
+            "Toothpaste adds formic acid",
+            "Toothpaste dissolves enamel",
+            "Toothpaste turns teeth into iron",
+            "Mouth bacteria convert food sugars into acids that attack tooth enamel; mildly basic toothpaste neutralizes those acids!"
+          ],
+          "answer_index": 3,
+          "answer": "Mouth bacteria convert food sugars into acids that attack tooth enamel; mildly basic toothpaste neutralizes those acids!",
+          "explanation": "Daily dental neutralization.",
+          "id": "g7_ch02_ws_s08_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "In ALL of these—ant bite relief, antacids for indigestion, and toothpaste for teeth—what single chemical process is at work?",
+          "options": [
+            "Evaporation",
+            "Rusting",
+            "Neutralization",
+            "Photosynthesis"
+          ],
+          "answer_index": 2,
+          "answer": "Neutralization",
+          "explanation": "Neutralization solves real health and hygiene problems daily.",
+          "id": "g7_ch02_ws_s08_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "An ant bite injects ______ acid into our skin.",
+          "answer": "formic",
+          "explanation": "Causes burning pain.",
+          "id": "g7_ch02_ws_s08_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Moist ______ soda (or calamine solution) is rubbed on an ant bite to neutralize the acid.",
+          "answer": "baking",
+          "explanation": "Mild household base.",
+          "id": "g7_ch02_ws_s08_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Calamine solution contains the basic compound ______ carbonate.",
+          "answer": "zinc",
+          "explanation": "Soothes insect stings.",
+          "id": "g7_ch02_ws_s08_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Excess ______ acid in the stomach causes indigestion (acidity).",
+          "answer": "hydrochloric",
+          "explanation": "Neutralized by mild antacids.",
+          "id": "g7_ch02_ws_s08_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Milk of magnesia contains the mild base ______ hydroxide to relieve acidity.",
+          "answer": "magnesium",
+          "explanation": "Safe everyday antacid.",
+          "id": "g7_ch02_ws_s08_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Rubbing vinegar on an ant bite neutralizes the ant's formic acid.",
+          "answer": false,
+          "explanation": "Vinegar is acidic; you need a mild BASE like moist baking soda or calamine.",
+          "id": "g7_ch02_ws_s08_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Milk of magnesia is an antacid containing magnesium hydroxide.",
+          "answer": true,
+          "explanation": "Relieves excess stomach acid.",
+          "id": "g7_ch02_ws_s08_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Strong sodium hydroxide is safe to drink as an antacid.",
+          "answer": false,
+          "explanation": "Sodium hydroxide is fiercely corrosive and extremely dangerous to ingest.",
+          "id": "g7_ch02_ws_s08_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Calamine solution contains zinc carbonate and helps neutralize ant stings.",
+          "answer": true,
+          "explanation": "Standard NCERT Curiosity application.",
+          "id": "g7_ch02_ws_s08_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Mildly basic toothpaste helps neutralize acids produced by bacteria in our mouth.",
+          "answer": true,
+          "explanation": "Protects tooth enamel from decay.",
+          "id": "g7_ch02_ws_s08_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Explain why rubbing moist baking soda or calamine solution brings relief after an ant bite.",
+          "model_answer": "When an ant bites, it injects acidic formic acid into the skin. Moist baking soda (sodium hydrogen carbonate) and calamine solution (zinc carbonate) are mild bases that chemically neutralize the formic acid, reducing pain and irritation.",
+          "explanation": "Clear cause-and-cure explanation.",
+          "id": "g7_ch02_ws_s08_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "What causes indigestion (acidity) in our stomach, and how does milk of magnesia cure it?",
+          "model_answer": "Our stomach produces hydrochloric acid to digest food, but too much acid causes painful indigestion. Taking milk of magnesia (which contains the mild base magnesium hydroxide) neutralizes the excess stomach acid, bringing relief.",
+          "explanation": "Direct NCERT Curiosity health link.",
+          "id": "g7_ch02_ws_s08_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Why must an antacid contain a MILD base like magnesium hydroxide rather than a strong base like sodium hydroxide?",
+          "model_answer": "Strong bases like sodium hydroxide are highly corrosive and would burn the throat and stomach lining, whereas mild bases like magnesium hydroxide safely neutralize excess acid without harming body tissues.",
+          "explanation": "Safety + chemistry reasoning.",
+          "id": "g7_ch02_ws_s08_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "A bee sting is acidic, while a wasp sting is basic. Suggest one safe household remedy for each and explain why.",
+          "model_answer": "For an acidic bee sting: apply moist baking soda paste (mild base) to neutralize the acid. For a basic wasp sting: apply dilute vinegar (mild acetic acid) to neutralize the base.",
+          "explanation": "Applies neutralization flexibly in both directions!",
+          "id": "g7_ch02_ws_s08_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does neutralization protect our teeth when we brush after meals?",
+          "model_answer": "Bacteria in the mouth turn leftover sugars into acids that slowly erode tooth enamel. Brushing with mildly basic toothpaste neutralizes these acids and keeps teeth healthy.",
+          "explanation": "Relatable daily hygiene link.",
+          "id": "g7_ch02_ws_s08_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "title": "Neutralization in Agriculture (Soil Treatment) & Factory Waste",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Why do crops often grow poorly if farm soil becomes EITHER too acidic OR too basic?",
+          "options": [
+            "Because basic soil has no water",
+            "Soil nature does not affect crops",
+            "Plants absorb soil nutrients and thrive best when soil is close to NEUTRAL—extreme acidity or basicity harms roots and locks up nutrients!",
+            "Because acidic soil freezes"
+          ],
+          "answer_index": 2,
+          "answer": "Plants absorb soil nutrients and thrive best when soil is close to NEUTRAL—extreme acidity or basicity harms roots and locks up nutrients!",
+          "explanation": "Balanced soil pH/neutrality is essential for healthy agriculture.",
+          "id": "g7_ch02_ws_s09_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "What common farming practice can accidentally make agricultural soil TOO ACIDIC over several years?",
+          "options": [
+            "Adding earthworms",
+            "Weeding",
+            "Excessive overuse of chemical fertilizers",
+            "Rainwater harvesting"
+          ],
+          "answer_index": 2,
+          "answer": "Excessive overuse of chemical fertilizers",
+          "explanation": "Overuse of chemical fertilizers increases soil acidity.",
+          "id": "g7_ch02_ws_s09_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "How do farmers treat soil that has become TOO ACIDIC?",
+          "options": [
+            "By adding more chemical acid",
+            "By covering the field with plastic",
+            "By pouring vinegar onto the field",
+            "By adding basic substances like quick lime (calcium oxide) or slaked lime (calcium hydroxide) to neutralize the excess acid!"
+          ],
+          "answer_index": 3,
+          "answer": "By adding basic substances like quick lime (calcium oxide) or slaked lime (calcium hydroxide) to neutralize the excess acid!",
+          "explanation": "Quick lime / slaked lime neutralizes acidic farm soil.",
+          "id": "g7_ch02_ws_s09_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "How do farmers treat soil that has become TOO BASIC?",
+          "options": [
+            "By adding baking soda",
+            "By pouring soap water on the field",
+            "By adding organic matter (compost / cow-dung manure), which decomposes to release natural acids that neutralize the excess base!",
+            "By adding quick lime"
+          ],
+          "answer_index": 2,
+          "answer": "By adding organic matter (compost / cow-dung manure), which decomposes to release natural acids that neutralize the excess base!",
+          "explanation": "Organic matter releases mild natural acids to neutralize basic soil!",
+          "id": "g7_ch02_ws_s09_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Why is it dangerous for a chemical factory to dump untreated ACIDIC waste directly into a nearby river or lake?",
+          "options": [
+            "The strong acids lower water quality and kill fish, frogs, and aquatic plants living in the river!",
+            "Acidic waste turns fish into salt",
+            "Acidic waste makes rivers cleaner",
+            "Aquatic animals love strong acid"
+          ],
+          "answer_index": 0,
+          "answer": "The strong acids lower water quality and kill fish, frogs, and aquatic plants living in the river!",
+          "explanation": "Untreated acidic effluents devastate aquatic ecosystems.",
+          "id": "g7_ch02_ws_s09_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "What MUST a factory do to its acidic liquid waste BEFORE releasing it into rivers or water bodies?",
+          "options": [
+            "Freeze the waste",
+            "Pour more acid into it",
+            "Neutralize the acidic waste by adding suitable basic substances so the discharged water is safe and neutral!",
+            "Sieve it through a tea strainer"
+          ],
+          "answer_index": 2,
+          "answer": "Neutralize the acidic waste by adding suitable basic substances so the discharged water is safe and neutral!",
+          "explanation": "Industrial effluent neutralization protects rivers and freshwater (Ch 11 link!).",
+          "id": "g7_ch02_ws_s09_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "A farmer tests a wet sample of their field soil using red and blue litmus paper. Blue litmus turns RED, while red litmus stays red. What should the farmer add to the field before sowing crops?",
+          "options": [
+            "Vinegar",
+            "Quick lime (calcium oxide) or slaked lime (calcium hydroxide) to neutralize the acidic soil!",
+            "Lemon juice",
+            "More compost only"
+          ],
+          "answer_index": 1,
+          "answer": "Quick lime (calcium oxide) or slaked lime (calcium hydroxide) to neutralize the acidic soil!",
+          "explanation": "Blue → Red confirms acidic soil → treat with basic quick lime/slaked lime!",
+          "id": "g7_ch02_ws_s09_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "Another farmer tests their soil extract with red rose extract, and the extract turns GREEN! What is the nature of their soil, and what should they add?",
+          "options": [
+            "The soil is BASIC (red rose turns green in bases); the farmer should add organic matter (compost/manure) which releases acids to neutralize it!",
+            "The soil is acidic; add vinegar",
+            "The soil is acidic; add quick lime",
+            "The soil is neutral; add soap"
+          ],
+          "answer_index": 0,
+          "answer": "The soil is BASIC (red rose turns green in bases); the farmer should add organic matter (compost/manure) which releases acids to neutralize it!",
+          "explanation": "Integrates indicator testing with agricultural soil treatment!",
+          "id": "g7_ch02_ws_s09_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "What is the chemical name of QUICK LIME and SLAKED LIME used to treat acidic soil?",
+          "options": [
+            "Quick lime = Citric acid; Slaked lime = Vinegar",
+            "Quick lime = Calcium oxide; Slaked lime = Calcium hydroxide",
+            "Quick lime = Sodium chloride; Slaked lime = Sugar",
+            "Both are hydrochloric acid"
+          ],
+          "answer_index": 1,
+          "answer": "Quick lime = Calcium oxide; Slaked lime = Calcium hydroxide",
+          "explanation": "Standard Grade 7 chemical names for agricultural liming agents.",
+          "id": "g7_ch02_ws_s09_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which environmental problem—caused when acidic smoke gases from coal plants and vehicles dissolve in rainwater—can also make soil and lakes overly acidic?",
+          "options": [
+            "Acid rain",
+            "Morning dew",
+            "Evaporation",
+            "Sea breeze"
+          ],
+          "answer_index": 0,
+          "answer": "Acid rain",
+          "explanation": "Connects air pollution (Grade 6 Ch 11) with soil/water acidity (Grade 7 Ch 2)!",
+          "id": "g7_ch02_ws_s09_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Excessive use of chemical ______ can make agricultural soil too acidic.",
+          "answer": "fertilizers",
+          "explanation": "Requires liming to restore soil balance.",
+          "id": "g7_ch02_ws_s09_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Overly acidic soil is treated by adding basic ______ lime (calcium oxide) or slaked lime (calcium hydroxide).",
+          "answer": "quick",
+          "explanation": "Neutralizes excess soil acid.",
+          "id": "g7_ch02_ws_s09_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Overly basic soil is treated by adding ______ matter (compost), which releases natural acids.",
+          "answer": "organic",
+          "explanation": "Neutralizes excess soil base and adds humus!",
+          "id": "g7_ch02_ws_s09_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Acidic ______ waste must be neutralized with basic substances before being discharged into rivers.",
+          "answer": "factory",
+          "explanation": "Also acceptable: industrial.",
+          "id": "g7_ch02_ws_s09_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Slaked lime is chemically known as calcium ______.",
+          "answer": "hydroxide",
+          "explanation": "Same base found in lime water!",
+          "id": "g7_ch02_ws_s09_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Adding quick lime (calcium oxide) helps neutralize overly basic soil.",
+          "answer": false,
+          "explanation": "Quick lime is BASIC, so it neutralizes ACIDIC soil—not basic soil!",
+          "id": "g7_ch02_ws_s09_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Adding organic compost/manure helps neutralize overly basic soil by releasing natural acids.",
+          "answer": true,
+          "explanation": "Core NCERT agricultural neutralization method.",
+          "id": "g7_ch02_ws_s09_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Dumping untreated acidic factory waste directly into a river kills fish and aquatic organisms.",
+          "answer": true,
+          "explanation": "Must be neutralized with bases first.",
+          "id": "g7_ch02_ws_s09_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Plants grow best in extremely strong acidic or extremely strong basic soils.",
+          "answer": false,
+          "explanation": "Most crops thrive best in nearly neutral soil.",
+          "id": "g7_ch02_ws_s09_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Testing soil with litmus or red rose extract helps farmers choose the exact right soil treatment.",
+          "answer": true,
+          "explanation": "Practical diagnostic chemistry in farming.",
+          "id": "g7_ch02_ws_s09_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "How do farmers treat (a) overly acidic soil and (b) overly basic soil? Explain the chemistry behind each.",
+          "model_answer": "(a) Acidic soil: Farmers add basic quick lime (calcium oxide) or slaked lime (calcium hydroxide) to neutralize the excess acid. (b) Basic soil: Farmers add organic matter (compost/manure), which decays to release natural acids that neutralize the excess base.",
+          "explanation": "Complete soil-treatment guide.",
+          "id": "g7_ch02_ws_s09_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "Why should acidic factory waste be neutralized before releasing it into a river or lake?",
+          "model_answer": "Untreated acidic factory waste makes river water highly acidic, killing fish, aquatic plants, and other water organisms and making the water unsafe for human use. Neutralizing it with basic substances protects aquatic ecosystems.",
+          "explanation": "Environmental neutralization importance.",
+          "id": "g7_ch02_ws_s09_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "A farmer finds that water shaken with their farm soil turns yellow turmeric paper reddish-brown. Is the soil acidic, basic, or neutral? What treatment do you recommend?",
+          "model_answer": "The soil is BASIC (since turmeric turns reddish-brown only in bases). I recommend adding organic matter (compost/manure) to release natural acids and neutralize the soil.",
+          "explanation": "Applied diagnostic scenario!",
+          "id": "g7_ch02_ws_s09_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Why does adding organic compost to overly basic soil give a DOUBLE benefit to farmers?",
+          "model_answer": "First, decaying organic matter releases mild acids that neutralize the excess base; second, it adds fertile humus and supports earthworms that improve soil structure and nutrients!",
+          "explanation": "Connects Grade 6 Ch 11 + Grade 7 Ch 2.",
+          "id": "g7_ch02_ws_s09_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "How does soil testing save farmers money and protect the environment?",
+          "model_answer": "By knowing whether soil is acidic, basic, or neutral before buying fertilizers or lime, farmers apply only what the soil actually needs—avoiding wasted money and preventing chemical runoff into rivers.",
+          "explanation": "Practical sustainable agriculture.",
+          "id": "g7_ch02_ws_s09_q25",
+          "question_number": 25
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "title": "Comprehensive Chapter Review & Mixed Application",
+      "difficulty": "Hard",
+      "questions": [
+        {
+          "type": "mcq",
+          "question": "Which of the following is an INCORRECT match?",
+          "options": [
+            "Red litmus in lime water — Blue",
+            "Turmeric paper in lemon juice — Reddish-brown",
+            "Red rose extract in soap water — Green",
+            "Blue litmus in vinegar — Red"
+          ],
+          "answer_index": 1,
+          "answer": "Turmeric paper in lemon juice — Reddish-brown",
+          "explanation": "Lemon juice is acidic, so turmeric paper stays YELLOW (it turns reddish-brown only in bases!).",
+          "id": "g7_ch02_ws_s10_q01",
+          "question_number": 1
+        },
+        {
+          "type": "mcq",
+          "question": "A student tests three unlabeled clear liquids (X, Y, Z) using ONLY turmeric paper and blue litmus paper:\n• Liquid X: Turns blue litmus RED | Turmeric stays yellow\n• Liquid Y: Blue litmus stays blue | Turns turmeric REDDISH-BROWN\n• Liquid Z: Blue litmus stays blue | Turmeric stays yellow\nIdentify X, Y, and Z:",
+          "options": [
+            "X = Basic; Y = Acidic; Z = Neutral",
+            "X = Neutral; Y = Basic; Z = Acidic",
+            "X = Acidic; Y = Basic; Z = Neutral",
+            "X = Acidic; Y = Neutral; Z = Basic"
+          ],
+          "answer_index": 2,
+          "answer": "X = Acidic; Y = Basic; Z = Neutral",
+          "explanation": "Blue litmus catches acid (X); turmeric catches base (Y); leaving both unchanged identifies neutral (Z)!",
+          "id": "g7_ch02_ws_s10_q02",
+          "question_number": 2
+        },
+        {
+          "type": "mcq",
+          "question": "Suppose you have ONLY RED LITMUS PAPER (no blue litmus, no turmeric) and three unlabeled bottles: Lemon juice, Soap water, and Pure water. How can you identify ALL THREE using ONLY that red litmus paper?",
+          "options": [
+            "It is completely impossible with only red litmus",
+            "Dip red litmus in all 3: the one turning it BLUE is Soap water (base)! Now dip that newly-turned BLUE paper into the other two: the one turning it back to RED is Lemon juice (acid), and the one leaving it blue is Pure water (neutral)!",
+            "Taste all three bottles",
+            "Dip red litmus in water to turn it blue"
+          ],
+          "answer_index": 1,
+          "answer": "Dip red litmus in all 3: the one turning it BLUE is Soap water (base)! Now dip that newly-turned BLUE paper into the other two: the one turning it back to RED is Lemon juice (acid), and the one leaving it blue is Pure water (neutral)!",
+          "explanation": "Classic Grade 7 Olympiad/NCERT trick using the newly turned blue strip!",
+          "id": "g7_ch02_ws_s10_q03",
+          "question_number": 3
+        },
+        {
+          "type": "mcq",
+          "question": "A student mixes dilute vinegar (acid) and baking soda solution (base) in a beaker. Which TWO observations confirm that a chemical neutralization reaction took place?",
+          "options": [
+            "Fizzing/bubbling (CO₂ gas released) and temperature change/loss of sour-soapy properties (neutralized mixture no longer shifts litmus!)",
+            "The beaker turns into solid iron",
+            "Vinegar separates on top like oil",
+            "Nothing happens at all"
+          ],
+          "answer_index": 0,
+          "answer": "Fizzing/bubbling (CO₂ gas released) and temperature change/loss of sour-soapy properties (neutralized mixture no longer shifts litmus!)",
+          "explanation": "Vinegar + baking soda is a classic kitchen acid–base reaction.",
+          "id": "g7_ch02_ws_s10_q04",
+          "question_number": 4
+        },
+        {
+          "type": "mcq",
+          "question": "Which of the following statements about SALTS formed in neutralization is TRUE?",
+          "options": [
+            "Salts are new chemical substances formed alongside water when an acid neutralizes a base, and different acid–base pairs produce different salts",
+            "Salts never dissolve in water",
+            "Salts are always acidic",
+            "Table salt (NaCl) is the only salt in chemistry"
+          ],
+          "answer_index": 0,
+          "answer": "Salts are new chemical substances formed alongside water when an acid neutralizes a base, and different acid–base pairs produce different salts",
+          "explanation": "Chemistry has hundreds of different salts (NaCl, CaCO₃, ZnCO₃, etc.).",
+          "id": "g7_ch02_ws_s10_q05",
+          "question_number": 5
+        },
+        {
+          "type": "mcq",
+          "question": "Why does an ant bite hurt immediately, and why does rubbing moist baking soda stop the pain faster than rubbing dry baking soda powder?",
+          "options": [
+            "Water alone is a strong base",
+            "Dry powder melts skin",
+            "Ants inject formic acid; moisture dissolves the baking soda so the basic solution can penetrate and neutralize the acid right on the skin!",
+            "Dry baking soda is an acid"
+          ],
+          "answer_index": 2,
+          "answer": "Ants inject formic acid; moisture dissolves the baking soda so the basic solution can penetrate and neutralize the acid right on the skin!",
+          "explanation": "Dissolving in moisture lets ions react quickly for neutralization!",
+          "id": "g7_ch02_ws_s10_q06",
+          "question_number": 6
+        },
+        {
+          "type": "mcq",
+          "question": "Which pair of natural indicators BOTH show a clear color change in SOAP SOLUTION?",
+          "options": [
+            "Only pure water",
+            "Red rose extract (turns green) AND turmeric paper (turns reddish-brown) — plus red litmus (turns blue)!",
+            "Neither turmeric nor red rose",
+            "Only blue litmus"
+          ],
+          "answer_index": 1,
+          "answer": "Red rose extract (turns green) AND turmeric paper (turns reddish-brown) — plus red litmus (turns blue)!",
+          "explanation": "Bases trigger distinct color shifts in red litmus, turmeric, and red rose extract.",
+          "id": "g7_ch02_ws_s10_q07",
+          "question_number": 7
+        },
+        {
+          "type": "mcq",
+          "question": "A visually impaired student is given two unlabeled bottles: Vinegar and Baking soda solution. Which indicator from Chapter 2 allows them to identify BOTH bottles independently and safely?",
+          "options": [
+            "Turmeric paper",
+            "An olfactory indicator (such as onion-soaked cloth strips or vanilla essence—odor stays in acidic vinegar, fades/changes in basic baking soda!)",
+            "Red rose extract",
+            "Red litmus paper"
+          ],
+          "answer_index": 1,
+          "answer": "An olfactory indicator (such as onion-soaked cloth strips or vanilla essence—odor stays in acidic vinegar, fades/changes in basic baking soda!)",
+          "explanation": "Olfactory indicators rely on smell rather than sight.",
+          "id": "g7_ch02_ws_s10_q08",
+          "question_number": 8
+        },
+        {
+          "type": "mcq",
+          "question": "Compare these four everyday situations: (1) Milk of magnesia for stomach acidity, (2) Slaked lime on acidic soil, (3) Baking soda on an ant sting, (4) Adding a base to acidic factory waste. What do ALL FOUR have in common?",
+          "options": [
+            "All four produce oxygen gas",
+            "All four use an acid to neutralize a base",
+            "All four use a BASE to NEUTRALIZE an unwanted excess ACID!",
+            "All four are physical changes"
+          ],
+          "answer_index": 2,
+          "answer": "All four use a BASE to NEUTRALIZE an unwanted excess ACID!",
+          "explanation": "Unites all four real-world neutralization applications in Chapter 2!",
+          "id": "g7_ch02_ws_s10_q09",
+          "question_number": 9
+        },
+        {
+          "type": "mcq",
+          "question": "Which single sentence BEST summarizes Grade 7 Chapter 2: 'Exploring Substances: Acidic, Basic, and Neutral'?",
+          "options": [
+            "Turmeric can distinguish acids from neutral water",
+            "All acids are dangerous and all bases are neutral",
+            "Substances around us are acidic, basic, or neutral—we identify them safely using visual or olfactory indicators, and apply acid–base neutralization (Acid + Base → Salt + Water + Heat) to solve everyday health, farming, and environmental problems",
+            "Tasting chemicals is the fastest lab method"
+          ],
+          "answer_index": 2,
+          "answer": "Substances around us are acidic, basic, or neutral—we identify them safely using visual or olfactory indicators, and apply acid–base neutralization (Acid + Base → Salt + Water + Heat) to solve everyday health, farming, and environmental problems",
+          "explanation": "Synthesizes the entire chapter.",
+          "id": "g7_ch02_ws_s10_q10",
+          "question_number": 10
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Litmus is extracted from ______, turning red in acids and blue in bases.",
+          "answer": "lichens",
+          "explanation": "Natural indicator source.",
+          "id": "g7_ch02_ws_s10_q11",
+          "question_number": 11
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Red rose extract turns red/pink in acids and ______ in bases.",
+          "answer": "green",
+          "explanation": "Key floral indicator shift.",
+          "id": "g7_ch02_ws_s10_q12",
+          "question_number": 12
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Acid + Base → Salt + ______ + Heat.",
+          "answer": "Water",
+          "explanation": "Universal neutralization word equation.",
+          "id": "g7_ch02_ws_s10_q13",
+          "question_number": 13
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Acidic soil is neutralized with quick lime/slaked lime, while basic soil is neutralized with ______ matter.",
+          "answer": "organic",
+          "explanation": "Agricultural neutralization.",
+          "id": "g7_ch02_ws_s10_q14",
+          "question_number": 14
+        },
+        {
+          "type": "fill_in_the_blank",
+          "question": "Olfactory indicators like ______ change their smell in basic solutions.",
+          "answer": "onion",
+          "explanation": "Also acceptable: clove oil or vanilla.",
+          "id": "g7_ch02_ws_s10_q15",
+          "question_number": 15
+        },
+        {
+          "type": "true_false",
+          "question": "Litmus, red rose extract, and turmeric are all natural acid–base indicators.",
+          "answer": true,
+          "explanation": "All three come directly from nature.",
+          "id": "g7_ch02_ws_s10_q16",
+          "question_number": 16
+        },
+        {
+          "type": "true_false",
+          "question": "Neutralization always evolves heat, making the reaction container feel warm.",
+          "answer": true,
+          "explanation": "Exothermic nature of neutralization.",
+          "id": "g7_ch02_ws_s10_q17",
+          "question_number": 17
+        },
+        {
+          "type": "true_false",
+          "question": "Lime water is acidic because it comes from green limes.",
+          "answer": false,
+          "explanation": "Lime water is BASIC calcium hydroxide solution!",
+          "id": "g7_ch02_ws_s10_q18",
+          "question_number": 18
+        },
+        {
+          "type": "true_false",
+          "question": "Using only red litmus paper, you can still identify an acid, a base, and a neutral liquid by turning the red strip blue in the base first.",
+          "answer": true,
+          "explanation": "Clever two-step lab strategy.",
+          "id": "g7_ch02_ws_s10_q19",
+          "question_number": 19
+        },
+        {
+          "type": "true_false",
+          "question": "Factory acidic waste should be neutralized with a base before releasing it into rivers.",
+          "answer": true,
+          "explanation": "Protects aquatic life.",
+          "id": "g7_ch02_ws_s10_q20",
+          "question_number": 20
+        },
+        {
+          "type": "short_answer",
+          "question": "Complete the indicator color table for (1) Lemon juice, (2) Soap water, and (3) Pure water using Blue Litmus, Red Rose Extract, and Turmeric Paper.",
+          "model_answer": "1. Lemon juice (acidic): Blue litmus → Red; Red rose → Red/pink; Turmeric → Stays yellow. 2. Soap water (basic): Blue litmus → Stays blue; Red rose → Green; Turmeric → Reddish-brown. 3. Pure water (neutral): No change in any of the three.",
+          "explanation": "Master reference table in prose.",
+          "id": "g7_ch02_ws_s10_q21",
+          "question_number": 21
+        },
+        {
+          "type": "short_answer",
+          "question": "You are given ONLY a single strip of red litmus paper and three unlabeled liquids: vinegar, lime water, and sugar water. Explain step-by-step how to identify all three.",
+          "model_answer": "Step 1: Put a drop of each liquid on separate spots of the red litmus paper—the liquid that turns it BLUE is lime water (basic). Step 2: Now put drops of the remaining two liquids onto the newly-turned BLUE spot—the one that turns it back to RED is vinegar (acidic), and the one that leaves it blue is sugar water (neutral)!",
+          "explanation": "Classic NCERT Curiosity HOTS problem!",
+          "id": "g7_ch02_ws_s10_q22",
+          "question_number": 22
+        },
+        {
+          "type": "short_answer",
+          "question": "Give four real-life applications of neutralization from Chapter 2, naming the acid and base involved in each.",
+          "model_answer": "1. Ant bite: Formic acid + baking soda/calamine (base). 2. Indigestion: Excess stomach hydrochloric acid + milk of magnesia (magnesium hydroxide). 3. Soil treatment: Acidic soil + quick/slaked lime (or basic soil + organic compost). 4. Factory waste: Acidic effluent + basic neutralizing agent.",
+          "explanation": "Complete real-world synthesis.",
+          "id": "g7_ch02_ws_s10_q23",
+          "question_number": 23
+        },
+        {
+          "type": "short_answer",
+          "question": "Match each substance to the acid or base it contains: (a) Curd, (b) Spinach, (c) Window cleaner, (d) Tamarind, (e) Lime water.",
+          "model_answer": "(a) Lactic acid, (b) Oxalic acid, (c) Ammonium hydroxide, (d) Tartaric acid, (e) Calcium hydroxide.",
+          "explanation": "Rapid-fire chemical composition review.",
+          "id": "g7_ch02_ws_s10_q24",
+          "question_number": 24
+        },
+        {
+          "type": "short_answer",
+          "question": "Why is it important to understand acidic, basic, and neutral substances in everyday life—even if you never become a chemist?",
+          "model_answer": "It helps us stay safe around household cleaners, treat insect stings and stomach acidity wisely, understand why curry stains turn red with soap, grow healthier garden/farm plants, and protect rivers from chemical pollution.",
+          "explanation": "Connects chemistry to informed citizenship.",
+          "id": "g7_ch02_ws_s10_q25",
+          "question_number": 25
+        }
+      ]
+    }
+  ]
+}
